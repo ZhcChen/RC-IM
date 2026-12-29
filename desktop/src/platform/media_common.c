@@ -3,6 +3,7 @@
 
 #include <math.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "chatly_core.h"
@@ -71,4 +72,110 @@ int plat_media_core_probe(void *user, const char *path, struct cc_media_info *ou
 int plat_media_core_thumb(void *user, const char *path, const char *dst, uint64_t *size) {
     (void)user;
     return plat_media_thumbnail(path, dst, PLAT_VIDEO_THUMB_PX, PLAT_VIDEO_THUMB_QUALITY, size) == PLAT_MEDIA_OK ? 0 : -1;
+}
+
+#define ASR_MAX_PCM_SAMPLES (16000u * 60u * 30u)
+
+int plat_media_resample_linear(const float *in, size_t in_frames, int src_rate, int dst_rate, float **out, size_t *out_frames) {
+    if (out) *out = NULL;
+    if (out_frames) *out_frames = 0;
+    if (!in || in_frames == 0 || src_rate <= 0 || dst_rate <= 0 || !out || !out_frames) return PLAT_MEDIA_UNSUPPORTED;
+    if (src_rate == dst_rate) {
+        size_t n = in_frames > ASR_MAX_PCM_SAMPLES ? ASR_MAX_PCM_SAMPLES : in_frames;
+        float *buf = malloc(n * sizeof(float));
+        if (!buf) return PLAT_MEDIA_NOMEM;
+        memcpy(buf, in, n * sizeof(float));
+        *out = buf;
+        *out_frames = n;
+        return PLAT_MEDIA_OK;
+    }
+    double ratio = (double)src_rate / (double)dst_rate;
+    size_t n = (size_t)((double)in_frames / ratio);
+    if (n == 0) n = 1;
+    if (n > ASR_MAX_PCM_SAMPLES) n = ASR_MAX_PCM_SAMPLES;
+    float *buf = malloc(n * sizeof(float));
+    if (!buf) return PLAT_MEDIA_NOMEM;
+    size_t last = in_frames - 1;
+    for (size_t i = 0; i < n; i++) {
+        double pos = (double)i * ratio;
+        size_t i0 = (size_t)pos;
+        if (i0 > last) i0 = last;
+        size_t i1 = i0 < last ? i0 + 1 : last;
+        float frac = (float)(pos - (double)i0);
+        buf[i] = in[i0] + (in[i1] - in[i0]) * frac;
+    }
+    *out = buf;
+    *out_frames = n;
+    return PLAT_MEDIA_OK;
+}
+
+static uint16_t rd_u16(const uint8_t *p) { return (uint16_t)p[0] | ((uint16_t)p[1] << 8); }
+static uint32_t rd_u32(const uint8_t *p) {
+    return (uint32_t)p[0] | ((uint32_t)p[1] << 8) | ((uint32_t)p[2] << 16) | ((uint32_t)p[3] << 24);
+}
+
+int plat_media_wav_pcm16k(const char *path, float **out_pcm, size_t *out_frames) {
+    if (out_pcm) *out_pcm = NULL;
+    if (out_frames) *out_frames = 0;
+    if (!path || !path[0] || !out_pcm || !out_frames) return PLAT_MEDIA_IO;
+    FILE *f = fopen(path, "rb");
+    if (!f) return PLAT_MEDIA_IO;
+    if (fseek(f, 0, SEEK_END) != 0) { fclose(f); return PLAT_MEDIA_IO; }
+    long fsz = ftell(f);
+    if (fsz < 44 || fsz > 128L * 1024L * 1024L) { fclose(f); return PLAT_MEDIA_UNSUPPORTED; }
+    rewind(f);
+    uint8_t *raw = malloc((size_t)fsz);
+    if (!raw) { fclose(f); return PLAT_MEDIA_NOMEM; }
+    size_t got = fread(raw, 1, (size_t)fsz, f);
+    fclose(f);
+    if (got != (size_t)fsz || memcmp(raw, "RIFF", 4) != 0 || memcmp(raw + 8, "WAVE", 4) != 0) {
+        free(raw);
+        return PLAT_MEDIA_UNSUPPORTED;
+    }
+    size_t off = 12;
+    int fmt = 0, ch = 0, rate = 0, bps = 0;
+    size_t data_off = 0, data_sz = 0;
+    while (off + 8 <= got) {
+        uint32_t csz = rd_u32(raw + off + 4);
+        size_t body = off + 8;
+        if (body + csz > got) break;
+        if (memcmp(raw + off, "fmt ", 4) == 0 && csz >= 16) {
+            fmt = rd_u16(raw + body);
+            ch = rd_u16(raw + body + 2);
+            rate = (int)rd_u32(raw + body + 4);
+            bps = rd_u16(raw + body + 14);
+        } else if (memcmp(raw + off, "data", 4) == 0) {
+            data_off = body;
+            data_sz = csz;
+            break;
+        }
+        off = body + csz + (csz & 1u);
+    }
+    if (fmt != 1 || bps != 16 || ch <= 0 || rate <= 0 || data_off == 0 || data_sz == 0) {
+        free(raw);
+        return PLAT_MEDIA_UNSUPPORTED;
+    }
+    size_t frames = data_sz / ((size_t)ch * 2u);
+    float *mono = malloc(frames * sizeof(float));
+    if (!mono) { free(raw); return PLAT_MEDIA_NOMEM; }
+    float inv = 1.0f / (32768.0f * (float)ch);
+    const uint8_t *p = raw + data_off;
+    for (size_t i = 0; i < frames; i++) {
+        int32_t sum = 0;
+        for (int c = 0; c < ch; c++) {
+            int16_t s = (int16_t)rd_u16(p);
+            sum += s;
+            p += 2;
+        }
+        mono[i] = (float)sum * inv;
+    }
+    free(raw);
+    int rc = plat_media_resample_linear(mono, frames, rate, 16000, out_pcm, out_frames);
+    free(mono);
+    return rc;
+}
+
+int plat_media_core_decode_pcm16k(void *user, const char *path, float **out_pcm, size_t *out_frames) {
+    (void)user;
+    return plat_media_decode_pcm16k(path, out_pcm, out_frames) == PLAT_MEDIA_OK ? 0 : -1;
 }

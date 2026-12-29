@@ -978,7 +978,7 @@ void page_chat(cui_ctx *ui) {
                     float h;
                     /* 高度还取决于消息之外的状态的行不走缓存：投票（bridge 里的投票数据）；链接预览高度在测量 pass 不再触碰 LRU */
                     const vm_msg *cm = &tl->msgs[i];
-                    bool volat = cm->kind == VM_K_POLL;
+                    bool volat = cm->kind == VM_K_POLL || cm->kind == VM_K_VOICE;
                     if (hit && !volat) h = hcache.h[i];
                     else {
                         h = layout_msg_measure(ui, c, tl, g_ui.unread_from, i, row_w).h;
@@ -1427,6 +1427,7 @@ void page_chat(cui_ctx *ui) {
                 dbg_quotebar_x = RECT(0, 0, 0, 0);
                 cp_build_linkbar(ui, wrap_w, c);   /* 022 T035：链接预览条 */
                 cp_build_sendtr(ui, wrap_w, c);    /* 发送前翻译开关（014 / 019 FR-030） */
+                cp_build_asr_bar(ui, wrap_w);      /* TinyASR 录音转文字进度条 */
                 if (cp_quote_id[0] && !cp_editing_id[0] && !c->peer_account_deleted) {   /* 引用条（022 T030，设计稿 .dk-bar 的回复态） */
                     static editbar_data qbd;
                     qbd.preview = cp_quote_prev;

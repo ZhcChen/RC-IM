@@ -17,6 +17,7 @@ enum class StorageCategory {
     Video,
     File,
     Voice,
+    AsrModel,
     Other,
     ;
 

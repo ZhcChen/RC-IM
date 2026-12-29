@@ -6073,5 +6073,17 @@
   "diagReqReason": "Причина: {reason}",
   "diagReqConfirm": "Отправить",
   "diagReqDecline": "Отклонить",
-  "diagReqUploading": "Отправка…"
+  "diagReqUploading": "Отправка…",
+  "v4StorageAsrModels": "Модели распознавания речи",
+  "v4StorageAsrModelsSub": "Офлайн-пакеты расшифровки",
+  "v4VoiceTranscribe": "В текст",
+  "v4VoiceTranscribing": "Распознавание…",
+  "v4VoiceTranscriptHide": "Скрыть текст",
+  "v4VoiceTranscriptShow": "Показать текст",
+  "v4VoiceLoadingAudio": "Загрузка аудио…",
+  "v4VoiceDownloadingRuntime": "Загрузка движка {pct}%",
+  "v4VoiceDownloadingPack": "Загрузка {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "Копировать",
+  "v4VoiceTranscriptCopied": "Текст скопирован",
+  "v4VoiceTranscribeTip": "Перевести голос в текст"
 }

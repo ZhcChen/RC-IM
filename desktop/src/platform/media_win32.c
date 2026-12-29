@@ -992,3 +992,117 @@ void plat_rec_cancel(plat_recorder *r) {
     if (WaitForSingleObject(r->th, REC_JOIN_MS) == WAIT_OBJECT_0) DeleteFileW(r->path);   /* 线程没退就让它收尾时删 */
     rec_unref(r);
 }
+
+int plat_media_decode_pcm16k(const char *path, float **out_pcm, size_t *out_frames) {
+    if (out_pcm) *out_pcm = NULL;
+    if (out_frames) *out_frames = 0;
+    if (!path || !path[0] || !out_pcm || !out_frames) return PLAT_MEDIA_IO;
+    if (plat_media_wav_pcm16k(path, out_pcm, out_frames) == PLAT_MEDIA_OK) return PLAT_MEDIA_OK;
+    if (!plat_media_available()) return PLAT_MEDIA_UNAVAILABLE;
+
+    wchar_t *wpath = wide(path);
+    if (!wpath) return PLAT_MEDIA_NOMEM;
+    if (!readable(wpath)) {
+        free(wpath);
+        return PLAT_MEDIA_IO;
+    }
+
+    bool entered = com_enter();
+    IMFSourceReader *reader = NULL;
+    IMFMediaType *req_mt = NULL, *cur_mt = NULL;
+    float *mono = NULL;
+    int rc = PLAT_MEDIA_FAILED;
+
+    HRESULT hr = MF.ReaderFromURL(wpath, NULL, &reader);
+    free(wpath);
+    if (FAILED(hr) || !reader) {
+        rc = PLAT_MEDIA_UNSUPPORTED;
+        goto cleanup;
+    }
+    IMFSourceReader_SetStreamSelection(reader, (DWORD)MF_SOURCE_READER_ALL_STREAMS, FALSE);
+    hr = IMFSourceReader_SetStreamSelection(reader, (DWORD)MF_SOURCE_READER_FIRST_AUDIO_STREAM, TRUE);
+    if (FAILED(hr)) {
+        rc = PLAT_MEDIA_UNSUPPORTED;
+        goto cleanup;
+    }
+    hr = MF.CreateMediaType(&req_mt);
+    if (FAILED(hr) || !req_mt) goto cleanup;
+    IMFMediaType_SetGUID(req_mt, &MF_MT_MAJOR_TYPE, &MFMediaType_Audio);
+    IMFMediaType_SetGUID(req_mt, &MF_MT_SUBTYPE, &MFAudioFormat_PCM);
+    IMFMediaType_SetUINT32(req_mt, &MF_MT_AUDIO_BITS_PER_SAMPLE, 16);
+    hr = IMFSourceReader_SetCurrentMediaType(reader, (DWORD)MF_SOURCE_READER_FIRST_AUDIO_STREAM, NULL, req_mt);
+    if (FAILED(hr)) {
+        rc = PLAT_MEDIA_UNSUPPORTED;
+        goto cleanup;
+    }
+    hr = IMFSourceReader_GetCurrentMediaType(reader, (DWORD)MF_SOURCE_READER_FIRST_AUDIO_STREAM, &cur_mt);
+    if (FAILED(hr) || !cur_mt) goto cleanup;
+    UINT32 rate = 0, ch = 0;
+    IMFMediaType_GetUINT32(cur_mt, &MF_MT_AUDIO_SAMPLES_PER_SECOND, &rate);
+    IMFMediaType_GetUINT32(cur_mt, &MF_MT_AUDIO_NUM_CHANNELS, &ch);
+    if (rate == 0 || ch == 0) {
+        rc = PLAT_MEDIA_UNSUPPORTED;
+        goto cleanup;
+    }
+
+    size_t cap = (size_t)rate * 8u, len = 0;
+    mono = malloc(cap * sizeof(float));
+    if (!mono) {
+        rc = PLAT_MEDIA_NOMEM;
+        goto cleanup;
+    }
+    float inv = 1.0f / (32768.0f * (float)ch);
+    for (;;) {
+        DWORD flags = 0;
+        IMFSample *sample = NULL;
+        hr = IMFSourceReader_ReadSample(reader, (DWORD)MF_SOURCE_READER_FIRST_AUDIO_STREAM, 0, NULL, &flags, NULL, &sample);
+        if (FAILED(hr)) break;
+        if (sample) {
+            IMFMediaBuffer *mb = NULL;
+            if (SUCCEEDED(IMFSample_ConvertToContiguousBuffer(sample, &mb)) && mb) {
+                BYTE *ptr = NULL;
+                DWORD nbytes = 0;
+                if (SUCCEEDED(IMFMediaBuffer_Lock(mb, &ptr, NULL, &nbytes)) && ptr && nbytes > 0) {
+                    size_t frames = nbytes / (ch * 2u);
+                    if (len + frames > cap) {
+                        size_t nc = cap * 2u;
+                        while (nc < len + frames) nc *= 2u;
+                        float *nm = realloc(mono, nc * sizeof(float));
+                        if (!nm) {
+                            IMFMediaBuffer_Unlock(mb);
+                            IMFMediaBuffer_Release(mb);
+                            IMFSample_Release(sample);
+                            rc = PLAT_MEDIA_NOMEM;
+                            goto cleanup;
+                        }
+                        mono = nm;
+                        cap = nc;
+                    }
+                    const int16_t *s16 = (const int16_t *)ptr;
+                    for (size_t f = 0; f < frames; f++) {
+                        int32_t sum = 0;
+                        for (UINT32 c = 0; c < ch; c++) sum += s16[f * ch + c];
+                        mono[len++] = (float)sum * inv;
+                    }
+                    IMFMediaBuffer_Unlock(mb);
+                }
+                IMFMediaBuffer_Release(mb);
+            }
+            IMFSample_Release(sample);
+        }
+        if (flags & MF_SOURCE_READERF_ENDOFSTREAM) break;
+    }
+    if (len == 0) {
+        rc = PLAT_MEDIA_UNSUPPORTED;
+        goto cleanup;
+    }
+    rc = plat_media_resample_linear(mono, len, (int)rate, 16000, out_pcm, out_frames);
+
+cleanup:
+    free(mono);
+    if (cur_mt) IMFMediaType_Release(cur_mt);
+    if (req_mt) IMFMediaType_Release(req_mt);
+    if (reader) IMFSourceReader_Release(reader);
+    com_leave(entered);
+    return rc;
+}

@@ -542,6 +542,8 @@ void test_ct_core(void);
 void test_ct_poll_push(void);
 void test_ac_pure(void);
 void test_ac_core(void);
+void test_gunzip_roundtrip(void);
+void test_asr_pure_and_cache(void);
 void test_tl_rec_retryable(void);
 void test_tl_unc_and_json(void);
 void test_passive_relogin_and_switch(void);
@@ -661,6 +663,7 @@ static const struct {
     T(test_stk_object_key), T(test_stk_packs), T(test_stk_cache_limits), T(test_stk_send), T(test_stk_fallback),
     T(test_stk_cancel), T(test_stk_send_original),
     T(test_us_pure), T(test_us_unit), T(test_us_core), T(test_us_ws), T(test_ct_pure), T(test_ct_core), T(test_ct_poll_push), T(test_ac_pure), T(test_ac_core),
+    T(test_gunzip_roundtrip), T(test_asr_pure_and_cache),
 };
 
 /* ws_session.h（T083 join 生效后补同步）：大多数假 WS 服务端不回 joined，默认 5 s 时限一到就会补一次同步与补拉，

@@ -6073,5 +6073,17 @@
   "diagReqReason": "कारण: {reason}",
   "diagReqConfirm": "अपलोड करें",
   "diagReqDecline": "अस्वीकार करें",
-  "diagReqUploading": "अपलोड हो रहा है…"
+  "diagReqUploading": "अपलोड हो रहा है…",
+  "v4StorageAsrModels": "वॉइस पहचान मॉडल",
+  "v4StorageAsrModelsSub": "ऑफ़लाइन स्पीच-टू-टेक्स्ट पैक",
+  "v4VoiceTranscribe": "टेक्स्ट में बदलें",
+  "v4VoiceTranscribing": "बदला जा रहा है…",
+  "v4VoiceTranscriptHide": "टेक्स्ट छुपाएँ",
+  "v4VoiceTranscriptShow": "टेक्स्ट देखें",
+  "v4VoiceLoadingAudio": "ऑडियो लोड हो रहा है…",
+  "v4VoiceDownloadingRuntime": "इंजन डाउनलोड {pct}%",
+  "v4VoiceDownloadingPack": "{pack} डाउनलोड {pct}%",
+  "v4VoiceTranscriptCopy": "कॉपी करें",
+  "v4VoiceTranscriptCopied": "टेक्स्ट कॉपी हो गया",
+  "v4VoiceTranscribeTip": "आवाज़ को टेक्स्ट में बदलें"
 }

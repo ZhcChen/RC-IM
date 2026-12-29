@@ -28,10 +28,17 @@ if (file("google-services.json").isFile) {
 }
 
 val nativeInventoryFile = rootProject.file("vendor/inventory.json")
-val nativeInventory = JsonSlurper().parse(nativeInventoryFile) as Map<*, *>
-require(nativeInventory["schema_version"] == 2) { "Unsupported local native inventory schema" }
-val nativeArtifacts = nativeInventory["artifacts"] as List<*>
-require(nativeArtifacts.isNotEmpty()) { "Expected local native AAR inventory" }
+val hasNativeInventory = nativeInventoryFile.isFile
+val nativeInventory = if (hasNativeInventory) JsonSlurper().parse(nativeInventoryFile) as Map<*, *> else null
+val nativeArtifacts: List<*> =
+    if (nativeInventory != null) {
+        require(nativeInventory["schema_version"] == 2) { "Unsupported local native inventory schema" }
+        (nativeInventory["artifacts"] as List<*>).also {
+            require(it.isNotEmpty()) { "Expected local native AAR inventory" }
+        }
+    } else {
+        emptyList<Any?>()
+    }
 fun fileSha256(file: File): String {
     val digest = MessageDigest.getInstance("SHA-256")
     file.inputStream().use { input ->
@@ -121,9 +128,9 @@ val gradleInputFiles = rootProject.fileTree(rootProject.projectDir) {
 val generateLocalAarEvidence = tasks.register("generateLocalAarDependencyEvidence") {
     dependsOn(resolveLocalAarDependencySet)
     inputs.files(gradleInputFiles)
-    inputs.file(nativeInventoryFile)
+    if (hasNativeInventory) inputs.file(nativeInventoryFile)
     inputs.file(localAarResolutionReport)
-    outputs.file(localAarEvidenceFile)
+    if (hasNativeInventory) outputs.file(localAarEvidenceFile)
     doLast {
         val expected = nativeAars.associate { (path, file) -> path to fileSha256(file) }
         val resolution = JsonSlurper().parse(localAarResolutionReport.get().asFile) as Map<*, *>
@@ -145,6 +152,7 @@ val generateLocalAarEvidence = tasks.register("generateLocalAarDependencyEvidenc
         require(resolved.associate { (path, file) -> path to fileSha256(file) } == expected) {
             "Gradle releaseRuntimeClasspath local AAR set differs from vendor inventory"
         }
+        if (!hasNativeInventory) return@doLast
         nativeAars.forEach { (path, file) ->
             val artifact = nativeArtifacts.single { (it as Map<*, *>)["path"] == path } as Map<*, *>
             val expectedEntries = (artifact["entries"] as List<*>).associate { raw ->
@@ -183,10 +191,14 @@ val generateLocalAarEvidence = tasks.register("generateLocalAarDependencyEvidenc
 }
 val verifyLocalAarInventory = tasks.register("verifyLocalAarInventory") {
     dependsOn(generateLocalAarEvidence)
-    inputs.file(nativeInventoryFile)
-    inputs.file(localAarEvidenceFile)
+    if (hasNativeInventory) {
+        inputs.file(nativeInventoryFile)
+        inputs.file(localAarEvidenceFile)
+    }
     doLast {
-        val dependencySet = nativeInventory["gradle_dependency_set"] as Map<*, *>
+        if (!hasNativeInventory) return@doLast
+        val inv = nativeInventory ?: error("Native inventory missing")
+        val dependencySet = inv["gradle_dependency_set"] as Map<*, *>
         val evidencePath = "android-app/vendor/native-review-evidence/local-aar-dependency-set.json"
         require(dependencySet["path"] == evidencePath) { "Native inventory references an unexpected Gradle evidence path" }
         val report = JsonSlurper().parse(localAarEvidenceFile) as Map<*, *>
@@ -403,8 +415,10 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
     implementation("com.google.firebase:firebase-messaging")
     ksp("androidx.room:room-compiler:2.8.5")
-    // 只保留已验收的 ASR native；来源、组成及完整 notices 由独立 inventory 绑定。
-    implementation(files(nativeAars.map { it.second }))
+    // 若存在受检本地 AAR 则按 vendor/inventory.json 绑定；当前语音转文字改由源码编译的 libtinyasr_jni.so 提供。
+    if (nativeAars.isNotEmpty()) {
+        implementation(files(nativeAars.map { it.second }))
+    }
     // e2ee-core C ABI 绑定（保持共享核心纯 C 契约，不引入 JNI 符号）。
     implementation("net.java.dev.jna:jna:5.19.1@aar")
     testImplementation("net.java.dev.jna:jna:5.19.1@jar")

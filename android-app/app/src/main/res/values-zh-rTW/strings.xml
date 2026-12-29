@@ -2065,4 +2065,15 @@
     <string name="diag_req_confirm">同意上傳</string>
     <string name="diag_req_decline">暫不</string>
     <string name="diag_req_uploading">上傳中…</string>
+  <string name="v4_019s_storage_asr_models">語音辨識模型</string>
+  <string name="g1_voice_asr_disabled">目前未開啟語音轉文字功能</string>
+  <string name="g1_voice_manifest_unavailable">無法取得語音辨識模型清單，請檢查網路後重試</string>
+  <string name="voice_transcribe_action">轉文字</string>
+  <string name="voice_transcribing_short">辨識中…</string>
+  <string name="voice_transcript_collapse">收起文字</string>
+  <string name="voice_transcript_view">查看文字</string>
+  <string name="voice_transcript_loading_audio">正在載入語音…</string>
+  <string name="voice_transcript_downloading_model">正在下載辨識元件 %1$d%%</string>
+  <string name="voice_transcript_downloading_pack">正在下載 %1$s 語言包 %2$d%%</string>
+  <string name="voice_transcript_copy">複製</string>
 </resources>

@@ -690,9 +690,11 @@ static void build_freq_row(cui_ctx *ui, const vm_freq *q, int tab, int64_t now_m
     cui_row(ui, .width = CUI_FILL, .align = CUI_ALIGN_CENTER, .pad_right = 16, .gap = 6) {
         if (frow(ui, id, &d)) open_profile(&q->user, FR_SCR_REQUESTS);
         if (tab == 1) {
-            snprintf(bid, sizeof bid, "wd:%s", q->id);
-            if (btn(ui, bid, TR(contactsWithdraw), NULL, UI_BTN_TEXT, busy) && !bridge_friend_withdraw(g_ui.b, q->id, d.title))
-                overlay_toast(TR(contactsErrorUnexpected), 0);
+            if (bridge_friend_withdraw_enabled(g_ui.b)) {
+                snprintf(bid, sizeof bid, "wd:%s", q->id);
+                if (btn(ui, bid, TR(contactsWithdraw), NULL, UI_BTN_TEXT, busy) && !bridge_friend_withdraw(g_ui.b, q->id, d.title))
+                    overlay_toast(TR(contactsErrorUnexpected), 0);
+            }
         } else if (tab == 0) {
             snprintf(bid, sizeof bid, "rej:%s", q->id);
             if (btn(ui, bid, TR(contactsReject), NULL, UI_BTN_TEXT, busy) && !bridge_friend_respond(g_ui.b, q->id, false, d.title))

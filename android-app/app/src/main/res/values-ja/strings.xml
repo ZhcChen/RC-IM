@@ -2065,4 +2065,15 @@
     <string name="diag_req_confirm">送信する</string>
     <string name="diag_req_decline">見送る</string>
     <string name="diag_req_uploading">送信中…</string>
+  <string name="v4_019s_storage_asr_models">音声認識モデル</string>
+  <string name="g1_voice_asr_disabled">音声文字起こしは現在無効です</string>
+  <string name="g1_voice_manifest_unavailable">音声認識モデル一覧を取得できません。ネットワークを確認してください</string>
+  <string name="voice_transcribe_action">文字起こし</string>
+  <string name="voice_transcribing_short">認識中…</string>
+  <string name="voice_transcript_collapse">閉じる</string>
+  <string name="voice_transcript_view">テキストを表示</string>
+  <string name="voice_transcript_loading_audio">音声を読み込み中…</string>
+  <string name="voice_transcript_downloading_model">モデルをダウンロード中 %1$d%%</string>
+  <string name="voice_transcript_downloading_pack">%1$s モデルを取得中 %2$d%%</string>
+  <string name="voice_transcript_copy">コピー</string>
 </resources>

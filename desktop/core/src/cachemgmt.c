@@ -242,11 +242,12 @@ void cc_cm_prune_dl(const char *acct_dir, uint64_t max_bytes, int64_t max_age_s)
 }
 
 char *cc_cm_json(const cc_cm_stats *s, int64_t freed) {
-    char buf[320];
-    uint64_t total = s->images + s->downloads + s->media + s->stickers + s->other;
-    int n = snprintf(buf, sizeof buf, "{\"images\":%llu,\"downloads\":%llu,\"media\":%llu,\"stickers\":%llu,\"other\":%llu,\"total\":%llu",
+    char buf[384];
+    uint64_t total = s->images + s->downloads + s->media + s->stickers + s->other + s->asr;
+    int n = snprintf(buf, sizeof buf, "{\"images\":%llu,\"downloads\":%llu,\"media\":%llu,\"stickers\":%llu,\"other\":%llu,\"asr\":%llu,\"total\":%llu",
                      (unsigned long long)s->images, (unsigned long long)s->downloads, (unsigned long long)s->media,
-                     (unsigned long long)s->stickers, (unsigned long long)s->other, (unsigned long long)total);
+                     (unsigned long long)s->stickers, (unsigned long long)s->other, (unsigned long long)s->asr,
+                     (unsigned long long)total);
     if (freed >= 0) n += snprintf(buf + n, sizeof buf - (size_t)n, ",\"freed\":%lld", (long long)freed);
     snprintf(buf + n, sizeof buf - (size_t)n, "}");
     size_t len = strlen(buf);

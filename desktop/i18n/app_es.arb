@@ -6073,5 +6073,17 @@
   "diagReqReason": "Motivo: {reason}",
   "diagReqConfirm": "Subir",
   "diagReqDecline": "Rechazar",
-  "diagReqUploading": "Subiendo…"
+  "diagReqUploading": "Subiendo…",
+  "v4StorageAsrModels": "Modelos de voz a texto",
+  "v4StorageAsrModelsSub": "Paquetes sin conexión",
+  "v4VoiceTranscribe": "A texto",
+  "v4VoiceTranscribing": "Transcribiendo…",
+  "v4VoiceTranscriptHide": "Ocultar texto",
+  "v4VoiceTranscriptShow": "Ver texto",
+  "v4VoiceLoadingAudio": "Cargando audio…",
+  "v4VoiceDownloadingRuntime": "Descargando motor {pct}%",
+  "v4VoiceDownloadingPack": "Descargando {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "Copiar",
+  "v4VoiceTranscriptCopied": "Texto copiado",
+  "v4VoiceTranscribeTip": "Transcribir voz a texto"
 }

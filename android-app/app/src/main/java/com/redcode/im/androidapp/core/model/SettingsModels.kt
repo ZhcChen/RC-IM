@@ -18,6 +18,8 @@ data class AppSettings(
     val accountPhoneRule: AccountPhoneRule? = null,
     /** 后台「群成员资料仅群主/管理员可见」；旧服务端不返回时视为关闭。 */
     val groupMemberProfileAdminOnly: Boolean = false,
+    /** 后台「语音转文字（TinyASR）」全局总开关；旧服务端不返回时视为开启。 */
+    val asrEnabled: Boolean = true,
 )
 
 /** `GET /settings/general` 的 `account_phone_rule`：注册账号须为「区号 + local_length 位号码」。 */
@@ -81,6 +83,8 @@ data class GeneralSettings(
     val accountPhoneRule: AccountPhoneRule? = null,
     @SerialName("group_member_profile_admin_only")
     val groupMemberProfileAdminOnly: Boolean = false,
+    @SerialName("asr_enabled")
+    val asrEnabled: Boolean = true,
 )
 
 enum class SettingsDocumentKind(@StringRes private val titleRes: Int) {

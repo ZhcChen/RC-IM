@@ -573,6 +573,7 @@ int main(void) {
         { "test_lowfix_debounce", test_lowfix_debounce },
         { "test_lowfix_imglru_forget_failed", test_lowfix_imglru_forget_failed },
         { "test_bridge_t040_review", test_bridge_t040_review },
+        { "test_bridge_friend_withdraw_policy", test_bridge_friend_withdraw_policy },
         { "test_bridge_t041_lists", test_bridge_t041_lists },
         { "test_bridge_t041_room_lists", test_bridge_t041_room_lists },
         { "test_bridge_t041_edit_ops", test_bridge_t041_edit_ops },
@@ -689,6 +690,7 @@ int main(void) {
         { "test_router_resolve_lang", test_router_resolve_lang },
         { "test_router_redeem_zh_language", test_router_redeem_zh_language },
         { "test_bridge_blocked_relabel", test_bridge_blocked_relabel },
+        { "test_bridge_asr_and_wav", test_bridge_asr_and_wav },
     };
     int n = (int)(sizeof tests / sizeof tests[0]), failed_tests = 0;
     const char *pc = getenv("CHATLY_UI_TESTS_COUNTS");   /* 设为 1：每个用例后打印它的断言数 */

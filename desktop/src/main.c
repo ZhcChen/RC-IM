@@ -178,6 +178,7 @@ int main(int argc, char **argv) {
         cc_log(CC_LOG_INFO, "app", "start %s build %d api %s", CHATLY_APP_VERSION, CHATLY_BUILD_NUMBER, api);
         cc_image_set_decoder(core, plat_image_core_decoder, NULL);
         cc_media_set_probe(core, plat_media_core_probe, plat_media_core_thumb, NULL); /* T095 语音 / 视频时长与视频缩略图 */
+        cc_asr_set_pcm_decoder(core, plat_media_core_decode_pcm16k, NULL);           /* TinyASR 语音转文字解码回调 */
         cc_update_start(core, NULL); /* 启动后与定时检查更新；需要升级时核心自动再查一次 */
         bridge_source_from_core(&src, core);
         backend_from_core(&be, core);

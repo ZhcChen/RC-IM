@@ -56,7 +56,7 @@ void test_cachemgmt_scan_clear(void) {
     CHECK_INT((int)s.other, 16);
     CHECK_INT((int)s.images, 0);
     char *j = cc_cm_json(&s, -1);
-    CHECK_STR(j, "{\"images\":0,\"downloads\":150,\"media\":400,\"stickers\":0,\"other\":16,\"total\":566}");
+    CHECK_STR(j, "{\"images\":0,\"downloads\":150,\"media\":400,\"stickers\":0,\"other\":16,\"asr\":0,\"total\":566}");
     free(j);
 
     cc_cm_stats after;

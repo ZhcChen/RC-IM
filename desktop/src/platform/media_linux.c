@@ -73,3 +73,7 @@ int plat_rec_stop(plat_recorder *r, int64_t *duration_ms) {
     return PLAT_MEDIA_UNAVAILABLE;
 }
 void plat_rec_cancel(plat_recorder *r) { (void)r; }
+int plat_media_decode_pcm16k(const char *path, float **out_pcm, size_t *out_frames) {
+    int rc = plat_media_wav_pcm16k(path, out_pcm, out_frames);
+    return rc == PLAT_MEDIA_OK ? PLAT_MEDIA_OK : PLAT_MEDIA_UNAVAILABLE;
+}

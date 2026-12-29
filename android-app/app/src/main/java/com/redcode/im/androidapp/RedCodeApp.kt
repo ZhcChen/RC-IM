@@ -99,7 +99,6 @@ import com.redcode.im.androidapp.feature.chat.ChatDetailAction
 import com.redcode.im.androidapp.feature.chat.ChatDetailScreen
 import com.redcode.im.androidapp.feature.chat.ChatDetailRouteEntryStore
 import com.redcode.im.androidapp.feature.chat.ChatDetailViewModel
-import com.redcode.im.androidapp.feature.chat.SherpaOnnxVoiceTranscriber
 import com.redcode.im.androidapp.feature.chat.ChatListScreen
 import com.redcode.im.androidapp.feature.chat.ChatListViewModel
 import com.redcode.im.androidapp.feature.chat.FavoritesScreen
@@ -613,10 +612,7 @@ private fun MainShell(
         stickerPackId?.let { packId ->
             rememberOwnedViewModel(packId) { StickerPackDetailViewModel(container.emojiRepository, packId) }
         }
-    val voiceTranscriber =
-        remember(context.applicationContext) {
-            SherpaOnnxVoiceTranscriber(context.applicationContext)
-        }
+    val voiceTranscriber = container.voiceTranscriber
     val chatDetailEntries =
         remember(container.chatRepository, currentUser.id, currentUser.displayName) {
             ChatDetailRouteEntryStore(
@@ -633,6 +629,7 @@ private fun MainShell(
                         roomRepository = container.roomRepository,
                         settingsRepository = container.settingsRepository,
                         voiceTranscriber = voiceTranscriber,
+                        voiceTranscriptCacheStore = container.voiceTranscriptCacheStore,
                         pollRepository = container.pollRepository,
                         translationRepository = container.translationRepository,
                         translationConsentStore = container.userPreferenceStore,

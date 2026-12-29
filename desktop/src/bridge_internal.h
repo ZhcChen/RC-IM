@@ -201,6 +201,7 @@ struct bridge {
     struct br_emoji *emoji;
     struct br_stkpk *stkpk;   /* 022 T034：贴纸包（bridge_stkpack.c） */
     struct br_storage *storage;   /* 022 T050：缓存占用（bridge_storage.c） */
+    struct br_asr *asr;       /* TinyASR 离线语音转文字（bridge_asr.c） */
 };
 
 /* ---- 跨文件共用的宏与类型 ---- */
@@ -312,6 +313,9 @@ void br_stkpk_free(bridge *b);
 bool br_storage_on_event(bridge *b, const cc_event *ev);
 void br_storage_reset(bridge *b);
 void br_storage_free(bridge *b);
+bool br_asr_on_event(bridge *b, const cc_event *ev);
+void br_asr_reset(bridge *b);
+void br_asr_free(bridge *b);
 /* 022 T034（bridge_emoji.c） */
 void br_emoji_reset(bridge *b);
 void br_emoji_free(bridge *b);

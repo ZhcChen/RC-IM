@@ -6236,5 +6236,17 @@
   "diagReqUploading": "上传中…",
   "@diagReqUploading": {
     "description": "正在上传诊断日志"
-  }
+  },
+  "v4StorageAsrModels": "语音识别模型",
+  "v4StorageAsrModelsSub": "离线语音转文字语言包",
+  "v4VoiceTranscribe": "转文字",
+  "v4VoiceTranscribing": "识别中…",
+  "v4VoiceTranscriptHide": "收起文字",
+  "v4VoiceTranscriptShow": "查看文字",
+  "v4VoiceLoadingAudio": "正在加载语音…",
+  "v4VoiceDownloadingRuntime": "正在下载识别组件 {pct}%",
+  "v4VoiceDownloadingPack": "正在下载 {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "复制",
+  "v4VoiceTranscriptCopied": "已复制文字",
+  "v4VoiceTranscribeTip": "语音转文字"
 }

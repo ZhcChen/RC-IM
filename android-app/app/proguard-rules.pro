@@ -4,8 +4,10 @@
 -keepattributes SourceFile,LineNumberTable,Signature,InnerClasses,EnclosingMethod,*Annotation*
 -renamesourcefileattribute SourceFile
 
-# sherpa-onnx（语音转文字）：JNI 按类名/字段名回调 Kotlin 对象。
--keep class com.k2fsa.sherpa.onnx.** { *; }
+# TinyASR（语音转文字）：JNI 按类名/方法签名回调 Kotlin 进度接口并绑定 native 方法。
+-keep class com.redcode.im.androidapp.feature.chat.TinyAsrNative { *; }
+-keep interface com.redcode.im.androidapp.feature.chat.TinyAsrProgressCallback { *; }
+-keep class * implements com.redcode.im.androidapp.feature.chat.TinyAsrProgressCallback { void onProgress(float); }
 -keepclasseswithmembernames class * { native <methods>; }
 
 # JNA：e2ee-core 的 C ABI 绑定（接口、结构体、回调靠反射映射）。

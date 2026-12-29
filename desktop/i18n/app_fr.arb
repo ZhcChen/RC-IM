@@ -6073,5 +6073,17 @@
   "diagReqReason": "Motif : {reason}",
   "diagReqConfirm": "Envoyer",
   "diagReqDecline": "Refuser",
-  "diagReqUploading": "Envoi…"
+  "diagReqUploading": "Envoi…",
+  "v4StorageAsrModels": "Modèles de transcription",
+  "v4StorageAsrModelsSub": "Packs vocaux hors ligne",
+  "v4VoiceTranscribe": "Transcrire",
+  "v4VoiceTranscribing": "Transcription…",
+  "v4VoiceTranscriptHide": "Masquer",
+  "v4VoiceTranscriptShow": "Voir le texte",
+  "v4VoiceLoadingAudio": "Chargement de l’audio…",
+  "v4VoiceDownloadingRuntime": "Téléchargement du moteur {pct}%",
+  "v4VoiceDownloadingPack": "Téléchargement de {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "Copier",
+  "v4VoiceTranscriptCopied": "Texte copié",
+  "v4VoiceTranscribeTip": "Transcrire en texte"
 }

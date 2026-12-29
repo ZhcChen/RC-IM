@@ -186,6 +186,7 @@ void cp_rec_press(cui_ctx *ui, cui_rect btn);
 bool cp_rec_active(void);
 void cp_rec_cancel(void);
 void cp_build_rec_bar(cui_ctx *ui);
+void cp_build_asr_bar(cui_ctx *ui, float wrap_w);
 void cp_media_frame(cui_ctx *ui);
 
 /* 022 T035 会话工具（chat_tools.c / chat_poll.c / chat_translate.c） */

@@ -36,6 +36,8 @@ struct bridge_friend_ops {
     int (*my_qr_get)(void *core, char *buf, size_t cap);
     cc_req (*report_submit)(void *core, const cc_report_in *in);
     cc_req (*qr_card_load)(void *core, const char *token);   /* 名片链接导入 */
+    /* 通用设置 friend_request_withdraw_enabled：1 允许、0 禁止、-1 未拉到；NULL 时假核心默认允许 */
+    int (*withdraw_enabled)(void *core);
 };
 /* 真实核心的回调表（bridge_source_from_core 填进 bridge_source.friends） */
 extern const bridge_friend_ops bridge_friend_core_ops;
@@ -134,6 +136,8 @@ void bridge_copy_utf8(char *out, size_t cap, const char *s);
 /* 命令：不受理（来源不支持、参数不合法、同一对象已在途、正在退出）返回 false。name 为提示里用的显示名（可为 NULL） */
 bool bridge_friend_request(bridge *b, const char *user_id, const char *message, const char *name);
 bool bridge_friend_respond(bridge *b, const char *request_id, bool accept, const char *name);
+/* 后台是否允许撤回已发出的好友申请（关闭或尚未拉到通用设置时返回 false，界面直接隐藏撤回按钮） */
+bool bridge_friend_withdraw_enabled(const bridge *b);
 bool bridge_friend_withdraw(bridge *b, const char *request_id, const char *name);
 bool bridge_friend_remark(bridge *b, const char *user_id, const char *remark, const char *name);
 bool bridge_friend_delete(bridge *b, const char *user_id, const char *name);

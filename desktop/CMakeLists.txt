@@ -77,7 +77,7 @@ else()
     list(APPEND CHATLY_PLATFORM_SRC src/platform/platform_linux.c src/platform/platform_shell_linux.c)
 endif()
 set(CHATLY_BRIDGE_SRC src/bridge.c src/bridge_chat.c src/bridge_forward.c src/bridge_attach.c src/bridge_extras.c src/bridge_mention.c src/unicode_mention.c src/unicode_mention_data.c
-    src/bridge_profile.c src/bridge_friends.c src/bridge_groups.c src/bridge_tools.c src/bridge_emoji.c src/bridge_stkpack.c src/bridge_storage.c src/bridge_settings.c src/bridge_folders.c src/bridge_usersettings.c src/bridge_account.c src/bridge_subscription.c src/fake/fake_subscription.c src/fake/fake_core.c src/fake/fake_chat.c src/fake/fake_attach.c src/fake/fake_extras.c src/fake/fake_stkpack.c src/fake/fake_storage.c
+    src/bridge_profile.c src/bridge_friends.c src/bridge_groups.c src/bridge_tools.c src/bridge_emoji.c src/bridge_stkpack.c src/bridge_storage.c src/bridge_asr.c src/bridge_settings.c src/bridge_folders.c src/bridge_usersettings.c src/bridge_account.c src/bridge_subscription.c src/fake/fake_subscription.c src/fake/fake_core.c src/fake/fake_chat.c src/fake/fake_attach.c src/fake/fake_extras.c src/fake/fake_stkpack.c src/fake/fake_storage.c
     src/fake/fake_profile.c src/fake/fake_friends.c src/fake/fake_groups.c src/fake/fake_folders.c src/fake/fake_tools.c src/fake/fake_usersettings.c src/fake/fake_account.c src/fake/jsonl.c)
 # 路由与登录状态机、外壳列宽（纯 C，ui_tests 也链接）与假服务（022 T020/T021）
 set(CHATLY_ROUTER_SRC src/router.c src/shell_layout.c src/backend_core.c src/fake/fake_backend.c)

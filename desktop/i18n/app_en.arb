@@ -6073,5 +6073,34 @@
   "diagReqReason": "Reason: {reason}",
   "diagReqConfirm": "Upload",
   "diagReqDecline": "Decline",
-  "diagReqUploading": "Uploading…"
+  "diagReqUploading": "Uploading…",
+  "v4StorageAsrModels": "Voice recognition models",
+  "v4StorageAsrModelsSub": "Offline speech-to-text packs",
+  "v4VoiceTranscribe": "Transcribe",
+  "v4VoiceTranscribing": "Transcribing…",
+  "v4VoiceTranscriptHide": "Hide text",
+  "v4VoiceTranscriptShow": "Show text",
+  "v4VoiceLoadingAudio": "Loading audio…",
+  "v4VoiceDownloadingRuntime": "Downloading voice engine {pct}%",
+  "v4VoiceDownloadingPack": "Downloading {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "Copy",
+  "v4VoiceTranscriptCopied": "Transcript copied",
+  "v4VoiceTranscribeTip": "Transcribe voice to text",
+  "@v4VoiceDownloadingRuntime": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "@v4VoiceDownloadingPack": {
+    "placeholders": {
+      "pack": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "int"
+      }
+    }
+  }
 }

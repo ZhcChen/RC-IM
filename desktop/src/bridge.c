@@ -512,6 +512,7 @@ void bridge_destroy(bridge *b) {
     br_emoji_free(b);
     br_stkpk_free(b);
     br_storage_free(b);
+    br_asr_free(b);
     free_retired(b);   /* 最后：上面的重置也会退役 */
     free(b->graves);
     free(b);
@@ -1037,6 +1038,7 @@ void bridge_on_event(bridge *b, const cc_event *ev) {
     if (br_sub_on_event(b, ev)) return;       /* 兑换结果（023） */
     if (br_us_on_event(b, ev)) return;        /* 用户设置、例外名单、隐私政策（022 T050） */
     if (br_storage_on_event(b, ev)) return;   /* 缓存统计与清理结果（022 T050） */
+    if (br_asr_on_event(b, ev)) return;       /* TinyASR 语音转文字进度与结果 */
     if (br_friends_on_event(b, ev)) return;   /* 好友、申请、黑名单、二维码、举报（022 T040） */
     if (!ev->req || (ev->kind != CC_EV_DONE && ev->kind != CC_EV_FAILED)) return;
     if (br_fwd_on_event(b, ev)) return;   /* 转发批次里的一个请求（022 T030） */
@@ -1253,6 +1255,7 @@ void bridge_account_reset(bridge *b) {
     br_att_reset(b);   /* 上传 / 下载属于原账号：核心换账号时已作废（不再推结果） */
     br_stkpk_reset(b);
     br_storage_reset(b);
+    br_asr_reset(b);
     br_emoji_reset(b); /* 最近使用的表情 / 贴纸与在途的贴纸发送属于原账号（022 T034） */
     b->nresults = 0;   /* 还没被界面取走的结果也属于原账号（T032 复核 L9） */
     b->list_sync_failed = false;

@@ -7,6 +7,7 @@
 #include <string.h>
 
 #include "api.h"
+#include "asr.h"
 #include "auth.h"
 #include "crypto.h"
 #include "json.h"
@@ -171,7 +172,11 @@ struct cc_core {
     struct cc_us *us;         /* 服务端用户设置（T050，见文末）；内存不足时为 NULL（命令返回 0） */
     struct cc_ct *ct;         /* 会话工具：投票、搜索、翻译、链接预览、清空（T035，见文末）；内存不足时为 NULL */
     struct cc_ac *ac;         /* 账号页：资料、头像、密码、设备、登录记录、删除账号、反馈（T050，见文末）；内存不足时为 NULL */
+    struct cc_asr *asr;       /* TinyASR 离线语音转文字引擎（独立后台线程） */
 };
+
+static cc_req core_asr_next_req(void *ctx);
+static void core_asr_emit(void *ctx, uint32_t kind, cc_req req, int32_t code, const char *err, const char *payload);
 
 static void session_end_ex(void *ctx, int reason, const char *message, const char *server_message, uint64_t ended);
 static void run_session_end(cc_core *c, cmd *m);
@@ -1293,6 +1298,17 @@ cc_core *cc_core_create(const cc_config *cfg) {
     core_ent_create(c, cfg); /* T017：失败时 c->ent 为 NULL，受控功能一律关闭 */
     core_update_create(c, cfg);
     core_cs_create(c); /* T080 */
+    {
+        cc_asr_host ah = { 0 };
+        ah.ctx = c;
+        ah.net = c->net;
+        ah.api = c->api;
+        ah.data_dir = c->data_dir;
+        ah.api_base_url = c->api_base_url;
+        ah.next_req = core_asr_next_req;
+        ah.emit = core_asr_emit;
+        c->asr = cc_asr_eng_new(&ah);
+    }
     core_typing_create(c, &ap); /* D14 */
     core_img_create(c); /* T092 */
     core_rs_create(c); /* T083 */
@@ -1378,6 +1394,8 @@ void cc_core_destroy(cc_core *c) {
     cc_us_free(c->us); /* T050：同上 */
     cc_ct_free(c->ct); /* T035：没有线程与状态 */
     cc_ac_free(c->ac); /* T050：同上 */
+    cc_asr_eng_free(c->asr);
+    c->asr = NULL;
     c->us = NULL;
     cc_db_close(c->db); /* 等账号数据的排队写入落盘 */
     c->db = NULL;
@@ -6851,8 +6869,11 @@ static void core_cm_run(cc_core *c, cmd *m) {
         unsigned mask = (unsigned)m->code & CC_CM_ALL;
         if ((mask & (CC_CM_DOWNLOADS | CC_CM_MEDIA)) && c->at) cc_at_cancel_all_background(c->at); /* 先停后台下载，再删目录 */
         freed = (int64_t)cc_cm_clear(c->img, acct, mask, &st);
+        if ((mask & CC_CM_ASR) && c->asr) freed += (int64_t)cc_asr_eng_cache_clear(c->asr);
+        st.asr = c->asr ? cc_asr_eng_cache_bytes(c->asr) : 0;
     } else {
         cc_cm_scan(c->img, acct, &st);
+        st.asr = c->asr ? cc_asr_eng_cache_bytes(c->asr) : 0;
     }
     free(acct);
     char *json = cc_cm_json(&st, freed);
@@ -7084,4 +7105,33 @@ int cc_chat_typing_users(cc_core *c, const char *room_id, size_t n, char *buf, s
     if (rc != CC_ERR_TOO_BIG) memcpy(buf, s, len + 1);
     free(s);
     return rc;
+}
+
+/* ---------------------------------------------------------------- TinyASR 离线语音转文字 */
+
+static cc_req core_asr_next_req(void *ctx) {
+    cc_core *c = (cc_core *)ctx;
+    cc_mutex_lock(&c->mu);
+    cc_req req = ++c->next_req;
+    cc_mutex_unlock(&c->mu);
+    return req;
+}
+
+static void core_asr_emit(void *ctx, uint32_t kind, cc_req req, int32_t code, const char *err, const char *payload) {
+    cc_core *c = (cc_core *)ctx;
+    push_event(c, kind, req, code, err ? dup_str(err) : NULL, payload ? dup_str(payload) : NULL);
+}
+
+void cc_asr_set_pcm_decoder(cc_core *c, cc_asr_pcm_fn fn, void *user) {
+    if (c && c->asr) cc_asr_eng_set_pcm_decoder(c->asr, fn, user);
+}
+
+cc_req cc_asr_transcribe(cc_core *c, const char *key, const char *audio_path, const char *ui_lang) {
+    if (!c || !c->asr) return 0;
+    return cc_asr_eng_submit(c->asr, key, audio_path, ui_lang);
+}
+
+bool cc_asr_cached_get(cc_core *c, const char *key, char *buf, size_t cap) {
+    if (!c || !c->asr) return false;
+    return cc_asr_eng_cached_get(c->asr, key, buf, cap);
 }

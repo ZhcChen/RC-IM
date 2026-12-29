@@ -163,6 +163,24 @@ internal const val OLDER_HISTORY_PAGE_SIZE = 100
  */
 internal fun initialMessagePageSize(unreadCount: Int): Int = (unreadCount.coerceAtLeast(0) + 20).coerceIn(100, 200)
 
+enum class VoiceMessageTranscriptPhase {
+    Idle,
+    LoadingAudio,
+    DownloadingModel,
+    Transcribing,
+    Success,
+    Error,
+}
+
+data class VoiceMessageTranscriptState(
+    val phase: VoiceMessageTranscriptPhase = VoiceMessageTranscriptPhase.Idle,
+    val progress: Float = 0f,
+    val packLabel: String? = null,
+    val text: String? = null,
+    val expanded: Boolean = false,
+    val errorMessage: String? = null,
+)
+
 data class ChatDetailFormState(
     val draft: String = "",
     val draftInputRevision: Long = 0,
@@ -199,6 +217,7 @@ data class ChatDetailFormState(
     val editDraft: String = "",
     val announcement: GroupAnnouncement? = null,
     val voiceTranscription: VoiceTranscriptionState = VoiceTranscriptionState(),
+    val voiceMessageTranscripts: Map<String, VoiceMessageTranscriptState> = emptyMap(),
     // 服务端置顶列表（最近置顶在前）；null 表示尚未取到或服务端不支持，回退到已加载消息。
     val serverPinnedMessages: List<ChatMessage>? = null,
     // 每次定位请求递增，界面据此重复滚动到同一条消息。
@@ -368,6 +387,8 @@ data class ChatDetailUiState(
     val editDraft: String = "",
     val announcement: GroupAnnouncement? = null,
     val voiceTranscription: VoiceTranscriptionState = VoiceTranscriptionState(),
+    val voiceMessageTranscripts: Map<String, VoiceMessageTranscriptState> = emptyMap(),
+    val asrEnabled: Boolean = true,
     val translation: TranslationUiState = TranslationUiState(),
     // 群聊置顶权限输入：当前用户群角色与群设置开关（私聊/收藏夹不使用）。
     val myGroupRole: GroupMemberRole = GroupMemberRole.Member,
@@ -426,6 +447,13 @@ internal fun mergeAdminRoles(
             if (member.userId in adminIds && GroupMemberRole.fromWire(member.role) == GroupMemberRole.Member) member.copy(role = "admin") else member
         }
     }
+
+private data class ChatDetailLiveInputs(
+    val pin: GroupPermissionInputs,
+    val removed: Boolean,
+    val typing: List<String>,
+    val asrEnabled: Boolean,
+)
 
 private data class PermissionSource(
     val rooms: List<RoomInfo>,
@@ -508,6 +536,7 @@ class ChatDetailViewModel(
     private val uploadPolicyRepository: UploadPolicyRepository? = null,
     private val roomRepository: RoomRepository? = null,
     private val voiceTranscriber: VoiceTranscriber = UnavailableVoiceTranscriber,
+    private val voiceTranscriptCacheStore: VoiceTranscriptCacheStore = InMemoryVoiceTranscriptCacheStore(),
     private val settingsRepository: SettingsRepository? = null,
     val pollRepository: com.redcode.im.androidapp.data.polls.PollRepository? = null,
     private val translationRepository: TranslationRepository? = null,
@@ -675,6 +704,7 @@ class ChatDetailViewModel(
     private var roomActivated = false
     private var audioPlaybackJob: Job? = null
     private var audioPlaybackGeneration = 0L
+    private val voiceMessageTranscribeJobs = mutableMapOf<String, Job>()
     private val roomCleanupScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val chatPreferences =
         chatPreferenceStore.chatPreferences(roomId)
@@ -792,22 +822,31 @@ class ChatDetailViewModel(
                 editDraft = form.editDraft,
                 announcement = form.announcement,
                 voiceTranscription = form.voiceTranscription,
+                voiceMessageTranscripts = form.voiceMessageTranscripts,
                 translation = translationState,
             )
         }.combine(
-            combine(pinPermissionInputs, removedFromGroup, peerTyping.typingUserIds) { pin, removed, typing -> Triple(pin, removed, typing) }
+            combine(
+                pinPermissionInputs,
+                removedFromGroup,
+                peerTyping.typingUserIds,
+                settingsRepository?.settings?.map { it.asrEnabled }?.distinctUntilChanged() ?: flowOf(true),
+            ) { pin, removed, typing, asrOn ->
+                ChatDetailLiveInputs(pin, removed, typing, asrOn)
+            }
                 // 聊天页 VM 会被缓存：重新进入（重新订阅）时再向服务端校验一次成员身份（离线期间被踢 / 重新入群）。
                 .onStart { if (membershipSubscribedOnce.getAndSet(true)) refreshPinPermission() },
-        ) { state, (pin, removed, typing) ->
+        ) { state, live ->
             state.copy(
-                typingUserIds = typing,
-                groupComposerBlock = GroupComposerBlock.resolve(removed, pin.role, pin.globalMuteActive, pin.selfMuted),
-                myGroupRole = pin.role,
-                memberCanPinMessages = pin.memberCanPin,
-                memberCanCreatePolls = pin.memberCanCreatePolls,
-                memberCanContactAdmins = pin.memberCanContactAdmins,
-                groupMembers = pin.members,
-                groupOwnerId = pin.ownerId,
+                typingUserIds = live.typing,
+                groupComposerBlock = GroupComposerBlock.resolve(live.removed, live.pin.role, live.pin.globalMuteActive, live.pin.selfMuted),
+                myGroupRole = live.pin.role,
+                memberCanPinMessages = live.pin.memberCanPin,
+                memberCanCreatePolls = live.pin.memberCanCreatePolls,
+                memberCanContactAdmins = live.pin.memberCanContactAdmins,
+                groupMembers = live.pin.members,
+                groupOwnerId = live.pin.ownerId,
+                asrEnabled = live.asrEnabled,
             )
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ChatDetailUiState())
 
@@ -1779,12 +1818,19 @@ class ChatDetailViewModel(
                     )
                 }
                 val text =
-                    voiceTranscriber.transcribe(audioPath) { progress ->
+                    voiceTranscriber.transcribeWithStage(audioPath) { update ->
+                        val nextPhase =
+                            when (update.stage) {
+                                VoiceTranscribeStage.PreparingRuntime,
+                                VoiceTranscribeStage.DownloadingPack -> VoiceTranscriptionPhase.PreparingModel
+                                VoiceTranscribeStage.Transcribing -> VoiceTranscriptionPhase.Transcribing
+                            }
                         formState.update {
                             it.copy(
                                 voiceTranscription =
                                     it.voiceTranscription.copy(
-                                        progress = progress.coerceIn(0f, 1f),
+                                        phase = nextPhase,
+                                        progress = update.progress.coerceIn(0f, 1f),
                                     ),
                             )
                         }
@@ -1865,6 +1911,137 @@ class ChatDetailViewModel(
                     errorToken = Any(), networkError = null, errorMessage = null,
                 )
             }
+        }
+    }
+
+    /** 读取本地已持久化的语音消息转文字结果（供气泡秒开复用）。 */
+    fun cachedVoiceTranscript(attachmentKey: String): String? =
+        voiceTranscriptCacheStore.get(attachmentKey)
+
+    /** 切换已转写语音消息的展开/收起状态。 */
+    fun toggleVoiceTranscriptExpanded(attachmentKey: String) {
+        val existing = formState.value.voiceMessageTranscripts[attachmentKey]
+        if (existing?.phase == VoiceMessageTranscriptPhase.Success && !existing.text.isNullOrBlank()) {
+            updateVoiceMessageTranscript(attachmentKey, existing.copy(expanded = !existing.expanded))
+            return
+        }
+        val cached = voiceTranscriptCacheStore.get(attachmentKey)?.trim()
+        if (!cached.isNullOrEmpty()) {
+            updateVoiceMessageTranscript(
+                attachmentKey,
+                VoiceMessageTranscriptState(
+                    phase = VoiceMessageTranscriptPhase.Success,
+                    progress = 1f,
+                    text = cached,
+                    expanded = true,
+                ),
+            )
+        }
+    }
+
+    /** 对收到的/发出的语音消息气泡执行离线转文字（自动按需下载语言包并缓存结果）。 */
+    fun transcribeVoiceMessage(attachment: MessageAttachment) {
+        val key = attachment.key
+        val current = formState.value.voiceMessageTranscripts[key]
+        if (current?.phase == VoiceMessageTranscriptPhase.LoadingAudio ||
+            current?.phase == VoiceMessageTranscriptPhase.DownloadingModel ||
+            current?.phase == VoiceMessageTranscriptPhase.Transcribing
+        ) {
+            return
+        }
+        if (current?.phase == VoiceMessageTranscriptPhase.Success && !current.text.isNullOrBlank()) {
+            updateVoiceMessageTranscript(key, current.copy(expanded = !current.expanded))
+            return
+        }
+        val cached = voiceTranscriptCacheStore.get(key)?.trim()
+        if (!cached.isNullOrEmpty()) {
+            updateVoiceMessageTranscript(
+                key,
+                VoiceMessageTranscriptState(
+                    phase = VoiceMessageTranscriptPhase.Success,
+                    progress = 1f,
+                    text = cached,
+                    expanded = true,
+                ),
+            )
+            return
+        }
+        voiceMessageTranscribeJobs[key]?.cancel()
+        voiceMessageTranscribeJobs[key] =
+            viewModelScope.launch {
+                try {
+                    val existingPath =
+                        usableLocalPath(formState.value.audioPlaybackStatus[key]?.localPath)
+                            ?: usableLocalPath(attachment.localPath)
+                    updateVoiceMessageTranscript(
+                        key,
+                        VoiceMessageTranscriptState(
+                            phase = VoiceMessageTranscriptPhase.LoadingAudio,
+                            expanded = true,
+                        ),
+                    )
+                    val localPath =
+                        existingPath
+                            ?: usableLocalPath(downloadAttachmentOnIo(attachment).localPath)
+                            ?: error(AppText.string(R.string.g1_audio_unavailable))
+                    val text =
+                        voiceTranscriber.transcribeWithStage(localPath) { update ->
+                            val phase =
+                                when (update.stage) {
+                                    VoiceTranscribeStage.PreparingRuntime,
+                                    VoiceTranscribeStage.DownloadingPack -> VoiceMessageTranscriptPhase.DownloadingModel
+                                    VoiceTranscribeStage.Transcribing -> VoiceMessageTranscriptPhase.Transcribing
+                                }
+                            updateVoiceMessageTranscript(
+                                key,
+                                VoiceMessageTranscriptState(
+                                    phase = phase,
+                                    progress = update.progress.coerceIn(0f, 1f),
+                                    packLabel = update.packLabel,
+                                    expanded = true,
+                                ),
+                            )
+                        }.trim()
+                    if (text.isBlank()) {
+                        updateVoiceMessageTranscript(
+                            key,
+                            VoiceMessageTranscriptState(
+                                phase = VoiceMessageTranscriptPhase.Error,
+                                expanded = true,
+                                errorMessage = AppText.string(R.string.g1_voice_not_recognized_retry),
+                            ),
+                        )
+                    } else {
+                        voiceTranscriptCacheStore.put(key, text)
+                        updateVoiceMessageTranscript(
+                            key,
+                            VoiceMessageTranscriptState(
+                                phase = VoiceMessageTranscriptPhase.Success,
+                                progress = 1f,
+                                text = text,
+                                expanded = true,
+                            ),
+                        )
+                    }
+                } catch (error: Throwable) {
+                    if (error is kotlinx.coroutines.CancellationException) throw error
+                    updateVoiceMessageTranscript(
+                        key,
+                        VoiceMessageTranscriptState(
+                            phase = VoiceMessageTranscriptPhase.Error,
+                            expanded = true,
+                            errorMessage = localizeServerError(error) ?: AppText.string(R.string.g1_voice_transcribe_failed),
+                        ),
+                    )
+                } finally {
+                    voiceMessageTranscribeJobs.remove(key)
+                }
+            }
+    }
+
+    private fun updateVoiceMessageTranscript(key: String, state: VoiceMessageTranscriptState) {
+        formState.update { current ->
+            current.copy(voiceMessageTranscripts = current.voiceMessageTranscripts + (key to state))
         }
     }
 

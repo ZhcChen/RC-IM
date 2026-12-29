@@ -78,7 +78,8 @@ static bool parse_stats(struct br_storage *s, const char *payload, uint64_t *fre
     s->st.media = (uint64_t)jl_num(o, "media", 0);
     s->st.stickers = (uint64_t)jl_num(o, "stickers", 0);
     s->st.other = (uint64_t)jl_num(o, "other", 0);
-    s->st.total = s->st.images + s->st.downloads + s->st.media + s->st.stickers + s->st.other;
+    s->st.asr = (uint64_t)jl_num(o, "asr", 0);
+    s->st.total = s->st.images + s->st.downloads + s->st.media + s->st.stickers + s->st.other + s->st.asr;
     if (freed) *freed = (uint64_t)jl_num(o, "freed", 0);
     s->have = true;
     jl_free(d);

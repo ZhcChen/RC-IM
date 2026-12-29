@@ -2065,4 +2065,15 @@
     <string name="diag_req_confirm">Subir</string>
     <string name="diag_req_decline">Rechazar</string>
     <string name="diag_req_uploading">Subiendo…</string>
+  <string name="v4_019s_storage_asr_models">Modelos de voz a texto</string>
+  <string name="g1_voice_asr_disabled">La transcripción de voz está desactivada</string>
+  <string name="g1_voice_manifest_unavailable">No se pudo obtener el catálogo de modelos de voz. Revisa tu conexión</string>
+  <string name="voice_transcribe_action">A texto</string>
+  <string name="voice_transcribing_short">Transcribiendo…</string>
+  <string name="voice_transcript_collapse">Ocultar texto</string>
+  <string name="voice_transcript_view">Ver texto</string>
+  <string name="voice_transcript_loading_audio">Cargando audio…</string>
+  <string name="voice_transcript_downloading_model">Descargando modelo %1$d%%</string>
+  <string name="voice_transcript_downloading_pack">Descargando %1$s %2$d%%</string>
+  <string name="voice_transcript_copy">Copiar</string>
 </resources>

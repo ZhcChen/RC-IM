@@ -195,6 +195,62 @@ class ChatDetailViewModelVoiceTranscriptionTest {
             )
         }
 
+    @Test
+    fun transcribeVoiceMessage_transcribesCachesAndTogglesExpansion() =
+        runTest {
+            val tempAudio = java.io.File.createTempFile("voice-msg-", ".wav")
+            tempAudio.writeBytes(ByteArray(64))
+            try {
+                val transcriber = FakeVoiceTranscriber(Result.success("Hola amigo"))
+                val cache = InMemoryVoiceTranscriptCacheStore()
+                val viewModel =
+                    ChatDetailViewModel(
+                        chatRepository = InMemoryChatRepository(),
+                        roomId = "room-general",
+                        currentUserId = "user-me",
+                        currentUserName = "Me",
+                        voiceTranscriber = transcriber,
+                        voiceTranscriptCacheStore = cache,
+                    )
+                backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) {
+                    viewModel.uiState.collect()
+                }
+                val attachment =
+                    com.redcode.im.androidapp.core.model.MessageAttachment(
+                        key = "voice/msg-101.m4a",
+                        name = "voice.m4a",
+                        mime = "audio/mp4",
+                        size = 64L,
+                        durationMs = 3200,
+                        localPath = tempAudio.absolutePath,
+                    )
+
+                viewModel.transcribeVoiceMessage(attachment)
+                advanceUntilIdle()
+
+                val first = viewModel.uiState.value.voiceMessageTranscripts[attachment.key]
+                assertEquals(VoiceMessageTranscriptPhase.Success, first?.phase)
+                assertEquals("Hola amigo", first?.text)
+                assertEquals(true, first?.expanded)
+                assertEquals("Hola amigo", cache.get(attachment.key))
+                assertEquals(1, transcriber.audioPaths.size)
+
+                // 再次点击收起，不重复调用推理
+                viewModel.transcribeVoiceMessage(attachment)
+                advanceUntilIdle()
+                assertEquals(false, viewModel.uiState.value.voiceMessageTranscripts[attachment.key]?.expanded)
+                assertEquals(1, transcriber.audioPaths.size)
+
+                // 再次点击重新展开，仍复用缓存
+                viewModel.transcribeVoiceMessage(attachment)
+                advanceUntilIdle()
+                assertEquals(true, viewModel.uiState.value.voiceMessageTranscripts[attachment.key]?.expanded)
+                assertEquals(1, transcriber.audioPaths.size)
+            } finally {
+                tempAudio.delete()
+            }
+        }
+
     private fun viewModel(transcriber: VoiceTranscriber): ChatDetailViewModel =
         ChatDetailViewModel(
             chatRepository = InMemoryChatRepository(),

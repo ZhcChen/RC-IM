@@ -7,9 +7,11 @@
 #include <string.h>
 
 #include "bridge.h"
+#include "bridge_asr.h"
 #include "fake/fake_core.h"
 #include "i18n/i18n.h"
 #include "paths.h"
+#include "platform/media.h"
 #include "ui/lthumb.h"
 #include "ui/near_view.h"
 #include "ui/open_policy.h"
@@ -506,6 +508,102 @@ void test_bridge_media(void) {
     bridge_sync(b, 16.1);
     CHECK(!bridge_can_send_sticker(b) && !bridge_send_sticker(b, &st, NULL));
     CHECK(bridge_recent_emoji_push(b, "😀") && bridge_recent_emoji(b, rec, BRIDGE_RECENT_EMOJI_MAX) == 1);   /* 没有来源：只在内存 */
+    bridge_destroy(b);
+    fake_core_destroy(fk);
+}
+
+static cc_req mock_asr_submit(void *core, const char *key, const char *path, const char *lang) {
+    (void)core; (void)key; (void)path; (void)lang;
+    static cc_req seq = 9000;
+    return ++seq;
+}
+static int mock_asr_enabled_val = 1;
+static int mock_asr_enabled_fn(void *core) { (void)core; return mock_asr_enabled_val; }
+static bool mock_asr_cached_fn(void *core, const char *key, char *buf, size_t cap) {
+    (void)core;
+    if (key && strcmp(key, "voice/cached.m4a") == 0) {
+        if (buf && cap) snprintf(buf, cap, "Hola desde cache");
+        return true;
+    }
+    return false;
+}
+
+void test_bridge_asr_and_wav(void) {
+    /* 1. RIFF/WAV 32kHz 立体声 -> 16kHz 单声道 float32 重采样 */
+    char wav_path[512];
+#ifdef _WIN32
+    snprintf(wav_path, sizeof wav_path, "%s\\chatly-test-pcm16k.wav", getenv("TEMP") ? getenv("TEMP") : ".");
+#else
+    snprintf(wav_path, sizeof wav_path, "/tmp/chatly-test-pcm16k.wav");
+#endif
+    FILE *wf = fopen(wav_path, "wb");
+    CHECK(wf != NULL);
+    if (wf) {
+        uint32_t frames = 320, rate = 32000, data_sz = frames * 4;
+        uint8_t hdr[44] = { 'R','I','F','F', 0,0,0,0, 'W','A','V','E', 'f','m','t',' ',
+                            16,0,0,0, 1,0, 2,0, 0,0,0,0, 0,0,0,0, 4,0, 16,0, 'd','a','t','a', 0,0,0,0 };
+        uint32_t riff_sz = 36 + data_sz, byte_rate = rate * 4;
+        memcpy(hdr + 4, &riff_sz, 4);
+        memcpy(hdr + 24, &rate, 4);
+        memcpy(hdr + 28, &byte_rate, 4);
+        memcpy(hdr + 40, &data_sz, 4);
+        fwrite(hdr, 1, 44, wf);
+        for (uint32_t i = 0; i < frames * 2; i++) {
+            int16_t s = 16384;
+            fwrite(&s, 2, 1, wf);
+        }
+        fclose(wf);
+    }
+    float *pcm = NULL;
+    size_t pcm_n = 0;
+    CHECK(plat_media_wav_pcm16k(wav_path, &pcm, &pcm_n) == PLAT_MEDIA_OK);
+    CHECK(pcm != NULL && pcm_n == 160 && fabsf(pcm[0] - 0.5f) < 0.02f);
+    free(pcm);
+    remove(wav_path);
+
+    /* 2. bridge_asr 状态机：进度 -> 完成 -> 折叠/展开 -> 磁盘缓存秒开 -> 录音转文字 */
+    fake_core *fk = load_t033();
+    CHECK(fk != NULL);
+    if (!fk) return;
+    bridge_source src;
+    fake_core_source(fk, &src);
+    src.asr_transcribe = mock_asr_submit;
+    src.asr_cached_get = mock_asr_cached_fn;
+    src.asr_enabled = mock_asr_enabled_fn;
+    mock_asr_enabled_val = 1;
+    bridge *b = bridge_create(&src);
+    CHECK(b != NULL);
+    CHECK(bridge_asr_enabled(b));
+    CHECK(bridge_asr_has_cached(b, "voice/cached.m4a"));
+    CHECK(bridge_asr_toggle_or_start(b, "voice/cached.m4a", NULL, "es"));
+    const bridge_asr_item *cit = bridge_asr_get(b, "voice/cached.m4a");
+    CHECK(cit && cit->state == BRIDGE_ASR_DONE && cit->expanded && strcmp(cit->text, "Hola desde cache") == 0);
+    /* 再次点击折叠 */
+    CHECK(bridge_asr_toggle_or_start(b, "voice/cached.m4a", NULL, "es"));
+    cit = bridge_asr_get(b, "voice/cached.m4a");
+    CHECK(cit && !cit->expanded);
+
+    /* 异步转写 */
+    CHECK(bridge_asr_toggle_or_start(b, "voice/new.m4a", "/tmp/a.m4a", "zh-Hans"));
+    cc_event ev = { 0 };
+    ev.kind = CC_EV_ASR_PROGRESS;
+    ev.req = 9001;
+    ev.payload_json = "{\"key\":\"voice/new.m4a\",\"stage\":\"pack\",\"progress\":0.5,\"pack_label\":\"西班牙语\"}";
+    bridge_on_event(b, &ev);
+    const bridge_asr_item *nit = bridge_asr_get(b, "voice/new.m4a");
+    CHECK(nit && nit->state == BRIDGE_ASR_DOWNLOADING_PACK && strcmp(nit->pack_label, "西班牙语") == 0);
+    ev.kind = CC_EV_DONE;
+    ev.payload_json = "{\"key\":\"voice/new.m4a\",\"text\":\"Buenos días\",\"lang\":\"es\"}";
+    bridge_on_event(b, &ev);
+    nit = bridge_asr_get(b, "voice/new.m4a");
+    CHECK(nit && nit->state == BRIDGE_ASR_DONE && strcmp(nit->text, "Buenos días") == 0);
+
+    /* 后台关闭开关 */
+    mock_asr_enabled_val = 0;
+    cc_event sev = { .kind = CC_EV_CHAT_SETTINGS };
+    bridge_on_event(b, &sev);
+    CHECK(!bridge_asr_enabled(b));
+
     bridge_destroy(b);
     fake_core_destroy(fk);
 }

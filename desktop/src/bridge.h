@@ -183,6 +183,10 @@ typedef struct {
     const bridge_acct_ops *account;
     /* 023：订阅与兑换码（bridge_subscription.h）；NULL 时订阅与兑换入口不显示 */
     const bridge_sub_ops *subscription;
+    /* TinyASR 离线语音转文字（bridge_asr.h）；NULL 时语音转文字入口不显示 */
+    cc_req (*asr_transcribe)(void *core, const char *key, const char *audio_path, const char *ui_lang);
+    bool (*asr_cached_get)(void *core, const char *key, char *buf, size_t cap);
+    int (*asr_enabled)(void *core); /* 1 开、0 关、-1 未加载（按默认开） */
     /* ---- 022 T034：贴纸与表情面板；均可为 NULL（入口不显示 / 最近使用只在内存） ----
      * send_sticker：同 cc_send_message（text 为 NULL，attachments_json 为一个带 extra.sticker 的图片部件，见
      * bridge_sticker_json），local_id 非 NULL 时写入本地 ID；0 = 没受理。
@@ -746,7 +750,7 @@ bool bridge_pack_busy(const bridge *b, const char *pack_id);
  * 统计与清理都是核心的异步命令：界面每帧可调 bridge_storage_refresh（未取过或上次失败时提交一次），读 bridge_storage_get。
  * 清理 bridge_storage_clear(mask)：在途时返回 false；完成后用清理后的各类字节数更新统计，并给出一次性结果
  * （bridge_storage_take_result：释放的字节数，或失败）。换账号时清空。 */
-typedef struct { uint64_t images, downloads, media, stickers, other, total; } bridge_storage;
+typedef struct { uint64_t images, downloads, media, stickers, other, asr, total; } bridge_storage;
 bool bridge_storage_supported(const bridge *b);
 void bridge_storage_refresh(bridge *b, bool force);
 int bridge_storage_state(const bridge *b);   /* BRIDGE_PK_* 同含义：IDLE 未取、LOADING、READY、FAILED */

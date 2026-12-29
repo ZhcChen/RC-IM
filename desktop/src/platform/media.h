@@ -122,6 +122,13 @@ struct cc_media_info;
 int plat_media_core_probe(void *user, const char *path, struct cc_media_info *out);
 int plat_media_core_thumb(void *user, const char *path, const char *dst, uint64_t *size);
 
+/* 将本地音频文件（M4A/AAC/MP3/WAV 等）解码为 TinyASR 所需的 16 kHz 单声道 float32 PCM（[-1, 1]）。
+ * 成功返回 PLAT_MEDIA_OK，*out_pcm 由调用方 free，*out_frames 为采样点数。 */
+int plat_media_decode_pcm16k(const char *path, float **out_pcm, size_t *out_frames);
+int plat_media_wav_pcm16k(const char *path, float **out_pcm, size_t *out_frames);
+int plat_media_resample_linear(const float *in, size_t in_frames, int src_rate, int dst_rate, float **out, size_t *out_frames);
+int plat_media_core_decode_pcm16k(void *user, const char *path, float **out_pcm, size_t *out_frames);
+
 #ifdef __cplusplus
 }
 #endif

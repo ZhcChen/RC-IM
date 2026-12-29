@@ -79,6 +79,9 @@ class ProcessAppGraph private constructor(
                     avatarFileCache = FileResourceCache(context.cacheDir.resolve("redcode-media/avatars")),
                     emojiFileCache = FileResourceCache(context.cacheDir.resolve("redcode-media/emoji")),
                     pastedAttachmentDirectory = context.noBackupFilesDir.resolve("redcode-pasted-pending"),
+                    asrModelsDirectory = context.filesDir.resolve("asr-models"),
+                    legacyAsrModelsDirectory = context.filesDir.resolve("models"),
+                    asrTranscriptCacheFile = context.filesDir.resolve("asr-transcripts/cache.json"),
                     e2eeSecureStateStore =
                         E2eeSecureStateStore(
                             cipher = KeystoreE2eeStateCipher(),

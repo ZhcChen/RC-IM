@@ -23,11 +23,12 @@ static char pend_name[160];  /* 待清理类别名；空 = 全部 */
 static bool pend_wait;       /* 点了清理，正在重新统计，等拿到实时大小再弹确认框 */
 
 typedef struct { const char *icon; int label, sub; unsigned bit; } cat_def;
-static const cat_def CATS[5] = {
+static const cat_def CATS[6] = {
     { "image", I18N_v4StorageImages, I18N_v4StorageImagesSub, CC_CACHE_IMAGES },
     { "file", I18N_v4StorageDownloads, I18N_v4StorageDownloadsSub, CC_CACHE_DOWNLOADS },
     { "mic", I18N_v4StorageMedia, I18N_v4StorageMediaSub, CC_CACHE_MEDIA },
     { "sticker", I18N_v4StorageStickers, I18N_v4StorageStickersSub, CC_CACHE_STICKERS },
+    { "translate", I18N_v4StorageAsrModels, I18N_v4StorageAsrModelsSub, CC_CACHE_ASR },
     { "data", I18N_v4StorageOther, I18N_v4StorageOtherSub, CC_CACHE_OTHER },
 };
 
@@ -38,6 +39,7 @@ static uint64_t cat_bytes(const bridge_storage *s, int i) {
     case 1: return s->downloads;
     case 2: return s->media;
     case 3: return s->stickers;
+    case 4: return s->asr;
     default: return s->other;
     }
 }
@@ -54,7 +56,7 @@ static void open_clear_dialog(const bridge_storage *st) {
     if (st) {
         if (pend_mask == CC_CACHE_ALL) bytes = st->total;
         else
-            for (int i = 0; i < 5; i++)
+            for (int i = 0; i < 6; i++)
                 if (pend_mask & CATS[i].bit) bytes += cat_bytes(st, i);
     }
     char sz[32], body[400], title[160];
@@ -111,7 +113,7 @@ void set_build_storage(cui_ctx *ui) {
     }
     set_gap(ui);
     char id[24], val[32];
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 6; i++) {
         uint64_t n = cat_bytes(st, i);
         bset_format_bytes(n, val, sizeof val);
         snprintf(id, sizeof id, "row:st%d", i);

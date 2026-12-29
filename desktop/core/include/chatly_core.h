@@ -1718,7 +1718,8 @@ enum {
     CC_CACHE_MEDIA = 1u << 2,     /* 语音/视频：自动下载的语音与视频（dl-cache/media） */
     CC_CACHE_STICKERS = 1u << 3,  /* 贴纸图片 */
     CC_CACHE_OTHER = 1u << 4,     /* 其他：上传临时文件（清理只删 10 分钟前的） */
-    CC_CACHE_ALL = (1u << 5) - 1,
+    CC_CACHE_ASR = 1u << 5,       /* 离线语音识别模型与本地转写缓存 */
+    CC_CACHE_ALL = (1u << 6) - 1,
 };
 /* 自动下载（022 T050）。偏好见 cc_app_prefs.auto_dl / auto_dl_max_mb（存 prefs.json 的 "auto_download" 对象）。
  * iOS 的 shouldAutoDownload 只是一个布尔（autoDownloadMedia），没有网络类型 × 媒体 × 会话的矩阵；桌面端按
@@ -1965,6 +1966,15 @@ enum { CC_EV_DIAG_LOG_PROMPT = 125 };
 void cc_diag_log_check_pending(cc_core *core, bool force);
 /* 用户响应非静默上报弹窗：accept = true 打包最近 days 天日志上传并 complete，false 调 decline。 */
 cc_req cc_diag_log_respond(cc_core *core, const char *request_id, bool accept, int days);
+
+/* TinyASR 端侧离线语音转文字（独立低优先级后台线程）。
+ * 过程事件 CC_EV_ASR_PROGRESS：payload {"key","stage":"runtime"|"pack"|"transcribing","progress":0..1,"pack_label"?}；
+ * 完成 CC_EV_DONE：payload {"key","text","lang"}；失败 CC_EV_FAILED。 */
+enum { CC_EV_ASR_PROGRESS = 126 };
+typedef int (*cc_asr_pcm_fn)(void *user, const char *path, float **out_pcm, size_t *out_frames);
+void cc_asr_set_pcm_decoder(cc_core *core, cc_asr_pcm_fn fn, void *user);
+cc_req cc_asr_transcribe(cc_core *core, const char *key, const char *audio_path, const char *ui_lang);
+bool cc_asr_cached_get(cc_core *core, const char *key, char *buf, size_t cap);
 
 #ifdef __cplusplus
 }

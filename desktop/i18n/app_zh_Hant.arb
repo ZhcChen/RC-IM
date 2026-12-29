@@ -6073,5 +6073,17 @@
   "diagReqReason": "原因：{reason}",
   "diagReqConfirm": "同意上傳",
   "diagReqDecline": "暫不",
-  "diagReqUploading": "上傳中…"
+  "diagReqUploading": "上傳中…",
+  "v4StorageAsrModels": "語音辨識模型",
+  "v4StorageAsrModelsSub": "離線語音轉文字語言包",
+  "v4VoiceTranscribe": "轉文字",
+  "v4VoiceTranscribing": "辨識中…",
+  "v4VoiceTranscriptHide": "收起文字",
+  "v4VoiceTranscriptShow": "查看文字",
+  "v4VoiceLoadingAudio": "正在載入語音…",
+  "v4VoiceDownloadingRuntime": "正在下載辨識元件 {pct}%",
+  "v4VoiceDownloadingPack": "正在下載 {pack} {pct}%",
+  "v4VoiceTranscriptCopy": "複製",
+  "v4VoiceTranscriptCopied": "已複製文字",
+  "v4VoiceTranscribeTip": "語音轉文字"
 }

@@ -76,6 +76,7 @@ class RemoteSettingsRepository(
                 // 服务端未返回即视为规则未生效，需清掉旧值。
                 accountPhoneRule = general.accountPhoneRule,
                 groupMemberProfileAdminOnly = general.groupMemberProfileAdminOnly,
+                asrEnabled = general.asrEnabled,
             )
         }
         GroupMemberProfilePrivacy.update(general.groupMemberProfileAdminOnly)

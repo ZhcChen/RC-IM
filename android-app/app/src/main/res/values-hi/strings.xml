@@ -2065,4 +2065,15 @@
     <string name="diag_req_confirm">अपलोड करें</string>
     <string name="diag_req_decline">अस्वीकार</string>
     <string name="diag_req_uploading">अपलोड हो रहा है…</string>
+  <string name="v4_019s_storage_asr_models">वॉइस पहचान मॉडल</string>
+  <string name="g1_voice_asr_disabled">वॉइस-टू-टेक्स्ट अभी बंद है</string>
+  <string name="g1_voice_manifest_unavailable">वॉइस मॉडल सूची प्राप्त नहीं हो सकी। कृपया नेटवर्क जाँचें</string>
+  <string name="voice_transcribe_action">टेक्स्ट में बदलें</string>
+  <string name="voice_transcribing_short">बदला जा रहा है…</string>
+  <string name="voice_transcript_collapse">टेक्स्ट छुपाएँ</string>
+  <string name="voice_transcript_view">टेक्स्ट देखें</string>
+  <string name="voice_transcript_loading_audio">ऑडियो लोड हो रहा है…</string>
+  <string name="voice_transcript_downloading_model">मॉडल डाउनलोड %1$d%%</string>
+  <string name="voice_transcript_downloading_pack">%1$s मॉडल डाउनलोड %2$d%%</string>
+  <string name="voice_transcript_copy">कॉपी करें</string>
 </resources>

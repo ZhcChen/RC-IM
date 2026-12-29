@@ -1,5 +1,6 @@
 /* 消息：排版（构建阶段算尺寸，不依赖上一帧布局）+ 绘制。 */
 #include "message.h"
+#include "bridge_asr.h"
 #include "bridge_tools.h"
 #include "bridge_settings.h"
 #include "i18n/i18n.h"
@@ -334,8 +335,73 @@ static mlay_t layout_msg_ex(cui_ctx *ui, const vm_chat *c, const vm_timeline *tl
         L.text_y = y;
         L.meta = meta_text(ui, m);
         L.meta_w = text_w(ui, F_REG, 11.5f, L.meta, -1) + (meta_has_tick(m) ? 18 : 0);
-        cw = MAX(cw, 44 + 10 + VOICE_BARS * VOICE_BAR_PITCH + 10 + L.meta_w);
-        y += 44;
+        float base_w = 44 + 10 + VOICE_BARS * VOICE_BAR_PITCH + 10 + L.meta_w;
+        cw = MAX(cw, base_w);
+        const char *akey = (m->att_key && m->att_key[0]) ? m->att_key : (m->local_id && m->local_id[0] ? m->local_id : m->id);
+        if (g_ui.b && !m->deleted && akey && akey[0] && bridge_asr_enabled(g_ui.b)) {
+            L.voice_asr_on = true;
+            const bridge_asr_item *it = bridge_asr_get(g_ui.b, akey);
+            L.voice_asr_cached = bridge_asr_has_cached(g_ui.b, akey);
+            L.voice_asr_st = it ? it->state : BRIDGE_ASR_IDLE;
+            L.voice_asr_exp = it && it->expanded;
+            L.voice_asr_prog = it ? it->progress : 0.0f;
+            bool busy = L.voice_asr_st == BRIDGE_ASR_LOADING_AUDIO ||
+                        L.voice_asr_st == BRIDGE_ASR_DOWNLOADING_RUNTIME ||
+                        L.voice_asr_st == BRIDGE_ASR_DOWNLOADING_PACK ||
+                        L.voice_asr_st == BRIDGE_ASR_TRANSCRIBING;
+            const char *blbl = busy ? TR(v4VoiceTranscribing)
+                             : (L.voice_asr_exp && L.voice_asr_st == BRIDGE_ASR_DONE) ? TR(v4VoiceTranscriptHide)
+                             : L.voice_asr_cached ? TR(v4VoiceTranscriptShow)
+                             : TR(v4VoiceTranscribe);
+            snprintf(L.voice_asr_btn, sizeof L.voice_asr_btn, "%s", blbl);
+            float pw = text_w(ui, F_MED, 11, L.voice_asr_btn, -1) + 14;
+            float dur_w = text_w(ui, F_REG, 12, m->duration && m->duration[0] ? m->duration : "0:00", -1);
+            float need_w = 54 + dur_w + 10 + pw + 10 + L.meta_w;
+            if (need_w > cw) cw = MIN(need_w, inner);
+            L.voice_asr_r = RECT(54 + dur_w + 8, y + 26, pw, 18);
+
+            if (L.voice_asr_exp && L.voice_asr_st != BRIDGE_ASR_IDLE) {
+                float tr_w = MAX(cw, MIN(inner, 260.0f));
+                cw = MAX(cw, tr_w);
+                L.voice_tr_y = y + 44 + 12;
+                if (L.voice_asr_st == BRIDGE_ASR_DONE && it && it->text[0]) {
+                    L.voice_tr = para_layout(ui, it->text, F_REG, 13.5f, 18.5f, tr_w, 0);
+                    float copy_w = text_w(ui, F_MED, 11.5f, TR(v4VoiceTranscriptCopy), -1) + 8;
+                    L.voice_copy_r = RECT(tr_w - copy_w, L.voice_tr_y + L.voice_tr.h + 2, copy_w, 18);
+                    y = L.voice_tr_y + L.voice_tr.h + 20;
+                } else if (L.voice_asr_st == BRIDGE_ASR_ERROR) {
+                    snprintf(L.voice_asr_status, sizeof L.voice_asr_status, "%s",
+                             it && it->error[0] ? it->error : TR(voiceIssueFinishFailed));
+                    float retry_w = text_w(ui, F_MED, 11.5f, TR(meRetry), -1) + 8;
+                    L.voice_copy_r = RECT(tr_w - retry_w, L.voice_tr_y, retry_w, 18);
+                    y = L.voice_tr_y + 20;
+                } else if (L.voice_asr_st == BRIDGE_ASR_DOWNLOADING_RUNTIME) {
+                    int pct = (int)(L.voice_asr_prog * 100.0f + 0.5f);
+                    if (pct < 0) pct = 0;
+                    if (pct > 100) pct = 100;
+                    TRF(L.voice_asr_status, v4VoiceDownloadingRuntime, UI_ARG_INT("pct", pct));
+                    y = L.voice_tr_y + 26;
+                } else if (L.voice_asr_st == BRIDGE_ASR_DOWNLOADING_PACK) {
+                    int pct = (int)(L.voice_asr_prog * 100.0f + 0.5f);
+                    if (pct < 0) pct = 0;
+                    if (pct > 100) pct = 100;
+                    TRF(L.voice_asr_status, v4VoiceDownloadingPack,
+                        UI_ARG_STR("pack", it && it->pack_label[0] ? it->pack_label : ""),
+                        UI_ARG_INT("pct", pct));
+                    y = L.voice_tr_y + 26;
+                } else if (L.voice_asr_st == BRIDGE_ASR_LOADING_AUDIO) {
+                    snprintf(L.voice_asr_status, sizeof L.voice_asr_status, "%s", TR(v4VoiceLoadingAudio));
+                    y = L.voice_tr_y + 18;
+                } else {
+                    snprintf(L.voice_asr_status, sizeof L.voice_asr_status, "%s", TR(v4VoiceTranscribing));
+                    y = L.voice_tr_y + 18;
+                }
+            } else {
+                y += 44;
+            }
+        } else {
+            y += 44;
+        }
     } else if (m->kind == VM_K_FILE) {
         L.text_y = y;
         L.meta = meta_text(ui, m);
@@ -544,6 +610,14 @@ cui_rect voice_btn_rect(const mlay_t *L) {
 cui_rect voice_wave_rect(const mlay_t *L) {
     if (L->m->kind != VM_K_VOICE || L->nbig) return RECT(0, 0, 0, 0);
     return RECT(L->bx + 10 + 54, L->mt + 6 + L->text_y + 4, VOICE_BARS * VOICE_BAR_PITCH, 26);
+}
+cui_rect voice_asr_rect(const mlay_t *L) {
+    if (L->m->kind != VM_K_VOICE || !L->voice_asr_on || L->voice_asr_r.w <= 0) return RECT(0, 0, 0, 0);
+    return RECT(L->bx + 10 + L->voice_asr_r.x, L->mt + 6 + L->voice_asr_r.y, L->voice_asr_r.w, L->voice_asr_r.h);
+}
+cui_rect voice_copy_rect(const mlay_t *L) {
+    if (L->m->kind != VM_K_VOICE || !L->voice_asr_exp || L->voice_copy_r.w <= 0) return RECT(0, 0, 0, 0);
+    return RECT(L->bx + 10 + L->voice_copy_r.x, L->mt + 6 + L->voice_copy_r.y, L->voice_copy_r.w, L->voice_copy_r.h);
 }
 
 static void paint_progress(cui_ctx *ui, cui_rect r, float frac, bool me) {
@@ -993,7 +1067,38 @@ void paint_msg(cui_ctx *ui, cui_rect r, void *user) {
                           k < played ? vc : cui_alpha(vc, 0.35f));
         }
         draw_str(ui, F_REG, 12, cx + 54, y + 28, 16, me ? P.bubble_out_meta : P.text2, L->voice_label[0] ? L->voice_label : m->duration, -1);
+        if (L->voice_asr_on && L->voice_asr_r.w > 0) {
+            cui_rect ar = voice_asr_rect(L);
+            bool ahov = L->hovered && !L->sel_mode && in_rect(L->mouse, ar);
+            cui_rect pill = RECT(cx + L->voice_asr_r.x, cy + L->voice_asr_r.y, L->voice_asr_r.w, L->voice_asr_r.h);
+            cui_draw_rect(ui, pill, CUI_CORNERS(9), cui_alpha(vc, ahov ? 0.22f : 0.12f));
+            draw_str(ui, F_MED, 11, pill.x + 7, pill.y + 1, 16, vc, L->voice_asr_btn, -1);
+        }
         draw_meta(ui, cx + cwid, y + 28, L, meta_col);
+        if (L->voice_asr_exp && L->voice_asr_st != BRIDGE_ASR_IDLE) {
+            float ty = cy + L->voice_tr_y;
+            cui_draw_rect(ui, RECT(cx, ty - 6, cwid, 1), CUI_CORNERS(0), cui_alpha(meta_col, 0.25f));
+            if (L->voice_asr_st == BRIDGE_ASR_DONE) {
+                para_draw(ui, &L->voice_tr, cx, ty, tcol, tcol, false);
+                if (L->voice_copy_r.w > 0) {
+                    cui_rect cr = voice_copy_rect(L);
+                    bool chov = L->hovered && !L->sel_mode && in_rect(L->mouse, cr);
+                    draw_str(ui, F_MED, 11.5f, cx + L->voice_copy_r.x + 4, cy + L->voice_copy_r.y, 16,
+                             chov ? cui_mix(vc, CUI_RGB(0x000000), 0.15f) : vc, TR(v4VoiceTranscriptCopy), -1);
+                }
+            } else if (L->voice_asr_st == BRIDGE_ASR_ERROR) {
+                float max_ew = MAX(40.0f, cwid - L->voice_copy_r.w - 8);
+                draw_line_ell(ui, F_REG, 12, cx, ty, 16, P.danger, L->voice_asr_status, max_ew);
+                if (L->voice_copy_r.w > 0) {
+                    draw_str(ui, F_MED, 11.5f, cx + L->voice_copy_r.x + 4, cy + L->voice_copy_r.y, 16, vc, TR(meRetry), -1);
+                }
+            } else {
+                draw_line_ell(ui, F_REG, 12, cx, ty, 16, me ? P.bubble_out_meta : P.text2, L->voice_asr_status, cwid);
+                if (L->voice_asr_st == BRIDGE_ASR_DOWNLOADING_RUNTIME || L->voice_asr_st == BRIDGE_ASR_DOWNLOADING_PACK) {
+                    paint_progress(ui, RECT(cx, ty + 20, cwid, 3), L->voice_asr_prog, me);
+                }
+            }
+        }
         paint_reacts(ui, L, r);
         paint_react_add(ui, L, r);
     paint_reply_btn(ui, L, r);

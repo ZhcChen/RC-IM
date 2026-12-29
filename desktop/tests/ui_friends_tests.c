@@ -531,3 +531,57 @@ void test_bridge_t040_review(void) {
     bridge_destroy(b);
     fake_core_destroy(fk);
 }
+
+static int g_stub_withdraw_enabled = -1;
+static int stub_withdraw_enabled(void *c) { (void)c; return g_stub_withdraw_enabled; }
+
+/* 好友申请撤回开关：未拉到通用设置或后台关闭时隐藏按钮并拒绝提交；403 后立即隐藏，设置刷新后恢复 */
+void test_bridge_friend_withdraw_policy(void) {
+    fake_core *fk = load_t040();
+    if (!fk) { CHECK(fk != NULL); return; }
+    bridge_source src;
+    fake_core_source(fk, &src);
+    bridge_friend_ops ops = *src.friends;
+    ops.withdraw_enabled = stub_withdraw_enabled;
+    src.friends = &ops;
+    bridge *b = bridge_create(&src);
+    T = 0;
+    bridge_sync(b, 0);
+    bridge_friend_requests_reload(b);
+    step(b);
+
+    /* 未拉到通用设置（-1）：保守隐藏，禁止提交 */
+    g_stub_withdraw_enabled = -1;
+    CHECK(!bridge_friend_withdraw_enabled(b));
+    CHECK(!bridge_friend_withdraw(b, "fr-out-1", "Carlos"));
+
+    /* 后台关闭（0）：隐藏并拒绝提交 */
+    g_stub_withdraw_enabled = 0;
+    CHECK(!bridge_friend_withdraw_enabled(b));
+    CHECK(!bridge_friend_withdraw(b, "fr-out-1", "Carlos"));
+
+    /* 通用设置刷新为允许（1）：恢复展示与提交 */
+    g_stub_withdraw_enabled = 1;
+    cc_event set_ev;
+    memset(&set_ev, 0, sizeof set_ev);
+    set_ev.kind = CC_EV_CHAT_SETTINGS;
+    bridge_on_event(b, &set_ev);
+    CHECK(bridge_friend_withdraw_enabled(b));
+
+    /* 途中后台改为禁止导致 403：立即本地隐藏按钮，不需等待下次刷新 */
+    fake_core_fr_fail(fk, 1, CC_FAIL_FORBIDDEN, 403, 0, "当前不允许撤回好友申请", NULL);
+    CHECK(bridge_friend_withdraw(b, "fr-out-1", "Carlos"));
+    step(b);
+    bridge_fr_result r;
+    CHECK(take(b, BFR_OP_WITHDRAW, &r) == 1 && r.status == BRIDGE_RES_FAILED && r.http_status == 403);
+    CHECK(!bridge_friend_withdraw_enabled(b));
+    CHECK(!bridge_friend_withdraw(b, "fr-out-1", "Carlos"));
+
+    /* 再次收到 CC_EV_CHAT_SETTINGS（后台重新允许）：解除本地强制隐藏 */
+    g_stub_withdraw_enabled = 1;
+    bridge_on_event(b, &set_ev);
+    CHECK(bridge_friend_withdraw_enabled(b));
+
+    bridge_destroy(b);
+    fake_core_destroy(fk);
+}

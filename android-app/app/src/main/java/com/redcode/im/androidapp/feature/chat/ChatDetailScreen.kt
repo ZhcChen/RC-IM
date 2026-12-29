@@ -4475,58 +4475,212 @@ private fun VoiceAttachmentBlock(
     viewModel: ChatDetailViewModel,
 ) {
     val colors = V4Theme.colors
+    val context = LocalContext.current
     val playback = uiState.audioPlaybackStatus[attachment.key]
     val playbackActionLabel = playback?.actionLabel ?: appString(R.string.play)
     val playbackStateLabel = playback?.label ?: appString(R.string.not_playing)
     val isPlaying = playback?.phase == AudioPlaybackPhase.Playing
-    Row(
-        modifier =
-            Modifier
-                .widthIn(min = 220.dp)
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null,
-                    enabled = playback?.phase != AudioPlaybackPhase.Loading,
-                ) {
-                    viewModel.playOrPauseAudio(attachment)
-                }
-                .testTag("play-audio-${attachment.key.hashCode()}")
-                .semantics {
-                    contentDescription = playbackActionLabel
-                    stateDescription = playbackStateLabel
-                },
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(
+    val cachedTranscript = remember(attachment.key) { viewModel.cachedVoiceTranscript(attachment.key) }
+    val transcriptState = uiState.voiceMessageTranscripts[attachment.key]
+    val isTranscriptBusy =
+        transcriptState?.phase == VoiceMessageTranscriptPhase.LoadingAudio ||
+            transcriptState?.phase == VoiceMessageTranscriptPhase.DownloadingModel ||
+            transcriptState?.phase == VoiceMessageTranscriptPhase.Transcribing
+    val isTranscriptExpanded = transcriptState?.expanded == true
+    val hasCachedOrDone =
+        (transcriptState?.phase == VoiceMessageTranscriptPhase.Success && !transcriptState.text.isNullOrBlank()) ||
+            !cachedTranscript.isNullOrBlank()
+
+    Column(modifier = Modifier.widthIn(min = 220.dp, max = 264.dp)) {
+        Row(
             modifier =
                 Modifier
-                    .size(42.dp)
-                    .background(colors.accent, CircleShape)
-                    .testTag("audio-playback-status-${attachment.key.hashCode()}"),
-            contentAlignment = Alignment.Center,
+                    .fillMaxWidth()
+                    .clickable(
+                        interactionSource = remember { MutableInteractionSource() },
+                        indication = null,
+                        enabled = playback?.phase != AudioPlaybackPhase.Loading,
+                    ) {
+                        viewModel.playOrPauseAudio(attachment)
+                    }
+                    .testTag("play-audio-${attachment.key.hashCode()}")
+                    .semantics {
+                        contentDescription = playbackActionLabel
+                        stateDescription = playbackStateLabel
+                    },
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            if (playback?.phase == AudioPlaybackPhase.Loading) {
-                CircularProgressIndicator(
-                    modifier = Modifier.size(18.dp),
-                    strokeWidth = 2.dp,
-                    color = Color.White,
+            Box(
+                modifier =
+                    Modifier
+                        .size(42.dp)
+                        .background(colors.accent, CircleShape)
+                        .testTag("audio-playback-status-${attachment.key.hashCode()}"),
+                contentAlignment = Alignment.Center,
+            ) {
+                if (playback?.phase == AudioPlaybackPhase.Loading) {
+                    CircularProgressIndicator(
+                        modifier = Modifier.size(18.dp),
+                        strokeWidth = 2.dp,
+                        color = Color.White,
+                    )
+                } else {
+                    V4Icon(if (isPlaying) R.drawable.v4_ic_pause else R.drawable.v4_ic_play, contentDescription = null, tint = Color.White)
+                }
+            }
+            Spacer(Modifier.width(10.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(3.dp), modifier = Modifier.weight(1f)) {
+                VoiceWaveform(
+                    playing = isPlaying,
+                    color = colors.accent,
+                    modifier = Modifier.width(168.dp).height(22.dp),
                 )
-            } else {
-                V4Icon(if (isPlaying) R.drawable.v4_ic_pause else R.drawable.v4_ic_play, contentDescription = null, tint = Color.White)
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        text = formatDurationMs(attachment.durationMs),
+                        style = V4Theme.typography.xs,
+                        color = colors.accent,
+                    )
+                    if (uiState.asrEnabled) {
+                        val actionText =
+                            when {
+                                isTranscriptBusy -> appString(R.string.voice_transcribing_short)
+                                isTranscriptExpanded && transcriptState.phase == VoiceMessageTranscriptPhase.Success ->
+                                    appString(R.string.voice_transcript_collapse)
+                                hasCachedOrDone -> appString(R.string.voice_transcript_view)
+                                else -> appString(R.string.voice_transcribe_action)
+                            }
+                        Box(
+                            modifier =
+                                Modifier
+                                    .clip(RoundedCornerShape(10.dp))
+                                    .background(colors.accent.copy(alpha = 0.12f))
+                                    .clickable(enabled = !isTranscriptBusy) {
+                                        viewModel.transcribeVoiceMessage(attachment)
+                                    }
+                                    .padding(horizontal = 8.dp, vertical = 2.dp)
+                                    .testTag("transcribe-audio-${attachment.key.hashCode()}"),
+                        ) {
+                            Text(
+                                text = actionText,
+                                style = V4Theme.typography.xs,
+                                color = colors.accent,
+                            )
+                        }
+                    }
+                }
             }
         }
-        Spacer(Modifier.width(10.dp))
-        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            VoiceWaveform(
-                playing = isPlaying,
-                color = colors.accent,
-                modifier = Modifier.width(168.dp).height(22.dp),
+        if (transcriptState != null && transcriptState.expanded && transcriptState.phase != VoiceMessageTranscriptPhase.Idle) {
+            Spacer(Modifier.height(8.dp))
+            Box(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .height(0.5.dp)
+                        .background(palette.meta.copy(alpha = 0.25f)),
             )
-            Text(
-                text = formatDurationMs(attachment.durationMs),
-                style = V4Theme.typography.xs,
-                color = colors.accent,
-            )
+            Spacer(Modifier.height(6.dp))
+            when (transcriptState.phase) {
+                VoiceMessageTranscriptPhase.LoadingAudio -> {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        CircularProgressIndicator(modifier = Modifier.size(12.dp), strokeWidth = 1.5.dp, color = colors.accent)
+                        Text(
+                            text = appString(R.string.voice_transcript_loading_audio),
+                            style = V4Theme.typography.xs,
+                            color = palette.meta,
+                        )
+                    }
+                }
+                VoiceMessageTranscriptPhase.DownloadingModel -> {
+                    val pct = (transcriptState.progress * 100).toInt().coerceIn(0, 100)
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(
+                            text =
+                                if (!transcriptState.packLabel.isNullOrBlank()) {
+                                    appString(R.string.voice_transcript_downloading_pack, transcriptState.packLabel, pct)
+                                } else {
+                                    appString(R.string.voice_transcript_downloading_model, pct)
+                                },
+                            style = V4Theme.typography.xs,
+                            color = palette.meta,
+                        )
+                        LinearProgressIndicator(
+                            progress = { transcriptState.progress.coerceIn(0f, 1f) },
+                            modifier = Modifier.fillMaxWidth().height(3.dp).clip(RoundedCornerShape(2.dp)),
+                            color = colors.accent,
+                            trackColor = colors.accent.copy(alpha = 0.18f),
+                        )
+                    }
+                }
+                VoiceMessageTranscriptPhase.Transcribing -> {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        CircularProgressIndicator(modifier = Modifier.size(12.dp), strokeWidth = 1.5.dp, color = colors.accent)
+                        Text(
+                            text = appString(R.string.voice_transcribing_short),
+                            style = V4Theme.typography.xs,
+                            color = palette.meta,
+                        )
+                    }
+                }
+                VoiceMessageTranscriptPhase.Success -> {
+                    val body = transcriptState.text.orEmpty()
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(
+                            text = body,
+                            style = V4Theme.typography.sm,
+                            color = palette.text,
+                            modifier = Modifier.testTag("audio-transcript-text-${attachment.key.hashCode()}"),
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.End,
+                        ) {
+                            Text(
+                                text = appString(R.string.voice_transcript_copy),
+                                style = V4Theme.typography.xs,
+                                color = colors.accent,
+                                modifier =
+                                    Modifier
+                                        .clickable {
+                                            val cm = context.getSystemService(android.content.ClipboardManager::class.java)
+                                            cm?.setPrimaryClip(android.content.ClipData.newPlainText("transcript", body))
+                                        }
+                                        .padding(horizontal = 4.dp, vertical = 2.dp),
+                            )
+                        }
+                    }
+                }
+                VoiceMessageTranscriptPhase.Error -> {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = transcriptState.errorMessage ?: appString(R.string.g1_voice_transcribe_failed),
+                            style = V4Theme.typography.xs,
+                            color = colors.danger,
+                            modifier = Modifier.weight(1f),
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            text = appString(R.string.retry),
+                            style = V4Theme.typography.xs,
+                            color = colors.accent,
+                            modifier =
+                                Modifier
+                                    .clickable { viewModel.transcribeVoiceMessage(attachment) }
+                                    .padding(horizontal = 4.dp, vertical = 2.dp),
+                        )
+                    }
+                }
+                VoiceMessageTranscriptPhase.Idle -> Unit
+            }
         }
     }
 }

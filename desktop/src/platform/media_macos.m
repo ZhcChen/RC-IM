@@ -537,3 +537,78 @@ void plat_rec_cancel(plat_recorder *r) {
     unlink(r->path);
     free(r);
 }
+
+int plat_media_decode_pcm16k(const char *path, float **out_pcm, size_t *out_frames) {
+    if (out_pcm) *out_pcm = NULL;
+    if (out_frames) *out_frames = 0;
+    if (!path || !path[0] || !out_pcm || !out_frames) return PLAT_MEDIA_IO;
+    if (plat_media_wav_pcm16k(path, out_pcm, out_frames) == PLAT_MEDIA_OK) return PLAT_MEDIA_OK;
+    @autoreleasepool {
+        NSURL *url = file_url(path);
+        if (!url) return PLAT_MEDIA_IO;
+        ExtAudioFileRef ef = NULL;
+        OSStatus st = ExtAudioFileOpenURL((__bridge CFURLRef)url, &ef);
+        if (st != noErr || !ef) return PLAT_MEDIA_UNSUPPORTED;
+        AudioStreamBasicDescription fmt = { 0 };
+        fmt.mSampleRate = 16000.0;
+        fmt.mFormatID = kAudioFormatLinearPCM;
+        fmt.mFormatFlags = kAudioFormatFlagIsFloat | kAudioFormatFlagIsPacked;
+        fmt.mBytesPerPacket = sizeof(float);
+        fmt.mFramesPerPacket = 1;
+        fmt.mBytesPerFrame = sizeof(float);
+        fmt.mChannelsPerFrame = 1;
+        fmt.mBitsPerChannel = 32;
+        st = ExtAudioFileSetProperty(ef, kExtAudioFileProperty_ClientDataFormat, sizeof fmt, &fmt);
+        if (st != noErr) {
+            ExtAudioFileDispose(ef);
+            return PLAT_MEDIA_UNSUPPORTED;
+        }
+        size_t cap = 16000 * 8, len = 0;
+        const size_t max_samples = 16000u * 60u * 30u;
+        float *buf = malloc(cap * sizeof(float));
+        if (!buf) {
+            ExtAudioFileDispose(ef);
+            return PLAT_MEDIA_NOMEM;
+        }
+        float tmp[8192];
+        for (;;) {
+            UInt32 nframes = (UInt32)(sizeof tmp / sizeof tmp[0]);
+            AudioBufferList abl;
+            abl.mNumberBuffers = 1;
+            abl.mBuffers[0].mNumberChannels = 1;
+            abl.mBuffers[0].mDataByteSize = sizeof tmp;
+            abl.mBuffers[0].mData = tmp;
+            st = ExtAudioFileRead(ef, &nframes, &abl);
+            if (st != noErr) {
+                free(buf);
+                ExtAudioFileDispose(ef);
+                return PLAT_MEDIA_FAILED;
+            }
+            if (nframes == 0) break;
+            if (len + nframes > max_samples) nframes = (UInt32)(max_samples - len);
+            if (len + nframes > cap) {
+                size_t nc = cap * 2;
+                while (nc < len + nframes) nc *= 2;
+                float *nb = realloc(buf, nc * sizeof(float));
+                if (!nb) {
+                    free(buf);
+                    ExtAudioFileDispose(ef);
+                    return PLAT_MEDIA_NOMEM;
+                }
+                buf = nb;
+                cap = nc;
+            }
+            memcpy(buf + len, tmp, nframes * sizeof(float));
+            len += nframes;
+            if (len >= max_samples) break;
+        }
+        ExtAudioFileDispose(ef);
+        if (len == 0) {
+            free(buf);
+            return PLAT_MEDIA_UNSUPPORTED;
+        }
+        *out_pcm = buf;
+        *out_frames = len;
+        return PLAT_MEDIA_OK;
+    }
+}

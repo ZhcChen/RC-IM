@@ -130,6 +130,9 @@ class AppContainer(
     val avatarFileCache: FileResourceCache? = null,
     val emojiFileCache: FileResourceCache? = null,
     private val pastedAttachmentDirectory: java.io.File? = null,
+    private val asrModelsDirectory: java.io.File? = null,
+    private val legacyAsrModelsDirectory: java.io.File? = null,
+    private val asrTranscriptCacheFile: java.io.File? = null,
     e2eeSecureStateStore: E2eeSecureStateStore? = null,
     e2eeDeviceLabel: String = "Android",
     e2eeSessionLifecycleOverride: E2eeSessionLifecycle? = null,
@@ -550,16 +553,46 @@ class AppContainer(
         )
     }
 
-    /** 附件缓存按类别统计；头像、表情缓存计入“其他”。 */
+    /** TinyASR 端侧语音转文字模型管理器与本地转写结果缓存。 */
+    val tinyAsrModelManager: com.redcode.im.androidapp.feature.chat.TinyAsrModelManager? by lazy {
+        asrModelsDirectory?.let { dir ->
+            com.redcode.im.androidapp.feature.chat.TinyAsrModelManager(
+                modelsDir = dir,
+                legacySherpaDir = legacyAsrModelsDirectory,
+                apiClient = authenticatedApiClient,
+            )
+        }
+    }
+
+    val voiceTranscriber: com.redcode.im.androidapp.feature.chat.VoiceTranscriber by lazy {
+        tinyAsrModelManager?.let { manager ->
+            com.redcode.im.androidapp.feature.chat.TinyAsrVoiceTranscriber(manager)
+        } ?: com.redcode.im.androidapp.feature.chat.UnavailableVoiceTranscriber
+    }
+
+    val voiceTranscriptCacheStore: com.redcode.im.androidapp.feature.chat.VoiceTranscriptCacheStore by lazy {
+        asrTranscriptCacheFile?.let { file ->
+            com.redcode.im.androidapp.feature.chat.FileVoiceTranscriptCacheStore(file)
+        } ?: com.redcode.im.androidapp.feature.chat.InMemoryVoiceTranscriptCacheStore()
+    }
+
+    /** 附件缓存按类别统计；头像、表情缓存计入“其他”，离线语音模型单独统计。 */
     private suspend fun storageBreakdown(cache: FileResourceCache): Map<com.redcode.im.androidapp.data.media.StorageCategory, Long> {
         val sizes = cache.categorySizes().toMutableMap()
         val extra = listOfNotNull(avatarFileCache, emojiFileCache).sumOf { runCatching { it.totalSize() }.getOrDefault(0L) }
         val other = com.redcode.im.androidapp.data.media.StorageCategory.Other
         sizes[other] = (sizes[other] ?: 0L) + extra
+        val asrBytes = tinyAsrModelManager?.let { runCatching { it.cacheSizeBytes() }.getOrDefault(0L) } ?: 0L
+        sizes[com.redcode.im.androidapp.data.media.StorageCategory.AsrModel] = asrBytes
         return sizes
     }
 
     private suspend fun clearStorageCategory(category: com.redcode.im.androidapp.data.media.StorageCategory) {
+        if (category == com.redcode.im.androidapp.data.media.StorageCategory.AsrModel) {
+            tinyAsrModelManager?.let { runCatching { it.clearCache() } }
+            runCatching { voiceTranscriptCacheStore.clear() }
+            return
+        }
         attachmentFileCache?.clearCategory(category)
         if (category == com.redcode.im.androidapp.data.media.StorageCategory.Other) {
             listOfNotNull(avatarFileCache, emojiFileCache).forEach { runCatching { it.clear() } }

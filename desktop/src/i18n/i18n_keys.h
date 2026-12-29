@@ -1,5 +1,5 @@
 /* 由 desktop/tools/gen_i18n.mjs 从 desktop/i18n/app_*.arb 生成，勿手改。
- * 共 2000 个键；用法见 i18n.h（TR(键名) / TRF(缓冲区, 键名, 参数…)）。
+ * 共 2012 个键；用法见 i18n.h（TR(键名) / TRF(缓冲区, 键名, 参数…)）。
  * 重新生成：node desktop/tools/gen_i18n.mjs（校验：加 --check）。 */
 #pragma once
 
@@ -1860,6 +1860,8 @@ typedef enum {
     I18N_v4StkpackStore,
     I18N_v4StkpackStoreEmpty,
     I18N_v4StkpackWorking,
+    I18N_v4StorageAsrModels,
+    I18N_v4StorageAsrModelsSub,
     I18N_v4StorageClear,
     I18N_v4StorageClearAll,
     I18N_v4StorageClearAllBody,
@@ -1982,7 +1984,17 @@ typedef enum {
     I18N_v4SysUpdateVerified,
     I18N_v4ViewerLocate,
     I18N_v4ViewerZoomOut,
+    I18N_v4VoiceDownloadingPack,
+    I18N_v4VoiceDownloadingRuntime,
     I18N_v4VoiceHint,
+    I18N_v4VoiceLoadingAudio,
+    I18N_v4VoiceTranscribe,
+    I18N_v4VoiceTranscribeTip,
+    I18N_v4VoiceTranscribing,
+    I18N_v4VoiceTranscriptCopied,
+    I18N_v4VoiceTranscriptCopy,
+    I18N_v4VoiceTranscriptHide,
+    I18N_v4VoiceTranscriptShow,
     I18N_v4WallClassic,
     I18N_v4WallMint,
     I18N_v4WallPeach,

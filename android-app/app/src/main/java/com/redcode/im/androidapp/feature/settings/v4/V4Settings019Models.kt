@@ -193,6 +193,7 @@ fun StorageCategory.labelRes(): Int =
         StorageCategory.Video -> R.string.v4_019s_storage_videos
         StorageCategory.File -> R.string.v4_019s_storage_files
         StorageCategory.Voice -> R.string.v4_019s_storage_voice
+        StorageCategory.AsrModel -> R.string.v4_019s_storage_asr_models
         StorageCategory.Other -> R.string.v4_019s_storage_other
     }
 

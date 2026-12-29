@@ -65,6 +65,16 @@ typedef struct {
     float voice_frac;          /* 已播放比例 0..1 */
     char voice_label[32];      /* “0:03 / 0:12” 或总时长 */
     float voice_bars[VOICE_BARS];
+    bool voice_asr_on;         /* 是否显示语音气泡「转文字」胶囊 */
+    int voice_asr_st;          /* BRIDGE_ASR_* */
+    bool voice_asr_exp, voice_asr_cached;
+    float voice_asr_prog;
+    char voice_asr_btn[48];
+    char voice_asr_status[160];
+    para_t voice_tr;
+    float voice_tr_y;
+    cui_rect voice_asr_r;      /* 相对气泡内容区 (bx+10, mt+6) */
+    cui_rect voice_copy_r;     /* 复制 / 重试链接（相对气泡内容区） */
     bool video_media;
     /* 投票（022 T035）：投票气泡的数据（bridge 缓存，本帧有效），NULL 为没有 poll_id 的演示投票 */
     const vm_poll *poll;
@@ -101,9 +111,11 @@ cui_rect media_rect(const mlay_t *L);
 /* 相册（022 B4）：第 k 格相对消息行的位置（不是相册或越界为空矩形）；点击位置落在哪一格（不在任何格上取最近的第 0 格） */
 cui_rect album_tile_rect(const mlay_t *L, int k);
 int album_hit(const mlay_t *L, cui_vec2 pt);
-/* 语音气泡（022 T095）：播放 / 暂停圆按钮、波形区（点击跳到该位置）相对消息行的位置；不是语音为空矩形 */
+/* 语音气泡（022 T095）：播放 / 暂停圆按钮、波形区、转文字按钮、复制/重试链接相对消息行的位置 */
 cui_rect voice_btn_rect(const mlay_t *L);
 cui_rect voice_wave_rect(const mlay_t *L);
+cui_rect voice_asr_rect(const mlay_t *L);
+cui_rect voice_copy_rect(const mlay_t *L);
 
 /* 投票气泡（022 T035）：第 k 个选项行、加载失败时的“重试”行相对消息行的位置（没有为空矩形） */
 #define LP_H 62.0f

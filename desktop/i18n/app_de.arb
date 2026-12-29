@@ -6073,5 +6073,17 @@
   "diagReqReason": "Grund: {reason}",
   "diagReqConfirm": "Hochladen",
   "diagReqDecline": "Ablehnen",
-  "diagReqUploading": "Wird hochgeladen…"
+  "diagReqUploading": "Wird hochgeladen…",
+  "v4StorageAsrModels": "Spracherkennungsmodelle",
+  "v4StorageAsrModelsSub": "Offline-Sprachpakete",
+  "v4VoiceTranscribe": "Transkribieren",
+  "v4VoiceTranscribing": "Transkribiert…",
+  "v4VoiceTranscriptHide": "Ausblenden",
+  "v4VoiceTranscriptShow": "Text anzeigen",
+  "v4VoiceLoadingAudio": "Audio wird geladen…",
+  "v4VoiceDownloadingRuntime": "Sprachmodul wird geladen {pct}%",
+  "v4VoiceDownloadingPack": "{pack} wird geladen {pct}%",
+  "v4VoiceTranscriptCopy": "Kopieren",
+  "v4VoiceTranscriptCopied": "Text kopiert",
+  "v4VoiceTranscribeTip": "Sprache in Text umwandeln"
 }

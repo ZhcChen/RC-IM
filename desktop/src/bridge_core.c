@@ -16,7 +16,9 @@
 #include "bridge_account.h"
 #include "bridge_subscription.h"
 #include "bridge_groups.h"
+#include "fake/jsonl.h"
 
+#include <stdlib.h>
 #include <string.h>
 
 static uint64_t views_gen(void *core) { return cc_views_generation((cc_core *)core); }
@@ -273,6 +275,29 @@ static bool adl_dest(void *core, const char *room, const char *key, const char *
 }
 static cc_req cm_stats(void *core) { return cc_cache_stats((cc_core *)core); }
 static cc_req cm_clear(void *core, unsigned mask) { return cc_cache_clear((cc_core *)core, mask); }
+static cc_req asr_transcribe_c(void *core, const char *key, const char *path, const char *lang) {
+    return cc_asr_transcribe((cc_core *)core, key, path, lang);
+}
+static bool asr_cached_get_c(void *core, const char *key, char *buf, size_t cap) {
+    return cc_asr_cached_get((cc_core *)core, key, buf, cap);
+}
+static int asr_enabled_c(void *core) {
+    char *buf = malloc(65536);
+    if (!buf) return -1;
+    int n = cc_chat_general_settings((cc_core *)core, buf, 65536);
+    int r = -1;
+    if (n > 0) {
+        jl_doc *d = jl_parse(buf, (size_t)n, NULL, 0);
+        const jl_val *root = d ? jl_root(d) : NULL;
+        const jl_val *data = root ? jl_get(root, "data") : NULL;
+        const jl_val *v = root ? jl_get(root, "asr_enabled") : NULL;
+        if (!v && data) v = jl_get(data, "asr_enabled");
+        r = (v && v->type == JL_BOOL) ? (v->b ? 1 : 0) : 1;
+        jl_free(d);
+    }
+    free(buf);
+    return r;
+}
 static cc_req send_pack_sticker(void *core, const char *room, const char *pack, const char *item, const char *quoted, char *lid, size_t cap) {
     return cc_send_sticker((cc_core *)core, room, pack, item, quoted, lid, cap);
 }
@@ -384,6 +409,9 @@ void bridge_source_from_core(bridge_source *out, cc_core *core) {
     out->auto_download_dest = adl_dest;
     out->cache_stats = cm_stats;
     out->cache_clear = cm_clear;
+    out->asr_transcribe = asr_transcribe_c;
+    out->asr_cached_get = asr_cached_get_c;
+    out->asr_enabled = asr_enabled_c;
     out->chat_state_get = chat_state_get;
     out->chat_state_set = chat_state_set;
     out->auto_dates = true;

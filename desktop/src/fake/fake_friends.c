@@ -638,7 +638,7 @@ double fki_tick_friends(fake_core *fk, double now) {
 static const bridge_friend_ops FAKE_OPS = {
     s_friends_load, s_friends_get, s_user_search, s_requests_load, s_requests_get, s_requests_pending, s_request_send,
     s_request_respond, s_request_withdraw, s_remark_set, s_friend_delete, s_friend_chat, s_blocked_load, s_blocked_get,
-    s_user_block, s_my_qr_load, s_my_qr_get, s_report_submit, s_qr_card_load,
+    s_user_block, s_my_qr_load, s_my_qr_get, s_report_submit, s_qr_card_load, NULL,
 };
 const bridge_friend_ops *fki_friend_ops(const fake_core *fk) { return fk && fk->fr ? &FAKE_OPS : NULL; }
 

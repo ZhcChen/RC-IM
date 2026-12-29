@@ -25,6 +25,8 @@ struct br_friends {
     int nops;
     bridge_fr_result res[FR_RESULTS_MAX];
     int nres;
+    signed char withdraw_cached;    /* -1 未缓存/需重读，0 禁止，1 允许 */
+    bool withdraw_forced_off;       /* 收到服务端 403 拒绝撤回后立即在本地隐藏按钮，直到下次通用设置刷新 */
 };
 
 /* ------------------------------------------------------------------ 真实核心的回调表 */
@@ -47,16 +49,39 @@ static cc_req c_my_qr_load(void *c, bool reset) { return cc_my_qr_load(c, reset)
 static int c_my_qr_get(void *c, char *buf, size_t cap) { return cc_my_qr_get(c, buf, cap); }
 static cc_req c_report_submit(void *c, const cc_report_in *in) { return cc_report_submit(c, in); }
 static cc_req c_qr_card_load(void *c, const char *token) { return cc_qr_card_load(c, token); }
+/* 通用设置原文里的 friend_request_withdraw_enabled（核心只给原文） */
+static int c_withdraw_enabled(void *c) {
+    size_t cap = 64 * 1024;
+    char *buf = malloc(cap);
+    if (!buf) return -1;
+    int len = cc_chat_general_settings(c, buf, cap);
+    int r = -1;
+    if (len > 0) {
+        jl_doc *d = jl_parse(buf, (size_t)len, NULL, 0);
+        const jl_val *root = d ? jl_root(d) : NULL;
+        const jl_val *data = root ? jl_get(root, "data") : NULL;   /* 原文可能带信封 */
+        const jl_val *v = root ? jl_get(root, "friend_request_withdraw_enabled") : NULL;
+        if (!v && data) v = jl_get(data, "friend_request_withdraw_enabled");
+        /* 仅显式确认允许（或旧版服务端有合法设置根对象但未下发该字段）时返回 1；未拉到设置返回 -1 */
+        r = v && v->type == JL_BOOL ? (v->b ? 1 : 0) : root ? 1 : -1;
+        jl_free(d);
+    }
+    free(buf);
+    return r;
+}
 const bridge_friend_ops bridge_friend_core_ops = {
     c_friends_load, c_friends_get, c_user_search, c_requests_load, c_requests_get, c_requests_pending, c_request_send,
     c_request_respond, c_request_withdraw, c_remark_set, c_friend_delete, c_friend_chat, c_blocked_load, c_blocked_get,
-    c_user_block, c_my_qr_load, c_my_qr_get, c_report_submit, c_qr_card_load,
+    c_user_block, c_my_qr_load, c_my_qr_get, c_report_submit, c_qr_card_load, c_withdraw_enabled,
 };
 
 /* ------------------------------------------------------------------ 状态 */
 static const bridge_friend_ops *ops_of(const bridge *b) { return b ? b->src.friends : NULL; }
 static struct br_friends *fr_of(bridge *b) {
-    if (!b->fr) b->fr = calloc(1, sizeof *b->fr);
+    if (!b->fr) {
+        b->fr = calloc(1, sizeof *b->fr);
+        if (b->fr) b->fr->withdraw_cached = -1;
+    }
     return b->fr;
 }
 
@@ -560,9 +585,23 @@ bool bridge_friend_respond(bridge *b, const char *request_id, bool accept, const
     if (!o || !o->request_respond || !can_submit(b, request_id)) return false;
     return track(b, o->request_respond(b->src.core, request_id, accept), accept ? BFR_OP_ACCEPT : BFR_OP_DECLINE, request_id, name);
 }
+bool bridge_friend_withdraw_enabled(const bridge *cb) {
+    const bridge_friend_ops *o = ops_of(cb);
+    if (!o || !o->request_withdraw) return false;
+    if (cb->fr && cb->fr->withdraw_forced_off) return false;
+    if (!o->withdraw_enabled) return true;
+    struct br_friends *f = fr_of((bridge *)cb);
+    if (!f) return false;
+    if (f->withdraw_cached < 0) {
+        int v = o->withdraw_enabled(cb->src.core);
+        if (v < 0) return false;
+        f->withdraw_cached = (signed char)(v == 1 ? 1 : 0);
+    }
+    return f->withdraw_cached == 1;
+}
 bool bridge_friend_withdraw(bridge *b, const char *request_id, const char *name) {
     const bridge_friend_ops *o = ops_of(b);
-    if (!o || !o->request_withdraw || !can_submit(b, request_id)) return false;
+    if (!o || !o->request_withdraw || !bridge_friend_withdraw_enabled(b) || !can_submit(b, request_id)) return false;
     return track(b, o->request_withdraw(b->src.core, request_id), BFR_OP_WITHDRAW, request_id, name);
 }
 bool bridge_friend_remark(bridge *b, const char *user_id, const char *remark, const char *name) {
@@ -660,6 +699,11 @@ bool br_friends_on_event(bridge *b, const cc_event *ev) {
     struct br_friends *f = b->fr;
     if (!f || !ops_of(b)) return false;
     if (!ev->req) {
+        if (ev->kind == CC_EV_CHAT_SETTINGS) {
+            f->withdraw_cached = -1;
+            f->withdraw_forced_off = false;
+            return false;   /* 不吞通用设置变更，让其他监听方继续处理 */
+        }
         if (ev->kind == CC_EV_FRIENDS) f->ld[LD_FRIENDS].dirty = true;
         else if (ev->kind == CC_EV_FRIEND_REQUESTS) f->ld[LD_REQS].dirty = true;
         else if (ev->kind == CC_EV_BLOCKED) f->ld[LD_BLOCKED].dirty = f->bv.state != VM_LOAD_NONE;   /* 没打开过黑名单不重建 */
@@ -709,6 +753,10 @@ bool br_friends_on_event(bridge *b, const cc_event *ev) {
                 r.status = BRIDGE_RES_OK;   /* 已经不是好友 / 没拉黑：核心已从缓存去掉，结果等同成功 */
             else {
                 r.status = BRIDGE_RES_FAILED;
+                if (r.op == BFR_OP_WITHDRAW && (r.fail == CC_FAIL_FORBIDDEN || r.http_status == 403)) {
+                    f->withdraw_forced_off = true;
+                    f->withdraw_cached = 0;
+                }
                 r.uncertain = br_fail_uncertain(r.fail, r.http_status) && r.op != BFR_OP_REPORT;
                 if (r.uncertain) refresh_after(b, r.op);
             }
@@ -770,6 +818,7 @@ void br_friends_reset(bridge *b) {
     if (!f) return;
     for (int w = 0; w < LD_N; w++) bury_view(b, w);
     memset(f, 0, sizeof *f);
+    f->withdraw_cached = -1;
 }
 void br_friends_free(bridge *b) {
     br_friends_reset(b);

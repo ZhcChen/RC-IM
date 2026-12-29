@@ -186,6 +186,7 @@ void test_settings_update_view(void);
 void test_settings_install_and_logs(void);
 void test_settings_router(void);
 void test_bridge_t040_review(void);
+void test_bridge_friend_withdraw_policy(void);
 void test_bridge_t032_fixround(void);
 /* ui_media_tests.c（022 T033 / T034） */
 void test_viewer_logic(void);
@@ -196,6 +197,7 @@ void test_near_view(void);
 void test_recent_format(void);
 void test_sticker_json(void);
 void test_bridge_media(void);
+void test_bridge_asr_and_wav(void);
 /* 待修清单延后低危项回归（ui_lowfix_tests.c） */
 void test_lowfix_us_grow(void);
 void test_lowfix_policy_race(void);

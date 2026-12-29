@@ -40,5 +40,6 @@ xcuserdata/
 desktop/build/
 desktop/build-*/
 
-# Rust (e2ee-core)
+# Rust (e2ee-core & tinyasr-core)
 e2ee-core/target/
+tinyasr-core/target/

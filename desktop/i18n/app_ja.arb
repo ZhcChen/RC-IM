@@ -6073,5 +6073,17 @@
   "diagReqReason": "理由：{reason}",
   "diagReqConfirm": "送信する",
   "diagReqDecline": "今はしない",
-  "diagReqUploading": "送信中…"
+  "diagReqUploading": "送信中…",
+  "v4StorageAsrModels": "音声認識モデル",
+  "v4StorageAsrModelsSub": "オフライン文字起こし言語パック",
+  "v4VoiceTranscribe": "文字起こし",
+  "v4VoiceTranscribing": "認識中…",
+  "v4VoiceTranscriptHide": "閉じる",
+  "v4VoiceTranscriptShow": "テキスト表示",
+  "v4VoiceLoadingAudio": "音声を読み込み中…",
+  "v4VoiceDownloadingRuntime": "認識エンジンを取得中 {pct}%",
+  "v4VoiceDownloadingPack": "{pack} を取得中 {pct}%",
+  "v4VoiceTranscriptCopy": "コピー",
+  "v4VoiceTranscriptCopied": "テキストをコピーしました",
+  "v4VoiceTranscribeTip": "音声を文字起こし"
 }

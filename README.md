@@ -113,9 +113,10 @@
 | 模块目录 | 覆盖平台 | 核心技术栈 | 关键工程亮点 |
 | --- | --- | --- | --- |
 | `ios-app/` | **iOS / iPadOS** | Swift / SwiftUI / GRDB / Lottie / Apple Speech | 兼容 iOS 15+、自适应 iPad 分栏、原生离线语音转文字、本地 SQLite 毫秒开房 |
-| `android-app/` | **Android** | Kotlin / Jetpack Compose / Room / OkHttp / Sherpa-ONNX | 64/32 位全 ABI 兼容（含低端 Android Go 机型）、端侧离线语音识别、稳定弱网重连 |
-| `desktop/` | **macOS & Windows** | Pure C / CUI / NSURLSession / WinHTTP / ImageIO / WIC | 单套 C 源码双端原生编译（macOS Universal + Windows x64），无头 UI 自动化测试覆盖 |
+| `android-app/` | **Android** | Kotlin / Jetpack Compose / Room / OkHttp / TinyASR | 64/32 位全 ABI 兼容（含低端 Android Go 机型）、78 语种按需下载离线语音识别、稳定弱网重连 |
+| `desktop/` | **macOS & Windows** | Pure C / CUI / NSURLSession / WinHTTP / TinyASR | 单套 C 源码双端原生编译（macOS Universal + Windows x64），内置离线语音转文字，无头 UI 自动化测试覆盖 |
 | `e2ee-core/` | **跨端加密核心** | Rust (`OpenMLS` RFC 9420) + C FFI | 端到端加密会话、群组密钥树演进、成员增删前向保密与跨平台状态持久化 |
+| `tinyasr-core/` | **离线语音识别核心** | Rust (`tinyasr` / `tinylid`) + C ABI / JNI | 零第三方依赖，支持 78 语种自动识别与 37 套 INT4 语言包按需下载，单端库体积仅 ~1.5–2 MB |
 
 ---
 
@@ -166,14 +167,14 @@ RC-IM/
 ├── android-app/      # Android 原生客户端（Kotlin / Jetpack Compose）
 ├── desktop/          # macOS & Windows 原生桌面端（Pure C / CUI）
 ├── e2ee-core/        # 跨端共享 E2EE 核心库（Rust / OpenMLS）
+├── tinyasr-core/     # 跨端离线语音识别核心库（Rust / TinyASR）
 └── config/client/    # 跨端共享基础表情与文本实体解析规则
 ```
 
-### 1. 构建共享加密库 (`e2ee-core/`)
+### 1. 构建共享加密与语音识别核心 (`e2ee-core/` & `tinyasr-core/`)
 ```bash
-cd e2ee-core
-cargo test
-./build-mobile.sh macos   # 按需可选 host / android / ios / macos
+cd e2ee-core && cargo test && ./build-mobile.sh macos   # 按需可选 host / android / ios / macos
+cd ../tinyasr-core && ./build-clients.sh all            # 按需可选 android / macos / windows / all
 ```
 
 ### 2. 构建与测试 iOS (`ios-app/`)
@@ -209,7 +210,7 @@ cmake --build desktop/build -j
 
 # Windows x64 交叉编译（支持在 macOS / Linux 上直接编出 Windows 产物）
 cmake -S desktop -B desktop/build-win64 -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_TOOLCHAIN_FILE=desktop/cmake/zig-win64.cmake
+  -DCMAKE_TOOLCHAIN_FILE=desktop/cmake/zig-windows-x86_64.cmake
 cmake --build desktop/build-win64 -j
 ```
 

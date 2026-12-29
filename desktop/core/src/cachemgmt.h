@@ -20,7 +20,8 @@ enum {
     CC_CM_MEDIA = 1u << 2,
     CC_CM_STICKERS = 1u << 3,
     CC_CM_OTHER = 1u << 4,
-    CC_CM_ALL = (1u << 5) - 1,
+    CC_CM_ASR = 1u << 5,
+    CC_CM_ALL = (1u << 6) - 1,
 };
 enum { CC_CM_CMD_STATS = 360, CC_CM_CMD_CLEAR = 361, CC_CM_CMD_AUTODL = 362, CC_CM_CMD_AUTODL_ROOM = 363, CC_CM_CMD_LAST = 369 }; /* 命令号：统计、清理（code = 类别掩码）、新消息自动下载（a = WS 事件原文，code = 1 群聊） */
 #define CC_CM_TMP_KEEP_S 600 /* 上传临时文件的最短保留时间 */
@@ -28,7 +29,7 @@ enum { CC_CM_CMD_STATS = 360, CC_CM_CMD_CLEAR = 361, CC_CM_CMD_AUTODL = 362, CC_
 #define CC_CM_DL_MAX_AGE_S (30 * 24 * 3600)       /* 自动/按需下载缓存最长保留 30 天 */
 
 typedef struct {
-    uint64_t images, downloads, media, stickers, other;
+    uint64_t images, downloads, media, stickers, other, asr;
 } cc_cm_stats;
 
 /* 统计各类字节数。acct_dir 为 NULL（账号数据没打开）时只统计图片管线（img 可为 NULL）。 */
