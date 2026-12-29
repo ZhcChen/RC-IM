@@ -147,7 +147,14 @@
    - 提供 App Store / Google Play 合规审核指导、macOS 公证与 Windows 签名打包流水线、以及长期版本维护支持。
 
 ### 联系我们 / 发起合作
-- **快速对接**：欢迎直接在本仓库提交 **[GitHub Issue](https://github.com/ZhcChen/RC-IM/issues)**（标题注明 `【商业合作】` 或 `[Business]`）或通过仓库主页联系维护者 `@ZhcChen`，简述你的业务场景（如：私有化部署 / 商业授权 / 定制开发 / 预计用户规模），我们会在 24 小时内响应并提供在线演示环境。
+
+<div align="center">
+  <img src=".github/assets/wechat-qr.png" alt="微信商务合作二维码" width="200" />
+  <br />
+  <p><strong>微信扫码联系商务合作</strong><br /><sub>添加时请备注「<code>RC-IM 合作</code>」并简述需求（私有化部署 / 商业授权 / 定制开发）</sub></p>
+</div>
+
+- **在线对接**：也可以直接在本仓库提交 **[GitHub Issue](https://github.com/ZhcChen/RC-IM/issues)**（标题注明 `【商业合作】` 或 `[Business]`），我们会在 24 小时内响应并提供在线演示环境。
 
 ---
 
