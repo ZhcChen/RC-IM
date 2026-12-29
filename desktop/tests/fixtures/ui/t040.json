@@ -1,0 +1,1042 @@
+{
+ "format": 1,
+ "entitlements": {
+  "view_recalled": true
+ },
+ "about": "cui_shot 与离线演示用的假核心夹具（022 T087）。chat / message 为服务端 JSON 形状（字段名同 desktop/core/src/model.c 的解码）；delivery 为时间线条目的本地发送状态；ui 为核心快照里还没有的展示字段（见 desktop/src/bridge.h 的 bridge_chat_extra / bridge_msg_extra）。正文里的 \\u0001…\\u0002 标出可点击片段，文本实体识别接入前由夹具给出。",
+ "self": {
+  "id": "me",
+  "name": "Chen 运营"
+ },
+ "open": "u-ana",
+ "clock": "15:52",
+ "send": {
+  "sent_after": 0.6,
+  "read_after": 1.2
+ },
+ "auto_reply": {
+  "delay": 3.2,
+  "group_sender": {
+   "id": "u-beto",
+   "name": "beto",
+   "av": 2
+  },
+  "replies": [
+   {
+    "text": "¡Perfecto, muchas gracias! 🙌",
+    "tr": "太好了，非常感谢！🙌"
+   },
+   {
+    "text": "¿Me pueden confirmar la dirección de entrega?",
+    "tr": "能帮我确认一下收货地址吗？"
+   },
+   {
+    "text": "Ok, quedo pendiente.",
+    "tr": "好的，我等你消息。"
+   },
+   {
+    "text": "¿Tienen otro color disponible?",
+    "tr": "还有其他颜色吗？"
+   }
+  ]
+ },
+ "shared": {
+  "media_av": [
+   3,
+   4,
+   5,
+   6,
+   1,
+   7,
+   2,
+   4,
+   3
+  ],
+  "files": [
+   {
+    "title": "Recibo_Noviembre.pdf",
+    "size": 253952
+   },
+   {
+    "title": "Catalogo_2026.pdf",
+    "size": 3565158
+   },
+   {
+    "title": "Pagos.pdf",
+    "size": 1258291
+   }
+  ],
+  "links": [
+   {
+    "title": "www.67mall.com/pedidos",
+    "sub": "67 Mall · 订单查询",
+    "icon": "link"
+   },
+   {
+    "title": "www.67mall.com/pages/activity/redEnvelope",
+    "sub": "红包雨活动",
+    "icon": "link"
+   },
+   {
+    "title": "soporte@67mall.com",
+    "sub": "邮件",
+    "icon": "mail"
+   }
+  ],
+  "voices": [
+   {
+    "title": "语音消息",
+    "sub": "0:12 · 15:18",
+    "icon": "mic"
+   },
+   {
+    "title": "语音消息",
+    "sub": "0:24 · 昨天",
+    "icon": "mic"
+   }
+  ]
+ },
+ "chats": [
+  {
+   "chat": {
+    "room_id": "saved",
+    "room_type": "favorite",
+    "name": "收藏夹",
+    "is_pinned": true,
+    "last_message": {
+     "id": "s1",
+     "content": "订单导出模板.xlsx",
+     "message_type": "text",
+     "created_at": "2026-11-18T09:12:00Z",
+     "sender_id": "me"
+    }
+   },
+   "ui": {
+    "last_time": "09:12",
+    "last_status": "read"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "s1",
+      "room_id": "saved",
+      "sender_id": "me",
+      "message_type": "file",
+      "status": "read",
+      "created_at": "2026-11-18T09:12:00Z",
+      "parts": [
+       {
+        "part_type": "file",
+        "attachment": {
+         "key": "orders-template",
+         "name": "订单导出模板.xlsx",
+         "size": 36864
+        }
+       }
+      ]
+     },
+     "ui": {
+      "date_before": "今天",
+      "time": "09:12"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "g67",
+    "room_type": "group",
+    "name": "Grupo Oficial de 67 Mall",
+    "is_pinned": true,
+    "unread_count": 3,
+    "description": "Grupo oficial de clientes de 67 Mall",
+    "last_message": {
+     "id": "14",
+     "content": "Gracias por la información",
+     "message_type": "text",
+     "created_at": "2026-11-18T16:15:00Z",
+     "sender_id": "u-beto",
+     "sender_nickname": "beto"
+    }
+   },
+   "ui": {
+    "av": 2,
+    "members": 1284,
+    "online_n": 87,
+    "mention": true,
+    "last_time": "16:15",
+    "role": "admin",
+    "owner_id": "u-67mall",
+    "invite_link": "t.me/+67mall_oficial",
+    "pinned_preview": "Horario de atención: lunes a sábado 9:00–21:00. Fuera de ese horario dejen su mensaje y les respondemos al día siguiente."
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "g67-sys-1",
+      "room_id": "g67",
+      "sender_id": "system",
+      "message_type": "system",
+      "content": "Sofía Hernández 加入了群聊",
+      "created_at": "2026-11-18T16:00:00Z"
+     },
+     "ui": {
+      "date_before": "11月18日"
+     }
+    },
+    {
+     "message": {
+      "id": "11",
+      "room_id": "g67",
+      "sender_id": "u-beto",
+      "sender_nickname": "beto",
+      "created_at": "2026-11-18T16:04:00Z",
+      "content": "Una pregunta para los que llevan más días explorando: ¿los artículos agotados los vuelven a surtir rápido o van metiendo modelos nuevos?"
+     },
+     "ui": {
+      "time": "16:04",
+      "sender_av": 2,
+      "tr": "想问一下那些已经探索了好几天缺货商品的人：他们会很快补货，还是会不断加入新款？"
+     }
+    },
+    {
+     "message": {
+      "id": "12",
+      "room_id": "g67",
+      "sender_id": "u-67admin",
+      "sender_nickname": "67 Administración",
+      "created_at": "2026-11-18T16:09:00Z",
+      "content": "Nuestra tienda cada semana añade nuevos productos y también resurtimos los más vendidos. Puedes ver la disponibilidad en la plataforma de 67 Mall.",
+      "quoted_message": {
+       "id": "11",
+       "sender_id": "u-beto",
+       "sender_nickname": "beto",
+       "message_type": "text",
+       "content": "Una pregunta para los que llevan más días explorando: ¿los artículos agotados los vuelven a surtir rápido o van metiendo modelos nuevos?"
+      }
+     },
+     "ui": {
+      "time": "16:09",
+      "sender_av": 6,
+      "admin": true,
+      "tr": "我们店铺每周都会上新产品，也会补货热销款。可以在 67 Mall 平台查看商品库存。"
+     }
+    },
+    {
+     "message": {
+      "id": "13",
+      "room_id": "g67",
+      "sender_id": "me",
+      "status": "read",
+      "created_at": "2026-11-18T16:12:00Z",
+      "content": "¿Qué categoría quieren ver la próxima semana?",
+      "parts": [
+       {
+        "part_type": "text",
+        "text": "¿Qué categoría quieren ver la próxima semana?",
+        "extra": {
+         "poll_id": "poll-13"
+        }
+       }
+      ]
+     },
+     "ui": {
+      "time": "16:12",
+      "poll": {
+       "options": [
+        "Electrónica",
+        "Hogar",
+        "Belleza"
+       ],
+       "votes": 212
+      }
+     }
+    },
+    {
+     "message": {
+      "id": "15",
+      "room_id": "g67",
+      "sender_id": "u-sofia",
+      "sender_nickname": "Sofía Hernández",
+      "content": "🎉🎉🎉",
+      "created_at": "2026-11-18T16:13:00Z"
+     },
+     "ui": {
+      "time": "16:13",
+      "sender_av": 5
+     }
+    },
+    {
+     "message": {
+      "id": "16",
+      "room_id": "g67",
+      "sender_id": "u-67admin",
+      "sender_nickname": "67 Administración",
+      "created_at": "2026-11-18T16:14:00Z",
+      "content": "🧧 ¡Lluvia de sobres rojos! Entra aquí para participar: \u0001https://www.67mall.com/pages/activity/redEnvelope/index?code=FJy0Em\u0002"
+     },
+     "ui": {
+      "time": "16:14",
+      "sender_av": 6,
+      "admin": true,
+      "tr": "🧧 红包雨来啦！点这里参与：https://www.67mall.com/pages/activity/redEnvelope/index?code=FJy0Em"
+     }
+    },
+    {
+     "message": {
+      "id": "14",
+      "room_id": "g67",
+      "sender_id": "u-beto",
+      "sender_nickname": "beto",
+      "content": "Gracias por la información",
+      "created_at": "2026-11-18T16:15:00Z"
+     },
+     "ui": {
+      "time": "16:15",
+      "sender_av": 2,
+      "tr": "谢谢你的信息"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-ana",
+    "room_type": "private",
+    "friend_user_id": "u-ana-user",
+    "friend_nickname": "Ana López",
+    "friend_remark": "VIP · 墨西哥城",
+    "friend_username": "525512349876",
+    "last_message": {
+     "id": "53",
+     "content": "Número de guía: MX7781203",
+     "message_type": "text",
+     "created_at": "2026-11-18T15:51:00Z",
+     "sender_id": "me"
+    }
+   },
+   "ui": {
+    "av": 1,
+    "online": true,
+    "customer": true,
+    "phone": "+52 55 1234 9876",
+    "bio": "Compras frecuentes · CDMX",
+    "last_time": "15:51",
+    "last_status": "failed"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "1",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "Hola, buenas tardes 👋",
+      "created_at": "2026-11-18T15:31:00Z"
+     },
+     "ui": {
+      "date_before": "今天",
+      "time": "15:31",
+      "tr": "你好，下午好 👋"
+     }
+    },
+    {
+     "message": {
+      "id": "2",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "Hice un pedido el lunes, número #MX-20931. ¿Ya salió del almacén?",
+      "created_at": "2026-11-18T15:32:00Z"
+     },
+     "ui": {
+      "time": "15:32",
+      "tr": "我周一下了一个订单，编号 #MX-20931。已经从仓库发出了吗？"
+     }
+    },
+    {
+     "message": {
+      "id": "3",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "status": "read",
+      "content": "¡Hola Ana! Déjame revisar tu pedido un momento.",
+      "created_at": "2026-11-18T15:34:00Z"
+     },
+     "ui": {
+      "time": "15:34",
+      "tr": "你好 Ana！我帮你查一下订单，请稍等。"
+     }
+    },
+    {
+     "message": {
+      "id": "4",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "status": "read",
+      "message_type": "image",
+      "content": "Tu paquete ya está en camino 🚚",
+      "created_at": "2026-11-18T15:40:00Z",
+      "parts": [
+       {
+        "part_type": "image",
+        "attachment": {
+         "key": "parcel",
+         "name": "parcel.jpg",
+         "mime": "image/jpeg",
+         "width": 600,
+         "height": 375
+        }
+       }
+      ]
+     },
+     "ui": {
+      "time": "15:40"
+     }
+    },
+    {
+     "message": {
+      "id": "5",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "¡Qué rápido! Gracias",
+      "created_at": "2026-11-18T15:41:00Z",
+      "reactions": [
+       {
+        "reaction_key": "❤️",
+        "count": 1,
+        "has_self": true
+       }
+      ]
+     },
+     "ui": {
+      "time": "15:41",
+      "tr": "好快！谢谢"
+     }
+    },
+    {
+     "message": {
+      "id": "50",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "😍",
+      "created_at": "2026-11-18T15:42:00Z"
+     },
+     "ui": {
+      "time": "15:42"
+     }
+    },
+    {
+     "message": {
+      "id": "6",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "¿Cuándo llega mi pedido?",
+      "created_at": "2026-11-18T15:48:00Z",
+      "quoted_message": {
+       "id": "4",
+       "sender_id": "me",
+       "message_type": "image",
+       "content": "Tu paquete ya está en camino 🚚"
+      }
+     },
+     "ui": {
+      "time": "15:48",
+      "tr": "我的订单什么时候到？"
+     }
+    },
+    {
+     "message": {
+      "id": "51",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "status": "read",
+      "is_edited": true,
+      "content": "Llega mañana entre 10:00 y 14:00 📦",
+      "created_at": "2026-11-18T15:49:00Z"
+     },
+     "ui": {
+      "time": "15:49",
+      "tr": "明天 10:00 到 14:00 之间送达 📦"
+     }
+    },
+    {
+     "message": {
+      "id": "55",
+      "room_id": "u-ana",
+      "sender_id": "u-ana-user",
+      "content": "¿Me pueden hacer el reembolso a mi tarjeta \u00014111 1111 1111 1111\u0002?",
+      "created_at": "2026-11-18T15:49:30Z"
+     },
+     "ui": {
+      "time": "15:49",
+      "tr": "能把退款打到我的卡 4111 1111 1111 1111 吗？"
+     }
+    },
+    {
+     "message": {
+      "id": "54",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "status": "read",
+      "created_at": "2026-11-18T15:50:00Z",
+      "content": "Claro. Sigue tu pedido en \u0001www.67mall.com/pedidos\u0002 o escríbenos a \u0001soporte@67mall.com\u0002, tel. \u000155 1234 5678\u0002."
+     },
+     "ui": {
+      "time": "15:50",
+      "tr": "好的。可以在 www.67mall.com/pedidos 查看订单，或发邮件到 soporte@67mall.com，电话 55 1234 5678。"
+     }
+    },
+    {
+     "message": {
+      "id": "52",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "is_deleted": true,
+      "deleted_reason": 1,
+      "content": "Te mando el número de guía en un momento",
+      "created_at": "2026-11-18T15:50:30Z"
+     },
+     "ui": {
+      "time": "15:50"
+     }
+    },
+    {
+     "message": {
+      "id": "53",
+      "room_id": "u-ana",
+      "sender_id": "me",
+      "content": "Número de guía: MX7781203",
+      "created_at": "2026-11-18T15:51:00Z"
+     },
+     "delivery": "failed",
+     "ui": {
+      "time": "15:51"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-miguel",
+    "room_type": "private",
+    "friend_user_id": "u-miguel-user",
+    "friend_nickname": "miguel",
+    "friend_remark": "老客户",
+    "friend_username": "52551234xxxx",
+    "last_message": {
+     "id": "m-img",
+     "content": "Ya quedó mi registro de hoy también",
+     "message_type": "image",
+     "created_at": "2026-11-18T15:20:00Z",
+     "sender_id": "u-miguel-user"
+    }
+   },
+   "ui": {
+    "av": 4,
+    "last_seen": "5 分钟前在线",
+    "phone": "+52 55 0000 0000",
+    "last_time": "15:20"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "m-voice",
+      "room_id": "u-miguel",
+      "sender_id": "u-miguel-user",
+      "message_type": "audio",
+      "created_at": "2026-11-18T15:18:00Z",
+      "parts": [
+       {
+        "part_type": "audio",
+        "attachment": {
+         "key": "voice-12",
+         "mime": "audio/aac",
+         "duration_ms": 12000
+        }
+       }
+      ]
+     },
+     "ui": {
+      "date_before": "今天",
+      "time": "15:18"
+     }
+    },
+    {
+     "message": {
+      "id": "m-img",
+      "room_id": "u-miguel",
+      "sender_id": "u-miguel-user",
+      "message_type": "image",
+      "content": "Ya quedó mi registro de hoy también",
+      "created_at": "2026-11-18T15:20:00Z",
+      "parts": [
+       {
+        "part_type": "image",
+        "attachment": {
+         "key": "receipt",
+         "name": "receipt.jpg",
+         "mime": "image/jpeg",
+         "width": 600,
+         "height": 375
+        }
+       }
+      ]
+     },
+     "ui": {
+      "time": "15:20",
+      "tr": "我今天的登记也完成了"
+     }
+    },
+    {
+     "message": {
+      "id": "m-file",
+      "room_id": "u-miguel",
+      "sender_id": "me",
+      "status": "sent",
+      "message_type": "file",
+      "created_at": "2026-11-18T15:22:00Z",
+      "parts": [
+       {
+        "part_type": "file",
+        "attachment": {
+         "key": "recibo",
+         "name": "Recibo_Noviembre.pdf",
+         "size": 253952
+        }
+       }
+      ]
+     },
+     "ui": {
+      "time": "15:22"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "g-ops",
+    "room_type": "group",
+    "name": "运营组（内部）",
+    "is_muted": true,
+    "unread_count": 18,
+    "description": "Grupo oficial de clientes de 67 Mall",
+    "last_message": {
+     "id": "62",
+     "content": "今天的活动海报已经更新",
+     "message_type": "text",
+     "created_at": "2026-11-18T14:02:00Z",
+     "sender_id": "u-wang",
+     "sender_nickname": "小王"
+    }
+   },
+   "ui": {
+    "av": 3,
+    "members": 12,
+    "last_time": "14:02",
+    "invite_link": "t.me/+67mall_oficial"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "61",
+      "room_id": "g-ops",
+      "sender_id": "u-li",
+      "sender_nickname": "小李",
+      "content": "海报初稿发群文件了，大家看一下",
+      "created_at": "2026-11-18T13:40:00Z"
+     },
+     "ui": {
+      "date_before": "今天",
+      "time": "13:40",
+      "sender_av": 5
+     }
+    },
+    {
+     "message": {
+      "id": "62",
+      "room_id": "g-ops",
+      "sender_id": "u-wang",
+      "sender_nickname": "小王",
+      "content": "今天的活动海报已经更新",
+      "created_at": "2026-11-18T14:02:00Z"
+     },
+     "ui": {
+      "time": "14:02",
+      "sender_av": 7
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-carlos",
+    "room_type": "private",
+    "friend_user_id": "u-carlos-user", "friend_avatar_object_key": "viewer-parcel.png",
+    "friend_nickname": "Carlos Ruiz",
+    "friend_username": "52551234xxxx",
+    "last_message": {
+     "id": "72",
+     "content": "Perfecto, muchas gracias 🙏",
+     "message_type": "text",
+     "created_at": "2026-11-17T18:31:00Z",
+     "sender_id": "me"
+    }
+   },
+   "ui": {
+    "av": 7,
+    "customer": true,
+    "last_seen": "昨天在线",
+    "phone": "+52 55 0000 0000",
+    "last_time": "昨天",
+    "last_status": "read"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "71",
+      "room_id": "u-carlos",
+      "sender_id": "u-carlos-user",
+      "content": "¿Ya enviaron mi pedido?",
+      "created_at": "2026-11-17T18:20:00Z"
+     },
+     "ui": {
+      "date_before": "昨天",
+      "time": "18:20",
+      "tr": "我的订单寄出了吗？"
+     }
+    },
+    {
+     "message": {
+      "id": "72",
+      "room_id": "u-carlos",
+      "sender_id": "me",
+      "status": "read",
+      "content": "Perfecto, muchas gracias 🙏",
+      "created_at": "2026-11-17T18:31:00Z"
+     },
+     "ui": {
+      "time": "18:31",
+      "tr": "好的，非常感谢 🙏"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-sofia",
+    "room_type": "private",
+    "friend_user_id": "u-sofia-user",
+    "friend_nickname": "Sofía Hernández",
+    "friend_username": "52551234xxxx",
+    "last_message": {
+     "id": "so-voice",
+     "content": "语音消息",
+     "message_type": "audio",
+     "created_at": "2026-11-17T20:05:00Z",
+     "sender_id": "u-sofia-user"
+    }
+   },
+   "ui": {
+    "av": 5,
+    "customer": true,
+    "last_seen": "3 小时前在线",
+    "phone": "+52 55 0000 0000",
+    "last_time": "昨天"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "so-voice",
+      "room_id": "u-sofia",
+      "sender_id": "u-sofia-user",
+      "message_type": "audio",
+      "created_at": "2026-11-17T20:05:00Z",
+      "parts": [
+       {
+        "part_type": "audio",
+        "attachment": {
+         "key": "voice-24",
+         "mime": "audio/aac",
+         "duration_ms": 24000
+        }
+       }
+      ]
+     },
+     "ui": {
+      "date_before": "昨天",
+      "time": "20:05"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "g-vip",
+    "room_type": "group",
+    "name": "VIP Clientes Monterrey",
+    "description": "Grupo oficial de clientes de 67 Mall",
+    "last_message": {
+     "id": "81",
+     "content": "Nuevo catálogo disponible 📦",
+     "message_type": "text",
+     "created_at": "2026-11-16T10:00:00Z",
+     "sender_id": "me"
+    }
+   },
+   "ui": {
+    "av": 6,
+    "customer": true,
+    "members": 356,
+    "last_time": "周一",
+    "last_status": "sent",
+    "invite_link": "t.me/+67mall_oficial"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "81",
+      "room_id": "g-vip",
+      "sender_id": "me",
+      "status": "sent",
+      "content": "Nuevo catálogo disponible 📦",
+      "created_at": "2026-11-16T10:00:00Z"
+     },
+     "ui": {
+      "date_before": "周一",
+      "time": "10:00",
+      "tr": "新目录已上线 📦"
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-jorge",
+    "room_type": "private",
+    "friend_user_id": "u-jorge-user",
+    "friend_nickname": "Jorge",
+    "friend_username": "52551234xxxx",
+    "peer_deleted": true,
+    "last_message": {
+     "id": "33",
+     "content": "Ok, gracias",
+     "message_type": "text",
+     "created_at": "2026-11-11T18:31:00Z",
+     "sender_id": "u-jorge-user"
+    }
+   },
+   "ui": {
+    "av": 2,
+    "last_seen": "很久以前在线",
+    "phone": "+52 55 0000 0000",
+    "last_time": "11/12"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "31",
+      "room_id": "u-jorge",
+      "sender_id": "u-jorge-user",
+      "content": "¿Tienen envío a Guadalajara?",
+      "created_at": "2026-11-10T10:02:00Z"
+     },
+     "ui": {
+      "date_before": "11月10日",
+      "time": "10:02",
+      "tr": "你们能寄到瓜达拉哈拉吗？"
+     }
+    },
+    {
+     "message": {
+      "id": "32",
+      "room_id": "u-jorge",
+      "sender_id": "me",
+      "status": "read",
+      "content": "Sí, llega en 3 a 5 días hábiles.",
+      "created_at": "2026-11-10T10:05:00Z"
+     },
+     "ui": {
+      "time": "10:05",
+      "tr": "可以，3 到 5 个工作日送达。"
+     }
+    },
+    {
+     "message": {
+      "id": "j-sys-1",
+      "room_id": "u-jorge",
+      "sender_id": "system",
+      "message_type": "system",
+      "content": "对方已清空聊天记录 · 11月11日 18:20",
+      "created_at": "2026-11-11T18:20:00Z"
+     },
+     "ui": {
+      "danger": true
+     }
+    },
+    {
+     "message": {
+      "id": "33",
+      "room_id": "u-jorge",
+      "sender_id": "u-jorge-user",
+      "content": "Ok, gracias",
+      "created_at": "2026-11-11T18:31:00Z"
+     },
+     "ui": {
+      "time": "11/11 18:31",
+      "tr": "好的，谢谢"
+     }
+    },
+    {
+     "message": {
+      "id": "j-sys-2",
+      "room_id": "u-jorge",
+      "sender_id": "system",
+      "message_type": "system",
+      "content": "对方已删除你 · 11月12日 09:15",
+      "created_at": "2026-11-12T09:15:00Z"
+     },
+     "ui": {
+      "danger": true
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-lucia",
+    "room_type": "private",
+    "friend_user_id": "u-lucia-user",
+    "friend_nickname": "Lucía",
+    "friend_username": "52551234xxxx",
+    "last_message": {
+     "id": "l-file",
+     "content": "Pagos.pdf",
+     "message_type": "file",
+     "created_at": "2026-11-10T16:44:00Z",
+     "sender_id": "u-lucia-user"
+    }
+   },
+   "ui": {
+    "av": 3,
+    "last_seen": "1 周内在线",
+    "phone": "+52 55 0000 0000",
+    "last_time": "11/10"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "l-file",
+      "room_id": "u-lucia",
+      "sender_id": "u-lucia-user",
+      "message_type": "file",
+      "created_at": "2026-11-10T16:44:00Z",
+      "parts": [
+       {
+        "part_type": "file",
+        "attachment": {
+         "key": "pagos",
+         "name": "Pagos.pdf",
+         "size": 1258291
+        }
+       }
+      ]
+     },
+     "ui": {
+      "date_before": "11月10日",
+      "time": "16:44"
+     }
+    }
+   ]
+  }
+ ],
+ "friends": {
+  "users": [
+   {
+    "user_id": "u-fernanda",
+    "username": "fernanda.rios",
+    "nickname": "Fernanda Ríos", "avatar_object_key": "bands.png"
+   },
+   {
+    "user_id": "u-roberto",
+    "username": "roberto.sanchez",
+    "nickname": "Roberto Sánchez"
+   },
+   {
+    "user_id": "u-mariana",
+    "username": "mariana.torres",
+    "nickname": "Mariana Torres"
+   },
+   {
+    "user_id": "u-promo",
+    "username": "promo.ofertas",
+    "nickname": "Promo Ofertas MX"
+   },
+   {
+    "user_id": "u-luis",
+    "username": "luis.mx",
+    "nickname": "Luis", "avatar_object_key": "alpha.png"
+   },
+   {
+    "user_id": "u-gabriel",
+    "username": "525598761234",
+    "nickname": "Gabriel Núñez", "avatar_object_key": "face.png",
+    "signature": "Compras al mayoreo · CDMX"
+   }
+  ],
+  "incoming": [
+   {
+    "id": "fr-in-1",
+    "user_id": "u-fernanda",
+    "message": "我是 Polanco 店的客户，想咨询订单",
+    "created_at": "2026-11-18T09:12:00Z"
+   },
+   {
+    "id": "fr-in-2",
+    "user_id": "u-roberto",
+    "message": "Hola, me pasaron tu contacto en el grupo",
+    "created_at": "2026-11-17T18:40:00Z"
+   }
+  ],
+  "outgoing": [
+   {
+    "id": "fr-out-1",
+    "user_id": "u-mariana",
+    "created_at": "2026-11-16T11:05:00Z"
+   }
+  ],
+  "history": [
+   {
+    "id": "fr-h-old",
+    "user_id": "u-luis",
+    "status": "accepted",
+    "created_at": "2026-11-10T09:00:00Z",
+    "responded_at": "2026-11-10T10:30:00Z",
+    "is_incoming": true
+   },
+   {
+    "id": "fr-h-new",
+    "user_id": "u-gabriel",
+    "status": "accepted",
+    "created_at": "2026-11-08T08:00:00Z",
+    "responded_at": "2026-11-15T14:20:00Z",
+    "is_incoming": true
+   },
+   {
+    "id": "fr-h-fallback",
+    "user_id": "u-promo",
+    "status": "declined",
+    "created_at": "2026-11-12T12:00:00Z",
+    "is_incoming": false
+   }
+  ],
+  "blocked": [
+   {
+    "user_id": "u-promo",
+    "blocked_at": "2026-11-02T08:00:00Z"
+   },
+   {
+    "user_id": "u-luis",
+    "blocked_at": "2026-10-21T15:30:00Z"
+   }
+  ]
+ }
+}

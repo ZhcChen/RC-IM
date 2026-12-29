@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "Se usa para convertir mensajes de voz en texto. El reconocimiento se hace sin conexión solo en este dispositivo y nunca se sube.";
+"NSMicrophoneUsageDescription" = "Se usa para grabar y enviar mensajes de voz.";
+"NSCameraUsageDescription" = "Se usa para escanear códigos QR (añadir amigos, unirse a grupos y confirmar el inicio de sesión) y para hacer fotos o grabar vídeos en los chats.";
+"NSPhotoLibraryAddUsageDescription" = "Se usa para guardar en tu galería las imágenes y los vídeos de los chats.";
+"NSPhotoLibraryUsageDescription" = "Se usa para elegir imágenes y vídeos de tu galería y enviarlos a tus contactos.";

@@ -1,0 +1,6077 @@
+{
+  "@@locale": "zh_Hant",
+  "contactsRequestDayAccepted": "當日通過 {count} 人",
+  "@contactsRequestDayAccepted": {
+    "description": "好友申请历史按日分组：当日通过人数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDate": "{month}月{day}日",
+  "@contactsRequestDayDate": {
+    "description": "好友申请历史按日分组：当年日期",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDateYear": "{year}年{month}月{day}日",
+  "@contactsRequestDayDateYear": {
+    "description": "好友申请历史按日分组：跨年日期",
+    "placeholders": {
+      "year": {
+        "type": "int"
+      },
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestTimeToday": "今天 {time}",
+  "@contactsRequestTimeToday": {
+    "description": "好友申请行内时间：今天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsRequestTimeYesterday": "昨天 {time}",
+  "@contactsRequestTimeYesterday": {
+    "description": "好友申请行内时间：昨天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "convEmoji": "表情",
+  "convComposerPlaceholder": "輸入訊息…",
+  "convPinChat": "置頂聊天",
+  "convContactProfile": "聯絡人資料、備註與檢舉",
+  "convNotifications": "訊息通知",
+  "convNotifyAll": "接收全部通知",
+  "convNotifyMentions": "僅提醒提及我的訊息",
+  "convNotifyMuted": "免打擾",
+  "convSettingsFailed": "設定未儲存，請檢查連線後重試。",
+  "chatMenuTitle": "會話選單",
+  "chatMenuPin": "置頂會話",
+  "chatMenuUnpin": "取消置頂",
+  "chatMenuArchive": "歸檔會話",
+  "chatMenuArchiveTitle": "歸檔會話？",
+  "chatMenuArchiveBody": "會話將從你的列表中移除，群組和訊息不會被刪除。之後收到新訊息時會再次顯示。",
+  "appTitle": "Chatly",
+  "desktopReadyTitle": "Chatly 桌面端",
+  "desktopReadyDescription": "桌面端即將就緒",
+  "desktopInstanceAlreadyRunning": "此實例配置已在執行。請先關閉已執行的實例，或用不同的 REDCODE_INSTANCE_ID 重新構建後再啟動，避免帳號與本地資料相互覆蓋。",
+  "desktopInstanceLockUnavailable": "無法初始化本地實例隔離，請檢查應用支援目錄權限後重試。",
+  "desktopEnvironmentNotConfigured": "這份構建沒有配置執行環境，無法連線服務。請使用帶 REDCODE_ENV_ID / REDCODE_ENV_KIND / REDCODE_API_BASE_URL / REDCODE_WS_URL 的構建產物。",
+  "desktopEnvironmentInvalid": "構建的執行環境配置無效，無法連線服務。",
+  "sessionRestoring": "資料載入中...",
+  "sessionSigningOut": "正在安全退出…",
+  "sessionLogout": "登出",
+  "sessionCleanupFailed": "退出清理未完成，請重試清理後再登入。",
+  "sessionRetryCleanup": "重試清理",
+  "sessionRecoveryFailed": "暫時無法恢復登入狀態，可重試恢復或重新登入。",
+  "sessionCredentialsRejected": "儲存的登入狀態已失效，請重新登入。",
+  "sessionSecureStorageFailed": "本地儲存暫不可用，未進入登入狀態。",
+  "sessionRetryRecovery": "重試恢復",
+  "unreadCountLabel": "{count} 條未讀訊息",
+  "@unreadCountLabel": {
+    "description": "Unread message count for screen readers.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "moreActionsTooltip": "更多操作",
+  "authWelcomeTitle": "你好！",
+  "authWelcomeSubtitle": "歡迎來到CHATLY",
+  "authRegisterTitle": "建立帳號",
+  "authRegisterSubtitle": "使用帳號開始交流",
+  "authAccountLabel": "帳號",
+  "authAccountHint": "請輸入帳號",
+  "authAccountRequired": "請輸入帳號。",
+  "authPhoneLabel": "手機號碼",
+  "authPhoneHint": "請輸入 {count} 位手機號碼",
+  "@authPhoneHint": {
+    "description": "Placeholder and validation message for the phone-number account field; count is the required number of local digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "authUseOtherAccountLogin": "使用其他帳號登入",
+  "authUsePhoneLogin": "使用手機號碼登入",
+  "authNicknameLabel": "暱稱（選填）",
+  "authNicknameHint": "最多 50 字，可留空",
+  "authPasswordLabel": "密碼",
+  "authPasswordHint": "請輸入密碼",
+  "authPasswordRequired": "請輸入密碼。",
+  "authConfirmPasswordLabel": "確認密碼",
+  "authConfirmPasswordHint": "請再次輸入密碼",
+  "authConfirmPasswordRequired": "請再次輸入密碼。",
+  "authPasswordMismatch": "兩次輸入的密碼不一致。",
+  "authAgreementPrefix": "登入/註冊即代表同意",
+  "authAgreement": "《使用者協議》",
+  "authAgreementTitle": "使用者協議",
+  "authAgreementUnavailable": "使用者協議當前不可用，請稍後重試。",
+  "authAgreementRequired": "使用者協議當前不可用，暫不能註冊，請稍後重試。",
+  "authAgreementLoading": "正在載入使用者協議…",
+  "authAgreementLoadFailed": "使用者協議載入失敗，點選此處或協議名稱重試。",
+  "authAgreementClose": "關閉",
+  "authConsentRequired": "請先閱讀並同意使用者協議。",
+  "authAgreementUpdated": "使用者協議已更新，請重新閱讀並同意。",
+  "authLoginAction": "登入",
+  "authRememberPassword": "記住密碼",
+  "authForgetAccount": "從歷史中移除該帳號",
+  "authAccountHistory": "歷史帳號",
+  "authSubmittingLogin": "登入中…",
+  "authRegisterAction": "建立帳號",
+  "authSubmittingRegister": "建立中…",
+  "authNoAccount": "沒有帳號？",
+  "authHaveAccount": "已有帳號？",
+  "authBackToLogin": "返回登入",
+  "authShowPassword": "顯示密碼",
+  "authHidePassword": "隱藏密碼",
+  "authServiceUnavailable": "認證服務尚未連線，請稍後再試。",
+  "authRequestFailed": "操作未完成，請檢查資訊後重試。",
+  "authRegisterSuccess": "帳號已建立，請使用新帳號登入。",
+  "authLoginSuccess": "登入成功。",
+  "navChats": "聊天",
+  "navContacts": "聯絡人",
+  "navMe": "我的",
+  "workspacePreparing": "資料載入中...",
+  "workspaceOpenFailed": "無法開啟本地資料，請檢查應用支援目錄權限後重試。",
+  "workspaceRetry": "重試",
+  "chatListTitle": "訊息",
+  "chatListCount": "{count} 個會話",
+  "@chatListCount": {
+    "description": "Conversation total in the list header.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatListSearchHint": "搜尋",
+  "chatListSearchClear": "清除搜尋",
+  "chatFilterAll": "全部",
+  "chatFilterUnread": "未讀",
+  "chatFilterGroups": "群組",
+  "chatListLoading": "正在載入會話…",
+  "chatListEmptyTitle": "暫無聊天記錄...",
+  "chatListEmptyDescription": "新增好友或加入群組後，會話會出現在這裡。",
+  "chatListNoMatchTitle": "沒有匹配的會話",
+  "chatListNoMatchDescription": "試試其他關鍵詞，或切換篩選。",
+  "chatListLoadFailed": "會話載入失敗，請檢查網路後重試。",
+  "chatListRetry": "重新載入",
+  "chatListSkipped": "有 {count} 個會話缺少標識，未能顯示。",
+  "@chatListSkipped": {
+    "description": "Rows dropped because they had no room id.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatDraftPrefix": "[草稿]",
+  "chatMentionAllPrefix": "[@所有人]",
+  "composerMentionAllToken": "@所有人",
+  "chatYesterday": "昨天",
+  "chatMutedLabel": "已靜音",
+  "chatPinnedLabel": "已置頂",
+  "chatNoConversationSelectedTitle": "選擇一個會話",
+  "chatNoConversationSelectedDescription": "從左側選擇會話開始聊天。",
+  "chatUnnamed": "未命名會話",
+  "chatStorageLimitedNotice": "當前為僅轉寄模式，不儲存伺服器端歷史。",
+  "meFailureNetwork": "網路連線不穩定，請檢查網路後重試。",
+  "meFailureTimeout": "請求超時，請稍後重試。",
+  "meFailureUnauthorized": "登入狀態已失效，請重新登入。",
+  "meFailureForbidden": "沒有權限執行此操作。",
+  "meFailureNotFound": "請求的內容不存在或已被處理。",
+  "meFailureRateLimited": "操作過於頻繁，請稍後再試。",
+  "meFailureServer": "服務暫時不可用，請稍後重試。",
+  "meFailureRejected": "提交的內容未透過校驗，請檢查後重試。",
+  "meFailureUncertain": "操作結果暫未確認：可能已經生效。請先確認實際狀態，再決定是否重試。",
+  "meFailureUnknown": "操作失敗，請重試。",
+  "meNavSemantics": "我的設定導航",
+  "meGroupAccount": "帳號",
+  "meGroupSecurity": "帳號安全",
+  "meGroupSettings": "設定",
+  "meGroupHelp": "幫助",
+  "meNavProfile": "個人資料",
+  "meNavPassword": "修改密碼",
+  "meNavDevices": "登入裝置",
+  "meNavHistory": "登入歷史",
+  "meNavDeactivate": "註銷帳號",
+  "meNavPreferences": "偏好設定",
+  "meNavFeedback": "意見反饋",
+  "meNavAbout": "關於與版本",
+  "meNavAgreement": "使用者協議",
+  "meNavPrivacy": "隱私政策",
+  "meRetry": "重試",
+  "meCancel": "取消",
+  "meLoading": "載入中…",
+  "meLoadFailed": "載入失敗",
+  "meSave": "儲存",
+  "meSaving": "儲存中…",
+  "meSubmit": "提交",
+  "meSubmitting": "提交中…",
+  "meProfileTitle": "個人資料",
+  "meProfileAccount": "帳號",
+  "meProfileNickname": "暱稱",
+  "meProfileNicknameEdit": "修改暱稱",
+  "meProfileNicknameHint": "填寫新的暱稱",
+  "meProfileSignature": "個性簽名",
+  "meProfileSaved": "已儲存",
+  "meProfileNicknameEmpty": "暱稱不能為空",
+  "meProfileNicknameTooLong": "暱稱不能超過 50 個字元",
+  "meProfileSignatureTooLong": "個性簽名過長，請精簡後再儲存",
+  "meProfileAvatarChange": "更換頭像",
+  "meProfileAvatarUploading": "頭像上傳中…",
+  "meProfileAvatarChanged": "頭像已更新",
+  "meProfileAvatarFailed": "頭像上傳失敗，請重試",
+  "meProfileAvatarRetry": "重試上傳",
+  "meProfileAvatarPickerFailed": "無法開啟檔案選擇器",
+  "meProfileAvatarPreviewTitle": "確認頭像",
+  "meProfileAvatarConfirm": "確認使用",
+  "meProfileAvatarCancel": "取消",
+  "mePasswordTitle": "修改密碼",
+  "mePasswordOld": "當前密碼",
+  "mePasswordNew": "新密碼",
+  "mePasswordConfirm": "確認新密碼",
+  "mePasswordSubmit": "修改密碼",
+  "mePasswordSuccess": "密碼已修改。",
+  "mePasswordOldEmpty": "請輸入當前密碼",
+  "mePasswordTooShort": "新密碼至少 6 位",
+  "mePasswordMismatch": "兩次輸入的新密碼不一致",
+  "mePasswordSame": "新密碼不能與當前密碼相同",
+  "mePasswordNote": "修改密碼不保證其他裝置立即下線。如需處理其他裝置，請在“登入裝置”中撤銷。",
+  "meDevicesTitle": "登入裝置",
+  "meDevicesCurrent": "本機",
+  "meDevicesRevoked": "已撤銷",
+  "meDevicesRevoke": "撤銷",
+  "meDevicesRevoking": "撤銷中…",
+  "meDevicesEmpty": "暫無登入裝置",
+  "meDevicesLastSeen": "最近活躍",
+  "meDevicesUnnamed": "未命名裝置",
+  "meDevicesUnknownTime": "未知",
+  "meDevicesNote": "撤銷裝置後，該裝置無法再續期登入；已簽發的存取權杖在到期前可能仍可使用，並不會立即下線。",
+  "meDevicesRevokeTitle": "撤銷此裝置？",
+  "meHistoryTitle": "登入歷史",
+  "meHistoryEmpty": "暫無登入記錄",
+  "meHistorySuccess": "登入成功",
+  "meHistoryFailed": "登入失敗",
+  "meHistoryUnknownDevice": "未知裝置",
+  "meHistoryLoadMore": "載入更多",
+  "meHistoryNoMore": "沒有更多記錄了",
+  "meDeactivateTitle": "註銷帳號",
+  "meDeactivateConfirmPhrase": "註銷帳號",
+  "meDeactivateWarning": "註銷後將登出，帳號無法再使用，此操作無法撤銷。",
+  "meDeactivateAction": "註銷帳號…",
+  "meDeactivateDialogTitle": "確認註銷帳號",
+  "meDeactivateDialogBody": "請在下方輸入“註銷帳號”四個字以確認。",
+  "meDeactivateInputLabel": "確認文字",
+  "meDeactivateConfirm": "確認註銷",
+  "mePrefTitle": "偏好設定",
+  "mePrefTheme": "外觀",
+  "mePrefThemeSystem": "跟隨系統",
+  "mePrefThemeLight": "淺色",
+  "mePrefThemeDark": "深色",
+  "mePrefSound": "新訊息提示音",
+  "mePrefLanguage": "語言",
+  "mePrefLanguageSystem": "跟隨系統",
+  "mePrefSendShortcut": "傳送快捷鍵",
+  "mePrefSendShortcutEnter": "Enter 傳送",
+  "mePrefSendShortcutCtrlEnter": "Ctrl+Enter 傳送",
+  "mePrefDownloadDir": "檔案儲存位置",
+  "mePrefDownloadDirSystem": "跟隨系統下載目錄",
+  "mePrefDownloadDirChoose": "選擇資料夾…",
+  "mePrefDownloadDirFailed": "無法開啟資料夾選擇器",
+  "mePrefLocalNote": "偏好僅儲存在本機，不會同步到其他裝置。",
+  "mePrefSaveFailed": "偏好儲存失敗，已保留之前的設定。",
+  "meFeedbackTitle": "意見反饋",
+  "meFeedbackContent": "反饋內容",
+  "meFeedbackContact": "聯絡方式（選填）",
+  "meFeedbackSubmit": "提交反饋",
+  "meFeedbackSuccess": "已收到你的反饋，謝謝。",
+  "meFeedbackEmpty": "請填寫反饋內容",
+  "meFeedbackTooLong": "反饋內容過長，請精簡後再提交",
+  "meAboutTitle": "關於與版本",
+  "meAboutCurrentVersion": "當前版本",
+  "meAboutCheck": "檢查更新",
+  "meAboutChecking": "正在檢查…",
+  "meAboutUpToDate": "已是最新版本",
+  "meAboutOptional": "發現新版本",
+  "meAboutMandatory": "發現必須安裝的新版本",
+  "meAboutNoPublished": "暫未釋出可用版本",
+  "meAboutIndeterminate": "無法比較版本號，請稍後重試",
+  "meAboutLatestVersion": "最新版本",
+  "meAboutReleaseNotes": "更新說明",
+  "meLogExportTitle": "診斷日誌",
+  "meLogExportHint": "日誌預設保存在本機，不含訊息內容、密碼、驗證碼、手機號碼或電子郵件。標記為內部/測試的帳號在技術支援下發任務時可能靜默自動上報脫敏日誌；一般帳號始終需您點擊確認後才會上傳。",
+  "meLogExportDaysLabel": "匯出最近天數",
+  "meLogExportDaysHelper": "1–{max} 天，預設 {def} 天",
+  "@meLogExportDaysHelper": {
+    "description": "Helper text under the day-count field of the log export; max is the largest allowed day count, def is the default.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      },
+      "def": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportDaysInvalid": "請輸入 1–{max} 之間的整數",
+  "@meLogExportDaysInvalid": {
+    "description": "Validation error when the log export day count is out of range.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportAction": "匯出日誌",
+  "meLogExportExporting": "正在匯出…",
+  "meLogExportSaved": "日誌已匯出：{path}",
+  "@meLogExportSaved": {
+    "description": "Shown after the diagnostic log zip was saved; path is the file chosen by the user.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "meLogExportFailed": "日誌匯出失敗，請重試。",
+  "meLegalUnconfigured": "內容尚未配置",
+  "meLegalUnconfiguredBody": "管理員尚未配置該文件的內容。",
+  "contactsTitle": "聯絡人",
+  "contactsSearchHint": "搜尋",
+  "contactsSearchClear": "清除搜尋",
+  "contactsNewFriends": "新的朋友",
+  "contactsNewFriendsPending": "{count} 條待處理的好友申請",
+  "@contactsNewFriendsPending": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsAddFriend": "新增朋友",
+  "contactsBlockedEntry": "已封鎖的使用者",
+  "contactsGroupsEntry": "群組",
+  "contactsBackToList": "返回聯絡人列表",
+  "contactsLoading": "正在載入聯絡人…",
+  "contactsLoadFailed": "聯絡人載入失敗",
+  "contactsRetry": "重試",
+  "contactsRefresh": "重新整理",
+  "contactsRefreshing": "正在重新整理",
+  "contactsEmptyTitle": "還沒有聯絡人",
+  "contactsEmptyDescription": "新增朋友後，他們會出現在這裡。",
+  "contactsNoMatchTitle": "沒有匹配的聯絡人",
+  "contactsNoMatchDescription": "換個關鍵詞試試。",
+  "contactsSkipped": "有 {count} 條資料無法識別，已跳過。",
+  "@contactsSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsNoSelectionTitle": "選擇一位聯絡人",
+  "contactsNoSelectionDescription": "從左側選擇聯絡人檢視詳情。",
+  "contactsDetailUsername": "使用者名稱：{username}",
+  "@contactsDetailUsername": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailNickname": "暱稱：{nickname}",
+  "@contactsDetailNickname": {
+    "placeholders": {
+      "nickname": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailSignature": "個性簽名：{signature}",
+  "@contactsDetailSignature": {
+    "placeholders": {
+      "signature": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsSendMessage": "發訊息",
+  "contactsSetRemark": "設定備註",
+  "contactsRemarkHint": "輸入備註（最多 24 個字，留空則清除）",
+  "contactsRemarkSave": "儲存",
+  "contactsCancel": "取消",
+  "reportTitle": "檢舉使用者",
+  "groupReportTitle": "檢舉群組",
+  "groupViewMembers": "點選檢視{count}人",
+  "@groupViewMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reportTarget": "檢舉對象：{name}",
+  "@reportTarget": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportReason": "檢舉原因",
+  "reportReasonHarassment": "騷擾訊息",
+  "reportReasonFraud": "欺詐風險",
+  "reportReasonInappropriate": "不當內容",
+  "reportReasonOther": "其他",
+  "reportDetail": "情況說明",
+  "reportDetailHint": "請描述具體情況",
+  "reportScreenshots": "相關截圖",
+  "reportScreenshotLimit": "至少 1 張，最多 4 張",
+  "reportAddScreenshot": "新增截圖",
+  "reportRemoveScreenshot": "移除截圖",
+  "reportSubmit": "提交檢舉",
+  "reportSubmitting": "提交中…",
+  "reportInvalid": "請填寫情況說明，並選擇至少 1 張截圖",
+  "reportUploadFailed": "截圖上傳失敗，請重試",
+  "reportSubmitFailed": "檢舉提交失敗，請重試",
+  "reportSubmitted": "檢舉已提交",
+  "reportSuccessDescription": "我們會盡快審核，並在處理後通知你。",
+  "reportContentTemplate": "原因：{reason}\n情況說明：{detail}",
+  "@reportContentTemplate": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteFriend": "刪除好友",
+  "contactsDeleteConfirmTitle": "刪除好友",
+  "contactsDeleteConfirmBody": "確定刪除好友「{name}」嗎？刪除後你們將不再是好友，需要重新申請才能恢復。",
+  "@contactsDeleteConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteConfirm": "刪除",
+  "contactsBlock": "封鎖",
+  "contactsUnblock": "取消封鎖",
+  "contactsBlockConfirmTitle": "封鎖使用者",
+  "contactsBlockConfirmBody": "確定封鎖「{name}」嗎？之後可以在「已封鎖的使用者」中取消。",
+  "@contactsBlockConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsBlockConfirm": "封鎖",
+  "contactsRequestsTitle": "新的朋友",
+  "contactsTabIncoming": "收到的",
+  "contactsTabOutgoing": "發出的",
+  "contactsTabHistory": "歷史",
+  "contactsRequestsEmptyIncoming": "沒有待處理的好友申請",
+  "contactsRequestsEmptyOutgoing": "沒有等待對方處理的申請",
+  "contactsRequestsEmptyHistory": "還沒有處理過的申請",
+  "contactsRequestsLoadFailed": "好友申請載入失敗",
+  "contactsAccept": "透過驗證",
+  "contactsReject": "拒絕",
+  "contactsWithdraw": "收回",
+  "contactsRequestMessage": "留言：{message}",
+  "@contactsRequestMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsStatusPending": "等待驗證",
+  "contactsStatusAccepted": "已接受",
+  "contactsStatusDeclined": "已拒絕",
+  "contactsStatusWithdrawn": "已收回",
+  "contactsAddTitle": "新增朋友",
+  "contactsAddSearchHint": "輸入使用者名稱",
+  "contactsAddSearch": "搜尋",
+  "contactsAddSearchPrompt": "輸入使用者名稱後搜尋。",
+  "contactsAddNoResult": "沒有找到匹配的使用者",
+  "contactsAddMessageHint": "驗證訊息（可選）",
+  "contactsAddSend": "傳送申請",
+  "contactsAddSent": "好友申請已傳送",
+  "contactsRelationSelf": "這是你自己",
+  "contactsRelationFriend": "已是好友",
+  "contactsRelationRequestSent": "已申請",
+  "contactsRelationRequestReceived": "對方已向你申請",
+  "contactsRelationBlocked": "已封鎖",
+  "contactsBlockedStillCanMessage": "已封鎖：對方不能加你為好友，也不能新建私聊；但對方仍可能透過轉寄或群組發來訊息。",
+  "contactsBlockedTitle": "已封鎖的使用者",
+  "contactsBlockedEmpty": "沒有已封鎖的使用者",
+  "contactsBlockedLoadFailed": "封鎖列表載入失敗",
+  "contactsErrorUncertain": "操作結果無法確認，已重新整理最新狀態，請核對後再決定是否重試。",
+  "contactsErrorNetwork": "網路不穩定，請檢查連線後重試。",
+  "contactsErrorSignedOut": "登入狀態已失效，請重新登入。",
+  "contactsErrorRejected": "操作被拒絕。",
+  "contactsErrorRejectedWithReason": "操作被拒絕：{reason}",
+  "@contactsErrorRejectedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsErrorServer": "服務暫時不可用，請稍後重試。",
+  "contactsErrorRateLimited": "操作太頻繁，請稍後再試。",
+  "contactsErrorWithdrawDisabled": "當前不允許收回好友申請",
+  "contactsErrorUnexpected": "操作未完成，請稍後重試。",
+  "convLoading": "正在載入訊息…",
+  "convLoadFailed": "訊息載入失敗，請檢查網路後重試。",
+  "convRetry": "重新載入",
+  "convRevalidating": "正在更新…",
+  "convCacheStale": "無法更新，顯示的是本機快取",
+  "convEmptyTitle": "還沒有訊息",
+  "convEmptyDescription": "傳送第一條訊息，開始聊天。",
+  "convModeUnknownNotice": "暫時無法確認訊息模式，已暫停收發。請重新載入後再試。",
+  "convModeUnsupportedNotice": "當前版本不支援此會話，請升級。",
+  "convRelayOnlyNotice": "當前為僅轉寄模式：不儲存伺服器端歷史，也不支援已讀。本次傳送的訊息關閉後不會保留。",
+  "convE2eeNotice": "當前為端到端加密模式，桌面端暫不支援收發加密訊息。",
+  "convComposerHint": "輸入訊息，Enter 傳送，Shift+Enter 換行",
+  "convComposerHintCtrlEnter": "輸入訊息，Ctrl+Enter 傳送，Enter 換行",
+  "convComposerDisabledHint": "當前不能傳送訊息",
+  "convSend": "傳送",
+  "convSending": "傳送中…",
+  "convSendFailed": "傳送失敗",
+  "convResendAction": "重新傳送",
+  "convDiscardAction": "放棄",
+  "convUncertain": "網路中斷，訊息可能已送達，請勿重複傳送。",
+  "convChecking": "正在向伺服器端核對…",
+  "convCheckAgain": "重新核對",
+  "convNotFound": "伺服器端沒有這條訊息，可以重新傳送。",
+  "convLoadOlder": "檢視更早的訊息",
+  "convLoadNewer": "檢視更新的訊息",
+  "convLoadingNewer": "正在載入更新的訊息…",
+  "convNewerFailed": "更新的訊息載入失敗，點選重試",
+  "convLoadingOlder": "正在載入更早的訊息…",
+  "convOlderFailed": "更早的訊息載入失敗，點選重試",
+  "convNoMore": "沒有更早的訊息了",
+  "convJumpToLatest": "回到最新訊息",
+  "convMentionedYou": "有人 @ 你",
+  "convJumpToMention": "跳到 @ 我的訊息",
+  "convNewMessages": "有新訊息",
+  "convDelivered": "已送達",
+  "convRead": "已讀",
+  "convReadCount": "{count} 人已讀",
+  "@convReadCount": {
+    "description": "Conversation view: convReadCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convDeleted": "此訊息已刪除",
+  "convEdited": "已編輯",
+  "convUnsupported": "當前版本不支援此訊息",
+  "convImage": "[圖片]",
+  "convFile": "[檔案]",
+  "convAudio": "[語音]",
+  "convVideo": "[影片]",
+  "convMessage": "[訊息]",
+  "convEncryptedMessage": "[加密訊息]",
+  "convSticker": "[貼圖]",
+  "convSkipped": "有 {count} 條訊息格式異常，未能顯示。",
+  "@convSkipped": {
+    "description": "Conversation view: convSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convToday": "今天",
+  "convYesterday": "昨天",
+  "convGroupLabel": "群組",
+  "convClearHistory": "清空聊天記錄",
+  "convClearHistoryTitle": "清空聊天記錄",
+  "convClearHistoryBody": "清空後，本會話的訊息記錄將對所有成員不可見，且不可恢復。確定繼續嗎？",
+  "convClearHistoryConfirm": "清空",
+  "convClearHistoryCancel": "取消",
+  "convClearHistoryFailed": "清空失敗，請稍後重試",
+  "msgactTranslationUnavailable": "翻譯服務暫不可用",
+  "msgactTranslationHide": "收起譯文",
+  "convAutoTranslateFollow": "跟隨帳號設定",
+  "convAutoTranslateOn": "開啟",
+  "convAutoTranslateOff": "關閉",
+  "pollVotesCount": "{count} 票",
+  "@pollVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCloseBody": "結束後所有人都不能再投票或修改選擇。",
+  "convSettings": "對話設定",
+  "convSettingsTooltip": "對話設定",
+  "convAutoTranslate": "自動翻譯",
+  "convAutoTranslateHint": "自動翻譯本會話中檢測到的其他語言訊息",
+  "convSendAutoTranslate": "傳送自動翻譯",
+  "convSendAutoTranslateHint": "傳送前先翻譯，只傳送譯文；原文僅在本機保留。",
+  "convSendTranslationDirection": "翻譯方向",
+  "convSendTranslationChineseHint": "含中文就翻譯整條，純非中文照常傳送。",
+  "sendTranslationOriginalLabel": "原文",
+  "sendTranslationFailed": "傳送前翻譯失敗，請重試或取回原文。",
+  "sendTranslationChinese": "中文",
+  "sendTranslationEnglish": "英語",
+  "sendTranslationSpanish": "西班牙語",
+  "sendTranslationToInput": "翻譯到輸入框",
+  "sendTranslationNotNeeded": "無需翻譯，保持原文。",
+  "convRealtimeConnecting": "正在連線，新訊息可能延遲",
+  "convRealtimeOffline": "即時連線已斷開，正在重連",
+  "convMine": "我",
+  "mediaUploadQueued": "等待上傳",
+  "mediaUploadStageSelected": "已選擇",
+  "mediaUploadStageValidating": "正在檢查檔案",
+  "mediaUploadStageSigning": "正在準備上傳",
+  "mediaUploadStageUploading": "正在上傳",
+  "mediaUploadStageCommitting": "正在完成上傳",
+  "mediaUploadDone": "已上傳",
+  "mediaUploadCancelled": "已取消",
+  "mediaUploadCancel": "取消上傳",
+  "mediaUploadRetry": "重試",
+  "mediaUploadSlowHint": "網路較慢，仍在上傳。可以繼續等待，或取消並重試。",
+  "mediaUploadCancelAndRetry": "取消並重試",
+  "mediaUploadFailureAtStage": "{stage}失敗：{reason}",
+  "@mediaUploadFailureAtStage": {
+    "description": "Failed upload row: stage that failed and the reason.",
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaUploadProgressLabel": "{name}，已上傳 {percent}%",
+  "@mediaUploadProgressLabel": {
+    "description": "Screen reader label of an upload row.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaUploadUncertainHint": "請求結果不確定，重試不會重複上傳。",
+  "mediaFailureEmpty": "檔案是空的",
+  "mediaFailureTooLarge": "檔案超過大小上限",
+  "mediaFailureMimeNotAllowed": "不支援該檔案型別",
+  "mediaFailureNotImage": "只能選擇圖片",
+  "mediaFailureNotDecodable": "圖片無法開啟，可能已損壞",
+  "mediaFailureTooManyAttachments": "附件數量超過上限",
+  "mediaFailureTotalTooLarge": "附件總大小超過上限",
+  "mediaFailureAudioOnly": "語音訊息不能與其他內容一起傳送",
+  "mediaFailureFileUnreadable": "無法讀取檔案",
+  "mediaFailureNetwork": "網路不穩定",
+  "mediaFailureTimeout": "請求超時",
+  "mediaFailureServer": "服務暫時不可用",
+  "mediaFailureRateLimited": "操作太頻繁，請稍後再試",
+  "mediaFailureForbidden": "沒有權限執行此操作",
+  "mediaFailureUnauthorized": "登入已失效，請重新登入",
+  "mediaFailureBusinessRule": "伺服器拒絕了該檔案",
+  "mediaFailureStorageRejected": "儲存服務拒絕了上傳",
+  "mediaFailureStorageExpired": "上傳憑證已過期",
+  "mediaFailureInsecureTarget": "上傳地址不安全，已拒絕",
+  "mediaFailureProtocol": "伺服器返回了異常資料",
+  "mediaFailureSessionChanged": "帳號已切換，上傳已丟棄",
+  "searchTabMessages": "訊息",
+  "searchTabFavorites": "收藏",
+  "searchHint": "搜尋聊天記錄、聯絡人和群組",
+  "searchSubmit": "搜尋",
+  "searchScopeClear": "改為全域性搜尋",
+  "searchFilterTypeAll": "全部型別",
+  "searchFilterDateAny": "任意時間",
+  "searchFilterClear": "清除條件",
+  "searchChecking": "正在確認搜尋是否可用…",
+  "searchUnsupportedTitle": "當前模式不支援搜尋",
+  "searchUnsupportedBody": "伺服器當前不儲存可檢索的明文訊息（僅轉寄或端到端加密），無法搜尋聊天記錄。",
+  "searchUnknownTitle": "暫時無法確認搜尋是否可用",
+  "searchUnknownBody": "讀取伺服器訊息模式失敗，為避免誤導，暫不顯示搜尋結果。",
+  "searchRetry": "重試",
+  "searchQueryEmpty": "請輸入要搜尋的內容",
+  "searchQueryTooLong": "搜尋內容過長，請縮短後再試",
+  "searchLoading": "正在搜尋…",
+  "searchPromptTitle": "搜尋聊天記錄",
+  "searchPromptBody": "輸入關鍵詞後按回車或點選「搜尋」，可按型別與時間篩選。",
+  "searchLoadMore": "載入更多",
+  "searchGroupBadge": "群組",
+  "searchPrivateBadge": "聯絡人",
+  "searchUnknownRoom": "未知會話",
+  "searchUnknownSender": "未知傳送者",
+  "searchTypeText": "文字",
+  "searchTypeImage": "圖片",
+  "searchTypeFile": "檔案",
+  "searchTypeVideo": "影片",
+  "searchTypeAudio": "語音",
+  "searchTypeMixed": "圖文",
+  "searchTypeSystem": "系統訊息",
+  "searchTypeOther": "其他",
+  "searchFavEmptyTitle": "還沒有收藏的訊息",
+  "searchFavEmptyBody": "在會話中收藏訊息後會顯示在這裡。",
+  "searchFavRemove": "取消收藏",
+  "searchFailureNetwork": "網路不可用，請檢查網路後重試",
+  "searchFailureTimeout": "請求超時，請稍後重試",
+  "searchFailureUnauthorized": "登入狀態已失效，請重新登入",
+  "searchFailureRateLimited": "操作過於頻繁，請稍後再試",
+  "searchFailureServer": "伺服器暫時不可用，請稍後重試",
+  "searchFailureRejected": "請求被拒絕",
+  "searchFailureUnknown": "操作失敗，請重試",
+  "qrTitle": "掃碼登入",
+  "qrBackToPassword": "使用帳號密碼登入",
+  "qrCreating": "正在生成 QR 碼…",
+  "qrCodeSemantics": "登入 QR 碼",
+  "qrWaitingHint": "請使用已登入的手機端掃描 QR 碼，並在手機上確認登入",
+  "qrRefresh": "重新整理 QR 碼",
+  "qrCancel": "取消",
+  "qrSigningIn": "已確認，正在登入…",
+  "qrDone": "登入成功",
+  "qrCancelled": "已取消掃碼登入",
+  "qrExpired": "QR 碼已過期，請重新整理後重試",
+  "qrRetry": "重試",
+  "qrFailureNetwork": "網路不可用，請檢查網路後重試",
+  "qrFailureTimeout": "請求超時，請稍後重試",
+  "qrFailureRateLimited": "操作過於頻繁，請稍後再試",
+  "qrFailureServer": "伺服器暫時不可用，請稍後重試",
+  "qrFailureRejected": "登入請求被拒絕，請重新整理 QR 碼重試",
+  "qrFailureUnknown": "掃碼登入失敗，請重新整理 QR 碼重試",
+  "searchScopeRoom": "僅搜尋：{name}",
+  "@searchScopeRoom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchNoResults": "沒有找到與「{query}」相關的結果",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchChatsHeading": "會話（{count}）",
+  "@searchChatsHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchMessagesHeading": "聊天記錄（{count}）",
+  "@searchMessagesHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchSkippedNote": "有 {count} 條結果缺少必要資訊，已跳過",
+  "@searchSkippedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchFavHeading": "收藏的訊息（{count}）",
+  "@searchFavHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "navSearch": "搜尋",
+  "authQrLogin": "掃碼登入",
+  "msgactMenuTooltip": "訊息操作",
+  "msgactCopy": "複製",
+  "msgactReply": "回覆",
+  "msgactForward": "轉寄",
+  "msgactEdit": "編輯",
+  "msgactRecall": "收回",
+  "msgactSelect": "多選",
+  "msgactCopied": "已複製",
+  "textEntityOpenLink": "開啟連結",
+  "textEntityCopyLink": "複製連結",
+  "textEntitySendEmail": "傳送郵件",
+  "textEntityCall": "撥打",
+  "textEntityOpenFailed": "無法開啟，請複製後手動使用",
+  "msgactCopyImage": "複製圖片",
+  "msgactCopyFile": "複製檔案",
+  "msgactCopyFailed": "複製失敗，請重試",
+  "msgactNothingToCopy": "這條訊息沒有可複製的文字",
+  "msgactTranslate": "翻譯",
+  "msgactTranslating": "翻譯中",
+  "msgactTranslationRetry": "重試翻譯",
+  "msgactRetranslate": "重新翻譯",
+  "msgactTranslationPivot": "經英文中轉",
+  "msgactReplyingTo": "回覆 {name}",
+  "@msgactReplyingTo": {
+    "description": "Message actions: msgactReplyingTo",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactCancel": "取消",
+  "msgactEditing": "正在編輯訊息",
+  "msgactEditSave": "儲存",
+  "msgactRecallTitle": "收回這條訊息？",
+  "msgactRecallBody": "收回後，會話裡所有人都會看到“此訊息已刪除”，無法恢復。",
+  "msgactRecallConfirm": "收回",
+  "msgactForwardTitle": "轉寄到",
+  "msgactForwardEmpty": "沒有可轉寄的會話",
+  "msgactForwardConfirm": "轉寄",
+  "msgactForwardDone": "已轉寄",
+  "msgactActionFailed": "操作失敗：{reason}",
+  "msgactActionUncertain": "操作結果不確定，可能已經生效。請重新整理確認後再決定是否重試。",
+  "@msgactActionFailed": {
+    "description": "Message actions: msgactActionFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactSelectedCount": "已選 {count} 條",
+  "@msgactSelectedCount": {
+    "description": "Message actions: msgactSelectedCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "msgactCopySelected": "複製所選",
+  "msgactForwardSelected": "轉寄所選",
+  "msgactExitSelect": "退出多選",
+  "msgactForwardPartial": "已轉寄 {done}/{total} 條，其餘失敗：{reason}",
+  "msgactForwardUncertain": "已轉寄 {done}/{total} 條，其中一條結果不確定，可能已經生效。請重新整理確認後再決定是否重試。",
+  "@msgactForwardUncertain": {
+    "description": "Message actions: msgactForwardUncertain",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgactForwardPartial": {
+    "description": "Message actions: msgactForwardPartial",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactQuoteDeleted": "引用的訊息已刪除",
+  "attachAdd": "新增附件",
+  "attachImage": "圖片",
+  "attachFile": "檔案",
+  "attachRemove": "移除",
+  "attachSend": "傳送",
+  "attachDownload": "下載",
+  "attachDownloading": "正在下載…",
+  "attachSaved": "已儲存到 {path}",
+  "@attachSaved": {
+    "description": "Message actions: attachSaved",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachDownloadFailed": "下載失敗",
+  "attachDownloadCancelled": "已取消儲存",
+  "v4AttOpenBlocked": "此類型的檔案可能不安全，不會直接開啟，已在資料夾中顯示",
+  "v4AttOpenFailed": "無法開啟該檔案",
+  "attachOpenFolder": "開啟所在目錄",
+  "attachOpenFolderFailed": "無法開啟所在目錄",
+  "attachSendFailed": "附件傳送失敗：{reason}",
+  "@attachSendFailed": {
+    "description": "Message actions: attachSendFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "attachSendUncertain": "傳送結果未確定，請確認對方是否收到。重新整理未找到不代表未傳送，重發可能產生重複訊息。",
+  "attachResend": "仍要重發",
+  "attachDiscard": "放棄",
+  "attachRecoveryFailed": "無法讀取附件傳送記錄，傳送已暫停。",
+  "attachRecoveryRetry": "重試讀取",
+  "attachPickFailed": "無法開啟檔案選擇器",
+  "attachUploadsPending": "附件還在上傳，完成後才能傳送",
+  "attachUnavailable": "當前模式不支援傳送附件",
+  "attachDeferredUnavailable": "暫時無法新增附件，請在會話恢復後重試",
+  "attachRetryAdd": "重新新增附件",
+  "attachPreviewTitle": "預覽",
+  "attachPreviewLoading": "正在載入預覽…",
+  "attachPreviewUnsupported": "該格式暫不支援預覽，請下載後檢視",
+  "attachPreviewClose": "關閉",
+  "attachViewerMeta": "{index} / {total} • {date} {time}",
+  "@attachViewerMeta": {
+    "description": "attachViewerMeta",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "date": {
+        "type": "DateTime",
+        "format": "MMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "Hm"
+      }
+    }
+  },
+  "attachViewerPrev": "上一個",
+  "attachViewerNext": "下一個",
+  "attachViewerZoomIn": "放大",
+  "attachViewerZoomFit": "適應視窗",
+  "attachViewerPause": "暫停",
+  "attachVolume": "音量",
+  "attachMute": "靜音",
+  "attachUnmute": "取消靜音",
+  "attachSeekBar": "播放進度",
+  "attachViewerUnavailable": "該檔案已被收回或不可用",
+  "attachPlayStart": "播放",
+  "attachPlayStop": "停止播放",
+  "attachPlayFailed": "播放失敗",
+  "attachOverwriteTitle": "同名檔案已存在",
+  "attachOverwriteBody": "{path} 已存在，要覆蓋它嗎？",
+  "@attachOverwriteBody": {
+    "description": "Message actions: attachOverwriteBody",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachOverwriteConfirm": "覆蓋",
+  "attachOverwriteCancel": "取消",
+  "groupFailureUncertain": "操作結果不確定，可能已經生效。請重新整理確認後再決定是否重試。",
+  "groupFailureNetwork": "網路不穩定，請稍後重試。",
+  "groupFailureSignedOut": "登入已失效，請重新登入。",
+  "groupFailureRejected": "伺服器拒絕了此操作，權限或成員可能已變化。",
+  "groupFailureRejectedPermission": "當前帳號沒有權限執行此操作，請確認群主或管理員身份後重試。",
+  "groupFailureRejectedNotFound": "目標群或成員不存在，可能已被移除，請重新整理後重試。",
+  "groupFailureRejectedInvalidInput": "提交的內容不符合要求，請檢查後重試。",
+  "groupFailureRejectedStateChanged": "當前狀態已變化，請重新整理後重試。",
+  "groupFailureBlockedLocally": "當前角色不允許此操作（請求未傳送），請重新整理最新群組資訊後重試。",
+  "groupFailureServer": "服務暫時不可用，請稍後重試。",
+  "groupFailureRateLimited": "操作太頻繁，請稍後再試。",
+  "groupFailureUnexpected": "出了點問題，請重試。",
+  "groupPanelTitle": "群設定",
+  "groupLoading": "正在載入群組資訊…",
+  "groupLoadFailed": "無法載入群組資訊",
+  "groupRetry": "重試",
+  "groupCancel": "取消",
+  "groupConfirm": "確定",
+  "groupSave": "確定",
+  "groupClose": "關閉",
+  "groupMembersTitle": "成員 {count}",
+  "@groupMembersTitle": {
+    "description": "groupMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupMembersSkipped": "有 {count} 位成員資料無法識別，已跳過。",
+  "@groupMembersSkipped": {
+    "description": "groupMembersSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupRoleOwner": "群主",
+  "groupRoleAdmin": "管理員",
+  "groupSelfMarker": "（我）",
+  "groupAddMembers": "新增成員",
+  "groupAddMembersTitle": "新增群成員",
+  "groupAddMembersSelectedContacts": "已選擇{count}位聯絡人",
+  "@groupAddMembersSelectedContacts": {
+    "description": "Selected contacts in the add-members dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupAddMembersSubmit": "新增",
+  "groupAddMembersNoCandidates": "沒有可新增的好友（好友已全部在群裡）",
+  "groupMemberActions": "成員操作",
+  "groupActionRemove": "移出群組",
+  "groupActionBan": "封禁並移出",
+  "groupBanTitle": "封禁 {name}？",
+  "groupBanBody": "封禁後該成員不能再次加入此群，解除封禁需要管理員操作。",
+  "groupBannedToast": "已封禁 {name}",
+  "groupActionMute": "禁言",
+  "groupActionUnmute": "解除禁言",
+  "groupActionAppoint": "設為管理員",
+  "groupActionDemote": "取消管理員",
+  "groupActionTransfer": "轉讓群主",
+  "groupMemberMuted": "禁言中",
+  "groupMemberMutedUntil": "禁言至 {time}",
+  "@groupMemberMutedUntil": {
+    "description": "groupMemberMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMemberMutedForever": "永久禁言",
+  "groupRemoveTitle": "移出 {name}？",
+  "@groupRemoveTitle": {
+    "description": "groupRemoveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRemoveBody": "移出後該成員仍可被管理員再次拉入或重新加入；如需禁止再次加入，請選擇封禁並移出。",
+  "groupAppointTitle": "將 {name} 設為管理員？",
+  "@groupAppointTitle": {
+    "description": "groupAppointTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAppointBody": "管理員可以新增或移出成員、禁言成員、編輯群名和公告。",
+  "groupDemoteTitle": "取消 {name} 的管理員身份？",
+  "@groupDemoteTitle": {
+    "description": "groupDemoteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupDemoteBody": "對方將變回普通成員。",
+  "groupTransferTitle": "將群主轉讓給 {name}？",
+  "@groupTransferTitle": {
+    "description": "groupTransferTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupTransferBody": "轉讓後你不再是群主，此操作只能由新群主撤銷。",
+  "groupMuteTitle": "禁言 {name}",
+  "@groupMuteTitle": {
+    "description": "groupMuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMuteDuration": "禁言時長",
+  "groupMuteHours1": "1 小時",
+  "groupMuteHours24": "1 天",
+  "groupMuteHours168": "7 天",
+  "groupMuteForever": "永久",
+  "groupMuteReason": "原因（可選）",
+  "groupMuteSubmit": "禁言",
+  "groupUnmuteTitle": "解除 {name} 的禁言？",
+  "@groupUnmuteTitle": {
+    "description": "groupUnmuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRename": "群組名稱",
+  "groupNameLabel": "填寫新的群組名稱",
+  "groupNameInvalid": "群名稱不能為空，且不超過 {max} 個字",
+  "@groupNameInvalid": {
+    "description": "groupNameInvalid",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupAnnouncementTitle": "群組公告",
+  "groupAnnouncementEmpty": "暫無群組公告",
+  "groupAnnouncementEdit": "群組公告",
+  "groupAnnouncementPublish": "確定",
+  "groupAnnouncementClear": "清除公告",
+  "groupAnnouncementHint": "填寫群組公告內容",
+  "groupAnnouncementBlank": "公告內容不能為空",
+  "groupAnnouncementLoadFailed": "公告載入失敗",
+  "groupAnnouncementUpdatedAt": "更新於 {time}",
+  "@groupAnnouncementUpdatedAt": {
+    "description": "groupAnnouncementUpdatedAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAnnouncementClearTitle": "清除群組公告？",
+  "groupAnnouncementClearBody": "所有成員將不再看到這條公告。",
+  "groupAvatarChange": "群頭像",
+  "groupAvatarChanged": "群頭像已更新",
+  "groupAvatarPickerFailed": "無法開啟檔案選擇器",
+  "groupAvatarBusy": "頭像上傳正在進行，請稍候",
+  "groupGlobalMuteLabel": "全員禁言",
+  "groupGlobalMuteHint": "開啟後只有群主和管理員可以發言。",
+  "groupSelfMuted": "你已被禁言，暫時無法發言。",
+  "groupSelfMutedUntil": "你已被禁言至 {time}。",
+  "@groupSelfMutedUntil": {
+    "description": "groupSelfMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupLeave": "退出群組",
+  "groupLeaveTitle": "退出群組",
+  "groupLeaveBody": "確定要退出該群組嗎?",
+  "groupOwnerMustTransfer": "當前桌面端限制：群主需先轉讓群主身份才能退出。",
+  "groupDissolve": "解散群組",
+  "groupDissolveTitle": "解散該群組？",
+  "groupDissolveBody": "所有成員都會被移出，此操作不可撤銷。",
+  "groupExitLeft": "你已退出該群組",
+  "groupExitDissolved": "該群組已解散",
+  "groupExitRemoved": "你已不在該群組中",
+  "groupCreateTitle": "發起群組",
+  "groupCreateName": "群名稱",
+  "groupCreateNameHint": "給群組起個名字",
+  "groupCreateSearch": "搜尋好友",
+  "groupCreateSelected": "已選 {count} 人",
+  "@groupCreateSelected": {
+    "description": "groupCreateSelected",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateSubmit": "建立",
+  "groupCreateNoFriends": "還沒有好友，先去新增好友再建群",
+  "groupCreateNoMatch": "沒有匹配的好友",
+  "groupMemberSearchHint": "搜尋群成員",
+  "groupMemberNoMatch": "沒有匹配的成員",
+  "groupCreateFriendsFailed": "無法載入好友列表",
+  "groupCreateFriendsSkipped": "有 {count} 位好友資料無法識別，已跳過。",
+  "@groupCreateFriendsSkipped": {
+    "description": "groupCreateFriendsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidName": "群名稱不能為空，且不超過 {max} 個字",
+  "@groupCreateInvalidName": {
+    "description": "groupCreateInvalidName",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidMembers": "請至少選擇一位好友",
+  "groupCreateUncertain": "建立結果不確定，群可能已經建好。請先到會話列表確認，再決定是否重試。",
+  "groupdirTitle": "群組",
+  "groupdirTabMine": "我的群組",
+  "groupdirTabInvites": "群邀請",
+  "groupdirTabJoin": "加入群組",
+  "groupdirNote": "這裡列出你所在的群組，收藏的群排在最前。",
+  "groupdirSearchHint": "搜尋群名稱",
+  "groupdirMembersCount": "{count} 人",
+  "@groupdirMembersCount": {
+    "description": "groupdirMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirEmpty": "你還沒有加入任何群組",
+  "groupdirNoMatch": "沒有匹配的群組",
+  "groupdirSkipped": "有 {count} 個群組資料異常，未能顯示。",
+  "@groupdirSkipped": {
+    "description": "groupdirSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirFavorite": "收藏",
+  "groupdirUnfavorite": "取消收藏",
+  "groupdirLoadFailed": "群組列表載入失敗",
+  "groupdirRetry": "重試",
+  "groupdirInvitesEmpty": "沒有收到群邀請",
+  "groupdirInviteFrom": "{name} 邀請你加入",
+  "@groupdirInviteFrom": {
+    "description": "groupdirInviteFrom",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteExpires": "有效期至 {time}",
+  "@groupdirInviteExpires": {
+    "description": "groupdirInviteExpires",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteAccept": "接受",
+  "groupdirInviteDecline": "拒絕",
+  "groupdirInviteAccepted": "已接受",
+  "groupdirInviteDeclined": "已拒絕",
+  "groupdirInviteExpired": "已過期",
+  "groupdirInvitesLoadFailed": "群邀請載入失敗",
+  "groupdirInvitesSkipped": "有 {count} 條群邀請資料異常，未能顯示。",
+  "@groupdirInvitesSkipped": {
+    "description": "groupdirInvitesSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirJoinIdLabel": "群 ID",
+  "groupdirJoinIdHint": "貼上要加入的群 ID",
+  "groupdirJoinLookup": "查詢",
+  "groupdirJoinInvalidId": "群 ID 格式不正確",
+  "groupdirJoinNoApproval": "該群無需審批，可以直接加入。",
+  "groupdirJoinNeedApproval": "該群需要群主或管理員審批後才能加入。",
+  "groupdirJoinMessageLabel": "申請留言（選填）",
+  "groupdirJoinApply": "提交申請",
+  "groupdirJoinWaiting": "申請已提交，請等待群主或管理員審批。",
+  "groupdirJoinRejected": "上次申請被拒絕，你可以重新申請。",
+  "groupdirJoinApproved": "申請已透過。點選「加入群組」後才會進入群組。",
+  "groupdirJoinReviewNote": "審批說明：{note}",
+  "@groupdirJoinReviewNote": {
+    "description": "groupdirJoinReviewNote",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirJoinNow": "加入群組",
+  "groupdirJoinMember": "你已經在這個群裡了。",
+  "groupdirJoinDone": "已加入群組",
+  "groupdirJoinOpen": "開啟會話",
+  "groupdirJoinRefresh": "重新整理狀態",
+  "groupdirJoinMessageTooLong": "留言不能超過 {max} 個字",
+  "@groupdirJoinMessageTooLong": {
+    "description": "groupdirJoinMessageTooLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "groupdirInviteTitle": "邀請成員",
+  "groupdirInviteHint": "對方接受邀請後才會進入群組，邀請 7 天內有效。",
+  "groupdirInviteMessage": "邀請留言（選填）",
+  "groupdirInviteSubmit": "傳送邀請",
+  "groupdirInviteNone": "沒有可邀請的好友",
+  "groupdirInviteSent": "已發出 {count} 個邀請",
+  "@groupdirInviteSent": {
+    "description": "groupdirInviteSent",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirInviteNoSelection": "請至少選擇一位好友",
+  "groupdirInviteClose": "完成",
+  "groupreqManageTitle": "群管理",
+  "groupreqManageOpen": "群規與入群管理",
+  "groupreqTabRequests": "入群申請",
+  "groupreqTabRules": "群規",
+  "groupreqTabLogs": "操作日誌",
+  "groupreqTabAccess": "入群設定",
+  "groupreqRequestsEmpty": "暫無入群申請",
+  "groupreqUnknownUser": "使用者 {id}",
+  "@groupreqUnknownUser": {
+    "description": "groupreqUnknownUser",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqApprove": "透過",
+  "groupreqReject": "拒絕",
+  "groupreqStatusPending": "待審批",
+  "groupreqStatusApproved": "已透過",
+  "groupreqStatusRejected": "已拒絕",
+  "groupreqApprovedHint": "透過後，申請人需要自己點選「加入群組」才會進入群組。",
+  "groupreqMessage": "留言：{text}",
+  "@groupreqMessage": {
+    "description": "groupreqMessage",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewNote": "審批說明（選填）",
+  "groupreqReviewApproveTitle": "透過 {name} 的申請？",
+  "@groupreqReviewApproveTitle": {
+    "description": "groupreqReviewApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewRejectTitle": "拒絕 {name} 的申請？",
+  "@groupreqReviewRejectTitle": {
+    "description": "groupreqReviewRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLoadFailed": "入群申請載入失敗",
+  "groupreqSkipped": "有 {count} 條申請資料異常，未能顯示。",
+  "@groupreqSkipped": {
+    "description": "groupreqSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqPendingCount": "{count} 條待審批",
+  "@groupreqPendingCount": {
+    "description": "groupreqPendingCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogsEmpty": "暫無操作記錄",
+  "groupreqLogsMore": "載入更多",
+  "groupreqLogsLoading": "載入中…",
+  "groupreqLogsLoadFailed": "操作日誌載入失敗",
+  "groupreqLogsSkipped": "有 {count} 條日誌資料異常，未能顯示。",
+  "@groupreqLogsSkipped": {
+    "description": "groupreqLogsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogOperator": "{name} · {time}",
+  "@groupreqLogOperator": {
+    "description": "groupreqLogOperator",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogTarget": "對象：{name}",
+  "@groupreqLogTarget": {
+    "description": "groupreqLogTarget",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogRule": "群規：{title}",
+  "@groupreqLogRule": {
+    "description": "groupreqLogRule",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqOpUpdateSettings": "修改群設定",
+  "groupreqOpCreateRule": "新建群規",
+  "groupreqOpUpdateRule": "修改群規",
+  "groupreqOpDeleteRule": "刪除群規",
+  "groupreqOpReviewJoin": "審批入群申請",
+  "groupreqOpCreateInvites": "發出群邀請",
+  "groupreqOpRespondInvite": "回應群邀請",
+  "groupreqOpAddMembers": "新增成員",
+  "groupreqOpRemoveMember": "移出成員",
+  "groupreqOpAppointAdmin": "任命管理員",
+  "groupreqOpRemoveAdmin": "撤銷管理員",
+  "groupreqOpMuteUser": "禁言成員",
+  "groupreqOpUnmuteUser": "解除禁言",
+  "groupreqOpEnableMuteAll": "開啟全員禁言",
+  "groupreqOpDisableMuteAll": "關閉全員禁言",
+  "groupreqOpTransferOwner": "轉讓群主",
+  "groupreqOpDissolve": "解散群組",
+  "groupreqOpUnknown": "其他操作（{type}）",
+  "@groupreqOpUnknown": {
+    "description": "groupreqOpUnknown",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqAccessJoinApproval": "加入群組需要審批",
+  "groupreqAccessJoinApprovalHint": "開啟後，他人必須先提交申請並透過審批才能加入。",
+  "groupreqAccessMemberInvite": "允許成員邀請他人",
+  "groupreqAccessMemberInviteHint": "關閉時只有群主和管理員可以邀請。",
+  "groupreqAccessMemberPin": "允許普通成員置頂訊息",
+  "groupreqAccessMemberPinHint": "關閉時只有群主和管理員可以置頂或取消置頂訊息。",
+  "groupreqAccessLoadFailed": "入群設定載入失敗",
+  "groupruleEmpty": "還沒有群規",
+  "groupruleEmptyMember": "群主還沒有設定群規",
+  "groupruleAdd": "新增群規",
+  "groupruleNew": "新建群規",
+  "groupruleEditTitle": "編輯群規",
+  "groupruleTitleLabel": "標題",
+  "groupruleContentLabel": "內容",
+  "groupruleTitleEmpty": "請填寫標題",
+  "groupruleContentEmpty": "請填寫內容",
+  "groupruleEdit": "編輯",
+  "groupruleDelete": "刪除",
+  "groupruleDeleteTitle": "刪除群規「{title}」？",
+  "@groupruleDeleteTitle": {
+    "description": "groupruleDeleteTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupruleDeleteBody": "刪除後無法恢復。",
+  "groupruleMoveUp": "上移",
+  "groupruleMoveDown": "下移",
+  "groupruleDisable": "停用",
+  "groupruleEnable": "啟用",
+  "groupruleInactive": "已停用，成員看不到",
+  "groupruleLoadFailed": "群規載入失敗",
+  "notifHiddenBody": "你收到一條新訊息",
+  "notifImageBody": "[圖片]",
+  "notifFileBody": "[檔案]",
+  "notifVoiceBody": "[語音]",
+  "notifFallbackTitle": "新訊息",
+  "notifMissedMessagesBody": "{count} 條新訊息",
+  "@notifMissedMessagesBody": {
+    "description": "System notification body after reconnecting: number of messages missed in one chat while offline; the title is the chat name.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMissedRoomsBody": "{count} 個會話有新訊息",
+  "@notifMissedRoomsBody": {
+    "description": "System notification body after reconnecting when several chats received messages while offline; count is the number of chats (always more than 3).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupInvitationNotifyTitle": "收到群邀請",
+  "groupInvitationNotifyBody": "{inviter} 邀請你加入群 {group}",
+  "@groupInvitationNotifyBody": {
+    "description": "System notification body when someone invites you to a group; shows the inviter and group names.",
+    "placeholders": {
+      "inviter": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "groupInvitationNotifyBodyAnonymous": "有人邀請你加入群 {group}",
+  "@groupInvitationNotifyBodyAnonymous": {
+    "description": "System notification body for a group invitation when the inviter name is unknown.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSettingTitle": "桌面通知",
+  "notifPreviewSetting": "通知中顯示訊息內容",
+  "notifPreviewHint": "關閉時通知只提示有新訊息，不顯示傳送者說了什麼。",
+  "trayShow": "顯示視窗",
+  "trayQuit": "退出",
+  "trayUnreadTooltip": "Chatly · {count} 則未讀",
+  "@trayUnreadTooltip": {
+    "description": "Tray icon hover text while there are unread messages; count is the badge label such as 5 or 99+.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "traySetting": "關閉視窗時駐留托盤",
+  "trayHint": "開啟後點關閉只會隱藏到托盤，透過托盤圖示恢復或退出。",
+  "voiceStart": "錄製語音",
+  "voiceStop": "完成併傳送",
+  "voiceCancel": "取消錄音",
+  "voiceRetry": "重新錄製",
+  "voiceRecording": "正在錄音",
+  "voiceIssuePermissionDenied": "沒有麥克風權限。請在系統設定中允許本應用使用麥克風後重試。",
+  "voiceIssueStartFailed": "無法開始錄音，請檢查麥克風後重試。",
+  "voiceIssueTooShort": "錄音時間太短，已丟棄。",
+  "voiceIssueInterrupted": "錄音被中斷，已丟棄。",
+  "voiceIssueDeviceLost": "錄音裝置已斷開，已丟棄。",
+  "voiceIssueFinishFailed": "錄音檔案儲存失敗，請重新錄製。",
+  "msgfavAdd": "收藏",
+  "msgfavRemove": "取消收藏",
+  "msgpinAdd": "置頂",
+  "msgpinRemove": "取消置頂",
+  "msgpinForbidden": "沒有權限：只有群主和管理員可以置頂或取消置頂訊息",
+  "msgpinBarLabel": "置頂訊息",
+  "msgpinBarMore": "共 {count} 條",
+  "msgpinListTitle": "置頂訊息",
+  "msgpinListHint": "點選置頂訊息可跳轉到聊天記錄中的原訊息。",
+  "msgpinJumpUnavailable": "這條訊息已被收回或無法檢視。",
+  "msgpinJumpFailed": "暫時無法定位到這條訊息，請稍後重試。",
+  "msgpinOpenList": "檢視全部置頂",
+  "msgpinMarker": "已置頂",
+  "msgpinNonText": "[非文字訊息]",
+  "msgreactAction": "表情回應",
+  "msgreactTitle": "選擇表情",
+  "msgreactChip": "{emoji} {count} 人",
+  "msgreactChipMine": "{emoji} {count} 人，包含你",
+  "msgsearchTooltip": "搜尋聊天記錄",
+  "msgsearchTitle": "搜尋聊天記錄",
+  "@msgpinBarMore": {
+    "description": "msgpinBarMore",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChip": {
+    "description": "msgreactChip",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChipMine": {
+    "description": "msgreactChipMine",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreate": "發起投票",
+  "pollQuestion": "投票問題",
+  "pollOption": "選項 {number}",
+  "pollAddOption": "新增選項",
+  "pollRemoveOption": "刪除選項",
+  "pollModeSingle": "單選",
+  "pollModeMultiple": "多選",
+  "pollModeSingleHint": "參與者只能選擇一項。",
+  "pollModeMultipleHint": "參與者可以選擇多項。",
+  "pollCancel": "取消",
+  "pollSubmit": "投票",
+  "pollSubmitting": "提交中…",
+  "pollRevoke": "撤銷投票",
+  "pollClose": "結束投票",
+  "pollClosed": "已結束",
+  "pollRetry": "重試",
+  "pollLoadFailed": "投票載入失敗",
+  "pollActionFailed": "操作失敗，請重試",
+  "pollCreateFailed": "建立失敗，請重試",
+  "pollInvalid": "請填寫問題和至少兩個有效選項",
+  "@pollOption": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreateUncertain": "建立結果尚未確認，請關閉視窗並檢查聊天記錄，避免重複建立。",
+  "attachDropVirtualUnsupported": "此來源的虛擬檔案暫不支援直接拖入，請先儲存到本地，再拖入或選擇檔案。",
+  "voiceIssueNoInputDevice": "未檢測到可用麥克風，請連線麥克風並檢查系統錄音權限後重試。",
+  "navMore": "更多",
+  "navSettings": "設定",
+  "authPasswordLoginTab": "密碼登入",
+  "authLoginButton": "登入帳號",
+  "contactsDetailMore": "更多操作",
+  "contactsRequestGreeting": "打招呼：",
+  "netDiagTitle": "網路診斷",
+  "netDiagLink": "檢視網路診斷",
+  "netDiagCopy": "複製診斷資訊",
+  "netDiagIntro": "如果一直連不上，請複製下面的資訊發給技術支援，裡面不含帳號、密碼和聊天內容。",
+  "netStatusConnecting": "連線中…",
+  "netStatusUnreachable": "無法連線伺服器，正在重試",
+  "netStatusProxied": "已透過代理 {proxy} 連線",
+  "@netStatusProxied": {
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netProxyTitle": "代理設定",
+  "netProxyAuto": "自動",
+  "netProxyDirect": "直連",
+  "netProxyManual": "手動代理",
+  "netProxyHint": "主機:埠，例如 127.0.0.1:7890",
+  "netProxyInvalid": "請輸入正確的“主機:埠”",
+  "netProxySave": "儲存並檢測",
+  "netProxyNote": "自動：優先直連，直連不通且系統設定了代理時改用系統代理。僅支援 HTTP 代理；PAC 指令碼和 SOCKS 代理暫不支援。",
+  "updateAvailableTitle": "發現新版本 {version}",
+  "@updateAvailableTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloading": "正在下載更新 {percent}",
+  "@updateDownloading": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloadingIndeterminate": "正在下載更新…",
+  "updateReadyTitle": "新版本 {version} 已就緒",
+  "@updateReadyTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateReadyHint": "重啟應用即可完成更新。",
+  "updateRestartNow": "重啟並更新",
+  "updateInstallIncompleteHint": "上次自動更新沒有完成，請按安裝程式的提示手動安裝。",
+  "updateInstallManually": "開啟安裝程式",
+  "updateOpenPackage": "開啟安裝包",
+  "updateDownloadNow": "立即下載",
+  "updateLater": "稍後",
+  "updateInstalling": "正在安裝，應用即將重啟…",
+  "updateMandatoryTitle": "需要更新後才能繼續使用",
+  "updateRetry": "重試",
+  "updateFailNetwork": "無法連線更新伺服器，請檢查網路後重試。",
+  "updateFailNoPackage": "該版本沒有配置安裝包，請聯絡管理員。",
+  "updateFailMissingChecksum": "該版本缺少完整性校驗資訊，已拒絕自動安裝，請聯絡管理員。",
+  "updateFailIntegrity": "安裝包校驗未透過（大小或摘要不符），已丟棄，請重試。",
+  "updateFailStorage": "無法寫入本地磁碟，請檢查磁碟空間和權限。",
+  "updateFailUnsupported": "當前系統暫不支援自動安裝該版本，請聯絡管理員。",
+  "updateFailInstall": "啟動安裝失敗，請重試。",
+  "updateAutoDownloadLabel": "自動下載更新",
+  "updateAutoDownloadHint": "發現新版本後在背景下載，完成後提示你重啟更新。",
+  "groupreqAccessMemberPoll": "允許普通成員發起投票",
+  "groupreqAccessMemberPollHint": "關閉時只有群主和管理員可以發起投票。",
+  "groupreqAccessMemberContactAdmins": "成員可直接聯絡管理員",
+  "groupreqAccessMemberContactAdminsHint": "開啟後，普通成員可點選群主或管理員的頭像直接發訊息",
+  "groupMemberViewProfile": "檢視資料",
+  "groupMemberProfileRestricted": "無權檢視該成員資料",
+  "pollCreateForbidden": "沒有權限：只有群主和管理員可以發起投票",
+  "groupreqTabInviteApprovals": "入群審核",
+  "groupreqTabInviteApprovalsBadge": "入群審核（{count}）",
+  "@groupreqTabInviteApprovalsBadge": {
+    "description": "groupreqTabInviteApprovalsBadge",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqAccessInviteApproval": "邀請成員需管理員審核",
+  "groupreqAccessInviteApprovalHint": "開啟後，普通成員邀請他人時需群主或管理員批准，被邀請的人才會收到邀請。",
+  "invapFilterAll": "全部",
+  "invapEmpty": "暫無入群審核記錄",
+  "invapLoadFailed": "無法載入入群審核",
+  "invapInviter": "邀請人：{name}",
+  "@invapInviter": {
+    "description": "invapInviter",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReason": "拒絕原因：{text}",
+  "@invapRejectReason": {
+    "description": "invapRejectReason",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "invapApprovedHint": "已批准，被邀請的人確認後才會入群。",
+  "invapApproveTitle": "批准邀請 {name} 入群？",
+  "@invapApproveTitle": {
+    "description": "invapApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectTitle": "拒絕邀請 {name} 入群？",
+  "@invapRejectTitle": {
+    "description": "invapRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReasonLabel": "拒絕原因（可選，最多 200 字）",
+  "groupdirInvitePendingApproval": "邀請已提交，等待群主/管理員審核",
+  "groupdirInviteSkipSelf": "不能邀請自己",
+  "groupdirInviteSkipUserNotFound": "使用者不存在",
+  "groupdirInviteSkipAlreadyMember": "對方已是群成員",
+  "groupdirInviteSkipAlreadyPending": "對方已有待審核的邀請",
+  "groupdirInviteSkipAlreadyInvited": "對方已有待確認的邀請",
+  "groupdirInviteSkipUnknown": "部分使用者未能被邀請",
+  "msgactAdminRecall": "收回該訊息",
+  "msgactAdminRecallBody": "收回後，會話裡所有人都會看到“訊息已被管理員收回”，無法恢復。",
+  "msgactAdminRecallForbidden": "沒有權限：群主可收回任何成員的訊息，管理員不能收回群主的訊息",
+  "convRecalledByAdmin": "訊息已被管理員收回",
+  "convRecalledTag": "已收回",
+  "convRecalledByPeer": "對方已收回",
+  "convRecalledBySelf": "你已收回",
+  "convRecalledByAdminMeta": "管理員已收回",
+  "groupMemberLimitFull": "群成員已達到上限",
+  "groupMemberLimitRemaining": "可新增成員數量超出上限，僅剩 {count} 個名額",
+  "@groupMemberLimitRemaining": {
+    "description": "Group member limit: remaining spots",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "convFriendEstablished": "你與 {name} 已成為好友，開始聊天吧！",
+  "@convFriendEstablished": {
+    "description": "Localized form of the fixed server system message sent when a friend request is accepted.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementUpdated": "{name} 更新了群組公告",
+  "@convGroupAnnouncementUpdated": {
+    "description": "Localized form of the fixed server system message sent when a group admin publishes or edits the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementDeleted": "{name} 刪除了群組公告",
+  "@convGroupAnnouncementDeleted": {
+    "description": "Localized form of the fixed server system message sent when a group admin removes the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementView": "檢視",
+  "@convGroupAnnouncementView": {
+    "description": "Link after the announcement-updated system message that opens the group announcement."
+  },
+  "convPoll": "投票",
+  "chatPrivateFallback": "私聊",
+  "chatFavoriteTitle": "收藏夾",
+  "semanticsListSeparator": "，",
+  "semanticsSentenceSeparator": "。",
+  "groupNamesSeparator": "、",
+  "outgoingPreparing": "準備中…",
+  "@outgoingPreparing": {
+    "description": "Upload bubble: preparing before transfer."
+  },
+  "outgoingQueued": "排隊等待上傳",
+  "@outgoingQueued": {
+    "description": "Upload bubble: waiting for a free upload slot."
+  },
+  "outgoingFinishing": "正在完成…",
+  "@outgoingFinishing": {
+    "description": "Upload bubble: bytes are sent, finalizing on the server."
+  },
+  "outgoingWaiting": "等待傳送…",
+  "@outgoingWaiting": {
+    "description": "Upload bubble: uploaded, waiting for earlier items to be sent first."
+  },
+  "outgoingPosting": "正在傳送…",
+  "@outgoingPosting": {
+    "description": "Upload bubble: the message is being sent."
+  },
+  "outgoingEta": "剩餘約 {time}",
+  "@outgoingEta": {
+    "description": "Upload bubble: estimated remaining time, e.g. \"0:42\".",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingFailed": "傳送失敗",
+  "@outgoingFailed": {
+    "description": "Upload bubble: title when the upload or send failed."
+  },
+  "outgoingRetry": "重試",
+  "@outgoingRetry": {
+    "description": "Upload bubble: retry button."
+  },
+  "outgoingDelete": "刪除",
+  "@outgoingDelete": {
+    "description": "Upload bubble: delete a failed item."
+  },
+  "outgoingCancel": "取消上傳",
+  "@outgoingCancel": {
+    "description": "Upload bubble: cancel button tooltip."
+  },
+  "outgoingUncertain": "可能已經發出，請先檢視會話，確認沒有再重新傳送。",
+  "@outgoingUncertain": {
+    "description": "Upload bubble: the send may have succeeded; do not retry blindly."
+  },
+  "outgoingPostFailed": "訊息傳送失敗：{reason}",
+  "@outgoingPostFailed": {
+    "description": "Upload bubble: the file uploaded but the message could not be sent.",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingSendOriginal": "原圖傳送",
+  "@outgoingSendOriginal": {
+    "description": "Attachment tray: send images without compression."
+  },
+  "outgoingSendOriginalHint": "預設壓縮到長邊 1600 畫素以加快傳送",
+  "@outgoingSendOriginalHint": {
+    "description": "Attachment tray: explains default image compression."
+  },
+  "mediaFailureTooLargeLimit": "檔案超過大小上限（{limit}）",
+  "@mediaFailureTooLargeLimit": {
+    "description": "Pre-check: a single file is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTotalTooLargeLimit": "附件總大小超過上限（{limit}）",
+  "@mediaFailureTotalTooLargeLimit": {
+    "description": "Pre-check: total attachment size is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTooManyLimit": "一條訊息最多 {limit} 個附件",
+  "@mediaFailureTooManyLimit": {
+    "description": "Pre-check: too many attachments; shows the maximum count.",
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonCannotEdit": "當前無法編輯這條訊息",
+  "reasonEmptyMessage": "訊息內容不能為空",
+  "reasonWaitPreviousAction": "請等待上一個操作完成",
+  "reasonCannotRecall": "當前無法收回這條訊息",
+  "reasonCannotForward": "當前無法轉寄這條訊息",
+  "reasonCannotFavorite": "當前無法收藏這條訊息",
+  "reasonCannotClearHistory": "當前無法清空聊天記錄",
+  "reasonCannotPin": "當前無法置頂這條訊息",
+  "reasonCannotReact": "當前無法回應這條訊息",
+  "reasonCannotSendAttachment": "當前無法傳送附件",
+  "reasonWaitPreviousSend": "請等待上一條訊息傳送完成",
+  "reasonAttachTranslationMismatch": "附件與已準備的翻譯不匹配，未傳送",
+  "reasonSendIntentCancelled": "傳送意圖已取消",
+  "reasonQuoteMismatch": "引用與已凍結的傳送意圖不匹配",
+  "reasonSessionChangedOrCancelled": "帳號會話已變更或傳送已取消",
+  "reasonTranslationSaveFailed": "無法儲存傳送翻譯，未傳送附件",
+  "reasonConversationClosed": "會話已關閉",
+  "reasonTranslationPrepareFailed": "傳送翻譯準備失敗，請重試",
+  "netRptTitle": "Chatly 網路診斷",
+  "netRptTime": "時間(UTC)：{value}",
+  "@netRptTime": {
+    "description": "netRptTime",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptEnvironment": "環境：{value}",
+  "@netRptEnvironment": {
+    "description": "netRptEnvironment",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptApiHost": "API 主機：{value}",
+  "@netRptApiHost": {
+    "description": "netRptApiHost",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOs": "系統：{value}",
+  "@netRptOs": {
+    "description": "netRptOs",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOsLocale": "系統語言：{value}",
+  "@netRptOsLocale": {
+    "description": "netRptOsLocale",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptProxyEnv": "代理環境變數：{value}",
+  "@netRptProxyEnv": {
+    "description": "netRptProxyEnv",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptRecent": "最近請求（新→舊，最多 {count} 條）：",
+  "@netRptRecent": {
+    "description": "netRptRecent",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "netRptNoRecords": "（暫無記錄）",
+  "netRptFailed": "失敗 {cause}",
+  "@netRptFailed": {
+    "description": "netRptFailed",
+    "placeholders": {
+      "cause": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptNotSet": "未設定",
+  "netRptSet": "已設定 {names}",
+  "@netRptSet": {
+    "description": "netRptSet",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptUnknown": "未知",
+  "netRptListSeparator": "；",
+  "netCauseTimeout": "連線超時",
+  "netCauseDns": "域名解析失敗",
+  "netCauseConnectionRefused": "連線被拒絕",
+  "netCauseConnectionReset": "連線被重置",
+  "netCauseUnreachable": "網路不可達",
+  "netCauseTlsCertificate": "TLS 證書校驗失敗",
+  "netCauseTlsHandshake": "TLS 握手失敗",
+  "netCauseProxy": "代理錯誤",
+  "netCauseUnknown": "未知網路錯誤",
+  "netRouteDirect": "直連",
+  "netRouteProxy": "代理 {proxy}",
+  "@netRouteProxy": {
+    "description": "netRouteProxy",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteInvalidProxy": "（無效代理）",
+  "netRouteModeAuto": "自動",
+  "netRouteModeDirect": "強制直連",
+  "netRouteModeManual": "手動代理 {proxy}",
+  "@netRouteModeManual": {
+    "description": "netRouteModeManual",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteManualUnset": "（未填寫）",
+  "netRouteLine": "出口：{route}（模式：{mode}）",
+  "@netRouteLine": {
+    "description": "netRouteLine",
+    "placeholders": {
+      "route": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteSystemProxyLine": "系統代理：{value}",
+  "@netRouteSystemProxyLine": {
+    "description": "netRouteSystemProxyLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteProbeNone": "出口探測：尚未執行",
+  "netRouteProbeLine": "出口探測：{value}",
+  "@netRouteProbeLine": {
+    "description": "netRouteProbeLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netProbeOk": "{label}：可用（HTTP {status}，{ms}ms）",
+  "@netProbeOk": {
+    "description": "netProbeOk",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "status": {
+        "type": "int"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netProbeFail": "{label}：不可用（{cause}，{ms}ms）",
+  "@netProbeFail": {
+    "description": "netProbeFail",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "cause": {
+        "type": "String"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netSysProxyEnabled": "已啟用 {source} 代理 {summary}{extra}",
+  "@netSysProxyEnabled": {
+    "description": "netSysProxyEnabled",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      },
+      "extra": {
+        "type": "String"
+      }
+    }
+  },
+  "netSysProxyPacExtra": "，另有 PAC 指令碼（不支援）",
+  "netSysProxyNoUsable": "（無可用 HTTP 代理；SOCKS 等協議及認證代理不支援）",
+  "netSysProxyPacOnly": "僅配置了 PAC 指令碼（客戶端不支援，將直連或使用手動代理）",
+  "netSysProxyNone": "未配置",
+  "reportPickerOpenFailed": "無法開啟檔案選擇器",
+  "desktopStartupDetail": "詳細資訊：{detail}",
+  "@desktopStartupDetail": {
+    "description": "desktopStartupDetail",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "msgReadsTitle": "訊息已讀詳情",
+  "msgReadsReadTab": "已讀 {count}",
+  "@msgReadsReadTab": {
+    "description": "msgReadsReadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsUnreadTab": "未讀 {count}",
+  "@msgReadsUnreadTab": {
+    "description": "msgReadsUnreadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsEmptyRead": "暫無成員已讀",
+  "msgReadsEmptyUnread": "所有成員都已讀",
+  "msgReadsLoadFailed": "已讀名單載入失敗",
+  "msgReadsRetry": "重試",
+  "msgReadsUnavailable": "無法檢視",
+  "presenceOnline": "線上",
+  "presenceLongAgo": "很久以前線上",
+  "presenceJustNow": "剛剛線上",
+  "presenceMinutesAgo": "{count} 分鐘前線上",
+  "@presenceMinutesAgo": {
+    "description": "presenceMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceHoursAgo": "{count} 小時前線上",
+  "@presenceHoursAgo": {
+    "description": "presenceHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceYesterdayAt": "昨天 {time} 線上",
+  "@presenceYesterdayAt": {
+    "description": "presenceYesterdayAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "presenceDateAt": "{date} 線上",
+  "@presenceDateAt": {
+    "description": "presenceDateAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "peerHistoryCleared": "對方已清空聊天記錄",
+  "@peerHistoryCleared": {
+    "description": "peerHistoryCleared"
+  },
+  "peerRemovedYou": "對方已刪除你",
+  "@peerRemovedYou": {
+    "description": "peerRemovedYou"
+  },
+  "peerRemovedEvent": "對方已將你刪除",
+  "@peerRemovedEvent": {
+    "description": "peerRemovedEvent"
+  },
+  "v4AccentTelegram": "天空藍",
+  "@v4AccentTelegram": {
+    "description": "v4 主色名：天空蓝 telegram"
+  },
+  "v4AccentChatly": "湖水青",
+  "@v4AccentChatly": {
+    "description": "v4 主色名：湖水青 chatly"
+  },
+  "v4AccentViolet": "紫羅蘭",
+  "@v4AccentViolet": {
+    "description": "v4 主色名：紫罗兰 violet"
+  },
+  "v4AccentPink": "櫻粉",
+  "@v4AccentPink": {
+    "description": "v4 主色名：樱粉 pink"
+  },
+  "v4AccentOrange": "暖橙",
+  "@v4AccentOrange": {
+    "description": "v4 主色名：暖橙 orange"
+  },
+  "v4AccentGreen": "翠綠",
+  "@v4AccentGreen": {
+    "description": "v4 主色名：翠绿 green"
+  },
+  "v4AccentIndigo": "靛藍",
+  "@v4AccentIndigo": {
+    "description": "v4 主色名：靛蓝 indigo"
+  },
+  "v4AccentRose": "胭紅",
+  "@v4AccentRose": {
+    "description": "v4 主色名：胭红 rose"
+  },
+  "v4AccentGraphite": "石墨",
+  "@v4AccentGraphite": {
+    "description": "v4 主色名：石墨 graphite"
+  },
+  "v4FontScaleSmall": "小",
+  "@v4FontScaleSmall": {
+    "description": "v4 字号档位：小"
+  },
+  "v4FontScaleStandard": "標準",
+  "@v4FontScaleStandard": {
+    "description": "v4 字号档位：标准（默认）"
+  },
+  "v4FontScaleLarge": "大",
+  "@v4FontScaleLarge": {
+    "description": "v4 字号档位：大"
+  },
+  "v4FontScaleExtraLarge": "特大",
+  "@v4FontScaleExtraLarge": {
+    "description": "v4 字号档位：特大"
+  },
+  "v4FolderPrivate": "私聊",
+  "@v4FolderPrivate": {
+    "description": "v4 外壳左侧分组栏：私聊分组"
+  },
+  "v4FolderGroups": "群組",
+  "@v4FolderGroups": {
+    "description": "v4 外壳左侧分组栏：群组分组"
+  },
+  "v4FolderCustomers": "客戶",
+  "@v4FolderCustomers": {
+    "description": "v4 外壳左侧分组栏：客户分组（设了好友备注的私聊）"
+  },
+  "v4FolderArchive": "歸檔",
+  "@v4FolderArchive": {
+    "description": "v4 外壳左侧分组栏：归档分组"
+  },
+  "v4FolderEmptyTitle": "這個分組還沒有聊天",
+  "@v4FolderEmptyTitle": {
+    "description": "v4 分组里没有会话时的空态标题"
+  },
+  "v4FolderEmptyDescription": "符合分組條件的聊天會自動出現在這裡",
+  "@v4FolderEmptyDescription": {
+    "description": "v4 分组空态说明"
+  },
+  "v4ArchiveEmptyTitle": "沒有已歸檔的聊天",
+  "@v4ArchiveEmptyTitle": {
+    "description": "v4 归档分组空态标题"
+  },
+  "v4ShellMenu": "選單",
+  "@v4ShellMenu": {
+    "description": "v4 外壳左上角菜单按钮的名称（打开侧边菜单）"
+  },
+  "v4MenuNightMode": "夜間模式",
+  "@v4MenuNightMode": {
+    "description": "v4 侧边菜单：夜间模式开关"
+  },
+  "v4MenuVersion": "版本 {version}",
+  "@v4MenuVersion": {
+    "description": "v4 侧边菜单页脚：当前版本号",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MenuAbout": "關於",
+  "@v4MenuAbout": {
+    "description": "v4 侧边菜单页脚：打开「关于」"
+  },
+  "v4AppearanceTheme": "主題",
+  "@v4AppearanceTheme": {
+    "description": "v4 外观弹窗：主题（浅色/深色/跟随系统）小标题"
+  },
+  "v4AppearanceAccent": "主色",
+  "@v4AppearanceAccent": {
+    "description": "v4 外观弹窗：主色小标题"
+  },
+  "v4AppearanceFontSize": "字號",
+  "@v4AppearanceFontSize": {
+    "description": "v4 外观弹窗：字号小标题"
+  },
+  "v4MenuProfile": "我的資料",
+  "@v4MenuProfile": {
+    "description": "v4 侧边菜单：我的资料（打开设置里的个人资料）"
+  },
+  "v4MenuNewGroup": "新建群組",
+  "@v4MenuNewGroup": {
+    "description": "v4 侧边菜单：新建群组（打开发起群聊弹窗）"
+  },
+  "v4ChatMarkUnread": "標為未讀",
+  "@v4ChatMarkUnread": {
+    "description": "v4 会话行右键菜单：标为未读"
+  },
+  "v4ChatMarkRead": "標為已讀",
+  "@v4ChatMarkRead": {
+    "description": "v4 会话行右键菜单：标为已读"
+  },
+  "v4ChatReadAll": "全部已讀",
+  "@v4ChatReadAll": {
+    "description": "v4 会话列新建菜单：全部已读"
+  },
+  "v4ChatCompose": "新建",
+  "@v4ChatCompose": {
+    "description": "v4 会话列顶部铅笔按钮的提示"
+  },
+  "v4ChatUnreadDivider": "未讀訊息",
+  "@v4ChatUnreadDivider": {
+    "description": "v4 聊天区未读分隔线"
+  },
+  "v4ChatUpdateApp": "更新 Chatly",
+  "@v4ChatUpdateApp": {
+    "description": "v4 会话列底部的更新按钮（安装包已就绪）"
+  },
+  "v4ChatSavedSubtitle": "僅自己可見",
+  "@v4ChatSavedSubtitle": {
+    "description": "v4 聊天区顶栏：收藏夹的副标题"
+  },
+  "v4ChatForwardedFrom": "轉寄自 {name}",
+  "@v4ChatForwardedFrom": {
+    "description": "v4 气泡顶部的转发来源",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatTranslationLabel": "譯",
+  "@v4ChatTranslationLabel": {
+    "description": "v4 气泡译文块的小标签"
+  },
+  "v4ChatMembers": "{count} 位成員",
+  "@v4ChatMembers": {
+    "description": "v4 聊天区顶栏：群聊副标题（成员数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4MsgViewImage": "檢視圖片",
+  "@v4MsgViewImage": {
+    "description": "v4 消息菜单：查看图片"
+  },
+  "v4MsgNoReaders": "暫無人已讀",
+  "@v4MsgNoReaders": {
+    "description": "v4 消息菜单：群聊本人消息暂无人已读"
+  },
+  "v4MsgReadTime": "已讀時間",
+  "@v4MsgReadTime": {
+    "description": "v4 消息菜单与右侧面板：私聊已读时间"
+  },
+  "v4MsgDelete": "刪除",
+  "@v4MsgDelete": {
+    "description": "v4 消息菜单：删除发送失败的消息（仅本机）"
+  },
+  "v4MsgCtrlClick": "Ctrl+單擊",
+  "@v4MsgCtrlClick": {
+    "description": "v4 消息菜单：选择项的快捷键提示"
+  },
+  "v4SelectTitle": "選擇訊息",
+  "@v4SelectTitle": {
+    "description": "v4 多选顶栏：尚未选择"
+  },
+  "v4SelectCount": "已選擇 {count} 條訊息",
+  "@v4SelectCount": {
+    "description": "v4 多选顶栏：已选条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdTitle": "轉寄給…",
+  "@v4FwdTitle": {
+    "description": "v4 转发弹窗标题"
+  },
+  "v4FwdSearch": "搜尋聊天",
+  "@v4FwdSearch": {
+    "description": "v4 转发弹窗：搜索框占位"
+  },
+  "v4FwdNoMatch": "沒有找到聊天",
+  "@v4FwdNoMatch": {
+    "description": "v4 转发弹窗：无匹配"
+  },
+  "v4FwdNoMatchHint": "換個名字或備註試試",
+  "@v4FwdNoMatchHint": {
+    "description": "v4 转发弹窗：无匹配说明"
+  },
+  "v4FwdOne": "轉寄訊息",
+  "@v4FwdOne": {
+    "description": "v4 转发弹窗底部：转发一条"
+  },
+  "v4FwdMany": "轉寄 {count} 條訊息",
+  "@v4FwdMany": {
+    "description": "v4 转发弹窗底部：转发多条",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdNote": "新增留言（可選）",
+  "@v4FwdNote": {
+    "description": "v4 转发弹窗：附言输入框占位"
+  },
+  "v4FwdSend": "傳送",
+  "@v4FwdSend": {
+    "description": "v4 转发弹窗：发送"
+  },
+  "v4FwdSendCount": "傳送 ({count})",
+  "@v4FwdSendCount": {
+    "description": "v4 转发弹窗：发送给多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdDoneMany": "已轉寄給 {count} 個聊天",
+  "@v4FwdDoneMany": {
+    "description": "v4 转发完成：多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdRemove": "移除",
+  "@v4FwdRemove": {
+    "description": "v4 转发弹窗：已选会话标签的移除提示"
+  },
+  "v4PinnedIndex": "置頂訊息 #{index}",
+  "@v4PinnedIndex": {
+    "description": "v4 置顶条：多条置顶时的序号",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsCountTitle": "置頂訊息 · {count}",
+  "@v4PinsCountTitle": {
+    "description": "v4 置顶列表侧栏标题（带条数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsEmpty": "沒有置頂訊息",
+  "@v4PinsEmpty": {
+    "description": "v4 置顶列表侧栏：空态标题"
+  },
+  "v4PinsEmptyHint": "在訊息上右鍵選擇“置頂”，重要訊息會固定在聊天頂部",
+  "@v4PinsEmptyHint": {
+    "description": "v4 置顶列表侧栏：空态说明"
+  },
+  "v4PinsUnpinAll": "取消全部置頂",
+  "@v4PinsUnpinAll": {
+    "description": "v4 置顶列表侧栏：取消全部置顶"
+  },
+  "v4SearchTitle": "搜尋訊息",
+  "@v4SearchTitle": {
+    "description": "v4 会话内搜索侧栏标题"
+  },
+  "v4SearchHint": "在此聊天中搜尋",
+  "@v4SearchHint": {
+    "description": "v4 会话内搜索：输入框占位"
+  },
+  "v4SearchPrompt": "搜尋此聊天",
+  "@v4SearchPrompt": {
+    "description": "v4 会话内搜索：未输入时的标题"
+  },
+  "v4SearchPromptBody": "輸入關鍵詞查詢與 {name} 的訊息",
+  "@v4SearchPromptBody": {
+    "description": "v4 会话内搜索：未输入时的说明",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchNoResult": "未找到相關訊息",
+  "@v4SearchNoResult": {
+    "description": "v4 会话内搜索：无结果标题"
+  },
+  "v4SearchNoResultBody": "沒有包含“{query}”的訊息，換個關鍵詞試試",
+  "@v4SearchNoResultBody": {
+    "description": "v4 会话内搜索：无结果说明",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchCount": "找到 {count} 條結果",
+  "@v4SearchCount": {
+    "description": "v4 会话内搜索：结果条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ReadsTitle": "已讀詳情",
+  "@v4ReadsTitle": {
+    "description": "v4 已读详情侧栏标题（群聊）"
+  },
+  "v4ReadsSentAt": "{time} 傳送",
+  "@v4ReadsSentAt": {
+    "description": "v4 已读详情：消息发送时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsReadAt": "{time} 已讀",
+  "@v4ReadsReadAt": {
+    "description": "v4 已读详情：成员已读时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsRead": "已讀",
+  "@v4ReadsRead": {
+    "description": "v4 已读时间（私聊）：分段标题已读"
+  },
+  "v4ReadsUnread": "未讀",
+  "@v4ReadsUnread": {
+    "description": "v4 已读详情：未读"
+  },
+  "v4ReadsDelivered": "已送達，對方尚未檢視",
+  "@v4ReadsDelivered": {
+    "description": "v4 已读时间（私聊）：已送达未读"
+  },
+  "v4ViewerZoomOut": "縮小",
+  "@v4ViewerZoomOut": {
+    "description": "v4 媒体查看器：缩小"
+  },
+  "v4ViewerLocate": "定位到訊息",
+  "@v4ViewerLocate": {
+    "description": "v4 媒体查看器与置顶列表：定位到消息"
+  },
+  "v4PanelClose": "關閉",
+  "@v4PanelClose": {
+    "description": "v4 右侧面板与弹窗：关闭"
+  },
+  "v4AppearanceChat": "聊天",
+  "@v4AppearanceChat": {
+    "description": "v4AppearanceChat"
+  },
+  "v4AppearanceBigEmoji": "大表情動畫",
+  "@v4AppearanceBigEmoji": {
+    "description": "v4AppearanceBigEmoji"
+  },
+  "v4AppearanceBigEmojiHint": "1–3 個表情的訊息放大並播放動效",
+  "@v4AppearanceBigEmojiHint": {
+    "description": "v4AppearanceBigEmojiHint"
+  },
+  "v4AppearanceLinkPreview": "顯示連結預覽",
+  "@v4AppearanceLinkPreview": {
+    "description": "v4AppearanceLinkPreview"
+  },
+  "v4AppearanceLinkPreviewHint": "連結下方顯示網頁標題與縮圖，輸入時可預覽",
+  "@v4AppearanceLinkPreviewHint": {
+    "description": "v4AppearanceLinkPreviewHint"
+  },
+  "v4EmojiCategorySmileys": "笑臉與情緒",
+  "@v4EmojiCategorySmileys": {
+    "description": "v4EmojiCategorySmileys"
+  },
+  "v4EmojiCategoryPeople": "手勢與人物",
+  "@v4EmojiCategoryPeople": {
+    "description": "v4EmojiCategoryPeople"
+  },
+  "v4EmojiCategorySymbols": "符號與物件",
+  "@v4EmojiCategorySymbols": {
+    "description": "v4EmojiCategorySymbols"
+  },
+  "v4EmojiRecent": "最近使用",
+  "@v4EmojiRecent": {
+    "description": "v4EmojiRecent"
+  },
+  "v4EmojiAndStickers": "表情與貼圖",
+  "@v4EmojiAndStickers": {
+    "description": "v4EmojiAndStickers"
+  },
+  "v4StickerTab": "貼圖",
+  "@v4StickerTab": {
+    "description": "v4StickerTab"
+  },
+  "v4StickerLoadFailed": "貼圖載入失敗",
+  "@v4StickerLoadFailed": {
+    "description": "v4StickerLoadFailed"
+  },
+  "v4StickerEmpty": "還沒有新增貼圖",
+  "@v4StickerEmpty": {
+    "description": "v4StickerEmpty"
+  },
+  "v4StickerSend": "傳送貼圖",
+  "@v4StickerSend": {
+    "description": "v4StickerSend"
+  },
+  "v4StickerTapToSend": "點選直接傳送",
+  "@v4StickerTapToSend": {
+    "description": "v4StickerTapToSend"
+  },
+  "v4StickerSendFailed": "貼圖傳送失敗，請重試",
+  "@v4StickerSendFailed": {
+    "description": "v4StickerSendFailed"
+  },
+  "v4StickerOriginChatOnly": "只能在原會話傳送",
+  "@v4StickerOriginChatOnly": {
+    "description": "Desktop: tooltip / toast on a greyed-out sticker that belongs to another chat (its file key is bound to that chat)."
+  },
+  "v4MacMenuAbout": "關於 {app}",
+  "@v4MacMenuAbout": {
+    "description": "Desktop macOS standard app menu item (About); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuSettings": "設定…",
+  "@v4MacMenuSettings": {
+    "description": "Desktop macOS standard app menu item (Settings); use the system's own menu wording."
+  },
+  "v4MacMenuHide": "隱藏 {app}",
+  "@v4MacMenuHide": {
+    "description": "Desktop macOS standard app menu item (Hide); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuHideOthers": "隱藏其他",
+  "@v4MacMenuHideOthers": {
+    "description": "Desktop macOS standard app menu item (HideOthers); use the system's own menu wording."
+  },
+  "v4MacMenuShowAll": "顯示全部",
+  "@v4MacMenuShowAll": {
+    "description": "Desktop macOS standard app menu item (ShowAll); use the system's own menu wording."
+  },
+  "v4MacMenuEdit": "編輯",
+  "@v4MacMenuEdit": {
+    "description": "Desktop macOS standard app menu item (Edit); use the system's own menu wording."
+  },
+  "v4MacMenuUndo": "還原",
+  "@v4MacMenuUndo": {
+    "description": "Desktop macOS standard app menu item (Undo); use the system's own menu wording."
+  },
+  "v4MacMenuRedo": "重做",
+  "@v4MacMenuRedo": {
+    "description": "Desktop macOS standard app menu item (Redo); use the system's own menu wording."
+  },
+  "v4MacMenuCut": "剪下",
+  "@v4MacMenuCut": {
+    "description": "Desktop macOS standard app menu item (Cut); use the system's own menu wording."
+  },
+  "v4MacMenuCopy": "拷貝",
+  "@v4MacMenuCopy": {
+    "description": "Desktop macOS standard app menu item (Copy); use the system's own menu wording."
+  },
+  "v4MacMenuPaste": "貼上",
+  "@v4MacMenuPaste": {
+    "description": "Desktop macOS standard app menu item (Paste); use the system's own menu wording."
+  },
+  "v4MacMenuSelectAll": "全選",
+  "@v4MacMenuSelectAll": {
+    "description": "Desktop macOS standard app menu item (SelectAll); use the system's own menu wording."
+  },
+  "v4MacMenuWindow": "視窗",
+  "@v4MacMenuWindow": {
+    "description": "Desktop macOS standard app menu item (Window); use the system's own menu wording."
+  },
+  "v4MacMenuMinimize": "縮到最小",
+  "@v4MacMenuMinimize": {
+    "description": "Desktop macOS standard app menu item (Minimize); use the system's own menu wording."
+  },
+  "v4MacMenuZoom": "縮放",
+  "@v4MacMenuZoom": {
+    "description": "Desktop macOS standard app menu item (Zoom); use the system's own menu wording."
+  },
+  "v4MacMenuClose": "關閉視窗",
+  "@v4MacMenuClose": {
+    "description": "Desktop macOS standard app menu item (Close); use the system's own menu wording."
+  },
+  "v4SetMenuBarIcon": "在選單列顯示圖示",
+  "@v4SetMenuBarIcon": {
+    "description": "Desktop macOS: notification settings switch that shows or hides the app icon in the menu bar (status item with unread dot and a small menu)."
+  },
+  "v4SetEmojiAnim": "大表情動畫",
+  "@v4SetEmojiAnim": {
+    "description": "Desktop settings, chat page: switch for playing large animated emoji; off shows still images."
+  },
+  "v4SetEmojiAnimHint": "關閉後大表情顯示為靜態圖，可減少閒置時的 CPU 佔用。僅作用於本機。",
+  "@v4SetEmojiAnimHint": {
+    "description": "Desktop settings, chat page: hint under the large emoji animation switch."
+  },
+  "v4GsearchViewAll": "查看全部搜尋結果",
+  "@v4GsearchViewAll": {
+    "description": "Desktop chat list: button under the list while the search box has text; opens the global search (chats, contacts, messages)."
+  },
+  "v4AttachPhotoOrVideo": "圖片或影片",
+  "@v4AttachPhotoOrVideo": {
+    "description": "v4AttachPhotoOrVideo"
+  },
+  "v4AttachFile": "檔案",
+  "@v4AttachFile": {
+    "description": "v4AttachFile"
+  },
+  "v4AttachDropHint": "也可以把檔案直接拖到聊天區",
+  "@v4AttachDropHint": {
+    "description": "v4AttachDropHint"
+  },
+  "v4LinkPreviewLoading": "正在取得連結預覽…",
+  "@v4LinkPreviewLoading": {
+    "description": "v4LinkPreviewLoading"
+  },
+  "v4LinkPreviewLabel": "連結預覽",
+  "@v4LinkPreviewLabel": {
+    "description": "v4LinkPreviewLabel"
+  },
+  "v4LinkPreviewRemove": "不顯示預覽",
+  "@v4LinkPreviewRemove": {
+    "description": "v4LinkPreviewRemove"
+  },
+  "v4VoiceHint": "Esc 取消 · Enter 傳送",
+  "@v4VoiceHint": {
+    "description": "v4VoiceHint"
+  },
+  "presenceRecently": "最近線上",
+  "@presenceRecently": {
+    "description": "v4 联系人（T028）：presenceRecently"
+  },
+  "presenceWithinWeek": "一週內線上",
+  "@presenceWithinWeek": {
+    "description": "v4 联系人（T028）：presenceWithinWeek"
+  },
+  "presenceWithinMonth": "一個月內線上",
+  "@presenceWithinMonth": {
+    "description": "v4 联系人（T028）：presenceWithinMonth"
+  },
+  "v4ContactsAccept": "接受",
+  "@v4ContactsAccept": {
+    "description": "v4 联系人（T028）：v4ContactsAccept"
+  },
+  "v4ContactsAddFriend": "新增好友",
+  "@v4ContactsAddFriend": {
+    "description": "v4 联系人（T028）：v4ContactsAddFriend"
+  },
+  "v4ContactsBack": "返回",
+  "@v4ContactsBack": {
+    "description": "v4 联系人（T028）：v4ContactsBack"
+  },
+  "v4ContactsBio": "簡介",
+  "@v4ContactsBio": {
+    "description": "v4 联系人（T028）：v4ContactsBio"
+  },
+  "v4ContactsBlock": "封鎖",
+  "@v4ContactsBlock": {
+    "description": "v4 联系人（T028）：v4ContactsBlock"
+  },
+  "v4ContactsBlockBody": "封鎖後對方無法新增你為好友，也不能和你新建私聊。可在 聯絡人 → 封鎖名單 中解除。",
+  "@v4ContactsBlockBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockBody"
+  },
+  "v4ContactsBlockTitle": "封鎖 {name}？",
+  "@v4ContactsBlockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsBlockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlocked": "封鎖名單",
+  "@v4ContactsBlocked": {
+    "description": "v4 联系人（T028）：v4ContactsBlocked"
+  },
+  "v4ContactsBlockedAt": "{date} 封鎖",
+  "@v4ContactsBlockedAt": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlockedEmpty": "封鎖名單為空",
+  "@v4ContactsBlockedEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmpty"
+  },
+  "v4ContactsBlockedEmptyBody": "你封鎖的使用者會顯示在這裡。在使用者資料中可以封鎖對方。",
+  "@v4ContactsBlockedEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmptyBody"
+  },
+  "v4ContactsBlockedHint": "被封鎖的使用者無法新增你為好友，也不能和你新建私聊；對方仍可能透過轉寄或群組發來訊息。",
+  "@v4ContactsBlockedHint": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedHint"
+  },
+  "v4ContactsBlockedSection": "已封鎖 · {count}",
+  "@v4ContactsBlockedSection": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsBlockedTag": "已封鎖",
+  "@v4ContactsBlockedTag": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedTag"
+  },
+  "v4ContactsBlockedToast": "已封鎖 {name}",
+  "@v4ContactsBlockedToast": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsByPhone": "手機號碼",
+  "@v4ContactsByPhone": {
+    "description": "v4 联系人（T028）：v4ContactsByPhone"
+  },
+  "v4ContactsByUsername": "使用者名稱",
+  "@v4ContactsByUsername": {
+    "description": "v4 联系人（T028）：v4ContactsByUsername"
+  },
+  "v4ContactsCannotAdd": "無法新增",
+  "@v4ContactsCannotAdd": {
+    "description": "v4 联系人（T028）：v4ContactsCannotAdd"
+  },
+  "v4ContactsCopied": "已複製",
+  "@v4ContactsCopied": {
+    "description": "v4 联系人（T028）：v4ContactsCopied"
+  },
+  "v4ContactsDeleteBody": "刪除後對方會從你的聯絡人中移除，需要重新申請才能恢復好友關係。對方不會收到通知。",
+  "@v4ContactsDeleteBody": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteBody"
+  },
+  "v4ContactsDeleteTitle": "刪除好友 {name}？",
+  "@v4ContactsDeleteTitle": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsDeleted": "已刪除好友 {name}",
+  "@v4ContactsDeleted": {
+    "description": "v4 联系人（T028）：v4ContactsDeleted",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsEmptyBody": "透過手機號碼或使用者名稱新增好友後，他們會顯示在這裡。",
+  "@v4ContactsEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsEmptyBody"
+  },
+  "v4ContactsInBlacklist": "已加入封鎖名單",
+  "@v4ContactsInBlacklist": {
+    "description": "v4 联系人（T028）：v4ContactsInBlacklist"
+  },
+  "v4ContactsIncomingCount": "收到的 · {count}",
+  "@v4ContactsIncomingCount": {
+    "description": "v4 联系人（T028）：v4ContactsIncomingCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsNewChat": "新建聊天",
+  "@v4ContactsNewChat": {
+    "description": "v4 联系人（T028）：v4ContactsNewChat"
+  },
+  "v4ContactsNewChatEmpty": "沒有找到聯絡人",
+  "@v4ContactsNewChatEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmpty"
+  },
+  "v4ContactsNewChatEmptyBody": "可以透過“新增好友”按手機號碼或使用者名稱查詢。",
+  "@v4ContactsNewChatEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmptyBody"
+  },
+  "v4ContactsNoMatch": "沒有找到匹配的聯絡人",
+  "@v4ContactsNoMatch": {
+    "description": "v4 联系人（T028）：v4ContactsNoMatch"
+  },
+  "v4ContactsNotFound": "未找到該使用者",
+  "@v4ContactsNotFound": {
+    "description": "v4 联系人（T028）：v4ContactsNotFound"
+  },
+  "v4ContactsNotFoundBody": "請確認手機號碼或使用者名稱是否正確；對方也可能關閉了“透過手機號碼找到我”。",
+  "@v4ContactsNotFoundBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFoundBody"
+  },
+  "v4ContactsNotFriendBody": "新增為好友後可以互相發訊息。",
+  "@v4ContactsNotFriendBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendBody"
+  },
+  "v4ContactsNotFriendTitle": "對方還不是你的好友",
+  "@v4ContactsNotFriendTitle": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendTitle"
+  },
+  "v4ContactsPhoneFreePlaceholder": "完整手機號碼（含國家碼）",
+  "@v4ContactsPhoneFreePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneFreePlaceholder"
+  },
+  "v4ContactsPhoneHint": "國家碼 +{code}，本地 {count} 位",
+  "@v4ContactsPhoneHint": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneIncomplete": "請輸入 {count} 位本地號碼",
+  "@v4ContactsPhoneIncomplete": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneIncomplete",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneInvalid": "請輸入數字手機號碼",
+  "@v4ContactsPhoneInvalid": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneInvalid"
+  },
+  "v4ContactsPhoneLabel": "手機號碼",
+  "@v4ContactsPhoneLabel": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneLabel"
+  },
+  "v4ContactsPhonePlaceholder": "{count} 位本地號碼",
+  "@v4ContactsPhonePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhonePlaceholder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneRow": "手機號碼",
+  "@v4ContactsPhoneRow": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneRow"
+  },
+  "v4ContactsPrivacyRejected": "對方的隱私設定不允許新增好友",
+  "@v4ContactsPrivacyRejected": {
+    "description": "v4 联系人（T028）：v4ContactsPrivacyRejected"
+  },
+  "v4ContactsProfileTitle": "使用者資訊",
+  "@v4ContactsProfileTitle": {
+    "description": "v4 联系人（T028）：v4ContactsProfileTitle"
+  },
+  "v4ContactsRemarkCleared": "已清除備註",
+  "@v4ContactsRemarkCleared": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkCleared"
+  },
+  "v4ContactsRemarkInput": "輸入備註",
+  "@v4ContactsRemarkInput": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkInput"
+  },
+  "v4ContactsRemarkLabel": "備註 · 僅自己可見",
+  "@v4ContactsRemarkLabel": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkLabel"
+  },
+  "v4ContactsRemarkNote": "備註僅自己可見，最多 {count} 字",
+  "@v4ContactsRemarkNote": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkNote",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsRemarkPlaceholder": "新增備註",
+  "@v4ContactsRemarkPlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkPlaceholder"
+  },
+  "v4ContactsRemarkSaved": "備註已儲存",
+  "@v4ContactsRemarkSaved": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkSaved"
+  },
+  "v4ContactsRemarkShort": "備註",
+  "@v4ContactsRemarkShort": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkShort"
+  },
+  "v4ContactsReport": "檢舉",
+  "@v4ContactsReport": {
+    "description": "v4 联系人（T028）：v4ContactsReport"
+  },
+  "v4ContactsRequests": "好友申請",
+  "@v4ContactsRequests": {
+    "description": "v4 联系人（T028）：v4ContactsRequests"
+  },
+  "v4ContactsRequestsEmpty": "暫無好友申請",
+  "@v4ContactsRequestsEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmpty"
+  },
+  "v4ContactsRequestsEmptyIn": "收到的好友申請會顯示在這裡。",
+  "@v4ContactsRequestsEmptyIn": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyIn"
+  },
+  "v4ContactsRequestsEmptyOut": "你發出的好友申請會顯示在這裡。",
+  "@v4ContactsRequestsEmptyOut": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyOut"
+  },
+  "v4ContactsSearchContacts": "搜尋聯絡人",
+  "@v4ContactsSearchContacts": {
+    "description": "v4 联系人（T028）：v4ContactsSearchContacts"
+  },
+  "v4ContactsSearchHint": "搜尋備註、暱稱、使用者名稱或手機號碼",
+  "@v4ContactsSearchHint": {
+    "description": "v4 联系人（T028）：v4ContactsSearchHint"
+  },
+  "v4ContactsSearchSection": "搜尋結果 · {count}",
+  "@v4ContactsSearchSection": {
+    "description": "v4 联系人（T028）：v4ContactsSearchSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSection": "聯絡人 · {count}",
+  "@v4ContactsSection": {
+    "description": "v4 联系人（T028）：v4ContactsSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSelf": "這是你自己 · 編輯資料",
+  "@v4ContactsSelf": {
+    "description": "v4 联系人（T028）：v4ContactsSelf"
+  },
+  "v4ContactsSentWaiting": "已傳送申請 · 等待對方驗證",
+  "@v4ContactsSentWaiting": {
+    "description": "v4 联系人（T028）：v4ContactsSentWaiting"
+  },
+  "v4ContactsStatusAdded": "已新增",
+  "@v4ContactsStatusAdded": {
+    "description": "v4 联系人（T028）：v4ContactsStatusAdded"
+  },
+  "v4ContactsStatusPassed": "已透過",
+  "@v4ContactsStatusPassed": {
+    "description": "v4 联系人（T028）：v4ContactsStatusPassed"
+  },
+  "v4ContactsTagIncoming": "對方請求新增你為好友",
+  "@v4ContactsTagIncoming": {
+    "description": "v4 联系人（T028）：v4ContactsTagIncoming"
+  },
+  "v4ContactsUnblock": "移出封鎖名單",
+  "@v4ContactsUnblock": {
+    "description": "v4 联系人（T028）：v4ContactsUnblock"
+  },
+  "v4ContactsUnblockBody": "解除後對方可以重新新增你為好友、和你新建私聊。",
+  "@v4ContactsUnblockBody": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockBody"
+  },
+  "v4ContactsUnblockShort": "解除",
+  "@v4ContactsUnblockShort": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockShort"
+  },
+  "v4ContactsUnblockTitle": "將 {name} 移出封鎖名單？",
+  "@v4ContactsUnblockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUnblocked": "已將 {name} 移出封鎖名單",
+  "@v4ContactsUnblocked": {
+    "description": "v4 联系人（T028）：v4ContactsUnblocked",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUsernameCopy": "使用者名稱 · 點選複製",
+  "@v4ContactsUsernameCopy": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameCopy"
+  },
+  "v4ContactsUsernameLabel": "使用者名稱",
+  "@v4ContactsUsernameLabel": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameLabel"
+  },
+  "v4ContactsUsernamePlaceholder": "輸入使用者名稱",
+  "@v4ContactsUsernamePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsUsernamePlaceholder"
+  },
+  "v4GroupMutedTag": "禁言",
+  "@v4GroupMutedTag": {
+    "description": "v4 群组（T029）：v4GroupMutedTag"
+  },
+  "v4GrpAddSubmit": "新增（{count}）",
+  "@v4GrpAddSubmit": {
+    "description": "v4 群组（T029）：v4GrpAddSubmit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdded": "已新增 {count} 位成員",
+  "@v4GrpAdded": {
+    "description": "v4 群组（T029）：v4GrpAdded",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdminOnly": "僅群主和管理員可用",
+  "@v4GrpAdminOnly": {
+    "description": "v4 群组（T029）：v4GrpAdminOnly"
+  },
+  "v4GrpAdminOnlyBody": "你在該群中是普通成員，無法進行管理操作。",
+  "@v4GrpAdminOnlyBody": {
+    "description": "v4 群组（T029）：v4GrpAdminOnlyBody"
+  },
+  "v4GrpAnnEdit": "編輯公告",
+  "@v4GrpAnnEdit": {
+    "description": "v4 群组（T029）：v4GrpAnnEdit"
+  },
+  "v4GrpAnnEmptyAdmin": "釋出公告後，成員進入群組時會在頂部看到。",
+  "@v4GrpAnnEmptyAdmin": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyAdmin"
+  },
+  "v4GrpAnnEmptyMember": "管理員還沒有釋出公告。",
+  "@v4GrpAnnEmptyMember": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyMember"
+  },
+  "v4GrpAnnNew": "釋出公告",
+  "@v4GrpAnnNew": {
+    "description": "v4 群组（T029）：v4GrpAnnNew"
+  },
+  "v4GrpAnnPublishBtn": "釋出",
+  "@v4GrpAnnPublishBtn": {
+    "description": "v4 群组（T029）：v4GrpAnnPublishBtn"
+  },
+  "v4GrpAnnPublished": "已釋出",
+  "@v4GrpAnnPublished": {
+    "description": "v4 群组（T029）：v4GrpAnnPublished"
+  },
+  "v4GrpAnnUnset": "未設定",
+  "@v4GrpAnnUnset": {
+    "description": "v4 群组（T029）：v4GrpAnnUnset"
+  },
+  "v4GrpAnnouncementPublish": "釋出群組公告",
+  "@v4GrpAnnouncementPublish": {
+    "description": "v4 群组（T029）：v4GrpAnnouncementPublish"
+  },
+  "v4GrpApplied": "申請已提交，等待管理員審核",
+  "@v4GrpApplied": {
+    "description": "v4 群组（T029）：v4GrpApplied"
+  },
+  "v4GrpApplyBtn": "申請加入",
+  "@v4GrpApplyBtn": {
+    "description": "v4 群组（T029）：v4GrpApplyBtn"
+  },
+  "v4GrpApproveAll": "全部同意",
+  "@v4GrpApproveAll": {
+    "description": "v4 群组（T029）：v4GrpApproveAll"
+  },
+  "v4GrpApproveAllTitle": "同意全部 {count} 條申請？",
+  "@v4GrpApproveAllTitle": {
+    "description": "v4 群组（T029）：v4GrpApproveAllTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpApproveToggle": "入群需要審批",
+  "@v4GrpApproveToggle": {
+    "description": "v4 群组（T029）：v4GrpApproveToggle"
+  },
+  "v4GrpApproveToggleHint": "透過邀請連結加入時需管理員同意",
+  "@v4GrpApproveToggleHint": {
+    "description": "v4 群组（T029）：v4GrpApproveToggleHint"
+  },
+  "v4GrpApprovedAll": "已同意 {count} 條申請",
+  "@v4GrpApprovedAll": {
+    "description": "v4 群组（T029）：v4GrpApprovedAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpBackToInfo": "返回群組資訊",
+  "@v4GrpBackToInfo": {
+    "description": "v4 群组（T029）：v4GrpBackToInfo"
+  },
+  "v4GrpCannotJoin": "無法加入",
+  "@v4GrpCannotJoin": {
+    "description": "v4 群组（T029）：v4GrpCannotJoin"
+  },
+  "v4GrpCopyLink": "複製連結",
+  "@v4GrpCopyLink": {
+    "description": "v4 群组（T029）：v4GrpCopyLink"
+  },
+  "v4GrpCreateAnother": "按以上設定再建一個連結",
+  "@v4GrpCreateAnother": {
+    "description": "v4 群组（T029）：v4GrpCreateAnother"
+  },
+  "v4GrpCreateLink": "建立邀請連結",
+  "@v4GrpCreateLink": {
+    "description": "v4 群组（T029）：v4GrpCreateLink"
+  },
+  "v4GrpCreated": "群組已建立",
+  "@v4GrpCreated": {
+    "description": "v4 群组（T029）：v4GrpCreated"
+  },
+  "v4GrpCreatedPartial": "群組已建立，部分設定未能儲存，可在群管理中修改",
+  "@v4GrpCreatedPartial": {
+    "description": "v4 群组（T029）：v4GrpCreatedPartial"
+  },
+  "v4GrpDateMonthDay": "{month}月{day}日",
+  "@v4GrpDateMonthDay": {
+    "description": "v4 群组（T029）：v4GrpDateMonthDay",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpDeleteBody": "刪除後該連結將無法再開啟。",
+  "@v4GrpDeleteBody": {
+    "description": "v4 群组（T029）：v4GrpDeleteBody"
+  },
+  "v4GrpDeleteLink": "刪除連結",
+  "@v4GrpDeleteLink": {
+    "description": "v4 群组（T029）：v4GrpDeleteLink"
+  },
+  "v4GrpDeleteTitle": "刪除這個邀請連結？",
+  "@v4GrpDeleteTitle": {
+    "description": "v4 群组（T029）：v4GrpDeleteTitle"
+  },
+  "v4GrpDeleted": "連結已刪除",
+  "@v4GrpDeleted": {
+    "description": "v4 群组（T029）：v4GrpDeleted"
+  },
+  "v4GrpDescEmpty": "暫無群介紹",
+  "@v4GrpDescEmpty": {
+    "description": "v4 群组（T029）：v4GrpDescEmpty"
+  },
+  "v4GrpDescField": "群簡介",
+  "@v4GrpDescField": {
+    "description": "v4 群组（T029）：v4GrpDescField"
+  },
+  "v4GrpDescLabel": "簡介",
+  "@v4GrpDescLabel": {
+    "description": "v4 群组（T029）：v4GrpDescLabel"
+  },
+  "v4GrpDescOptional": "群簡介（可選）",
+  "@v4GrpDescOptional": {
+    "description": "v4 群组（T029）：v4GrpDescOptional"
+  },
+  "v4GrpDescPlaceholder": "介紹一下這個群",
+  "@v4GrpDescPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpDescPlaceholder"
+  },
+  "v4GrpDissolve": "解散群組",
+  "@v4GrpDissolve": {
+    "description": "v4 群组（T029）：v4GrpDissolve"
+  },
+  "v4GrpDissolveBody": "群組解散後所有成員將被移出，聊天記錄無法恢復。",
+  "@v4GrpDissolveBody": {
+    "description": "v4 群组（T029）：v4GrpDissolveBody"
+  },
+  "v4GrpDissolveTitle": "解散 {name}？",
+  "@v4GrpDissolveTitle": {
+    "description": "v4 群组（T029）：v4GrpDissolveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpDone": "已完成",
+  "@v4GrpDone": {
+    "description": "v4 群组（T029）：v4GrpDone"
+  },
+  "v4GrpEdit": "編輯群資料",
+  "@v4GrpEdit": {
+    "description": "v4 群组（T029）：v4GrpEdit"
+  },
+  "v4GrpEditHint": "修改群名稱後，群內會顯示系統訊息通知全體成員。",
+  "@v4GrpEditHint": {
+    "description": "v4 群组（T029）：v4GrpEditHint"
+  },
+  "v4GrpErrAlreadyMember": "你已在該群中",
+  "@v4GrpErrAlreadyMember": {
+    "description": "v4 群组（T029）：v4GrpErrAlreadyMember"
+  },
+  "v4GrpErrBanned": "你已被該群封禁，無法加入",
+  "@v4GrpErrBanned": {
+    "description": "v4 群组（T029）：v4GrpErrBanned"
+  },
+  "v4GrpErrDissolved": "該群已解散",
+  "@v4GrpErrDissolved": {
+    "description": "v4 群组（T029）：v4GrpErrDissolved"
+  },
+  "v4GrpErrExpired": "邀請連結已過期",
+  "@v4GrpErrExpired": {
+    "description": "v4 群组（T029）：v4GrpErrExpired"
+  },
+  "v4GrpErrExpiryRange": "有效期必須在 60 秒到 365 天之間",
+  "@v4GrpErrExpiryRange": {
+    "description": "v4 群组（T029）：v4GrpErrExpiryRange"
+  },
+  "v4GrpErrForbidden": "只有群主或管理員可以管理邀請連結",
+  "@v4GrpErrForbidden": {
+    "description": "v4 群组（T029）：v4GrpErrForbidden"
+  },
+  "v4GrpErrFull": "邀請連結已達到人數上限",
+  "@v4GrpErrFull": {
+    "description": "v4 群组（T029）：v4GrpErrFull"
+  },
+  "v4GrpErrInvalid": "邀請連結引數不合法",
+  "@v4GrpErrInvalid": {
+    "description": "v4 群组（T029）：v4GrpErrInvalid"
+  },
+  "v4GrpErrLimitNumber": "請輸入 1 到 100000 之間的數字",
+  "@v4GrpErrLimitNumber": {
+    "description": "v4 群组（T029）：v4GrpErrLimitNumber"
+  },
+  "v4GrpErrLimitRange": "人數上限必須在 1 到 100000 之間",
+  "@v4GrpErrLimitRange": {
+    "description": "v4 群组（T029）：v4GrpErrLimitRange"
+  },
+  "v4GrpErrNotFound": "邀請連結不存在",
+  "@v4GrpErrNotFound": {
+    "description": "v4 群组（T029）：v4GrpErrNotFound"
+  },
+  "v4GrpErrRevoked": "邀請連結已失效，請向管理員索取新連結",
+  "@v4GrpErrRevoked": {
+    "description": "v4 群组（T029）：v4GrpErrRevoked"
+  },
+  "v4GrpExpDay": "1 天",
+  "@v4GrpExpDay": {
+    "description": "v4 群组（T029）：v4GrpExpDay"
+  },
+  "v4GrpExpForever": "永久",
+  "@v4GrpExpForever": {
+    "description": "v4 群组（T029）：v4GrpExpForever"
+  },
+  "v4GrpExpHour": "1 小時",
+  "@v4GrpExpHour": {
+    "description": "v4 群组（T029）：v4GrpExpHour"
+  },
+  "v4GrpExpMonth": "30 天",
+  "@v4GrpExpMonth": {
+    "description": "v4 群组（T029）：v4GrpExpMonth"
+  },
+  "v4GrpExpWeek": "7 天",
+  "@v4GrpExpWeek": {
+    "description": "v4 群组（T029）：v4GrpExpWeek"
+  },
+  "v4GrpExpiry": "有效期",
+  "@v4GrpExpiry": {
+    "description": "v4 群组（T029）：v4GrpExpiry"
+  },
+  "v4GrpFilterAdmins": "管理員",
+  "@v4GrpFilterAdmins": {
+    "description": "v4 群组（T029）：v4GrpFilterAdmins"
+  },
+  "v4GrpFilterAll": "全部",
+  "@v4GrpFilterAll": {
+    "description": "v4 群组（T029）：v4GrpFilterAll"
+  },
+  "v4GrpFilterMuted": "已禁言",
+  "@v4GrpFilterMuted": {
+    "description": "v4 群组（T029）：v4GrpFilterMuted"
+  },
+  "v4GrpGoDissolve": "去解散",
+  "@v4GrpGoDissolve": {
+    "description": "v4 群组（T029）：v4GrpGoDissolve"
+  },
+  "v4GrpGotIt": "知道了",
+  "@v4GrpGotIt": {
+    "description": "v4 群组（T029）：v4GrpGotIt"
+  },
+  "v4GrpHours": "{hours} 小時",
+  "@v4GrpHours": {
+    "description": "v4 群组（T029）：v4GrpHours",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpInfoTitle": "群組資訊",
+  "@v4GrpInfoTitle": {
+    "description": "v4 群组（T029）：v4GrpInfoTitle"
+  },
+  "v4GrpInviteByLink": "透過連結邀請",
+  "@v4GrpInviteByLink": {
+    "description": "v4 群组（T029）：v4GrpInviteByLink"
+  },
+  "v4GrpInviteLinks": "邀請連結",
+  "@v4GrpInviteLinks": {
+    "description": "v4 群组（T029）：v4GrpInviteLinks"
+  },
+  "v4GrpInviteRowLabel": "邀請連結 · 點選複製",
+  "@v4GrpInviteRowLabel": {
+    "description": "v4 群组（T029）：v4GrpInviteRowLabel"
+  },
+  "v4GrpJoinApprovalHint": "關閉後透過連結可直接加入",
+  "@v4GrpJoinApprovalHint": {
+    "description": "v4 群组（T029）：v4GrpJoinApprovalHint"
+  },
+  "v4GrpJoinApproved": "申請已透過，可以加入群組",
+  "@v4GrpJoinApproved": {
+    "description": "v4 群组（T029）：v4GrpJoinApproved"
+  },
+  "v4GrpJoinBannedBody": "被封禁後無法透過邀請連結加入，如有疑問請聯絡群管理員。",
+  "@v4GrpJoinBannedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedBody"
+  },
+  "v4GrpJoinBannedTitle": "你已被該群封禁",
+  "@v4GrpJoinBannedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedTitle"
+  },
+  "v4GrpJoinBtn": "加入群組",
+  "@v4GrpJoinBtn": {
+    "description": "v4 群组（T029）：v4GrpJoinBtn"
+  },
+  "v4GrpJoinById": "按群 ID 加入",
+  "@v4GrpJoinById": {
+    "description": "v4 群组（T029）：v4GrpJoinById"
+  },
+  "v4GrpJoinByLink": "透過連結加入",
+  "@v4GrpJoinByLink": {
+    "description": "v4 群组（T029）：v4GrpJoinByLink"
+  },
+  "v4GrpJoinCode": "邀請碼 {code}",
+  "@v4GrpJoinCode": {
+    "description": "v4 群组（T029）：v4GrpJoinCode",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpJoinDissolvedBody": "群主已解散該群，無法再加入。",
+  "@v4GrpJoinDissolvedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinDissolvedBody"
+  },
+  "v4GrpJoinExpiredBody": "請向群成員索取新的邀請連結。",
+  "@v4GrpJoinExpiredBody": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredBody"
+  },
+  "v4GrpJoinExpiredTitle": "邀請連結已過期",
+  "@v4GrpJoinExpiredTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredTitle"
+  },
+  "v4GrpJoinFailedTitle": "無法取得群組資訊",
+  "@v4GrpJoinFailedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinFailedTitle"
+  },
+  "v4GrpJoinLinkInvalid": "不是有效的邀請連結",
+  "@v4GrpJoinLinkInvalid": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkInvalid"
+  },
+  "v4GrpJoinLinkLabel": "邀請連結",
+  "@v4GrpJoinLinkLabel": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkLabel"
+  },
+  "v4GrpJoinLinkPlaceholder": "貼上 www.imchatly.com/g/… 連結或邀請碼",
+  "@v4GrpJoinLinkPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkPlaceholder"
+  },
+  "v4GrpJoinLoading": "正在取得群組資訊…",
+  "@v4GrpJoinLoading": {
+    "description": "v4 群组（T029）：v4GrpJoinLoading"
+  },
+  "v4GrpJoinLookup": "檢視群組資訊",
+  "@v4GrpJoinLookup": {
+    "description": "v4 群组（T029）：v4GrpJoinLookup"
+  },
+  "v4GrpJoinMember": "你已加入該群組",
+  "@v4GrpJoinMember": {
+    "description": "v4 群组（T029）：v4GrpJoinMember"
+  },
+  "v4GrpJoinNotFoundBody": "請檢查連結是否完整。",
+  "@v4GrpJoinNotFoundBody": {
+    "description": "v4 群组（T029）：v4GrpJoinNotFoundBody"
+  },
+  "v4GrpJoinOk": "此群無需審核，可以直接加入",
+  "@v4GrpJoinOk": {
+    "description": "v4 群组（T029）：v4GrpJoinOk"
+  },
+  "v4GrpJoinPending": "申請已提交，等待管理員審核",
+  "@v4GrpJoinPending": {
+    "description": "v4 群组（T029）：v4GrpJoinPending"
+  },
+  "v4GrpJoinReview": "加入此群需要管理員審核",
+  "@v4GrpJoinReview": {
+    "description": "v4 群组（T029）：v4GrpJoinReview"
+  },
+  "v4GrpJoinRevokedBody": "該連結已被管理員重置或刪除。請向群成員索取新的邀請連結。",
+  "@v4GrpJoinRevokedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedBody"
+  },
+  "v4GrpJoinRevokedTitle": "邀請連結已失效",
+  "@v4GrpJoinRevokedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedTitle"
+  },
+  "v4GrpJoinTitle": "加入群組",
+  "@v4GrpJoinTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinTitle"
+  },
+  "v4GrpJoinUnsupportedBody": "當前伺服器還沒有邀請連結功能，可以改用群 ID 加入。",
+  "@v4GrpJoinUnsupportedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinUnsupportedBody"
+  },
+  "v4GrpJoined": "已加入群組",
+  "@v4GrpJoined": {
+    "description": "v4 群组（T029）：v4GrpJoined"
+  },
+  "v4GrpLeave": "退出群組",
+  "@v4GrpLeave": {
+    "description": "v4 群组（T029）：v4GrpLeave"
+  },
+  "v4GrpLeaveBody": "退出後將不再接收此群訊息，再次加入需要重新申請。",
+  "@v4GrpLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpLeaveBody"
+  },
+  "v4GrpLeaveTitle": "退出 {name}？",
+  "@v4GrpLeaveTitle": {
+    "description": "v4 群组（T029）：v4GrpLeaveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLimit": "人數上限",
+  "@v4GrpLimit": {
+    "description": "v4 群组（T029）：v4GrpLimit"
+  },
+  "v4GrpLimitCustom": "自定義",
+  "@v4GrpLimitCustom": {
+    "description": "v4 群组（T029）：v4GrpLimitCustom"
+  },
+  "v4GrpLimitNone": "不限",
+  "@v4GrpLimitNone": {
+    "description": "v4 群组（T029）：v4GrpLimitNone"
+  },
+  "v4GrpLimitPlaceholder": "輸入人數（1～100000）",
+  "@v4GrpLimitPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpLimitPlaceholder"
+  },
+  "v4GrpLinkActive": "有效",
+  "@v4GrpLinkActive": {
+    "description": "v4 群组（T029）：v4GrpLinkActive"
+  },
+  "v4GrpLinkCopied": "連結已複製",
+  "@v4GrpLinkCopied": {
+    "description": "v4 群组（T029）：v4GrpLinkCopied"
+  },
+  "v4GrpLinkCreated": "已建立邀請連結",
+  "@v4GrpLinkCreated": {
+    "description": "v4 群组（T029）：v4GrpLinkCreated"
+  },
+  "v4GrpLinkDissolved": "群已解散",
+  "@v4GrpLinkDissolved": {
+    "description": "v4 群组（T029）：v4GrpLinkDissolved"
+  },
+  "v4GrpLinkExpired": "已過期",
+  "@v4GrpLinkExpired": {
+    "description": "v4 群组（T029）：v4GrpLinkExpired"
+  },
+  "v4GrpLinkExpiresAt": "{time} 過期",
+  "@v4GrpLinkExpiresAt": {
+    "description": "v4 群组（T029）：v4GrpLinkExpiresAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLinkForever": "永久有效",
+  "@v4GrpLinkForever": {
+    "description": "v4 群组（T029）：v4GrpLinkForever"
+  },
+  "v4GrpLinkFull": "已滿員",
+  "@v4GrpLinkFull": {
+    "description": "v4 群组（T029）：v4GrpLinkFull"
+  },
+  "v4GrpLinkLimit": "每個群最多保留 {max} 個有效邀請連結",
+  "@v4GrpLinkLimit": {
+    "description": "v4 群组（T029）：v4GrpLinkLimit",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkNeedsReview": "需審核",
+  "@v4GrpLinkNeedsReview": {
+    "description": "v4 群组（T029）：v4GrpLinkNeedsReview"
+  },
+  "v4GrpLinkRevoked": "已撤銷",
+  "@v4GrpLinkRevoked": {
+    "description": "v4 群组（T029）：v4GrpLinkRevoked"
+  },
+  "v4GrpLinkSettings": "連結設定",
+  "@v4GrpLinkSettings": {
+    "description": "v4 群组（T029）：v4GrpLinkSettings"
+  },
+  "v4GrpLinkUses": "已加入 {used}/{max} 人",
+  "@v4GrpLinkUses": {
+    "description": "v4 群组（T029）：v4GrpLinkUses",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkUsesUnlimited": "已加入 {used} 人 · 不限人數",
+  "@v4GrpLinkUsesUnlimited": {
+    "description": "v4 群组（T029）：v4GrpLinkUsesUnlimited",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinksLoadFailed": "邀請連結載入失敗",
+  "@v4GrpLinksLoadFailed": {
+    "description": "v4 群组（T029）：v4GrpLinksLoadFailed"
+  },
+  "v4GrpLinksUnsupported": "當前伺服器不支援邀請連結",
+  "@v4GrpLinksUnsupported": {
+    "description": "v4 群组（T029）：v4GrpLinksUnsupported"
+  },
+  "v4GrpManage": "管理群組",
+  "@v4GrpManage": {
+    "description": "v4 群组（T029）：v4GrpManage"
+  },
+  "v4GrpManageHint": "成員、管理員、入群審核與群權限",
+  "@v4GrpManageHint": {
+    "description": "v4 群组（T029）：v4GrpManageHint"
+  },
+  "v4GrpManageMeta": "{count} 位成員 · 我的身份：{role}",
+  "@v4GrpManageMeta": {
+    "description": "v4 群组（T029）：v4GrpManageMeta",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMemberSearch": "搜尋備註、暱稱或 @使用者名稱",
+  "@v4GrpMemberSearch": {
+    "description": "v4 群组（T029）：v4GrpMemberSearch"
+  },
+  "v4GrpMembersCount": "{count} 位成員",
+  "@v4GrpMembersCount": {
+    "description": "v4 群组（T029）：v4GrpMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersHint": "右鍵成員或點選 ⋯ 可設為管理員、禁言或移出。",
+  "@v4GrpMembersHint": {
+    "description": "v4 群组（T029）：v4GrpMembersHint"
+  },
+  "v4GrpMembersRow": "群成員",
+  "@v4GrpMembersRow": {
+    "description": "v4 群组（T029）：v4GrpMembersRow"
+  },
+  "v4GrpMembersSec": "成員 · {count}",
+  "@v4GrpMembersSec": {
+    "description": "v4 群组（T029）：v4GrpMembersSec",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersTitle": "群成員 · {count}",
+  "@v4GrpMembersTitle": {
+    "description": "v4 群组（T029）：v4GrpMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMuteFor": "禁言 {duration}",
+  "@v4GrpMuteFor": {
+    "description": "v4 群组（T029）：v4GrpMuteFor",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMutedEmpty": "暫無禁言成員",
+  "@v4GrpMutedEmpty": {
+    "description": "v4 群组（T029）：v4GrpMutedEmpty"
+  },
+  "v4GrpMutedToast": "已禁言 {name}",
+  "@v4GrpMutedToast": {
+    "description": "v4 群组（T029）：v4GrpMutedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMyGroups": "我的群組",
+  "@v4GrpMyGroups": {
+    "description": "v4 群组（T029）：v4GrpMyGroups"
+  },
+  "v4GrpMyGroupsCount": "群組 · {count}",
+  "@v4GrpMyGroupsCount": {
+    "description": "v4 群组（T029）：v4GrpMyGroupsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpNameAndDesc": "群名稱與簡介",
+  "@v4GrpNameAndDesc": {
+    "description": "v4 群组（T029）：v4GrpNameAndDesc"
+  },
+  "v4GrpNameField": "群名稱",
+  "@v4GrpNameField": {
+    "description": "v4 群组（T029）：v4GrpNameField"
+  },
+  "v4GrpNamePlaceholder": "輸入群名稱",
+  "@v4GrpNamePlaceholder": {
+    "description": "v4 群组（T029）：v4GrpNamePlaceholder"
+  },
+  "v4GrpNext": "下一步",
+  "@v4GrpNext": {
+    "description": "v4 群组（T029）：v4GrpNext"
+  },
+  "v4GrpNoLink": "暫無有效連結",
+  "@v4GrpNoLink": {
+    "description": "v4 群组（T029）：v4GrpNoLink"
+  },
+  "v4GrpNoLinkBody": "建立一個邀請連結，分享給想加入的人。",
+  "@v4GrpNoLinkBody": {
+    "description": "v4 群组（T029）：v4GrpNoLinkBody"
+  },
+  "v4GrpNone": "無",
+  "@v4GrpNone": {
+    "description": "v4 群组（T029）：v4GrpNone"
+  },
+  "v4GrpNotify": "通知",
+  "@v4GrpNotify": {
+    "description": "v4 群组（T029）：v4GrpNotify"
+  },
+  "v4GrpNotifyMuted": "已靜音",
+  "@v4GrpNotifyMuted": {
+    "description": "v4 群组（T029）：v4GrpNotifyMuted"
+  },
+  "v4GrpNotifyOn": "已開啟",
+  "@v4GrpNotifyOn": {
+    "description": "v4 群组（T029）：v4GrpNotifyOn"
+  },
+  "v4GrpOpenChat": "開啟群組",
+  "@v4GrpOpenChat": {
+    "description": "v4 群组（T029）：v4GrpOpenChat"
+  },
+  "v4GrpOtherLinks": "其他邀請連結",
+  "@v4GrpOtherLinks": {
+    "description": "v4 群组（T029）：v4GrpOtherLinks"
+  },
+  "v4GrpOwnerLeaveBody": "你是群主。退出前需要先轉讓群主，或直接解散群組。",
+  "@v4GrpOwnerLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpOwnerLeaveBody"
+  },
+  "v4GrpPickPlaceholder": "選擇要加入群組的聯絡人",
+  "@v4GrpPickPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpPickPlaceholder"
+  },
+  "v4GrpPicked": "已選 {count} / {max}",
+  "@v4GrpPicked": {
+    "description": "v4 群组（T029）：v4GrpPicked",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpPrev": "上一步",
+  "@v4GrpPrev": {
+    "description": "v4 群组（T029）：v4GrpPrev"
+  },
+  "v4GrpQr": "QR 碼",
+  "@v4GrpQr": {
+    "description": "v4 群组（T029）：v4GrpQr"
+  },
+  "v4GrpRefreshStatus": "重新整理狀態",
+  "@v4GrpRefreshStatus": {
+    "description": "v4 群组（T029）：v4GrpRefreshStatus"
+  },
+  "v4GrpReport": "檢舉群組",
+  "@v4GrpReport": {
+    "description": "v4 群组（T029）：v4GrpReport"
+  },
+  "v4GrpRequestsEmptyBody": "有人透過邀請連結申請加入時會顯示在這裡。",
+  "@v4GrpRequestsEmptyBody": {
+    "description": "v4 群组（T029）：v4GrpRequestsEmptyBody"
+  },
+  "v4GrpRequireReview": "透過連結加入需管理員審批",
+  "@v4GrpRequireReview": {
+    "description": "v4 群组（T029）：v4GrpRequireReview"
+  },
+  "v4GrpResetBody": "舊連結將立即失效，新連結沿用相同設定。",
+  "@v4GrpResetBody": {
+    "description": "v4 群组（T029）：v4GrpResetBody"
+  },
+  "v4GrpResetDone": "已生成新連結",
+  "@v4GrpResetDone": {
+    "description": "v4 群组（T029）：v4GrpResetDone"
+  },
+  "v4GrpResetLink": "重置連結",
+  "@v4GrpResetLink": {
+    "description": "v4 群组（T029）：v4GrpResetLink"
+  },
+  "v4GrpResetTitle": "重置邀請連結？",
+  "@v4GrpResetTitle": {
+    "description": "v4 群组（T029）：v4GrpResetTitle"
+  },
+  "v4GrpReviewForced": "群已開啟入群審批，透過連結加入都需要審核。",
+  "@v4GrpReviewForced": {
+    "description": "v4 群组（T029）：v4GrpReviewForced"
+  },
+  "v4GrpRoleMember": "成員",
+  "@v4GrpRoleMember": {
+    "description": "v4 群组（T029）：v4GrpRoleMember"
+  },
+  "v4GrpRulesRow": "群規則",
+  "@v4GrpRulesRow": {
+    "description": "v4 群组（T029）：v4GrpRulesRow"
+  },
+  "v4GrpSave": "儲存",
+  "@v4GrpSave": {
+    "description": "v4 群组（T029）：v4GrpSave"
+  },
+  "v4GrpSaved": "已儲存",
+  "@v4GrpSaved": {
+    "description": "v4 群组（T029）：v4GrpSaved"
+  },
+  "v4GrpSearchContacts": "搜尋聯絡人",
+  "@v4GrpSearchContacts": {
+    "description": "v4 群组（T029）：v4GrpSearchContacts"
+  },
+  "v4GrpSecContacts": "聯絡人",
+  "@v4GrpSecContacts": {
+    "description": "v4 群组（T029）：v4GrpSecContacts"
+  },
+  "v4GrpSecMembers": "成員",
+  "@v4GrpSecMembers": {
+    "description": "v4 群组（T029）：v4GrpSecMembers"
+  },
+  "v4GrpSecMembersN": "成員 · {count}",
+  "@v4GrpSecMembersN": {
+    "description": "v4 群组（T029）：v4GrpSecMembersN",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSecPermissions": "群權限",
+  "@v4GrpSecPermissions": {
+    "description": "v4 群组（T029）：v4GrpSecPermissions"
+  },
+  "v4GrpSecProfile": "群資料",
+  "@v4GrpSecProfile": {
+    "description": "v4 群组（T029）：v4GrpSecProfile"
+  },
+  "v4GrpSecStaff": "群主與管理員 · {count}",
+  "@v4GrpSecStaff": {
+    "description": "v4 群组（T029）：v4GrpSecStaff",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSendMessage": "發訊息",
+  "@v4GrpSendMessage": {
+    "description": "v4 群组（T029）：v4GrpSendMessage"
+  },
+  "v4GrpSetAvatar": "設定群頭像",
+  "@v4GrpSetAvatar": {
+    "description": "v4 群组（T029）：v4GrpSetAvatar"
+  },
+  "v4GrpSettingsNewOnly": "設定只作用於新建的連結，已有連結不會改變。",
+  "@v4GrpSettingsNewOnly": {
+    "description": "v4 群组（T029）：v4GrpSettingsNewOnly"
+  },
+  "v4GrpTransferHint": "選擇新群主。轉讓後你將成為普通成員。",
+  "@v4GrpTransferHint": {
+    "description": "v4 群组（T029）：v4GrpTransferHint"
+  },
+  "v4GrpViewAll": "檢視全部 {count} 位成員",
+  "@v4GrpViewAll": {
+    "description": "v4 群组（T029）：v4GrpViewAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpYou": "你",
+  "@v4GrpYou": {
+    "description": "v4 群组（T029）：v4GrpYou"
+  },
+  "v4GrpYouAre": "你是{role}",
+  "@v4GrpYouAre": {
+    "description": "v4 群组（T029）：v4GrpYouAre",
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SetNotifications": "通知與聲音",
+  "@v4SetNotifications": {
+    "description": "v4SetNotifications"
+  },
+  "v4SetPrivacy": "隱私與安全",
+  "@v4SetPrivacy": {
+    "description": "v4SetPrivacy"
+  },
+  "v4SetData": "資料與儲存",
+  "@v4SetData": {
+    "description": "v4SetData"
+  },
+  "v4SetAppearance": "外觀",
+  "@v4SetAppearance": {
+    "description": "v4SetAppearance"
+  },
+  "v4SetFolders": "聊天分組",
+  "@v4SetFolders": {
+    "description": "v4SetFolders"
+  },
+  "v4SetAbout": "關於 Chatly",
+  "@v4SetAbout": {
+    "description": "v4SetAbout"
+  },
+  "v4SetSaveFailed": "儲存失敗，已恢復原設定",
+  "@v4SetSaveFailed": {
+    "description": "v4SetSaveFailed"
+  },
+  "v4SetServerUnsupported": "當前伺服器暫不支援該設定",
+  "@v4SetServerUnsupported": {
+    "description": "v4SetServerUnsupported"
+  },
+  "v4PrivEveryone": "所有人",
+  "@v4PrivEveryone": {
+    "description": "v4PrivEveryone"
+  },
+  "v4PrivContacts": "我的聯絡人",
+  "@v4PrivContacts": {
+    "description": "v4PrivContacts"
+  },
+  "v4PrivNobody": "沒有人",
+  "@v4PrivNobody": {
+    "description": "v4PrivNobody"
+  },
+  "v4PrivFriendsOfFriends": "好友的好友",
+  "@v4PrivFriendsOfFriends": {
+    "description": "v4PrivFriendsOfFriends"
+  },
+  "v4PrivPhone": "手機號碼",
+  "@v4PrivPhone": {
+    "description": "v4PrivPhone"
+  },
+  "v4PrivLastSeen": "最後上線時間",
+  "@v4PrivLastSeen": {
+    "description": "v4PrivLastSeen"
+  },
+  "v4PrivFriendRequests": "誰能加我為好友",
+  "@v4PrivFriendRequests": {
+    "description": "v4PrivFriendRequests"
+  },
+  "v4PrivFindByPhone": "允許透過手機號碼找到我",
+  "@v4PrivFindByPhone": {
+    "description": "v4PrivFindByPhone"
+  },
+  "v4PrivPhoneTitle": "誰可以看到我的手機號碼",
+  "@v4PrivPhoneTitle": {
+    "description": "v4PrivPhoneTitle"
+  },
+  "v4PrivLastSeenTitle": "誰可以看到我的最後上線時間",
+  "@v4PrivLastSeenTitle": {
+    "description": "v4PrivLastSeenTitle"
+  },
+  "v4PrivFriendRequestsTitle": "誰可以向我傳送好友申請",
+  "@v4PrivFriendRequestsTitle": {
+    "description": "v4PrivFriendRequestsTitle"
+  },
+  "v4PrivLastSeenFooter": "看不到你最後上線時間的人，只會看到“最近線上”“一週內線上”這類模糊描述。",
+  "@v4PrivLastSeenFooter": {
+    "description": "v4PrivLastSeenFooter"
+  },
+  "v4PrivMessages": "訊息",
+  "@v4PrivMessages": {
+    "description": "v4PrivMessages"
+  },
+  "v4PrivReadReceipts": "已讀回執",
+  "@v4PrivReadReceipts": {
+    "description": "v4PrivReadReceipts"
+  },
+  "v4PrivReadReceiptsHint": "關閉後，對方看不到你的已讀狀態，你也看不到對方的已讀狀態。",
+  "@v4PrivReadReceiptsHint": {
+    "description": "v4PrivReadReceiptsHint"
+  },
+  "v4PrivSecurity": "安全",
+  "@v4PrivSecurity": {
+    "description": "v4PrivSecurity"
+  },
+  "v4PrivBlockedFooter": "被加入封鎖名單的使用者無法向你傳送訊息或好友申請。",
+  "@v4PrivBlockedFooter": {
+    "description": "v4PrivBlockedFooter"
+  },
+  "v4NotifPrivate": "私聊",
+  "@v4NotifPrivate": {
+    "description": "v4NotifPrivate"
+  },
+  "v4NotifPrivateToggle": "私聊訊息通知",
+  "@v4NotifPrivateToggle": {
+    "description": "v4NotifPrivateToggle"
+  },
+  "v4NotifPreview": "顯示訊息預覽",
+  "@v4NotifPreview": {
+    "description": "v4NotifPreview"
+  },
+  "v4NotifPreviewHint": "推送通知中顯示訊息內容",
+  "@v4NotifPreviewHint": {
+    "description": "v4NotifPreviewHint"
+  },
+  "v4NotifGroup": "群組",
+  "@v4NotifGroup": {
+    "description": "v4NotifGroup"
+  },
+  "v4NotifGroupToggle": "群組訊息通知",
+  "@v4NotifGroupToggle": {
+    "description": "v4NotifGroupToggle"
+  },
+  "v4NotifDevice": "本機",
+  "@v4NotifDevice": {
+    "description": "v4NotifDevice"
+  },
+  "v4NotifDeviceFooter": "以上選項只對本機生效。",
+  "@v4NotifDeviceFooter": {
+    "description": "v4NotifDeviceFooter"
+  },
+  "v4NotifReset": "重置所有通知設定",
+  "@v4NotifReset": {
+    "description": "v4NotifReset"
+  },
+  "v4NotifResetFooter": "恢復預設提醒方式，並清除所有會話單獨設定的通知與靜音。",
+  "@v4NotifResetFooter": {
+    "description": "v4NotifResetFooter"
+  },
+  "v4NotifResetTitle": "重置通知設定？",
+  "@v4NotifResetTitle": {
+    "description": "v4NotifResetTitle"
+  },
+  "v4NotifResetConfirm": "重置",
+  "@v4NotifResetConfirm": {
+    "description": "v4NotifResetConfirm"
+  },
+  "v4NotifResetDone": "通知設定已重置",
+  "@v4NotifResetDone": {
+    "description": "v4NotifResetDone"
+  },
+  "v4ApAccentFooter": "深色主題下主色會自動提亮，保證對比度。",
+  "@v4ApAccentFooter": {
+    "description": "v4ApAccentFooter"
+  },
+  "v4ApFont": "聊天字號",
+  "@v4ApFont": {
+    "description": "v4ApFont"
+  },
+  "v4ApPreviewIn": "你好，我的訂單發貨了嗎？📦",
+  "@v4ApPreviewIn": {
+    "description": "v4ApPreviewIn"
+  },
+  "v4ApPreviewOut": "發了，單號 MX7781203 🙌",
+  "@v4ApPreviewOut": {
+    "description": "v4ApPreviewOut"
+  },
+  "v4ApWallpaper": "聊天背景",
+  "@v4ApWallpaper": {
+    "description": "v4ApWallpaper"
+  },
+  "v4ApLinkSend": "傳送連結預覽",
+  "@v4ApLinkSend": {
+    "description": "v4ApLinkSend"
+  },
+  "v4ApLinkSendHint": "傳送連結時附帶預覽卡片",
+  "@v4ApLinkSendHint": {
+    "description": "v4ApLinkSendHint"
+  },
+  "v4ApLinkFooter": "“顯示”只影響本機；“傳送”對帳號的所有裝置生效。",
+  "@v4ApLinkFooter": {
+    "description": "v4ApLinkFooter"
+  },
+  "v4WallClassic": "經典",
+  "@v4WallClassic": {
+    "description": "v4WallClassic"
+  },
+  "v4WallSky": "晴空",
+  "@v4WallSky": {
+    "description": "v4WallSky"
+  },
+  "v4WallMint": "薄荷",
+  "@v4WallMint": {
+    "description": "v4WallMint"
+  },
+  "v4WallPeach": "蜜桃",
+  "@v4WallPeach": {
+    "description": "v4WallPeach"
+  },
+  "v4WallViolet": "暮紫",
+  "@v4WallViolet": {
+    "description": "v4WallViolet"
+  },
+  "v4WallPlain": "純色",
+  "@v4WallPlain": {
+    "description": "v4WallPlain"
+  },
+  "v4DataCacheFooter": "清除後圖片、影片和檔案需要時會重新下載，聊天記錄不受影響。",
+  "@v4DataCacheFooter": {
+    "description": "v4DataCacheFooter"
+  },
+  "v4FoldersHero": "建立分組，把私聊、群組和客戶分開管理。分組顯示在左側分組欄，點選即可切換。",
+  "@v4FoldersHero": {
+    "description": "v4FoldersHero"
+  },
+  "v4FoldersBuiltin": "預設分組",
+  "@v4FoldersBuiltin": {
+    "description": "v4FoldersBuiltin"
+  },
+  "v4FoldersDefaultTag": "預設",
+  "@v4FoldersDefaultTag": {
+    "description": "v4FoldersDefaultTag"
+  },
+  "v4FoldersMine": "我的分組 · {count}/{max}",
+  "@v4FoldersMine": {
+    "description": "v4FoldersMine",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FoldersNew": "新建分組",
+  "@v4FoldersNew": {
+    "description": "v4FoldersNew"
+  },
+  "v4FolderLimitReached": "最多只能建立 {max} 個會話分組",
+  "@v4FolderLimitReached": {
+    "description": "v4FolderLimitReached",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderNewTitle": "新建分組",
+  "@v4FolderNewTitle": {
+    "description": "v4FolderNewTitle"
+  },
+  "v4FolderEditTitle": "編輯分組",
+  "@v4FolderEditTitle": {
+    "description": "v4FolderEditTitle"
+  },
+  "v4FolderName": "分組名稱",
+  "@v4FolderName": {
+    "description": "v4FolderName"
+  },
+  "v4FolderNamePlaceholder": "例如：工作、客戶",
+  "@v4FolderNamePlaceholder": {
+    "description": "v4FolderNamePlaceholder"
+  },
+  "v4FolderIcon": "圖示（可選）",
+  "@v4FolderIcon": {
+    "description": "v4FolderIcon"
+  },
+  "v4FolderIconPlaceholder": "一個表情，例如 💼",
+  "@v4FolderIconPlaceholder": {
+    "description": "v4FolderIconPlaceholder"
+  },
+  "v4FolderTypes": "包含的聊天型別",
+  "@v4FolderTypes": {
+    "description": "v4FolderTypes"
+  },
+  "v4FolderTypePrivate": "私聊",
+  "@v4FolderTypePrivate": {
+    "description": "v4FolderTypePrivate"
+  },
+  "v4FolderTypeGroups": "群組",
+  "@v4FolderTypeGroups": {
+    "description": "v4FolderTypeGroups"
+  },
+  "v4FolderTypeUnread": "未讀",
+  "@v4FolderTypeUnread": {
+    "description": "v4FolderTypeUnread"
+  },
+  "v4FolderTypeCustomers": "有備註的客戶",
+  "@v4FolderTypeCustomers": {
+    "description": "v4FolderTypeCustomers"
+  },
+  "v4FolderTypeMuted": "已靜音",
+  "@v4FolderTypeMuted": {
+    "description": "v4FolderTypeMuted"
+  },
+  "v4FolderNoInclusion": "未選擇型別和會話時，此分組顯示全部聊天（排除項除外）。",
+  "@v4FolderNoInclusion": {
+    "description": "v4FolderNoInclusion"
+  },
+  "v4FolderIncludedChats": "指定會話",
+  "@v4FolderIncludedChats": {
+    "description": "v4FolderIncludedChats"
+  },
+  "v4FolderIncludedFooter": "無論型別條件如何，指定會話總會出現在這個分組裡。",
+  "@v4FolderIncludedFooter": {
+    "description": "v4FolderIncludedFooter"
+  },
+  "v4FolderAddChats": "新增會話",
+  "@v4FolderAddChats": {
+    "description": "v4FolderAddChats"
+  },
+  "v4FolderExclude": "排除",
+  "@v4FolderExclude": {
+    "description": "v4FolderExclude"
+  },
+  "v4FolderExcludeMuted": "已靜音",
+  "@v4FolderExcludeMuted": {
+    "description": "v4FolderExcludeMuted"
+  },
+  "v4FolderExcludeRead": "已讀",
+  "@v4FolderExcludeRead": {
+    "description": "v4FolderExcludeRead"
+  },
+  "v4FolderExcludeArchived": "已歸檔",
+  "@v4FolderExcludeArchived": {
+    "description": "v4FolderExcludeArchived"
+  },
+  "v4FolderExcludedChats": "排除會話",
+  "@v4FolderExcludedChats": {
+    "description": "v4FolderExcludedChats"
+  },
+  "v4FolderAddExcluded": "新增排除會話",
+  "@v4FolderAddExcluded": {
+    "description": "v4FolderAddExcluded"
+  },
+  "v4FolderDelete": "刪除分組",
+  "@v4FolderDelete": {
+    "description": "v4FolderDelete"
+  },
+  "v4FolderDeleteTitle": "刪除這個分組？",
+  "@v4FolderDeleteTitle": {
+    "description": "v4FolderDeleteTitle"
+  },
+  "v4FolderDeleteMessage": "會話不會被刪除，只會在你的所有裝置上移除這個分組。",
+  "@v4FolderDeleteMessage": {
+    "description": "v4FolderDeleteMessage"
+  },
+  "v4FolderErrorNameEmpty": "請填寫分組名稱",
+  "@v4FolderErrorNameEmpty": {
+    "description": "v4FolderErrorNameEmpty"
+  },
+  "v4FolderErrorNameLong": "名稱最多 {max} 個字元",
+  "@v4FolderErrorNameLong": {
+    "description": "v4FolderErrorNameLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorEmojiLong": "圖示太長",
+  "@v4FolderErrorEmojiLong": {
+    "description": "v4FolderErrorEmojiLong"
+  },
+  "v4FolderErrorRooms": "最多選擇 {max} 個會話",
+  "@v4FolderErrorRooms": {
+    "description": "v4FolderErrorRooms",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorGone": "該分組已在其他裝置上刪除",
+  "@v4FolderErrorGone": {
+    "description": "v4FolderErrorGone"
+  },
+  "v4FolderSummaryChats": "{count} 個會話",
+  "@v4FolderSummaryChats": {
+    "description": "v4FolderSummaryChats",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderSummaryExclude": "排除{items}",
+  "@v4FolderSummaryExclude": {
+    "description": "v4FolderSummaryExclude",
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "v4FolderSummaryNone": "未設定條件",
+  "@v4FolderSummaryNone": {
+    "description": "v4FolderSummaryNone"
+  },
+  "v4FolderPickerEmpty": "暫無會話",
+  "@v4FolderPickerEmpty": {
+    "description": "v4FolderPickerEmpty"
+  },
+  "v4FolderPickerSelected": "已選 {count} 個",
+  "@v4FolderPickerSelected": {
+    "description": "v4FolderPickerSelected",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4LangInterface": "介面語言",
+  "@v4LangInterface": {
+    "description": "v4LangInterface"
+  },
+  "v4LangFooter": "介面語言只影響本機顯示，與翻譯語言相互獨立。",
+  "@v4LangFooter": {
+    "description": "v4LangFooter"
+  },
+  "v4MinePhone": "手機號碼",
+  "@v4MinePhone": {
+    "description": "v4MinePhone"
+  },
+  "v4MineUsername": "使用者名稱",
+  "@v4MineUsername": {
+    "description": "v4MineUsername"
+  },
+  "v4SetAccount": "帳號",
+  "@v4SetAccount": {
+    "description": "v4SetAccount"
+  },
+  "v4SetChat": "聊天設定",
+  "@v4SetChat": {
+    "description": "v4SetChat"
+  },
+  "v4SetMyQr": "我的 QR 碼",
+  "@v4SetMyQr": {
+    "description": "v4SetMyQr"
+  },
+  "v4SetQrHint": "用 Chatly 掃一掃，加我為好友",
+  "@v4SetQrHint": {
+    "description": "v4SetQrHint"
+  },
+  "v4SetLogoutTitle": "登出？",
+  "@v4SetLogoutTitle": {
+    "description": "v4SetLogoutTitle"
+  },
+  "v4SetLogoutBody": "將退出本裝置上的登入，聊天記錄保留在伺服器上。",
+  "@v4SetLogoutBody": {
+    "description": "v4SetLogoutBody"
+  },
+  "v4SetShortcuts": "快捷鍵",
+  "@v4SetShortcuts": {
+    "description": "v4SetShortcuts"
+  },
+  "v4SetShortcutSearch": "搜尋訊息",
+  "@v4SetShortcutSearch": {
+    "description": "v4SetShortcutSearch"
+  },
+  "v4SetShortcutClose": "關閉彈窗或側欄",
+  "@v4SetShortcutClose": {
+    "description": "v4SetShortcutClose"
+  },
+  "v4SetSend": "傳送訊息",
+  "@v4SetSend": {
+    "description": "v4SetSend"
+  },
+  "v4SetPhoneHint": "手機號碼不可修改，如需更換請聯絡管理員",
+  "@v4SetPhoneHint": {
+    "description": "v4SetPhoneHint"
+  },
+  "v4SetCopyHint": "點選複製",
+  "@v4SetCopyHint": {
+    "description": "v4SetCopyHint"
+  },
+  "v4SetCacheClear": "清除媒體快取",
+  "@v4SetCacheClear": {
+    "description": "v4SetCacheClear"
+  },
+  "v4SetCacheCleared": "媒體快取已清除",
+  "@v4SetCacheCleared": {
+    "description": "v4SetCacheCleared"
+  },
+  "v4SetCacheFailed": "清除失敗，請稍後重試",
+  "@v4SetCacheFailed": {
+    "description": "v4SetCacheFailed"
+  },
+  "v4SetStorage": "儲存",
+  "@v4SetStorage": {
+    "description": "v4SetStorage"
+  },
+  "v4SetDownloads": "下載",
+  "@v4SetDownloads": {
+    "description": "v4SetDownloads"
+  },
+  "v4SetLoadFailed": "載入設定失敗",
+  "@v4SetLoadFailed": {
+    "description": "v4SetLoadFailed"
+  },
+  "v4SetLocalOnly": "以上選項只儲存在本機。",
+  "@v4SetLocalOnly": {
+    "description": "v4SetLocalOnly"
+  },
+  "v4FolderSaveFailed": "儲存失敗，請稍後重試",
+  "@v4FolderSaveFailed": {
+    "description": "v4FolderSaveFailed"
+  },
+  "v4FoldersDragFooter": "拖動左側把手調整順序，預設分組固定在前。修改會同步到你的其他裝置。",
+  "@v4FoldersDragFooter": {
+    "description": "v4FoldersDragFooter"
+  },
+  "v4FolderMoveUp": "上移",
+  "@v4FolderMoveUp": {
+    "description": "v4FolderMoveUp"
+  },
+  "v4FolderMoveDown": "下移",
+  "@v4FolderMoveDown": {
+    "description": "v4FolderMoveDown"
+  },
+  "v4FolderMatching": "當前條件下共 {count} 個聊天。",
+  "@v4FolderMatching": {
+    "description": "v4FolderMatching",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysUpdateForcedTitle": "需要更新 {app}",
+  "@v4SysUpdateForcedTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedTitle",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedBody": "當前版本 {current} 已停止支援，請更新到 {latest} 後繼續使用。聊天記錄不會丟失。",
+  "@v4SysUpdateForcedBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedBody",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedUnknown": "當前版本已停止支援，請更新後繼續使用。聊天記錄不會丟失。",
+  "@v4SysUpdateForcedUnknown": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedUnknown"
+  },
+  "v4SysUpdateNoInfoTitle": "暫時拿不到新版本",
+  "@v4SysUpdateNoInfoTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoTitle"
+  },
+  "v4SysUpdateNoInfoBody": "沒有找到可安裝的新版本，請檢查網路後重新檢查，或聯絡管理員。",
+  "@v4SysUpdateNoInfoBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoBody"
+  },
+  "v4SysUpdateRecheck": "重新檢查",
+  "@v4SysUpdateRecheck": {
+    "description": "v4 系统页（T031）：v4SysUpdateRecheck"
+  },
+  "v4SysUpdateChecking": "正在檢查…",
+  "@v4SysUpdateChecking": {
+    "description": "v4 系统页（T031）：v4SysUpdateChecking"
+  },
+  "v4SysUpdateNotesTitle": "{version} 更新內容",
+  "@v4SysUpdateNotesTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNotesTitle",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateProgress": "正在下載 {percent} · {received} / {total}",
+  "@v4SysUpdateProgress": {
+    "description": "v4 系统页（T031）：v4SysUpdateProgress",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateVerified": "下載完成，已透過完整性校驗",
+  "@v4SysUpdateVerified": {
+    "description": "v4 系统页（T031）：v4SysUpdateVerified"
+  },
+  "v4SysUpdateQuit": "退出 {app}",
+  "@v4SysUpdateQuit": {
+    "description": "v4 系统页（T031）：v4SysUpdateQuit",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthPhoneTitle": "手機號碼登入",
+  "@v4SysAuthPhoneTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneTitle"
+  },
+  "v4SysAuthPhoneLead": "請輸入手機號碼和登入密碼",
+  "@v4SysAuthPhoneLead": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLead"
+  },
+  "v4SysAuthAccountTitle": "帳號登入",
+  "@v4SysAuthAccountTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountTitle"
+  },
+  "v4SysAuthAccountLead": "使用帳號和密碼登入",
+  "@v4SysAuthAccountLead": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountLead"
+  },
+  "v4SysAuthPhoneLocalHint": "登入名為 {code} + {count} 位手機號碼",
+  "@v4SysAuthPhoneLocalHint": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLocalHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneRemaining": "還需輸入 {count} 位",
+  "@v4SysAuthPhoneRemaining": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneRemaining",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneSavedAs": "登入名：{account}",
+  "@v4SysAuthPhoneSavedAs": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneSavedAs",
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthForgot": "忘記密碼？",
+  "@v4SysAuthForgot": {
+    "description": "v4 系统页（T031）：v4SysAuthForgot"
+  },
+  "v4SysAuthAgreePrefix": "我已閱讀並同意",
+  "@v4SysAuthAgreePrefix": {
+    "description": "v4 系统页（T031）：v4SysAuthAgreePrefix"
+  },
+  "v4SysAuthTermsTitle": "請先同意使用者協議",
+  "@v4SysAuthTermsTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsTitle"
+  },
+  "v4SysAuthTermsBody": "繼續前請閱讀並同意使用者協議。",
+  "@v4SysAuthTermsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBody"
+  },
+  "v4SysAuthTermsBack": "返回勾選",
+  "@v4SysAuthTermsBack": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBack"
+  },
+  "v4SysAuthTermsAgree": "同意並繼續",
+  "@v4SysAuthTermsAgree": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsAgree"
+  },
+  "v4SysAuthWrongCredentials": "帳號或密碼錯誤",
+  "@v4SysAuthWrongCredentials": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentials"
+  },
+  "v4SysAuthWrongCredentialsBody": "請檢查後重試。忘記密碼請聯絡管理員。",
+  "@v4SysAuthWrongCredentialsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentialsBody"
+  },
+  "v4SysAuthNetworkTitle": "無法連線到伺服器",
+  "@v4SysAuthNetworkTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkTitle"
+  },
+  "v4SysAuthNetworkBody": "請檢查網路連線或代理設定後重試。",
+  "@v4SysAuthNetworkBody": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkBody"
+  },
+  "v4SysAuthUpgradeTitle": "當前版本過低",
+  "@v4SysAuthUpgradeTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthUpgradeTitle"
+  },
+  "v4SysResetTitle": "找回密碼",
+  "@v4SysResetTitle": {
+    "description": "v4 系统页（T031）：v4SysResetTitle"
+  },
+  "v4SysResetLead": "為保障帳號安全，不支援自助重置密碼，請聯絡管理員協助。",
+  "@v4SysResetLead": {
+    "description": "v4 系统页（T031）：v4SysResetLead"
+  },
+  "v4SysResetStep1Title": "聯絡所在組織的管理員或客服",
+  "@v4SysResetStep1Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Title"
+  },
+  "v4SysResetStep1Body": "說明你的手機號碼和遇到的問題",
+  "@v4SysResetStep1Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Body"
+  },
+  "v4SysResetStep2Title": "核驗身份",
+  "@v4SysResetStep2Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Title"
+  },
+  "v4SysResetStep2Body": "管理員會確認手機號碼、暱稱和最近聯絡人等資訊",
+  "@v4SysResetStep2Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Body"
+  },
+  "v4SysResetStep3Title": "重新設定密碼",
+  "@v4SysResetStep3Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Title"
+  },
+  "v4SysResetStep3Body": "收到臨時密碼後登入，並在 設定 → 修改密碼 中設定新密碼",
+  "@v4SysResetStep3Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Body"
+  },
+  "v4SysResetNoticeTitle": "不提供簡訊自助找回",
+  "@v4SysResetNoticeTitle": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeTitle"
+  },
+  "v4SysResetNoticeBody": "請勿把密碼或臨時密碼告訴任何自稱客服的人。",
+  "@v4SysResetNoticeBody": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeBody"
+  },
+  "v4SysNetChecks": "檢查項",
+  "@v4SysNetChecks": {
+    "description": "v4 系统页（T031）：v4SysNetChecks"
+  },
+  "v4SysNetReport": "診斷資訊",
+  "@v4SysNetReport": {
+    "description": "v4 系统页（T031）：v4SysNetReport"
+  },
+  "v4SysNetOkTitle": "網路正常",
+  "@v4SysNetOkTitle": {
+    "description": "v4 系统页（T031）：v4SysNetOkTitle"
+  },
+  "v4SysNetOkBody": "可以正常連線伺服器。",
+  "@v4SysNetOkBody": {
+    "description": "v4 系统页（T031）：v4SysNetOkBody"
+  },
+  "v4SysNetFailTitle": "無法連線到伺服器",
+  "@v4SysNetFailTitle": {
+    "description": "v4 系统页（T031）：v4SysNetFailTitle"
+  },
+  "v4SysNetFailBody": "請檢查網路連線或代理設定後重新檢測。",
+  "@v4SysNetFailBody": {
+    "description": "v4 系统页（T031）：v4SysNetFailBody"
+  },
+  "v4SysNetApi": "伺服器介面",
+  "@v4SysNetApi": {
+    "description": "v4 系统页（T031）：v4SysNetApi"
+  },
+  "v4SysNetRealtime": "訊息長連線",
+  "@v4SysNetRealtime": {
+    "description": "v4 系统页（T031）：v4SysNetRealtime"
+  },
+  "v4SysNetExit": "網路出口",
+  "@v4SysNetExit": {
+    "description": "v4 系统页（T031）：v4SysNetExit"
+  },
+  "v4SysNetNoRequest": "尚無請求",
+  "@v4SysNetNoRequest": {
+    "description": "v4 系统页（T031）：v4SysNetNoRequest"
+  },
+  "v4SysNetAfterLogin": "登入後檢測",
+  "@v4SysNetAfterLogin": {
+    "description": "v4 系统页（T031）：v4SysNetAfterLogin"
+  },
+  "v4SysNetConnected": "已連線",
+  "@v4SysNetConnected": {
+    "description": "v4 系统页（T031）：v4SysNetConnected"
+  },
+  "v4SysNetDisconnected": "未連線",
+  "@v4SysNetDisconnected": {
+    "description": "v4 系统页（T031）：v4SysNetDisconnected"
+  },
+  "v4SysNetDetect": "重新檢測",
+  "@v4SysNetDetect": {
+    "description": "v4 系统页（T031）：v4SysNetDetect"
+  },
+  "v4SysNetDetecting": "正在檢測…",
+  "@v4SysNetDetecting": {
+    "description": "v4 系统页（T031）：v4SysNetDetecting"
+  },
+  "v4SysBootFooter": "{app} 桌面版 {version}",
+  "@v4SysBootFooter": {
+    "description": "v4 系统页（T031）：v4SysBootFooter",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermTitle": "系統通知",
+  "@v4SysPermTitle": {
+    "description": "v4 系统页（T031）：v4SysPermTitle"
+  },
+  "v4SysPermHeadline": "開啟訊息通知",
+  "@v4SysPermHeadline": {
+    "description": "v4 系统页（T031）：v4SysPermHeadline"
+  },
+  "v4SysPermBody": "新訊息的桌面提醒由系統顯示。如果在系統設定裡關閉了 {app} 的通知，就看不到提醒。",
+  "@v4SysPermBody": {
+    "description": "v4 系统页（T031）：v4SysPermBody",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermSample": "你好，我的訂單發貨了嗎？📦",
+  "@v4SysPermSample": {
+    "description": "v4 系统页（T031）：v4SysPermSample"
+  },
+  "v4SysPermStepsTitle": "開啟方法",
+  "@v4SysPermStepsTitle": {
+    "description": "v4 系统页（T031）：v4SysPermStepsTitle"
+  },
+  "v4SysPermMacStep1": "點選下方“開啟通知設定”（系統設定 → 通知）",
+  "@v4SysPermMacStep1": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep1"
+  },
+  "v4SysPermMacStep2": "在應用列表中找到 {app}",
+  "@v4SysPermMacStep2": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermMacStep3": "開啟“允許通知”，並選擇橫幅或提醒",
+  "@v4SysPermMacStep3": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep3"
+  },
+  "v4SysPermWinStep1": "點選下方“開啟通知設定”（設定 → 系統 → 通知）",
+  "@v4SysPermWinStep1": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep1"
+  },
+  "v4SysPermWinStep2": "確認“通知”已開啟，並在列表中找到 {app}",
+  "@v4SysPermWinStep2": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermWinStep3": "開啟它的開關；必要時關閉“免打擾”",
+  "@v4SysPermWinStep3": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep3"
+  },
+  "v4SysPermFooter": "應用執行時才會收到通知。通知內容與提示音可在“通知與聲音”中設定。",
+  "@v4SysPermFooter": {
+    "description": "v4 系统页（T031）：v4SysPermFooter"
+  },
+  "v4SysPermOpenSettings": "開啟通知設定",
+  "@v4SysPermOpenSettings": {
+    "description": "v4 系统页（T031）：v4SysPermOpenSettings"
+  },
+  "v4SysPermLater": "稍後",
+  "@v4SysPermLater": {
+    "description": "v4 系统页（T031）：v4SysPermLater"
+  },
+  "v4SysPermOpenFailed": "無法開啟系統設定，請手動開啟。",
+  "@v4SysPermOpenFailed": {
+    "description": "v4 系统页（T031）：v4SysPermOpenFailed"
+  },
+  "v4SysPermEntry": "系統通知權限",
+  "@v4SysPermEntry": {
+    "description": "v4 系统页（T031）：v4SysPermEntry"
+  },
+  "v4SysPermEntryHint": "收不到提醒？在這裡檢查",
+  "@v4SysPermEntryHint": {
+    "description": "v4 系统页（T031）：v4SysPermEntryHint"
+  },
+  "v4AcctProfileInfo": "帳號資訊",
+  "@v4AcctProfileInfo": {
+    "description": "v4AcctProfileInfo"
+  },
+  "v4AcctBioHint": "好友可在你的資料中看到",
+  "@v4AcctBioHint": {
+    "description": "v4AcctBioHint"
+  },
+  "v4AcctPasswordHint": "至少 6 個字元，建議包含字母和數字",
+  "@v4AcctPasswordHint": {
+    "description": "v4AcctPasswordHint"
+  },
+  "v4AcctDevicesCurrent": "當前裝置",
+  "@v4AcctDevicesCurrent": {
+    "description": "v4AcctDevicesCurrent"
+  },
+  "v4AcctDevicesOthers": "其他裝置 · {count}",
+  "@v4AcctDevicesOthers": {
+    "description": "v4AcctDevicesOthers",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AcctDevicesNoOthers": "沒有其他登入裝置",
+  "@v4AcctDevicesNoOthers": {
+    "description": "v4AcctDevicesNoOthers"
+  },
+  "v4AcctDevicesNoOthersHint": "在手機或其他電腦上登入後會顯示在這裡。",
+  "@v4AcctDevicesNoOthersHint": {
+    "description": "v4AcctDevicesNoOthersHint"
+  },
+  "v4AcctHistoryHint": "如有異常登入，請立即修改密碼並撤銷對應裝置。",
+  "@v4AcctHistoryHint": {
+    "description": "v4AcctHistoryHint"
+  },
+  "v4AcctDeactivateHero": "帳號註銷不可撤銷",
+  "@v4AcctDeactivateHero": {
+    "description": "v4AcctDeactivateHero"
+  },
+  "v4AcctFeedbackPlaceholder": "請詳細描述你的體驗或建議",
+  "@v4AcctFeedbackPlaceholder": {
+    "description": "v4AcctFeedbackPlaceholder"
+  },
+  "v4AcctFeedbackDone": "反饋已提交",
+  "@v4AcctFeedbackDone": {
+    "description": "v4AcctFeedbackDone"
+  },
+  "v4AcctFeedbackAgain": "繼續反饋",
+  "@v4AcctFeedbackAgain": {
+    "description": "v4AcctFeedbackAgain"
+  },
+  "v4AcctAboutCheckFailed": "檢查更新失敗",
+  "@v4AcctAboutCheckFailed": {
+    "description": "v4AcctAboutCheckFailed"
+  },
+  "v4GrpXRulesEmptyAdmin": "新增群規則，幫助成員瞭解群內約定。",
+  "@v4GrpXRulesEmptyAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXRulesEmptyAdmin"
+  },
+  "v4GrpXRuleEditSection": "編輯規則 {index}",
+  "@v4GrpXRuleEditSection": {
+    "description": "v4 群子页（T031）：v4GrpXRuleEditSection",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXRuleAddBtn": "新增",
+  "@v4GrpXRuleAddBtn": {
+    "description": "v4 群子页（T031）：v4GrpXRuleAddBtn"
+  },
+  "v4GrpXLogsHint": "記錄群主和管理員的管理操作，僅群主和管理員可見。",
+  "@v4GrpXLogsHint": {
+    "description": "v4 群子页（T031）：v4GrpXLogsHint"
+  },
+  "v4GrpXLogsMember": "成員",
+  "@v4GrpXLogsMember": {
+    "description": "v4 群子页（T031）：v4GrpXLogsMember"
+  },
+  "v4GrpXLogsAdmin": "管理",
+  "@v4GrpXLogsAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXLogsAdmin"
+  },
+  "v4GrpXLogsSettings": "設定",
+  "@v4GrpXLogsSettings": {
+    "description": "v4 群子页（T031）：v4GrpXLogsSettings"
+  },
+  "v4GrpXLogsEmptyBody": "管理員的操作會記錄在這裡。",
+  "@v4GrpXLogsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXLogsEmptyBody"
+  },
+  "v4GrpXLogsNoMatch": "此分類下暫無記錄",
+  "@v4GrpXLogsNoMatch": {
+    "description": "v4 群子页（T031）：v4GrpXLogsNoMatch"
+  },
+  "v4GrpXLogsUndated": "日期未知",
+  "@v4GrpXLogsUndated": {
+    "description": "v4 群子页（T031）：v4GrpXLogsUndated"
+  },
+  "v4GrpXApprovalsHint": "開啟“邀請成員需管理員審核”後，普通成員發出的入群邀請需要群主或管理員批准。",
+  "@v4GrpXApprovalsHint": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsHint"
+  },
+  "v4GrpXApprovalsEmptyBody": "成員邀請好友入群時會顯示在這裡。",
+  "@v4GrpXApprovalsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsEmptyBody"
+  },
+  "v4GrpXInvitedBy": "由 {name} 邀請",
+  "@v4GrpXInvitedBy": {
+    "description": "v4 群子页（T031）：v4GrpXInvitedBy",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpXRejectConfirm": "確認拒絕",
+  "@v4GrpXRejectConfirm": {
+    "description": "v4 群子页（T031）：v4GrpXRejectConfirm"
+  },
+  "v4GrpXInvEmptyBody": "有人邀請你加入群組時會顯示在這裡。",
+  "@v4GrpXInvEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXInvEmptyBody"
+  },
+  "v4GrpXInvPendingSection": "待處理 · {count}",
+  "@v4GrpXInvPendingSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvPendingSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXInvDoneSection": "已處理",
+  "@v4GrpXInvDoneSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvDoneSection"
+  },
+  "v4GrpXInvDetailTitle": "邀請詳情",
+  "@v4GrpXInvDetailTitle": {
+    "description": "v4 群子页（T031）：v4GrpXInvDetailTitle"
+  },
+  "v4GrpXInvStatus": "狀態",
+  "@v4GrpXInvStatus": {
+    "description": "v4 群子页（T031）：v4GrpXInvStatus"
+  },
+  "v4GrpXInvInviter": "邀請人",
+  "@v4GrpXInvInviter": {
+    "description": "v4 群子页（T031）：v4GrpXInvInviter"
+  },
+  "v4GrpXInvInvitedAt": "邀請時間",
+  "@v4GrpXInvInvitedAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvInvitedAt"
+  },
+  "v4GrpXInvExpiresAt": "有效期至",
+  "@v4GrpXInvExpiresAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvExpiresAt"
+  },
+  "v4GrpXInvMessage": "附言",
+  "@v4GrpXInvMessage": {
+    "description": "v4 群子页（T031）：v4GrpXInvMessage"
+  },
+  "v4ReportIntro": "請選擇檢舉原因，我們會對檢舉內容嚴格保密。",
+  "@v4ReportIntro": {
+    "description": "v4 举报（T031）：v4ReportIntro"
+  },
+  "v4ReportDone": "完成",
+  "@v4ReportDone": {
+    "description": "v4 举报（T031）：v4ReportDone"
+  },
+  "v4PollQuestionPlaceholder": "提一個問題",
+  "v4PollOptionsLabel": "選項",
+  "v4PollModeLabel": "投票方式",
+  "v4StickerNotFound": "貼圖已不存在或無權使用",
+  "v4StickerFetchFailed": "貼圖圖片取得失敗，請檢查網路後重試",
+  "v4StickerFormatUnsupported": "不支援這個貼圖的格式",
+  "v4StickerEmptyHint": "點擊下方「＋」新增貼圖包",
+  "v4StkpackManage": "貼圖包管理",
+  "v4StkpackMine": "我的貼圖包",
+  "v4StkpackStore": "貼圖商店",
+  "v4StkpackSearch": "搜尋貼圖包",
+  "v4StkpackAdd": "新增",
+  "v4StkpackRemove": "移除",
+  "v4StkpackWorking": "處理中",
+  "v4StkpackCount": "{count} 個貼圖",
+  "@v4StkpackCount": {
+    "description": "v4 贴纸包：贴纸个数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4StkpackMineEmpty": "還沒有新增貼圖包",
+  "v4StkpackMineEmptyHint": "到貼圖商店挑選喜歡的貼圖包",
+  "v4StkpackStoreEmpty": "暫時沒有可新增的貼圖包",
+  "v4StkpackNoMatch": "沒有找到符合的貼圖包",
+  "v4StkpackNoMatchHint": "換個關鍵字試試",
+  "v4StkpackLoading": "載入中…",
+  "v4StkpackLoadFailed": "載入失敗，請稍後重試",
+  "v4StkpackRetry": "重試",
+  "v4StkpackAddFailed": "新增貼圖包失敗",
+  "v4StkpackRemoveFailed": "移除貼圖包失敗",
+  "chatMuteTitle": "靜音通知",
+  "chatMute1h": "靜音 1 小時",
+  "chatMute8h": "靜音 8 小時",
+  "chatMute1d": "靜音 1 天",
+  "chatMute7d": "靜音 7 天",
+  "chatMuteForever": "永久靜音",
+  "chatMutedUntil": "靜音至 {time}",
+  "chatUnmuted": "已取消靜音",
+  "v4MsgCopyText": "複製文字",
+  "v4ChatDeleteTitle": "刪除聊天？",
+  "v4ChatDeleteBody": "將從你的裝置上刪除與「{name}」的全部聊天紀錄，並從聊天列表移除。",
+  "@v4ChatDeleteBody": {
+    "description": "删除私聊确认正文",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatDeleteForPeer": "同時為 {name} 刪除",
+  "@v4ChatDeleteForPeer": {
+    "description": "删除私聊时的“同时为对方删除”勾选项",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4AutoTranslateDetect": "自動識別",
+  "@v4AutoTranslateDetect": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateDetect"
+  },
+  "v4AutoTranslateFollowUi": "跟隨介面語言",
+  "@v4AutoTranslateFollowUi": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFollowUi"
+  },
+  "v4AutoTranslateFooter": "設定跟隨帳號，在你的所有裝置上生效；可在聊天中單獨調整。",
+  "@v4AutoTranslateFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFooter"
+  },
+  "v4AutoTranslateHero": "收到的訊息自動譯成你的語言，原文與譯文同時顯示；傳送的訊息可譯成對方的語言。",
+  "@v4AutoTranslateHero": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateHero"
+  },
+  "v4AutoTranslateKeepOriginal": "發出翻譯時保留原文",
+  "@v4AutoTranslateKeepOriginal": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateKeepOriginal"
+  },
+  "v4AutoTranslateNote": "開啟端對端加密的會話不提供翻譯；譯文由機器產生，僅供參考，重要資訊請以原文為準。",
+  "@v4AutoTranslateNote": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateNote"
+  },
+  "v4AutoTranslateReceive": "接收訊息自動翻譯",
+  "@v4AutoTranslateReceive": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateReceive"
+  },
+  "v4AutoTranslateSkip": "不翻譯的語言",
+  "@v4AutoTranslateSkip": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkip"
+  },
+  "v4AutoTranslateSkipFooter": "這些語言的訊息不會自動翻譯。",
+  "@v4AutoTranslateSkipFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipFooter"
+  },
+  "v4AutoTranslateSkipNone": "無",
+  "@v4AutoTranslateSkipNone": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipNone"
+  },
+  "v4AutoTranslateTarget": "翻譯為",
+  "@v4AutoTranslateTarget": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTarget"
+  },
+  "v4AutoTranslateTitle": "自動翻譯",
+  "@v4AutoTranslateTitle": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTitle"
+  },
+  "v4PrivacyAlwaysAllow": "總是允許",
+  "@v4PrivacyAlwaysAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyAlwaysAllow"
+  },
+  "v4PrivacyExceptionLimit": "每個名單最多 {count} 人",
+  "@v4PrivacyExceptionLimit": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionLimit",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptions": "例外",
+  "@v4PrivacyExceptions": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptions"
+  },
+  "v4PrivacyExceptionsAdd": "新增聯絡人",
+  "@v4PrivacyExceptionsAdd": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsAdd"
+  },
+  "v4PrivacyExceptionsCount": "{count} 人",
+  "@v4PrivacyExceptionsCount": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptionsDiscoveryTitle": "透過手機號碼找到我 · 例外",
+  "@v4PrivacyExceptionsDiscoveryTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsDiscoveryTitle"
+  },
+  "v4PrivacyExceptionsEmpty": "還沒有新增任何人",
+  "@v4PrivacyExceptionsEmpty": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsEmpty"
+  },
+  "v4PrivacyExceptionsFooter": "例外名單優先於上方設定；同一個人只能在一個名單裡。",
+  "@v4PrivacyExceptionsFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsFooter"
+  },
+  "v4PrivacyExceptionsGroupTitle": "拉我進群 · 例外",
+  "@v4PrivacyExceptionsGroupTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsGroupTitle"
+  },
+  "v4PrivacyExceptionsPhoneTitle": "手機號碼 · 例外",
+  "@v4PrivacyExceptionsPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsPhoneTitle"
+  },
+  "v4PrivacyExceptionsRemove": "移除",
+  "@v4PrivacyExceptionsRemove": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsRemove"
+  },
+  "v4PrivacyGroupInvite": "誰可以拉我進群",
+  "@v4PrivacyGroupInvite": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInvite"
+  },
+  "v4PrivacyGroupInviteFooter": "不允許直接拉你進群的人會改為向你發送群邀請；封鎖的人無法邀請你。",
+  "@v4PrivacyGroupInviteFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInviteFooter"
+  },
+  "v4PrivacyNeverAllow": "從不允許",
+  "@v4PrivacyNeverAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNeverAllow"
+  },
+  "v4PrivacyEveryone": "所有人",
+  "@v4PrivacyEveryone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyEveryone"
+  },
+  "v4PrivacyContacts": "我的聯絡人",
+  "@v4PrivacyContacts": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyContacts"
+  },
+  "v4PrivacyNobody": "沒有人",
+  "@v4PrivacyNobody": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNobody"
+  },
+  "v4PrivacyPhone": "手機號碼",
+  "@v4PrivacyPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhone"
+  },
+  "v4PrivacyLastSeen": "最後上線時間",
+  "@v4PrivacyLastSeen": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeen"
+  },
+  "v4PrivacyFriendRequests": "誰能加我為好友",
+  "@v4PrivacyFriendRequests": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequests"
+  },
+  "v4PrivacyFindByPhone": "允許透過手機號碼找到我",
+  "@v4PrivacyFindByPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFindByPhone"
+  },
+  "v4PrivacyPhoneTitle": "誰可以看到我的手機號碼",
+  "@v4PrivacyPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhoneTitle"
+  },
+  "v4PrivacyLastSeenTitle": "誰可以看到我的最後上線時間",
+  "@v4PrivacyLastSeenTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenTitle"
+  },
+  "v4PrivacyFriendRequestsTitle": "誰可以向我傳送好友申請",
+  "@v4PrivacyFriendRequestsTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequestsTitle"
+  },
+  "v4PrivacyLastSeenFooter": "看不到你最後上線時間的人，只會看到「最近線上」「一週內線上」這類模糊描述。",
+  "@v4PrivacyLastSeenFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenFooter"
+  },
+  "v4PrivacyMessages": "訊息",
+  "@v4PrivacyMessages": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyMessages"
+  },
+  "v4PrivacyReadReceiptsHint": "關閉後，對方看不到你的已讀狀態，你也看不到對方的已讀狀態。",
+  "@v4PrivacyReadReceiptsHint": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyReadReceiptsHint"
+  },
+  "v4PrivacyBlockedFooter": "被加入封鎖名單的使用者無法向你傳送訊息或好友申請。",
+  "@v4PrivacyBlockedFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyBlockedFooter"
+  },
+  "v4NotificationsPrivate": "私聊",
+  "@v4NotificationsPrivate": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivate"
+  },
+  "v4NotificationsPrivateToggle": "私聊訊息通知",
+  "@v4NotificationsPrivateToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivateToggle"
+  },
+  "v4NotificationsPreview": "顯示訊息預覽",
+  "@v4NotificationsPreview": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreview"
+  },
+  "v4NotificationsPreviewHint": "推送通知中顯示訊息內容",
+  "@v4NotificationsPreviewHint": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreviewHint"
+  },
+  "v4NotificationsGroup": "群組",
+  "@v4NotificationsGroup": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroup"
+  },
+  "v4NotificationsGroupToggle": "群組訊息通知",
+  "@v4NotificationsGroupToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroupToggle"
+  },
+  "v4NotificationsReset": "重置所有通知設定",
+  "@v4NotificationsReset": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsReset"
+  },
+  "v4NotificationsResetFooter": "恢復預設提醒方式，並清除所有會話單獨設定的通知與靜音。",
+  "@v4NotificationsResetFooter": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetFooter"
+  },
+  "v4NotificationsResetTitle": "重置通知設定？",
+  "@v4NotificationsResetTitle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetTitle"
+  },
+  "v4NotificationsResetConfirm": "重置",
+  "@v4NotificationsResetConfirm": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetConfirm"
+  },
+  "v4NotificationsResetDone": "通知設定已重置",
+  "@v4NotificationsResetDone": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetDone"
+  },
+  "v4AppearanceLinkSend": "傳送連結預覽",
+  "@v4AppearanceLinkSend": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSend"
+  },
+  "v4AppearanceLinkSendHint": "傳送連結時附帶預覽卡片",
+  "@v4AppearanceLinkSendHint": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSendHint"
+  },
+  "usPrivacySection": "隱私",
+  "@usPrivacySection": {
+    "description": "桌面端用户设置（022 T050）：usPrivacySection"
+  },
+  "usReadReceipts": "已讀回執",
+  "@usReadReceipts": {
+    "description": "桌面端用户设置（022 T050）：usReadReceipts"
+  },
+  "usBlockedUsers": "封鎖名單",
+  "@usBlockedUsers": {
+    "description": "桌面端用户设置（022 T050）：usBlockedUsers"
+  },
+  "usSaveFailed": "儲存失敗，已恢復原設定。",
+  "@usSaveFailed": {
+    "description": "桌面端用户设置（022 T050）：usSaveFailed"
+  },
+  "usPickDone": "完成",
+  "@usPickDone": {
+    "description": "桌面端用户设置（022 T050）：usPickDone"
+  },
+  "usPolicyTitle": "隱私政策",
+  "@usPolicyTitle": {
+    "description": "桌面端用户设置（022 T050）：usPolicyTitle"
+  },
+  "usPolicyUpdated": "更新於 {date}",
+  "@usPolicyUpdated": {
+    "description": "桌面端用户设置（022 T050）：usPolicyUpdated",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "usExcOtherList": "已在「{list}」",
+  "@usExcOtherList": {
+    "description": "桌面端用户设置（022 T050）：usExcOtherList",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "usNotSupported": "目前伺服器不支援",
+  "@usNotSupported": {
+    "description": "桌面端用户设置（022 T050）：usNotSupported"
+  },
+  "v4PrivacyFriendsOfFriends": "好友的好友",
+  "@v4PrivacyFriendsOfFriends": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendsOfFriends"
+  },
+  "v4DevicesHero": "你的帳號已在以下裝置登入。發現陌生裝置請立即下線並修改密碼。",
+  "@v4DevicesHero": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesHero"
+  },
+  "v4DevicesOthersSection": "其他裝置 · {count}",
+  "@v4DevicesOthersSection": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersSection",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4DevicesNoOthers": "沒有其他裝置登入你的帳號",
+  "@v4DevicesNoOthers": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesNoOthers"
+  },
+  "v4DevicesOthersFooter": "下線後該裝置的登入會話立即失效。",
+  "@v4DevicesOthersFooter": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersFooter"
+  },
+  "v4HistoryFailedNote": "最近有 {count} 次失敗的登入嘗試。如果不是你本人操作，建議立即修改密碼。",
+  "@v4HistoryFailedNote": {
+    "description": "桌面端用户设置（022 T050）：v4HistoryFailedNote",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackCategory": "回饋類型",
+  "@v4FeedbackCategory": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategory"
+  },
+  "v4FeedbackCategoryExperience": "使用體驗",
+  "@v4FeedbackCategoryExperience": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryExperience"
+  },
+  "v4FeedbackCategoryFeature": "功能建議",
+  "@v4FeedbackCategoryFeature": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryFeature"
+  },
+  "v4FeedbackCategoryPerformance": "效能問題",
+  "@v4FeedbackCategoryPerformance": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryPerformance"
+  },
+  "v4FeedbackCategoryOther": "其他",
+  "@v4FeedbackCategoryOther": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryOther"
+  },
+  "v4FeedbackScreenshots": "截圖（最多 {count} 張）",
+  "@v4FeedbackScreenshots": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackScreenshots",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackAddScreenshot": "新增截圖",
+  "@v4FeedbackAddScreenshot": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAddScreenshot"
+  },
+  "v4FeedbackAttachLog": "附帶診斷日誌",
+  "@v4FeedbackAttachLog": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLog"
+  },
+  "v4FeedbackAttachLogFooter": "日誌已去識別化：不含登入權杖、訊息內容和手機號碼。",
+  "@v4FeedbackAttachLogFooter": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLogFooter"
+  },
+  "v4FeedbackDeviceInfo": "同時提交應用程式版本、系統版本和裝置型號。",
+  "@v4FeedbackDeviceInfo": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackDeviceInfo"
+  },
+  "v4FeedbackContentTooLong": "回饋內容最多 {count} 字",
+  "@v4FeedbackContentTooLong": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackContentTooLong",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mineDeactivateAgree": "我已瞭解註銷後的影響",
+  "@mineDeactivateAgree": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateAgree"
+  },
+  "mineDeactivateWarningTitle": "帳號註銷不可撤銷",
+  "@mineDeactivateWarningTitle": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningTitle"
+  },
+  "mineDeactivateWarningBody": "個人資料、好友關係和伺服器端帳號資料將被永久刪除。",
+  "@mineDeactivateWarningBody": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningBody"
+  },
+  "mineDeactivateInputPrompt": "輸入「{phrase}」確認",
+  "@mineDeactivateInputPrompt": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateInputPrompt",
+    "placeholders": {
+      "phrase": {
+        "type": "String"
+      }
+    }
+  },
+  "mineDeactivateFailed": "註銷請求失敗，帳號仍保持正常狀態。",
+  "@mineDeactivateFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateFailed"
+  },
+  "usDeactivateSubmit": "永久註銷帳號",
+  "@usDeactivateSubmit": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateSubmit"
+  },
+  "usDeactivateConfirmTitle": "永久註銷帳號？",
+  "@usDeactivateConfirmTitle": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmTitle"
+  },
+  "usDeactivateConfirmBody": "帳號、好友關係及伺服器端資料將被永久刪除，此操作無法撤銷。",
+  "@usDeactivateConfirmBody": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmBody"
+  },
+  "mineHistoryAbnormal": "異常",
+  "@mineHistoryAbnormal": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryAbnormal"
+  },
+  "mineHistoryMethodPassword": "帳號密碼",
+  "@mineHistoryMethodPassword": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodPassword"
+  },
+  "mineHistoryMethodQr": "掃碼",
+  "@mineHistoryMethodQr": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodQr"
+  },
+  "mineHistoryMethodRefresh": "自動重新整理",
+  "@mineHistoryMethodRefresh": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodRefresh"
+  },
+  "mineHistoryMethodSms": "簡訊驗證碼",
+  "@mineHistoryMethodSms": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodSms"
+  },
+  "mineHistoryMethodUnknown": "未知方式",
+  "@mineHistoryMethodUnknown": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodUnknown"
+  },
+  "mineHistoryMethodWebsocket": "會話恢復",
+  "@mineHistoryMethodWebsocket": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodWebsocket"
+  },
+  "mineDevicesRevokeFailed": "撤銷失敗，請稍後重試。",
+  "@mineDevicesRevokeFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeFailed"
+  },
+  "mineDevicesRevokeBody": "撤銷後，該裝置需要重新登入。",
+  "@mineDevicesRevokeBody": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeBody"
+  },
+  "mineDevicesRevokedOk": "裝置已撤銷，對應登入會話已失效。",
+  "@mineDevicesRevokedOk": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokedOk"
+  },
+  "mineHistoryEmptyHint": "登入後這裡會顯示裝置、IP 和登入結果。",
+  "@mineHistoryEmptyHint": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryEmptyHint"
+  },
+  "mineProfileAvatarTooLarge": "頭像不能超過 5MB",
+  "@mineProfileAvatarTooLarge": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarTooLarge"
+  },
+  "mineProfileAvatarEmpty": "頭像檔案為空",
+  "@mineProfileAvatarEmpty": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarEmpty"
+  },
+  "usRevokeOthers": "登出其他所有裝置",
+  "@usRevokeOthers": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthers"
+  },
+  "usRevokeOthersTitle": "登出其他所有裝置？",
+  "@usRevokeOthersTitle": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersTitle"
+  },
+  "usRevokeOthersDone": "已登出 {count} 台裝置",
+  "@usRevokeOthersDone": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersDone",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usRevokeOthersPartial": "有 {failed} 台裝置未能登出，清單已重新整理。",
+  "@usRevokeOthersPartial": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersPartial",
+    "placeholders": {
+      "failed": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usHistoryFailureTag": "失敗",
+  "@usHistoryFailureTag": {
+    "description": "桌面端用户设置（022 T050）：usHistoryFailureTag"
+  },
+  "usPasswordChangedHint": "下次登入請使用新密碼。",
+  "@usPasswordChangedHint": {
+    "description": "桌面端用户设置（022 T050）：usPasswordChangedHint"
+  },
+  "usPasswordWrongOld": "目前密碼不正確",
+  "@usPasswordWrongOld": {
+    "description": "桌面端用户设置（022 T050）：usPasswordWrongOld"
+  },
+  "usFeedbackSubmitted": "意見回饋已提交",
+  "@usFeedbackSubmitted": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackSubmitted"
+  },
+  "usFeedbackFailed": "意見回饋提交失敗，請重試。",
+  "@usFeedbackFailed": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackFailed"
+  },
+  "usFeedbackContinue": "繼續回饋",
+  "@usFeedbackContinue": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackContinue"
+  },
+  "usAgreementTitle": "使用者協議",
+  "@usAgreementTitle": {
+    "description": "桌面端用户设置（022 T050）：usAgreementTitle"
+  },
+  "usAccountRowHint": "密碼、裝置與登入記錄",
+  "@usAccountRowHint": {
+    "description": "桌面端用户设置（022 T050）：usAccountRowHint"
+  },
+  "v4QrSaveImage": "儲存圖片",
+  "v4QrSaved": "二維碼已儲存",
+  "v4QrSaveFailed": "儲存圖片失敗",
+  "v4GrpQrHint": "掃描二維碼加入群組",
+  "v4PeerDeletedHistory": "對方已刪除聊天紀錄",
+  "v4PeerAccountDeleted": "對方已註銷帳號",
+  "v4PeerAccountDeletedSend": "對方已註銷帳號，無法傳送訊息",
+  "v4NameAccountDeleted": "{name}（已註銷）",
+  "@v4NameAccountDeleted": {
+    "description": "名字后加已注销标记",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4InfoTabLinks": "連結",
+  "v4InfoTabVoice": "語音",
+  "v4InfoEmptyMedia": "暫無媒體",
+  "v4InfoEmptyFiles": "暫無檔案",
+  "v4InfoEmptyLinks": "暫無連結",
+  "v4InfoEmptyVoice": "暫無語音",
+  "v4InfoVoiceMessage": "語音訊息",
+  "v4AvatarCropTitle": "調整頭像",
+  "@v4AvatarCropTitle": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropTitle"
+  },
+  "v4AvatarCropHint": "拖曳調整位置，滾輪或按鈕縮放",
+  "@v4AvatarCropHint": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropHint"
+  },
+  "v4AvatarCropUse": "使用這張圖片",
+  "@v4AvatarCropUse": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropUse"
+  },
+  "v4AvatarCropZoomIn": "放大",
+  "@v4AvatarCropZoomIn": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomIn"
+  },
+  "v4AvatarCropZoomOut": "縮小",
+  "@v4AvatarCropZoomOut": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomOut"
+  },
+  "v4SetAutoDownload": "自動下載",
+  "v4StorageUsed": "已用空間",
+  "v4StorageImages": "圖片與縮圖",
+  "v4StorageImagesSub": "頭像、聊天圖片和連結預覽封面",
+  "v4StorageDownloads": "附件下載",
+  "v4StorageDownloadsSub": "自動下載的圖片和檔案",
+  "v4StorageMedia": "語音與影片",
+  "v4StorageMediaSub": "自動下載的語音和影片",
+  "v4StorageStickers": "貼圖",
+  "v4StorageStickersSub": "已快取的貼圖圖片",
+  "v4StorageOther": "其他",
+  "v4StorageOtherSub": "上傳時的暫存檔",
+  "v4StorageClear": "清除",
+  "v4StorageClearTitle": "清除快取",
+  "v4StorageClearBody": "清除「{name}」（{size}）？聊天記錄不會被刪除，需要時會重新下載。",
+  "@v4StorageClearBody": {
+    "description": "v4StorageClearBody",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageClearAll": "清除全部快取",
+  "v4StorageClearAllBody": "清除全部快取（{size}）？聊天記錄不會被刪除，另存為的檔案也不受影響，需要時會重新下載。",
+  "@v4StorageClearAllBody": {
+    "description": "v4StorageClearAllBody",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFreed": "已釋放 {size}",
+  "@v4StorageFreed": {
+    "description": "v4StorageFreed",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFailed": "清除失敗，請重試",
+  "v4StorageClearing": "正在清除…",
+  "v4StorageLoadFailed": "讀取快取佔用失敗",
+  "v4StorageNote": "僅清除本機快取，不會刪除聊天記錄，也不會刪除你另存為或下載到下載目錄的檔案。",
+  "v4AutoDlHint": "收到新訊息時，自動下載符合條件的附件到本機快取。關閉後，點擊附件時再下載。",
+  "v4AutoDlImage": "圖片",
+  "v4AutoDlVoice": "語音",
+  "v4AutoDlVideo": "影片",
+  "v4AutoDlFile": "檔案",
+  "v4AutoDlPrivate": "私聊",
+  "v4AutoDlGroup": "群聊",
+  "v4AutoDlMax": "大小上限",
+  "v4AutoDlMaxValue": "{mb} MB",
+  "@v4AutoDlMaxValue": {
+    "description": "v4AutoDlMaxValue",
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AutoDlNoLimit": "不限制",
+  "v4AutoDlMaxHint": "超過上限的附件不會自動下載，仍可手動點擊下載。",
+  "groupreqAccessMemberAddFriends": "允許成員互加好友",
+  "@groupreqAccessMemberAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriends"
+  },
+  "groupreqAccessMemberAddFriendsHint": "關閉後，成員不能在本群內互相發送好友申請",
+  "@groupreqAccessMemberAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriendsHint"
+  },
+  "groupreqAccessRequireAdminAddFriends": "加好友需管理員審批",
+  "@groupreqAccessRequireAdminAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriends"
+  },
+  "groupreqAccessRequireAdminAddFriendsHint": "本群成員之間的好友申請需先經管理員審批",
+  "@groupreqAccessRequireAdminAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriendsHint"
+  },
+  "v4ContactsPasteCard": "貼上名片連結",
+  "@v4ContactsPasteCard": {
+    "description": "添加好友页：从剪贴板粘贴名片链接按钮"
+  },
+  "v4ContactsPasteCardInvalid": "剪貼簿裡沒有有效的名片連結",
+  "@v4ContactsPasteCardInvalid": {
+    "description": "剪贴板里没有可用的名片链接"
+  },
+  "v4SubTitle": "訂閱與兌換",
+  "@v4SubTitle": {
+    "description": "订阅与兑换页标题与设置入口"
+  },
+  "v4SubCurrent": "我的訂閱",
+  "@v4SubCurrent": {
+    "description": "我的订阅分节标题"
+  },
+  "v4SubEmpty": "暫無有效訂閱",
+  "@v4SubEmpty": {
+    "description": "没有有效订阅"
+  },
+  "v4SubEmptyHint": "兌換碼兌換後，方案會顯示在這裡。",
+  "@v4SubEmptyHint": {
+    "description": "没有订阅时的说明"
+  },
+  "v4SubPermanent": "長期有效",
+  "@v4SubPermanent": {
+    "description": "长期有效的套餐"
+  },
+  "v4SubExpires": "到期：{date}",
+  "@v4SubExpires": {
+    "description": "套餐到期时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubRedeemSec": "兌換碼",
+  "@v4SubRedeemSec": {
+    "description": "兑换码分节标题"
+  },
+  "v4SubCodeHint": "輸入兌換碼（4–32 位）",
+  "@v4SubCodeHint": {
+    "description": "兑换码输入框占位"
+  },
+  "v4SubRedeem": "兌換",
+  "@v4SubRedeem": {
+    "description": "兑换按钮"
+  },
+  "v4SubOk": "兌換成功：{plan}",
+  "@v4SubOk": {
+    "description": "兑换成功",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkUntil": "兌換成功：{plan}，有效期至 {date}",
+  "@v4SubOkUntil": {
+    "description": "兑换成功并给出到期时间",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkPermanent": "兌換成功：{plan}（長期有效）",
+  "@v4SubOkPermanent": {
+    "description": "兑换成功且长期有效",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotFound": "兌換碼不存在。",
+  "@v4SubErrNotFound": {
+    "description": "兑换码不存在"
+  },
+  "v4SubErrNotStarted": "兌換碼尚未到開始時間（{date}）。",
+  "@v4SubErrNotStarted": {
+    "description": "兑换码未到开始时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotStartedNoDate": "兌換碼尚未到開始時間。",
+  "@v4SubErrNotStartedNoDate": {
+    "description": "兑换码未到开始时间（没有给出时间）"
+  },
+  "v4SubErrRedeemed": "本帳號已兌換過該碼。",
+  "@v4SubErrRedeemed": {
+    "description": "本账号已兑换过"
+  },
+  "v4SubErrPermanent": "你已長期擁有該方案。",
+  "@v4SubErrPermanent": {
+    "description": "已长期拥有该套餐"
+  },
+  "v4SubErrPlan": "該方案暫不可用。",
+  "@v4SubErrPlan": {
+    "description": "套餐不可用"
+  },
+  "v4SubErrExpired": "兌換碼已過期。",
+  "@v4SubErrExpired": {
+    "description": "兑换码已过期"
+  },
+  "v4SubErrExhausted": "兌換碼次數已用完。",
+  "@v4SubErrExhausted": {
+    "description": "兑换码次数已用完"
+  },
+  "v4SubErrVoided": "兌換碼已作廢。",
+  "@v4SubErrVoided": {
+    "description": "兑换码已作废"
+  },
+  "v4SubErrRate": "嘗試太頻繁，請 {seconds} 秒後再試。",
+  "@v4SubErrRate": {
+    "description": "兑换太频繁",
+    "placeholders": {
+      "seconds": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4SubErrRateNoWait": "嘗試太頻繁，請稍後再試。",
+  "@v4SubErrRateNoWait": {
+    "description": "兑换太频繁（没有等待时间）"
+  },
+  "v4SubErrFormat": "兌換碼格式不對（4–32 位字母或數字）。",
+  "@v4SubErrFormat": {
+    "description": "兑换码格式不对"
+  },
+  "v4SubErrUnavailable": "目前伺服器尚不支援兌換碼。",
+  "@v4SubErrUnavailable": {
+    "description": "服务端还没有兑换功能"
+  },
+  "v4SubErrUncertain": "請求沒有完成，結果不確定，請看「我的訂閱」是否已更新。",
+  "@v4SubErrUncertain": {
+    "description": "结果不确定"
+  },
+  "v4SubErrGeneric": "兌換失敗，請稍後再試。",
+  "@v4SubErrGeneric": {
+    "description": "兑换失败的通用提示"
+  },
+  "v4ChatTypingStatus": "正在輸入…",
+  "@v4ChatTypingStatus": {
+    "description": "会话头部副标题：对方正在输入"
+  },
+  "v4ChatTypingNamed": "{names} 正在輸入…",
+  "@v4ChatTypingNamed": {
+    "description": "会话头部副标题与会话列表：群聊里有人正在输入（names 为最多 2 个名字，超出加 +N）",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "v4PrivacyTypingStatus": "正在輸入",
+  "@v4PrivacyTypingStatus": {
+    "description": "隐私设置：向对方显示“正在输入”的开关标题"
+  },
+  "v4PrivacyTypingStatusHint": "允許好友檢視輸入狀態",
+  "@v4PrivacyTypingStatusHint": {
+    "description": "隐私设置：向对方显示“正在输入”的开关说明"
+  },
+  "v4GrpApproveAllResult": "已同意 {ok} 筆，失敗 {fail} 筆",
+  "@v4GrpApproveAllResult": {
+    "description": "桌面端（022 T041）：全部同意结束后的汇总提示",
+    "placeholders": {
+      "ok": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "fail": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FwdRecent": "最近聊天",
+  "v4E2eeQuoteUnsupported": "E2EE 引用訊息將在後續版本支援",
+  "v4AttachPhotosTitle": "照片與影片",
+  "v4AttachFilesTitle": "傳送檔案",
+  "v4AttachSaveAs": "另存新檔…",
+  "v4AttachDropImageSub": "作為照片或影片傳送（壓縮）",
+  "v4AttachDropFileSub": "以檔案傳送（保留原畫質）",
+  "v4AttachMediaPackMissing": "播放需要 Windows 媒體功能套件，請安裝後重試",
+  "groupBansTitle": "封禁名單",
+  "groupBansEntryHint": "查看被封禁的成員並解除封禁",
+  "groupBansHint": "被封禁的成員在到期前無法再次加入本群。解除封禁後，對方可以重新加入。",
+  "groupBansLoading": "正在載入封禁名單…",
+  "groupBansLoadFailed": "封禁名單載入失敗",
+  "groupBansLoadingMore": "正在載入更多…",
+  "groupBansMoreFailed": "載入更多失敗，點擊重試",
+  "groupBansEmpty": "沒有被封禁的成員",
+  "groupBansEmptyBody": "被封禁的成員會顯示在這裡。",
+  "groupBansReason": "原因：{reason}",
+  "groupBansNoReason": "未填寫原因",
+  "groupBansBy": "{name} 於 {time} 封禁",
+  "groupBansAt": "封禁於 {time}",
+  "groupBansPermanent": "永久",
+  "groupBansUntil": "{time} 到期",
+  "groupBansUnban": "解除封禁",
+  "groupBansUnbanTitle": "解除對 {name} 的封禁？",
+  "groupBansUnbanBody": "解除後對方可以再次加入本群，但不會自動回到群裡。",
+  "groupBansUnbanToast": "已解除對 {name} 的封禁",
+  "v4GrpAddReadded": "其中 {count} 人曾被移出",
+  "v4NewLoginWindow": "新增登入視窗",
+  "diagReqTitle": "診斷日誌上報請求",
+  "diagReqBody": "技術支援請求上傳最近 {days} 天的脫敏診斷日誌，用於排查問題。日誌不含訊息內容、密碼、驗證碼、權杖、手機號或電子郵件。",
+  "diagReqReason": "原因：{reason}",
+  "diagReqConfirm": "同意上傳",
+  "diagReqDecline": "暫不",
+  "diagReqUploading": "上傳中…"
+}

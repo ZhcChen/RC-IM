@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">पासवर्ड भूल गए</string>
+  <string name="auth_forgot_password_description">अपना खाता पुनः प्राप्त करें</string>
+  <string name="auth_reset_notice_title">कृपया अपने व्यवस्थापक से संपर्क करें</string>
+  <string name="auth_reset_notice_body">आपके संगठन के व्यवस्थापक पहचान सत्यापित करके खाता पुनर्स्थापित करेंगे।</string>
+  <string name="auth_reset_notice_warning">अपना पासवर्ड या लॉगिन कोड किसी को न बताएं। यहां SMS से स्वयं रीसेट उपलब्ध नहीं है।</string>
+  <string name="auth_view_reset_help">पुनर्प्राप्ति सहायता देखें</string>
+  <string name="auth_terms_prompt_title">पहले पढ़ें और सहमति दें</string>
+  <string name="auth_terms_prompt_body">जारी रखने से पहले उपयोगकर्ता समझौता और गोपनीयता नीति पढ़ें और बॉक्स पर टिक करें।</string>
+  <string name="auth_terms_prompt_confirm">चेकबॉक्स पर वापस जाएं</string>
+  <string name="auth_password_hint">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए।</string>
+  <string name="auth_password_login">पासवर्ड से लॉगिन</string>
+  <string name="qr_confirm_reject_caption">अस्वीकार करने से केवल इस फ़ोन पर पुष्टि रुकती है; डेस्कटॉप अनुरोध समाप्त होने तक प्रतीक्षा करता रहेगा।</string>
+</resources>

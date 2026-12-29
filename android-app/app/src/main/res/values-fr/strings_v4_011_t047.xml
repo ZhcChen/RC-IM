@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T047（Android）：全局搜索分段（聊天 / 联系人与群成员 / @用户名 / 消息）。键名前缀 v4_011m_search_。 -->
+<resources>
+    <string name="v4_011m_search_placeholder">Rechercher des discussions, contacts et messages</string>
+    <string name="v4_011m_search_seg_chats">Discussions</string>
+    <string name="v4_011m_search_seg_contacts">Contacts</string>
+    <string name="v4_011m_search_seg_messages">Messages</string>
+    <string name="v4_011m_search_section_people">Contacts et membres de groupes</string>
+    <string name="v4_011m_search_section_usernames">\@Nom d’utilisateur</string>
+    <string name="v4_011m_search_idle_title">Recherchez des discussions, contacts et messages</string>
+    <string name="v4_011m_search_idle_text">Recherchez par surnom, note, @nom d’utilisateur ou texte du message.</string>
+    <string name="v4_011m_search_none_title">Aucun résultat</string>
+    <string name="v4_011m_search_none_text">Rien ne correspond à « %1$s ». Essayez un autre mot-clé.</string>
+    <string name="v4_011m_search_empty_chats">Aucune discussion correspondante</string>
+    <string name="v4_011m_search_empty_contacts">Aucun contact correspondant</string>
+    <string name="v4_011m_search_empty_messages">Aucun message correspondant</string>
+    <string name="v4_011m_search_empty_text">Essayez une autre catégorie ou un autre mot-clé.</string>
+    <string name="v4_011m_search_member_of">Membre du groupe · %1$s</string>
+</resources>

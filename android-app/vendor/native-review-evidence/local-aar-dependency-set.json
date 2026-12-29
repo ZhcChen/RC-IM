@@ -1,0 +1,56 @@
+{
+    "schema_version": 2,
+    "configuration": "releaseRuntimeClasspath",
+    "gradle_inputs": [
+        {
+            "path": "android-app/app/build.gradle.kts",
+            "sha256": "3f91e6bc9e7308cde3af90efe6b4dbb269eb8dd001e7f61a9629c8a551667b0b"
+        },
+        {
+            "path": "android-app/app/gradle.lockfile",
+            "sha256": "da11490863602885ffd94c9a513fe0444cd0f1ae8529f9a426baff2959ea4d62"
+        },
+        {
+            "path": "android-app/build.gradle.kts",
+            "sha256": "22e06cd8aa41cb4c1547684a9a9a540a97f3ca381ec37b57d2a0636acf461af2"
+        },
+        {
+            "path": "android-app/gradle.properties",
+            "sha256": "112a4160b3772cfd064602e2954b4bbc9d0317e8d74aec87ca6188f15298d828"
+        },
+        {
+            "path": "android-app/gradle/dependency-repository-policy.gradle.kts",
+            "sha256": "f4b4ba4611f437b3456b23cae5f196a795fe0188a1ace399f91b9ba456f9aeb1"
+        },
+        {
+            "path": "android-app/gradle/local-aar-resolution.gradle.kts",
+            "sha256": "95b0ce370ad547581acc76de3120a849723142c69e804447b8c4a6ef98a1c1a5"
+        },
+        {
+            "path": "android-app/gradle/wrapper/gradle-wrapper.jar",
+            "sha256": "621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8"
+        },
+        {
+            "path": "android-app/gradle/wrapper/gradle-wrapper.properties",
+            "sha256": "adf232c9285776c3f1c647fb178f0ad0ded13e3b2485341982de110708c36e70"
+        },
+        {
+            "path": "android-app/gradlew",
+            "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59"
+        },
+        {
+            "path": "android-app/gradlew.bat",
+            "sha256": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16"
+        },
+        {
+            "path": "android-app/settings.gradle.kts",
+            "sha256": "6c7a25522f4f699aa8a960c27925a41792a2f95f008bf771cc891237672c4819"
+        }
+    ],
+    "artifacts": [
+        {
+            "path": "android-app/vendor/sherpa/sherpa-onnx-v1.13.5-asr-only.aar",
+            "sha256": "73492c37befe4f4f585a8962755684a4a3b12c3afc1257f638068399201aad32"
+        }
+    ]
+}

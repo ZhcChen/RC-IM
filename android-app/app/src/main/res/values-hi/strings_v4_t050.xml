@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">नए संदेश (केवल ध्वनि)</string>
+  <string name="v4_t050_channel_vibrate_only">नए संदेश (केवल कंपन)</string>
+  <string name="v4_t050_channel_silent">नए संदेश (मौन)</string>
+  <string name="v4_t050_notification_reply">जवाब दें</string>
+  <string name="v4_t050_notification_reply_hint">संदेश</string>
+  <string name="v4_t050_notification_reply_failed">जवाब नहीं भेजा जा सका। ऐप खोलकर फिर से कोशिश करें।</string>
+  <string name="v4_t050_notification_me">आप</string>
+  <string name="v4_t050_notification_summary">चैट: %1$d</string>
+  <string name="v4_t050_chat_settings">चैट सेटिंग्स</string>
+  <string name="v4_t050_chat_section_messages">संदेश</string>
+  <string name="v4_t050_chat_enter_to_send">Enter से भेजें</string>
+  <string name="v4_t050_chat_enter_to_send_hint">बंद होने पर Enter नई पंक्ति जोड़ता है; भेजने के लिए भेजें बटन दबाएँ। जिन चैट में आपने अलग से बदला है, वहाँ उन्हीं की सेटिंग लागू रहेगी।</string>
+  <string name="v4_t050_chat_section_media">इमोजी और मीडिया</string>
+  <string name="v4_t050_chat_compress">भेजते समय फ़ोटो कंप्रेस करें</string>
+  <string name="v4_t050_chat_compress_hint">बंद होने पर फ़ोटो डिफ़ॉल्ट रूप से मूल गुणवत्ता में भेजी जाती हैं और ज़्यादा डेटा खर्च होता है।</string>
+  <string name="v4_t050_chat_section_links">लिंक</string>
+  <string name="v4_t050_chat_links_footer">भेजे और पाए गए लिंक के नीचे पेज का शीर्षक और थंबनेल दिखाता है।</string>
+  <string name="v4_t050_notif_sound_section">ध्वनि और कंपन</string>
+  <string name="v4_t050_notif_sound">ध्वनि</string>
+  <string name="v4_t050_notif_tone">सूचना टोन</string>
+  <string name="v4_t050_notif_tone_system">सिस्टम सेटिंग्स</string>
+  <string name="v4_t050_notif_vibrate">कंपन</string>
+  <string name="v4_t050_notif_in_app_section">ऐप में अलर्ट</string>
+  <string name="v4_t050_notif_in_app_banner">ऐप में बैनर</string>
+  <string name="v4_t050_notif_in_app_sound">ऐप में ध्वनि</string>
+  <string name="v4_t050_notif_in_app_footer">Chatly इस्तेमाल करते समय, दूसरी चैट के नए संदेश ऊपर बैनर के रूप में दिखते हैं और आपके काम में बाधा नहीं डालते।</string>
+  <string name="v4_t050_notif_badge_section">अपठित बैज</string>
+  <string name="v4_t050_notif_badge_muted">म्यूट चैट शामिल करें</string>
+  <string name="v4_t050_share_title">इसे भेजें…</string>
+  <string name="v4_t050_share_search">चैट खोजें</string>
+  <string name="v4_t050_share_empty">कोई चैट नहीं मिली</string>
+  <string name="v4_t050_share_confirm_title">%1$s को भेजें?</string>
+  <string name="v4_t050_share_attachments">अटैचमेंट: %1$d</string>
+  <string name="v4_t050_share_send">भेजें</string>
+  <string name="v4_t050_share_send_failed">साझा किया गया टेक्स्ट नहीं भेजा जा सका</string>
+</resources>

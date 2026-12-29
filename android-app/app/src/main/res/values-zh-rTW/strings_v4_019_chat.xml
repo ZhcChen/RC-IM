@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">刪除訊息？</string>
+    <string name="v4_019c_delete_messages_title">刪除 %1$d 則訊息？</string>
+    <string name="v4_019c_delete_message_body">只會從你的裝置上刪除，其他人仍可看到。</string>
+    <string name="v4_019c_delete_for_peer">同時為 %1$s 刪除</string>
+    <string name="v4_019c_recall">收回</string>
+    <string name="v4_019c_recall_title">收回訊息？</string>
+    <string name="v4_019c_recall_many_title">收回 %1$d 則訊息？</string>
+    <string name="v4_019c_recall_body">收回後聊天中的所有人都將看不到這些訊息。</string>
+    <string name="v4_019c_recalled_count">已收回 %1$d 則訊息</string>
+    <string name="v4_019c_recall_partial">有 %1$d 則訊息無法收回</string>
+    <string name="v4_019c_recall_failed">收回失敗</string>
+    <string name="v4_019c_delete_failed">刪除失敗</string>
+    <string name="v4_019c_delete_chat_text">將從你的裝置上刪除與「%1$s」的全部聊天紀錄，並從聊天列表移除。</string>
+    <string name="v4_019c_delete_chats_text">所選聊天的紀錄將從你的裝置上刪除，並退出其中的群組。</string>
+    <string name="v4_019c_delete_chat_leave_text">你將退出「%1$s」，並從你的裝置上刪除該群的聊天紀錄。</string>
+    <string name="v4_019c_retained_recalled">已收回</string>
+    <string name="v4_019c_retained_peer_deleted">對方已刪除聊天紀錄</string>
+    <string name="v4_019c_retained_peer_cleared">對方已清空聊天紀錄</string>
+    <string name="v4_019c_peer_removed_you">對方已刪除你</string>
+    <string name="v4_019c_name_account_deleted">%1$s（已註銷）</string>
+    <string name="v4_019c_account_deleted_tag">已註銷</string>
+    <string name="v4_019c_peer_account_deleted">對方已註銷帳號</string>
+    <string name="v4_019c_peer_account_deleted_send">對方已註銷帳號，無法傳送訊息</string>
+</resources>

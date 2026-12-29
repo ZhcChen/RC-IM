@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">Удалить сообщение?</string>
+    <string name="v4_019c_delete_messages_title">Удалить сообщения (%1$d)?</string>
+    <string name="v4_019c_delete_message_body">Они будут удалены только с ваших устройств. Другие участники по-прежнему их видят.</string>
+    <string name="v4_019c_delete_for_peer">Удалить и у %1$s</string>
+    <string name="v4_019c_recall">Отозвать</string>
+    <string name="v4_019c_recall_title">Отозвать сообщение?</string>
+    <string name="v4_019c_recall_many_title">Отозвать сообщения (%1$d)?</string>
+    <string name="v4_019c_recall_body">Отозванные сообщения исчезнут у всех участников чата.</string>
+    <string name="v4_019c_recalled_count">Отозвано сообщений: %1$d</string>
+    <string name="v4_019c_recall_partial">Не удалось отозвать сообщений: %1$d</string>
+    <string name="v4_019c_recall_failed">Не удалось отозвать сообщение</string>
+    <string name="v4_019c_delete_failed">Не удалось удалить сообщение</string>
+    <string name="v4_019c_delete_chat_text">Все сообщения с «%1$s» будут удалены с ваших устройств, а чат исчезнет из списка.</string>
+    <string name="v4_019c_delete_chats_text">Сообщения выбранных чатов будут удалены с ваших устройств, а из выбранных групп вы выйдете.</string>
+    <string name="v4_019c_delete_chat_leave_text">Вы выйдете из «%1$s», а его сообщения будут удалены с ваших устройств.</string>
+    <string name="v4_019c_retained_recalled">Отозвано</string>
+    <string name="v4_019c_retained_peer_deleted">Собеседник удалил переписку</string>
+    <string name="v4_019c_retained_peer_cleared">Собеседник очистил историю</string>
+    <string name="v4_019c_peer_removed_you">Собеседник удалил вас</string>
+    <string name="v4_019c_name_account_deleted">%1$s (удалён)</string>
+    <string name="v4_019c_account_deleted_tag">Удалён</string>
+    <string name="v4_019c_peer_account_deleted">Собеседник удалил аккаунт</string>
+    <string name="v4_019c_peer_account_deleted_send">Собеседник удалил аккаунт. Отправка сообщений недоступна.</string>
+</resources>

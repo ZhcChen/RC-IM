@@ -1,0 +1,18 @@
+#!/bin/sh
+# 输出 zig cc 编译 macOS 用的 SDK 路径。优先 CHATLY_MACOS_SDK；否则取 xcrun 默认 SDK。
+# 2026-12-15 升级后 Xcode 的 SDK（MacOSX27.3）头文件用了 API_AVAILABLE(anyappleos(...))，zig 0.16 自带的 clang 不认识，
+# 编译 Foundation/Security 头会报 expected ','。默认 SDK 含该写法时，回退到 CommandLineTools 里最新且不含该写法的 SDK。
+if [ -n "$CHATLY_MACOS_SDK" ]; then echo "$CHATLY_MACOS_SDK"; exit 0; fi
+uses_anyappleos() {
+    # 用 cat 展开 *.h：Headers 是符号链接，BSD grep -r 不跟随命令行给出的符号链接目录
+    cat "$1"/System/Library/Frameworks/Foundation.framework/Headers/*.h "$1"/System/Library/Frameworks/Security.framework/Headers/*.h 2>/dev/null | grep -q 'anyappleos'
+}
+SDK="$(xcrun --sdk macosx --show-sdk-path)"
+if uses_anyappleos "$SDK"; then
+    # 版本号倒序（BSD sort 无 -V，按 主.次 数字键排序）
+    for c in $(ls -d /Library/Developer/CommandLineTools/SDKs/MacOSX[0-9]*.sdk 2>/dev/null | sed 's/.*MacOSX\([0-9.]*\)\.sdk$/\1 &/' | sort -t . -k1,1nr -k2,2nr | cut -d " " -f 2); do
+        if ! uses_anyappleos "$c"; then echo "$c"; exit 0; fi
+    done
+    echo "[zig] 默认 SDK $SDK 使用 anyappleos，zig 的 clang 不支持，且未找到可回退的 SDK；请设置 CHATLY_MACOS_SDK" >&2
+fi
+echo "$SDK"

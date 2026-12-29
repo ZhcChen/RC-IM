@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 账号与安全等设置子页（011 T030）新增文案，键名前缀 v4_acct_；译文沿用 iOS L10nV4.strings 同义键。 -->
+<resources>
+    <string name="v4_acct_devices_hero">Your account is signed in on these devices. If you see one you don\'t recognize, sign it out and change your password.</string>
+    <string name="v4_acct_devices_current_section">This device</string>
+    <string name="v4_acct_devices_others_title">Other devices</string>
+    <string name="v4_acct_devices_others_section">Other devices · %1$d</string>
+    <string name="v4_acct_devices_no_others">No other devices are signed in to your account</string>
+    <string name="v4_acct_devices_others_footer">Signing out a device ends its session immediately.</string>
+    <string name="v4_acct_history_failed_note">%1$d failed sign-in attempt(s) recently. If this wasn\'t you, change your password.</string>
+    <string name="v4_acct_e2ee_pending_section">Awaiting approval · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">Approved devices</string>
+    <string name="v4_acct_e2ee_load_failed">Couldn\'t load encryption devices</string>
+    <string name="v4_acct_about_title">About %1$s</string>
+    <string name="v4_acct_password_show">Show password</string>
+    <string name="v4_acct_password_hide">Hide password</string>
+</resources>

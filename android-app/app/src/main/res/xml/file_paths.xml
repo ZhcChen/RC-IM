@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="redcode_media"
+        path="redcode-media/" />
+    <cache-path
+        name="redcode_camera"
+        path="redcode-camera/" />
+    <cache-path
+        name="redcode_voice"
+        path="redcode-voice/" />
+    <!-- 应用更新包：cacheDir/updates/<versionCode>/app.apk -->
+    <cache-path
+        name="redcode_updates"
+        path="updates/" />
+    <!-- 诊断日志导出包：cacheDir/diagnostic-logs/Chatly-logs-*.zip（每次导出只保留最新一份） -->
+    <cache-path
+        name="redcode_diagnostic_logs"
+        path="diagnostic-logs/" />
+    <!-- 我的二维码分享图：cacheDir/qr-share/Chatly_QR_*.png（每次分享只保留最新一张） -->
+    <cache-path
+        name="redcode_qr_share"
+        path="qr-share/" />
+</paths>

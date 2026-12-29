@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">Mit anderer App &#xF6;ffnen</string>
+  <string name="video_pause">Video pausieren</string>
+  <string name="video_mute">Video stummschalten</string>
+  <string name="video_unmute">Videoton einschalten</string>
+  <string name="video_seek">Wiedergabefortschritt</string>
+  <string name="poll_kind_single">Gruppenumfrage &#xB7; Einzelauswahl</string>
+  <string name="poll_kind_multiple">Gruppenumfrage &#xB7; Mehrfachauswahl</string>
+  <string name="poll_kind_closed">Gruppenumfrage &#xB7; Beendet</string>
+  <string name="poll_hint_single">Eine Option ausw&#xE4;hlen</string>
+  <string name="poll_hint_multiple">Eine oder mehrere Optionen ausw&#xE4;hlen</string>
+  <string name="poll_total_votes">%1$d Stimmen</string>
+  <string name="poll_my_choice">Ihre Auswahl: %1$s</string>
+  <string name="poll_closed_note">Diese Umfrage ist beendet. Stimmen k&#xF6;nnen nicht mehr ge&#xE4;ndert werden.</string>
+  <string name="poll_close_confirm_title">Diese Umfrage beenden?</string>
+  <string name="poll_close_confirm_body">Gruppenmitglieder k&#xF6;nnen keine Stimmen mehr abgeben oder &#xE4;ndern.</string>
+  <string name="poll_error_title">Umfrage kann nicht geladen werden</string>
+  <string name="poll_error_body">Netzwerkverbindung fehlgeschlagen. Bitte sp&#xE4;ter erneut versuchen.</string>
+  <string name="poll_create_note">2&#x2013;12 Optionen; Frage bis zu 500 Zeichen. Nur in Standardgruppen verf&#xFC;gbar, die Nachrichten speichern.</string>
+  <string name="poll_uncertain_title">Umfrageerstellung nicht best&#xE4;tigt</string>
+  <string name="poll_uncertain_note">Hier gibt es keine Wiederholen-Schaltfl&#xE4;che, um Duplikate zu vermeiden.</string>
+  <string name="poll_back_to_chat">Zur&#xFC;ck zum Chat und pr&#xFC;fen</string>
+  <string name="poll_unavailable_short">Umfragen sind in diesem Chat nicht verf&#xFC;gbar</string>
+  <string name="sticker_count">%1$d Sticker</string>
+  <string name="sticker_added_count">Hinzugef&#xFC;gt &#xB7; %1$d Sticker</string>
+  <string name="voice_transcript_note">Die Transkription dient nur als Orientierung. Bitte die urspr&#xFC;ngliche Sprachnachricht pr&#xFC;fen.</string>
+</resources>

@@ -1,0 +1,445 @@
+{
+  "schema_version": 2,
+  "gradle_dependency_set": {
+    "path": "android-app/vendor/native-review-evidence/local-aar-dependency-set.json",
+    "sha256": "6b2fcbfe4d631ad9bba5778806af9e7ce8d1d99a1a8a849fb5988a4db32a1668"
+  },
+  "artifacts": [
+    {
+      "name": "sherpa-onnx-asr-only",
+      "version": "v1.13.5-asr-only.1",
+      "path": "android-app/vendor/sherpa/sherpa-onnx-v1.13.5-asr-only.aar",
+      "sha256": "73492c37befe4f4f585a8962755684a4a3b12c3afc1257f638068399201aad32",
+      "entries": [
+        {
+          "path": "AndroidManifest.xml",
+          "sha256": "4e4afc406f4551293d45ef95eb63516774d0fa48bb0db415f6761b672ac9445a"
+        },
+        {
+          "path": "META-INF/com/android/build/gradle/aar-metadata.properties",
+          "sha256": "9cc8517bbdf06d879f57a2cfd6f8c6914e48800d443421cd850971945f98e7b2"
+        },
+        {
+          "path": "R.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "assets/redcode/licenses/NDK-sysroot-NOTICE.txt",
+          "sha256": "2905ac5c59628352af990c748a8f4c3675a04f36eca7914612e3068661d2c6a6"
+        },
+        {
+          "path": "assets/redcode/licenses/NDK-toolchain-NOTICE.txt",
+          "sha256": "f96f763beb66a7ba7a667647fc64c0226ace875e590c831fdd9579ec1c1d91e1"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-COPYING.APACHE.txt",
+          "sha256": "03379001a7b12a2ec997a25554247d985270b353c10d5bafee9ac8d6519820b7"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-COPYING.BSD.txt",
+          "sha256": "51928dce36213c5333ba3172e847d735d4c6e9b7ff2722a326c49067155b82eb"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-COPYING.MINPACK.txt",
+          "sha256": "c87b7f8ee88f6195e91743820c00354833583aef091b72e2d4a49c8e28e798a0"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-COPYING.MPL2.txt",
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-COPYING.README.txt",
+          "sha256": "db640ff2bd90c6abd6a4d3fbb351e0ee4d555417cf840492054d1cbb2ea85644"
+        },
+        {
+          "path": "assets/redcode/licenses/eigen-LICENSE.txt",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+        },
+        {
+          "path": "assets/redcode/licenses/json-MIT.txt",
+          "sha256": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+        },
+        {
+          "path": "assets/redcode/licenses/kaldi_decoder-LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "assets/redcode/licenses/kaldi_native_fbank-LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "assets/redcode/licenses/kaldifst-LICENSE.txt",
+          "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d"
+        },
+        {
+          "path": "assets/redcode/licenses/kissfft-BSD-3-Clause.txt",
+          "sha256": "4d6bcab46f27d6d0c878e8305d4bdcfe040d52bf6656b9771f04c9fb9902c0ed"
+        },
+        {
+          "path": "assets/redcode/licenses/kissfft-COPYING.txt",
+          "sha256": "a2840585f8411be8e6826a31ef15ae65c950bd74a2437a73b013398a934ad0c6"
+        },
+        {
+          "path": "assets/redcode/licenses/kissfft-Unlicense.txt",
+          "sha256": "c543dab3c100d8741a83b02f397746b1e10fc0046f30b942f308191a68e99407"
+        },
+        {
+          "path": "assets/redcode/licenses/onnxruntime-LICENSE.txt",
+          "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+        },
+        {
+          "path": "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt",
+          "sha256": "0e07b95f3a8d6230037707c5c4a2b554d12c4cb67369669ac255635528ffcee2"
+        },
+        {
+          "path": "assets/redcode/licenses/openfst-Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "assets/redcode/licenses/openfst-attribution.txt",
+          "sha256": "5c74ba1e78fd622923daaac9b5dd244a84e280632fdfff50566872fc0454c1c4"
+        },
+        {
+          "path": "assets/redcode/licenses/sherpa-Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "assets/redcode/licenses/simple-sentencepiece-LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "classes.jar",
+          "sha256": "47b991fdb2c7ec5e77099beac41dc4fb2d7ca5fe94544ca4e1e505af2d3c81f6"
+        },
+        {
+          "path": "jni/arm64-v8a/libonnxruntime.so",
+          "sha256": "dc5e4c172b1be9e530c6a62ad8f1be3e0a911cabdee6195abf28dab72477e194"
+        },
+        {
+          "path": "jni/arm64-v8a/libsherpa-onnx-jni.so",
+          "sha256": "52c02e433f7503559910c9beb60f606926de7e86179cd085f18f3a39846fca00"
+        },
+        {
+          "path": "jni/armeabi-v7a/libonnxruntime.so",
+          "sha256": "0866987761e134b2e598875839967832db015f5fc1c363b9d11d882a6604bb04"
+        },
+        {
+          "path": "jni/armeabi-v7a/libsherpa-onnx-jni.so",
+          "sha256": "4f6c20ed2be127086d926b7960a794bdb7f839d96e21657d007f1e2f2c3f18b4"
+        },
+        {
+          "path": "jni/x86/libonnxruntime.so",
+          "sha256": "6b7df6d062add0e4d6389c5fe8d37f1a343785295e41ce7dd322380be96a09a0"
+        },
+        {
+          "path": "jni/x86/libsherpa-onnx-jni.so",
+          "sha256": "fde95c6d8ba8253493f85dbac2b64905ad50c89e6a2a0b133b12f585b2888704"
+        },
+        {
+          "path": "jni/x86_64/libonnxruntime.so",
+          "sha256": "b2e0b6b0ffde094837df455d6e67b865dc4f7bf246b976ad4687a5220211f751"
+        },
+        {
+          "path": "jni/x86_64/libsherpa-onnx-jni.so",
+          "sha256": "68bf7957f5d47ebd624b461c32b2bee965c0f196483791c6cf6782cb1b9d438e"
+        },
+        {
+          "path": "proguard.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "components": [
+        {
+          "name": "sherpa-onnx",
+          "version": "v1.13.5",
+          "source_url": "https://codeload.github.com/k2-fsa/sherpa-onnx/tar.gz/refs/tags/v1.13.5",
+          "source_sha256": "99f520db7364a06be0c174a385d03f9ccdbfe08f61146055229e4a990e285262",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/sherpa-Apache-2.0.txt",
+            "assets/redcode/licenses/NDK-sysroot-NOTICE.txt",
+            "assets/redcode/licenses/NDK-toolchain-NOTICE.txt"
+          ]
+        },
+        {
+          "name": "kaldi-native-fbank",
+          "version": "1.22.3",
+          "source_url": "https://github.com/csukuangfj/kaldi-native-fbank/archive/refs/tags/v1.22.3.tar.gz",
+          "source_sha256": "9176cc66fc7ce1edf85cf355b06e320c57db6297df74277f575183468893cf61",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/kaldi_native_fbank-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "kaldi-decoder",
+          "version": "0.3.0",
+          "source_url": "https://github.com/k2-fsa/kaldi-decoder/archive/refs/tags/v0.3.0.tar.gz",
+          "source_sha256": "b9f34cfb4fd3b1344100eead79ef4d37aa15962274b9e3056de345021f76a1b0",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/kaldi_decoder-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "kaldifst",
+          "version": "1.8.0",
+          "source_url": "https://github.com/k2-fsa/kaldifst/archive/refs/tags/v1.8.0.tar.gz",
+          "source_sha256": "3f247b7e5a2409071202f5e2bc6200060f66728c0a3443c03923ad2723e040b3",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/kaldifst-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "openfst",
+          "version": "1.8.5-2026-07-09",
+          "source_url": "https://github.com/csukuangfj/openfst/archive/refs/tags/v1.8.5-2026-07-09.tar.gz",
+          "source_sha256": "2ff712a32952fcb01d351121a6bc8ccf4fdc6b2aa06ce8df2b3095dedd518c0e",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/openfst-Apache-2.0.txt",
+            "assets/redcode/licenses/openfst-attribution.txt"
+          ]
+        },
+        {
+          "name": "simple-sentencepiece",
+          "version": "0.7",
+          "source_url": "https://github.com/pkufool/simple-sentencepiece/archive/refs/tags/v0.7.tar.gz",
+          "source_sha256": "1748a822060a35baa9f6609f84efc8eb54dc0e74b9ece3d82367b7119fdc75af",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/simple-sentencepiece-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "json",
+          "version": "3.12.0",
+          "source_url": "https://github.com/nlohmann/json/archive/refs/tags/v3.12.0.tar.gz",
+          "source_sha256": "4b92eb0c06d10683f7447ce9406cb97cd4b453be18d7279320f7b2f025c10187",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/json-MIT.txt"
+          ]
+        },
+        {
+          "name": "kissfft",
+          "version": "febd4caeed32e33ad8b2e0bb5ea77542c40f18ec",
+          "source_url": "https://github.com/mborgerding/kissfft/archive/febd4caeed32e33ad8b2e0bb5ea77542c40f18ec.zip",
+          "source_sha256": "497103e664168ebe39580b757adbe616f6cf85a16572af581ca7bc42d0ab13fd",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/kissfft-COPYING.txt",
+            "assets/redcode/licenses/kissfft-BSD-3-Clause.txt",
+            "assets/redcode/licenses/kissfft-Unlicense.txt"
+          ]
+        },
+        {
+          "name": "eigen",
+          "version": "5.0.1",
+          "source_url": "https://gitlab.com/libeigen/eigen/-/archive/5.0.1/eigen-5.0.1.tar.gz",
+          "source_sha256": "e9c326dc8c05cd1e044c71f30f1b2e34a6161a3b6ecf445d56b53ff1669e3dec",
+          "licenses": [
+            "MPL-2.0",
+            "BSD-3-Clause",
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/eigen-COPYING.APACHE.txt",
+            "assets/redcode/licenses/eigen-COPYING.BSD.txt",
+            "assets/redcode/licenses/eigen-COPYING.MINPACK.txt",
+            "assets/redcode/licenses/eigen-COPYING.MPL2.txt",
+            "assets/redcode/licenses/eigen-COPYING.README.txt",
+            "assets/redcode/licenses/eigen-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "onnxruntime-libs-prebuilt",
+          "version": "1.27.1",
+          "source_url": "https://github.com/csukuangfj/onnxruntime-libs/releases/download/v1.27.1/onnxruntime-android-1.27.1.zip",
+          "source_sha256": "defade26209f72cf4fa9769b18052c842833d6bef12924595d26f03b995548ca",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-LICENSE.txt",
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "abseil-cpp",
+          "version": "20250814.0",
+          "source_url": "https://github.com/abseil/abseil-cpp/archive/refs/tags/20250814.0.zip",
+          "source_sha256": "b2bdcf6682d8cb53df365bcc5d6c318a22e55821d9978a10fdb61404c026daff",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "date",
+          "version": "v3.0.1",
+          "source_url": "https://github.com/HowardHinnant/date/archive/refs/tags/v3.0.1.zip",
+          "source_sha256": "f4300b96f7a304d4ef9bf6e0fa3ded72159f7f2d0f605bdde3e030a0dba7cf9f",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "eigen",
+          "version": "1d8b82b0740839c0de7f1242a3585e3390ff5f33",
+          "source_url": "https://github.com/eigen-mirror/eigen/archive/1d8b82b0740839c0de7f1242a3585e3390ff5f33/eigen-1d8b82b0740839c0de7f1242a3585e3390ff5f33.zip",
+          "source_sha256": "6a60d76351f97132669daeeb721d6bf14b008101883ad2d687a3201c5c461eb0",
+          "licenses": [
+            "MPL-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "flatbuffers",
+          "version": "v23.5.26",
+          "source_url": "https://github.com/google/flatbuffers/archive/refs/tags/v23.5.26.zip",
+          "source_sha256": "57bd580c0772fd1a726c34ab8bf05325293bc5f9c165060a898afa1feeeb95e1",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "microsoft-gsl",
+          "version": "v4.2.1",
+          "source_url": "https://github.com/microsoft/GSL/archive/refs/tags/v4.2.1.zip",
+          "source_sha256": "c9291d95f5f6e5c561990d06a589b01d89e553d0f366f0ce723dd1788e7a6076",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "kleidiai",
+          "version": "v1.20.0",
+          "source_url": "https://github.com/ARM-software/kleidiai/archive/refs/tags/v1.20.0.tar.gz",
+          "source_sha256": "e4b84c369f0f39af1660ac71c30f74038d4b89e1f20dde070bb96398382a111f",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "nlohmann-json",
+          "version": "v3.11.3",
+          "source_url": "https://github.com/nlohmann/json/archive/refs/tags/v3.11.3.zip",
+          "source_sha256": "04022b05d806eb5ff73023c280b68697d12b93e1b7267a0b22a1a39ec7578069",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "onnx",
+          "version": "v1.21.0",
+          "source_url": "https://github.com/onnx/onnx/archive/refs/tags/v1.21.0.zip",
+          "source_sha256": "b8b56570d94ecce49fee94e6380db456bb42035722b967015c9dd6459359433e",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "protobuf",
+          "version": "v21.12",
+          "source_url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v21.12.zip",
+          "source_sha256": "6a31b662deaeb0ac35e6287bda2f3369b19836e6c9f8828d4da444346f420298",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "pytorch-cpuinfo",
+          "version": "403d652dca4c1046e8145950b1c0997a9f748b57",
+          "source_url": "https://github.com/pytorch/cpuinfo/archive/403d652dca4c1046e8145950b1c0997a9f748b57.zip",
+          "source_sha256": "357d9824b8d3f4c05f0b2287e45b4e0d982422c27b67b968eb23a643dc52b5e2",
+          "licenses": [
+            "BSD-2-Clause"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "re2",
+          "version": "2024-07-02",
+          "source_url": "https://github.com/google/re2/archive/refs/tags/2024-07-02.zip",
+          "source_sha256": "a835fe55fbdcd8e80f38584ab22d0840662c67f2feb36bd679402da9641dc71e",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "dcleblanc-safeint",
+          "version": "3.0.28",
+          "source_url": "https://github.com/dcleblanc/SafeInt/archive/refs/tags/3.0.28.zip",
+          "source_sha256": "3ffbd9a2fdff45da77da3e7269e9aa512ea43bed5c38ce8fd8f3d1068a032c3f",
+          "licenses": [
+            "MIT"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        },
+        {
+          "name": "boostorg-mp11",
+          "version": "boost-1.82.0",
+          "source_url": "https://github.com/boostorg/mp11/archive/refs/tags/boost-1.82.0.zip",
+          "source_sha256": "81431bdc44c439a324e02c07ed067f8f556419fd86f2d8b486ff568df6aac899",
+          "licenses": [
+            "BSL-1.0"
+          ],
+          "notice_entries": [
+            "assets/redcode/licenses/onnxruntime-ThirdPartyNotices.txt"
+          ]
+        }
+      ],
+      "review_evidence": []
+    }
+  ]
+}

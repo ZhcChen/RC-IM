@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 账号与安全等设置子页（011 T030）新增文案，键名前缀 v4_acct_；译文沿用 iOS L10nV4.strings 同义键。 -->
+<resources>
+    <string name="v4_acct_devices_hero">Dein Konto ist auf diesen Geräten angemeldet. Wenn du ein Gerät nicht erkennst, melde es ab und ändere dein Passwort.</string>
+    <string name="v4_acct_devices_current_section">Dieses Gerät</string>
+    <string name="v4_acct_devices_others_title">Andere Geräte</string>
+    <string name="v4_acct_devices_others_section">Andere Geräte · %1$d</string>
+    <string name="v4_acct_devices_no_others">Keine anderen Geräte sind bei deinem Konto angemeldet</string>
+    <string name="v4_acct_devices_others_footer">Beim Abmelden eines Geräts endet dessen Sitzung sofort.</string>
+    <string name="v4_acct_history_failed_note">Kürzlich %1$d fehlgeschlagene Anmeldeversuche. Wenn du das nicht warst, ändere dein Passwort.</string>
+    <string name="v4_acct_e2ee_pending_section">Warten auf Freigabe · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">Freigegebene Geräte</string>
+    <string name="v4_acct_e2ee_load_failed">Verschlüsselungsgeräte konnten nicht geladen werden</string>
+    <string name="v4_acct_about_title">Über %1$s</string>
+    <string name="v4_acct_password_show">Passwort anzeigen</string>
+    <string name="v4_acct_password_hide">Passwort ausblenden</string>
+</resources>

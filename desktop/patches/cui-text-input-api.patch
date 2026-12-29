@@ -1,0 +1,71 @@
+--- a/include/cui/cui.h
++++ b/include/cui/cui.h
+@@ -365,6 +365,15 @@
+  * valid until the next call. */
+ CUI_API void cui_set_clipboard_text(cui_ctx *ui, const char *text);
+ CUI_API const char *cui_get_clipboard_text(cui_ctx *ui);
++/* chatly patch (desktop/patches/cui-text-input-api.patch): text input for app-drawn editors.
++ * cui_set_text_input_rect tells the input method where the caret is (window points), as the
++ * built-in text fields do each frame they have focus; call it each frame a custom editor has focus.
++ * cui_input_preedit is called by the platform layer with the input method's composing (marked)
++ * text and the caret inside it in bytes; "" or NULL ends the composition. cui_preedit_text reads
++ * it back ("" when not composing); the text stays valid until the next cui_input_preedit. */
++CUI_API void cui_set_text_input_rect(cui_ctx *ui, cui_rect caret);
++CUI_API void cui_input_preedit(cui_ctx *ui, const char *utf8, int caret);
++CUI_API const char *cui_preedit_text(cui_ctx *ui, int *caret);
+ 
+ /* Queries, useful for app level shortcuts. */
+ CUI_API bool cui_key_pressed(cui_ctx *ui, cui_key key);          /* pressed this frame (with repeat) */
+--- a/src/cui_internal.h
++++ b/src/cui_internal.h
+@@ -598,6 +598,7 @@
+     uint8_t kpressed[CUI_KEY_COUNT];
+     int mods;
+     char text_in[256]; int text_in_len;
++    char preedit[256]; int preedit_caret;   /* chatly patch: input method composing text */
+     bool window_focused;
+     bool input_this_frame;
+ 
+--- a/src/cui_core.c
++++ b/src/cui_core.c
+@@ -302,6 +302,11 @@
+ const char *cui_get_clipboard_text(cui_ctx *ui) {
+     const char *s = ui->platform.get_clipboard ? ui->platform.get_clipboard(ui->platform.user) : NULL;
+     return s ? s : "";
++}
++
++/* chatly patch: text input for app-drawn editors (see cui.h) */
++void cui_set_text_input_rect(cui_ctx *ui, cui_rect caret) {
++    if (ui && ui->platform.set_text_input_rect) ui->platform.set_text_input_rect(ui->platform.user, caret);
+ }
+ 
+ void cui_set_viewport(cui_ctx *ui, float w, float h, float scale) {
+@@ -714,9 +719,28 @@
+         ui->text_in[ui->text_in_len++] = (char)c;
+     }
+     ui->text_in[ui->text_in_len] = 0;
++    cui__poke(ui);
++}
++
++/* chatly patch: the input method's composing text; cut at a code point boundary when too long */
++void cui_input_preedit(cui_ctx *ui, const char *utf8, int caret) {
++    if (!ui) return;
++    int n = utf8 ? (int)strlen(utf8) : 0;
++    if (n >= (int)sizeof(ui->preedit)) {
++        n = (int)sizeof(ui->preedit) - 1;
++        while (n > 0 && ((unsigned char)utf8[n] & 0xC0) == 0x80) n--;
++    }
++    if (n) memcpy(ui->preedit, utf8, (size_t)n);
++    ui->preedit[n] = 0;
++    ui->preedit_caret = caret < 0 ? 0 : caret > n ? n : caret;
+     cui__poke(ui);
+ }
+ 
++const char *cui_preedit_text(cui_ctx *ui, int *caret) {
++    if (caret) *caret = ui ? ui->preedit_caret : 0;
++    return ui ? ui->preedit : "";
++}
++
+ void cui_input_focus(cui_ctx *ui, bool focused) {
+     const cui_input_event event = { .kind = CUI_INPUT_FOCUS, .focused = focused };
+     if (cui__input_handled(ui, &event)) return;

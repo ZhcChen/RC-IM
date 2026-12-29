@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 023 兑换码：设置“我的订阅”页与兑换提示。键前缀 v4_023r_。 -->
+<resources>
+    <string name="v4_023r_title">我的订阅</string>
+    <string name="v4_023r_current">当前套餐</string>
+    <string name="v4_023r_empty">暂无有效套餐</string>
+    <string name="v4_023r_expires">到期时间：%1$s</string>
+    <string name="v4_023r_permanent">长期有效</string>
+    <string name="v4_023r_redeem_section">兑换码</string>
+    <string name="v4_023r_placeholder">输入兑换码</string>
+    <string name="v4_023r_hint">不区分大小写，空格和“-”会自动忽略。</string>
+    <string name="v4_023r_redeem_button">兑换</string>
+    <string name="v4_023r_redeeming">正在兑换…</string>
+    <string name="v4_023r_success_title">兑换成功</string>
+    <string name="v4_023r_success_until">已获得“%1$s”，有效期至 %2$s。</string>
+    <string name="v4_023r_success_extended">已获得“%1$s”，到期时间已顺延至 %2$s。</string>
+    <string name="v4_023r_success_permanent">已获得“%1$s”，长期有效。</string>
+    <string name="v4_023r_err_not_found">兑换码不存在，请检查后重试。</string>
+    <string name="v4_023r_err_not_started">该兑换码尚未到可兑换时间。</string>
+    <string name="v4_023r_err_not_started_at">该兑换码将于 %1$s 开始可兑换。</string>
+    <string name="v4_023r_err_expired">该兑换码已过期。</string>
+    <string name="v4_023r_err_exhausted">该兑换码的兑换次数已用完。</string>
+    <string name="v4_023r_err_voided">该兑换码已作废。</string>
+    <string name="v4_023r_err_already_redeemed">你已兑换过该兑换码。</string>
+    <string name="v4_023r_err_already_permanent">你已长期拥有该套餐，无需兑换。</string>
+    <string name="v4_023r_err_plan_unavailable">该兑换码对应的套餐暂不可用。</string>
+    <string name="v4_023r_err_rate_limited">尝试次数过多，请稍后再试。</string>
+    <string name="v4_023r_err_invalid">兑换码格式不正确。</string>
+    <string name="v4_023r_err_service_missing">兑换功能暂未开放，请稍后再试。</string>
+    <string name="v4_023r_err_network">网络连接失败，请检查网络后重试。</string>
+    <string name="v4_023r_err_server">服务暂时不可用，请稍后再试。</string>
+    <string name="v4_023r_err_unknown">兑换失败，请稍后再试。</string>
+    <plurals name="v4_023r_pl_retry_minutes">
+        <item quantity="other">尝试次数过多，请 %1$d 分钟后再试。</item>
+    </plurals>
+    <plurals name="v4_023r_pl_retry_seconds">
+        <item quantity="other">尝试次数过多，请 %1$d 秒后再试。</item>
+    </plurals>
+</resources>

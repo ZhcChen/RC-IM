@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T038：好友申请处理时间与当日通过人数（四端通用，非权益）。
+     日期参数：v4_t038_day_date 为（月, 日），v4_t038_day_date_year 为（年, 月, 日）。 -->
+<resources>
+    <string name="v4_t038_handled_today">Heute %1$s</string>
+    <string name="v4_t038_handled_yesterday">Gestern %1$s</string>
+    <string name="v4_t038_day_date">%2$d.%1$d.</string>
+    <string name="v4_t038_day_date_year">%3$d.%2$d.%1$d</string>
+    <!-- 当日通过人数：中日文“当日通过 N 人”，其他语言“标签: N”（与 iOS / macOS 同一措辞，无单复数问题）。 -->
+    <string name="v4_t038_day_accepted">Angenommen: %1$d</string>
+</resources>

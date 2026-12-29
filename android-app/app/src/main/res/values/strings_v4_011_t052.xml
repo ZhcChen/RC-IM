@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">Connection check</string>
+    <string name="v4_t052_netdiag_probe_hint">Sends one health check to the server to see whether this network can reach it.</string>
+    <string name="v4_t052_netdiag_probe_action">Check server connection</string>
+    <string name="v4_t052_netdiag_probe_running">Checking…</string>
+    <string name="v4_t052_netdiag_probe_ok">Server reachable · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">Server responded with HTTP %1$d · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">Can\'t reach the server: %1$s</string>
+    <string name="v4_t052_attach_image_as_file">Send image as file</string>
+    <string name="v4_t052_media_copy_image">Copy image</string>
+    <string name="v4_t052_media_image_copied">Image copied</string>
+    <string name="v4_t052_media_delete_title">Delete this message?</string>
+    <string name="v4_t052_media_delete_text">It will be removed from all your devices. Other people in the chat won\'t be affected.</string>
+    <string name="v4_t052_chat_empty_greet_text">Send a message, or tap the greeting above to say hi.</string>
+    <string name="v4_t052_banner_notify_title">Notifications are off</string>
+    <string name="v4_t052_banner_notify_text">Turn them on to get new messages in time.</string>
+    <string name="v4_t052_banner_close">Dismiss</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="one">%1$d member</item>
+        <item quantity="other">%1$d members</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="one">View %1$d member</item>
+        <item quantity="other">View all %1$d members</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="one">%1$d message deleted</item>
+        <item quantity="other">%1$d messages deleted</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="one">%1$d message recalled</item>
+        <item quantity="other">%1$d messages recalled</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="one">Delete %1$d message?</item>
+        <item quantity="other">Delete %1$d messages?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="one">Recall %1$d message?</item>
+        <item quantity="other">Recall %1$d messages?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="one">Delete %1$d chat?</item>
+        <item quantity="other">Delete %1$d chats?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="one">Forwarded to %1$d chat</item>
+        <item quantity="other">Forwarded to %1$d chats</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d contacts</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="one">%1$d pinned message</item>
+        <item quantity="other">%1$d pinned messages</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="one">%1$d chat</item>
+        <item quantity="other">%1$d chats</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="one">%1$d message could not be deleted</item>
+        <item quantity="other">%1$d messages could not be deleted</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="one">%1$d message couldn\'t be recalled</item>
+        <item quantity="other">%1$d messages couldn\'t be recalled</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="one">%1$d message added to favorites</item>
+        <item quantity="other">%1$d messages added to favorites</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="one">%1$d message couldn\'t be added to favorites</item>
+        <item quantity="other">%1$d messages couldn\'t be added to favorites</item>
+    </plurals>
+</resources>

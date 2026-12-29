@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">Forgot password</string>
+  <string name="auth_forgot_password_description">Recover your account</string>
+  <string name="auth_reset_notice_title">Contact your administrator</string>
+  <string name="auth_reset_notice_body">Your organization\'s administrator will verify your identity and restore access to your account.</string>
+  <string name="auth_reset_notice_warning">Never share your password or login codes with anyone. Self-service SMS reset is not available here.</string>
+  <string name="auth_view_reset_help">View recovery help</string>
+  <string name="auth_terms_prompt_title">Please read and agree first</string>
+  <string name="auth_terms_prompt_body">Please read the User Agreement and Privacy Policy and tick the box to agree before continuing.</string>
+  <string name="auth_terms_prompt_confirm">Back to checkbox</string>
+  <string name="auth_password_hint">Password must be at least 6 characters.</string>
+  <string name="auth_password_login">Password login</string>
+  <string name="qr_confirm_reject_caption">Rejecting only stops the confirmation on this phone; the desktop request keeps waiting until it expires.</string>
+</resources>

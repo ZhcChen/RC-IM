@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 ui-v4/scripts/gen-icons.mjs 生成，勿手改。来源：ui-v4/mobile/chat.js（eraser）。白色描边/填充供 tint 着色。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="m14.5 4.5 l5 5 l-9 9 H6.5 l-3 -3 a1.4 1.4 0 0 1 0 -2 Z"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="m9.5 9.5 l5 5 M11 18.5 h9"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

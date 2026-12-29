@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">संदेश हटाएँ?</string>
+    <string name="v4_019c_delete_messages_title">%1$d संदेश हटाएँ?</string>
+    <string name="v4_019c_delete_message_body">ये केवल आपके डिवाइस से हटेंगे। अन्य लोग इन्हें अब भी देख सकेंगे।</string>
+    <string name="v4_019c_delete_for_peer">%1$s के लिए भी हटाएँ</string>
+    <string name="v4_019c_recall">वापस लें</string>
+    <string name="v4_019c_recall_title">संदेश वापस लें?</string>
+    <string name="v4_019c_recall_many_title">%1$d संदेश वापस लें?</string>
+    <string name="v4_019c_recall_body">वापस लिए गए संदेश चैट में सभी के लिए गायब हो जाएँगे।</string>
+    <string name="v4_019c_recalled_count">%1$d संदेश वापस लिए गए</string>
+    <string name="v4_019c_recall_partial">%1$d संदेश वापस नहीं लिए जा सके</string>
+    <string name="v4_019c_recall_failed">संदेश वापस नहीं लिया जा सका</string>
+    <string name="v4_019c_delete_failed">संदेश हटाया नहीं जा सका</string>
+    <string name="v4_019c_delete_chat_text">“%1$s” के साथ सभी संदेश आपके डिवाइस से हटा दिए जाएँगे और चैट आपकी सूची से हट जाएगी।</string>
+    <string name="v4_019c_delete_chats_text">चुनी गई चैट के संदेश आपके डिवाइस से हटा दिए जाएँगे। आप चुने गए समूहों को छोड़ देंगे।</string>
+    <string name="v4_019c_delete_chat_leave_text">आप “%1$s” छोड़ देंगे और इसके संदेश आपके डिवाइस से हटा दिए जाएँगे।</string>
+    <string name="v4_019c_retained_recalled">वापस लिया गया</string>
+    <string name="v4_019c_retained_peer_deleted">दूसरे व्यक्ति ने चैट हटा दी</string>
+    <string name="v4_019c_retained_peer_cleared">दूसरे व्यक्ति ने चैट इतिहास साफ़ किया</string>
+    <string name="v4_019c_peer_removed_you">दूसरे व्यक्ति ने आपको हटा दिया</string>
+    <string name="v4_019c_name_account_deleted">%1$s (हटाया गया)</string>
+    <string name="v4_019c_account_deleted_tag">हटाया गया</string>
+    <string name="v4_019c_peer_account_deleted">यह खाता हटा दिया गया है</string>
+    <string name="v4_019c_peer_account_deleted_send">यह खाता हटा दिया गया है। आप संदेश नहीं भेज सकते।</string>
+</resources>

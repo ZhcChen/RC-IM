@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">¿Eliminar mensaje?</string>
+    <string name="v4_019c_delete_messages_title">¿Eliminar %1$d mensajes?</string>
+    <string name="v4_019c_delete_message_body">Solo se eliminarán de tus dispositivos. Los demás podrán seguir viéndolos.</string>
+    <string name="v4_019c_delete_for_peer">Eliminar también para %1$s</string>
+    <string name="v4_019c_recall">Retirar</string>
+    <string name="v4_019c_recall_title">¿Retirar mensaje?</string>
+    <string name="v4_019c_recall_many_title">¿Retirar %1$d mensajes?</string>
+    <string name="v4_019c_recall_body">Los mensajes retirados desaparecerán para todos en el chat.</string>
+    <string name="v4_019c_recalled_count">%1$d mensajes retirados</string>
+    <string name="v4_019c_recall_partial">No se pudieron retirar %1$d mensajes</string>
+    <string name="v4_019c_recall_failed">No se pudo retirar el mensaje</string>
+    <string name="v4_019c_delete_failed">No se pudo eliminar el mensaje</string>
+    <string name="v4_019c_delete_chat_text">Se eliminarán de tus dispositivos todos los mensajes con “%1$s” y el chat se quitará de tu lista.</string>
+    <string name="v4_019c_delete_chats_text">Se eliminarán de tus dispositivos los mensajes de los chats seleccionados. Saldrás de los grupos seleccionados.</string>
+    <string name="v4_019c_delete_chat_leave_text">Saldrás de “%1$s” y sus mensajes se eliminarán de tus dispositivos.</string>
+    <string name="v4_019c_retained_recalled">Retirado</string>
+    <string name="v4_019c_retained_peer_deleted">El otro usuario eliminó el chat</string>
+    <string name="v4_019c_retained_peer_cleared">El otro usuario vació el historial</string>
+    <string name="v4_019c_peer_removed_you">El otro usuario te eliminó</string>
+    <string name="v4_019c_name_account_deleted">%1$s (cuenta eliminada)</string>
+    <string name="v4_019c_account_deleted_tag">Eliminada</string>
+    <string name="v4_019c_peer_account_deleted">Esta cuenta fue eliminada</string>
+    <string name="v4_019c_peer_account_deleted_send">Esta cuenta fue eliminada. No puedes enviar mensajes.</string>
+</resources>

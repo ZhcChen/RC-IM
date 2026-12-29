@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 账号与安全等设置子页（011 T030）新增文案，键名前缀 v4_acct_；译文沿用 iOS L10nV4.strings 同义键。 -->
+<resources>
+    <string name="v4_acct_devices_hero">आपका खाता इन डिवाइस पर साइन इन है। अगर कोई डिवाइस आप नहीं पहचानते, तो उसे साइन आउट करें और अपना पासवर्ड बदलें।</string>
+    <string name="v4_acct_devices_current_section">यह डिवाइस</string>
+    <string name="v4_acct_devices_others_title">अन्य डिवाइस</string>
+    <string name="v4_acct_devices_others_section">अन्य डिवाइस · %1$d</string>
+    <string name="v4_acct_devices_no_others">आपके खाते में कोई अन्य डिवाइस साइन इन नहीं है</string>
+    <string name="v4_acct_devices_others_footer">किसी डिवाइस को साइन आउट करने पर उसका सत्र तुरंत समाप्त हो जाता है।</string>
+    <string name="v4_acct_history_failed_note">हाल ही में %1$d बार साइन-इन विफल हुआ। अगर यह आप नहीं थे, तो अपना पासवर्ड बदलें।</string>
+    <string name="v4_acct_e2ee_pending_section">मंज़ूरी बाकी · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">मंज़ूर डिवाइस</string>
+    <string name="v4_acct_e2ee_load_failed">एन्क्रिप्शन डिवाइस लोड नहीं हो सके</string>
+    <string name="v4_acct_about_title">%1$s के बारे में</string>
+    <string name="v4_acct_password_show">पासवर्ड दिखाएं</string>
+    <string name="v4_acct_password_hide">पासवर्ड छिपाएं</string>
+</resources>

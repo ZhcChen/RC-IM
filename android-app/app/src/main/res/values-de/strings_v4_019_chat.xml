@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">Nachricht löschen?</string>
+    <string name="v4_019c_delete_messages_title">%1$d Nachrichten löschen?</string>
+    <string name="v4_019c_delete_message_body">Sie werden nur von deinen Geräten entfernt. Andere können sie weiterhin sehen.</string>
+    <string name="v4_019c_delete_for_peer">Auch für %1$s löschen</string>
+    <string name="v4_019c_recall">Zurückziehen</string>
+    <string name="v4_019c_recall_title">Nachricht zurückziehen?</string>
+    <string name="v4_019c_recall_many_title">%1$d Nachrichten zurückziehen?</string>
+    <string name="v4_019c_recall_body">Zurückgezogene Nachrichten verschwinden für alle im Chat.</string>
+    <string name="v4_019c_recalled_count">%1$d Nachrichten zurückgezogen</string>
+    <string name="v4_019c_recall_partial">%1$d Nachrichten konnten nicht zurückgezogen werden</string>
+    <string name="v4_019c_recall_failed">Nachricht konnte nicht zurückgezogen werden</string>
+    <string name="v4_019c_delete_failed">Nachricht konnte nicht gelöscht werden</string>
+    <string name="v4_019c_delete_chat_text">Alle Nachrichten mit „%1$s“ werden von deinen Geräten gelöscht und der Chat aus deiner Liste entfernt.</string>
+    <string name="v4_019c_delete_chats_text">Nachrichten in den ausgewählten Chats werden von deinen Geräten gelöscht. Du verlässt die ausgewählten Gruppen.</string>
+    <string name="v4_019c_delete_chat_leave_text">Du verlässt „%1$s“ und die Nachrichten werden von deinen Geräten gelöscht.</string>
+    <string name="v4_019c_retained_recalled">Zurückgezogen</string>
+    <string name="v4_019c_retained_peer_deleted">Chat vom Gegenüber gelöscht</string>
+    <string name="v4_019c_retained_peer_cleared">Verlauf vom Gegenüber geleert</string>
+    <string name="v4_019c_peer_removed_you">Das Gegenüber hat dich entfernt</string>
+    <string name="v4_019c_name_account_deleted">%1$s (gelöscht)</string>
+    <string name="v4_019c_account_deleted_tag">Gelöscht</string>
+    <string name="v4_019c_peer_account_deleted">Dieses Konto wurde gelöscht</string>
+    <string name="v4_019c_peer_account_deleted_send">Dieses Konto wurde gelöscht. Du kannst keine Nachrichten senden.</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 023 兑换码：设置“我的订阅”页与兑换提示。键前缀 v4_023r_。 -->
+<resources>
+    <string name="v4_023r_title">Моя подписка</string>
+    <string name="v4_023r_current">Текущие тарифы</string>
+    <string name="v4_023r_empty">Нет активных тарифов</string>
+    <string name="v4_023r_expires">Действует до %1$s</string>
+    <string name="v4_023r_permanent">Бессрочно</string>
+    <string name="v4_023r_redeem_section">Код активации</string>
+    <string name="v4_023r_placeholder">Введите код</string>
+    <string name="v4_023r_hint">Регистр не важен. Пробелы и дефисы игнорируются.</string>
+    <string name="v4_023r_redeem_button">Активировать</string>
+    <string name="v4_023r_redeeming">Активация…</string>
+    <string name="v4_023r_success_title">Код активирован</string>
+    <string name="v4_023r_success_until">Вы получили «%1$s». Действует до %2$s.</string>
+    <string name="v4_023r_success_extended">Вы получили «%1$s». Срок продлён до %2$s.</string>
+    <string name="v4_023r_success_permanent">Вы получили «%1$s» бессрочно.</string>
+    <string name="v4_023r_err_not_found">Такого кода не существует. Проверьте его и попробуйте снова.</string>
+    <string name="v4_023r_err_not_started">Этот код пока нельзя активировать.</string>
+    <string name="v4_023r_err_not_started_at">Этот код можно будет активировать с %1$s.</string>
+    <string name="v4_023r_err_expired">Срок действия кода истёк.</string>
+    <string name="v4_023r_err_exhausted">Лимит активаций этого кода исчерпан.</string>
+    <string name="v4_023r_err_voided">Этот код больше не действует.</string>
+    <string name="v4_023r_err_already_redeemed">Вы уже активировали этот код.</string>
+    <string name="v4_023r_err_already_permanent">У вас уже есть бессрочный доступ к этому тарифу.</string>
+    <string name="v4_023r_err_plan_unavailable">Тариф по этому коду сейчас недоступен.</string>
+    <string name="v4_023r_err_rate_limited">Слишком много попыток. Повторите позже.</string>
+    <string name="v4_023r_err_invalid">Неверный формат кода.</string>
+    <string name="v4_023r_err_service_missing">Активация кодов пока недоступна. Повторите позже.</string>
+    <string name="v4_023r_err_network">Ошибка сети. Проверьте подключение и попробуйте снова.</string>
+    <string name="v4_023r_err_server">Сервис временно недоступен. Повторите позже.</string>
+    <string name="v4_023r_err_unknown">Не удалось активировать код. Повторите позже.</string>
+    <plurals name="v4_023r_pl_retry_minutes">
+        <item quantity="one">Слишком много попыток. Повторите через %1$d минуту.</item>
+        <item quantity="few">Слишком много попыток. Повторите через %1$d минуты.</item>
+        <item quantity="many">Слишком много попыток. Повторите через %1$d минут.</item>
+        <item quantity="other">Слишком много попыток. Повторите через %1$d минуты.</item>
+    </plurals>
+    <plurals name="v4_023r_pl_retry_seconds">
+        <item quantity="one">Слишком много попыток. Повторите через %1$d секунду.</item>
+        <item quantity="few">Слишком много попыток. Повторите через %1$d секунды.</item>
+        <item quantity="many">Слишком много попыток. Повторите через %1$d секунд.</item>
+        <item quantity="other">Слишком много попыток. Повторите через %1$d секунды.</item>
+    </plurals>
+</resources>

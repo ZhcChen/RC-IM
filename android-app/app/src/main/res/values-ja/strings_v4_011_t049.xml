@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">相手があなたを削除しました</string>
+    <string name="v4_011m_peer_removed_text">履歴は残りますが、メッセージは送信できません。</string>
+    <string name="v4_011m_peer_removed_delete_chat">チャットを削除</string>
+    <string name="v4_011m_view_pinned">ピン留めしたメッセージ</string>
+    <string name="v4_011m_no_pinned_messages">ピン留めしたメッセージはありません</string>
+    <string name="v4_011m_qr_save">画像を保存</string>
+    <string name="v4_011m_qr_share">共有</string>
+    <string name="v4_011m_qr_reset_short">リセット</string>
+    <string name="v4_011m_qr_saved">写真に保存しました</string>
+    <string name="v4_011m_qr_save_failed">画像を保存できませんでした。もう一度お試しください。</string>
+    <string name="v4_011m_qr_storage_denied">画像を保存するにはストレージの権限が必要です</string>
+    <string name="v4_011m_qr_share_title">マイQRコードを共有</string>
+    <string name="v4_011m_qr_share_failed">画像を共有できませんでした</string>
+    <string name="v4_011m_qr_reset_foot">リセットすると古いQRコードはすぐに無効になり、共有済みのコードからは追加できなくなります。</string>
+    <string name="v4_translate_unavailable_retry">翻訳は一時的に利用できません。しばらくしてからもう一度お試しください。</string>
+</resources>

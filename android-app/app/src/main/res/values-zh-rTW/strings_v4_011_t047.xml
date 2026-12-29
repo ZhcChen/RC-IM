@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T047（Android）：全局搜索分段（聊天 / 联系人与群成员 / @用户名 / 消息）。键名前缀 v4_011m_search_。 -->
+<resources>
+    <string name="v4_011m_search_placeholder">搜尋聊天、聯絡人和訊息</string>
+    <string name="v4_011m_search_seg_chats">聊天</string>
+    <string name="v4_011m_search_seg_contacts">聯絡人</string>
+    <string name="v4_011m_search_seg_messages">訊息</string>
+    <string name="v4_011m_search_section_people">聯絡人與群組成員</string>
+    <string name="v4_011m_search_section_usernames">\@使用者名稱</string>
+    <string name="v4_011m_search_idle_title">搜尋聊天、聯絡人和訊息</string>
+    <string name="v4_011m_search_idle_text">可依備註、暱稱、@使用者名稱或訊息內容搜尋。</string>
+    <string name="v4_011m_search_none_title">沒有找到結果</string>
+    <string name="v4_011m_search_none_text">沒有與「%1$s」相關的內容，換個關鍵字試試。</string>
+    <string name="v4_011m_search_empty_chats">沒有相關聊天</string>
+    <string name="v4_011m_search_empty_contacts">沒有相關聯絡人</string>
+    <string name="v4_011m_search_empty_messages">沒有相關訊息</string>
+    <string name="v4_011m_search_empty_text">換到其他分類看看，或換個關鍵字試試。</string>
+    <string name="v4_011m_search_member_of">群組成員 · %1$s</string>
+</resources>

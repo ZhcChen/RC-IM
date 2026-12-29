@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">किसी अन्य ऐप से खोलें</string>
+  <string name="video_pause">वीडियो रोकें</string>
+  <string name="video_mute">वीडियो म्यूट करें</string>
+  <string name="video_unmute">वीडियो अनम्यूट करें</string>
+  <string name="video_seek">प्लेबैक प्रगति</string>
+  <string name="poll_kind_single">समूह पोल · एक विकल्प</string>
+  <string name="poll_kind_multiple">समूह पोल · कई विकल्प</string>
+  <string name="poll_kind_closed">समूह पोल · समाप्त</string>
+  <string name="poll_hint_single">एक विकल्प चुनें</string>
+  <string name="poll_hint_multiple">एक या अधिक विकल्प चुनें</string>
+  <string name="poll_total_votes">%1$d वोट</string>
+  <string name="poll_my_choice">आपका चयन: %1$s</string>
+  <string name="poll_closed_note">यह पोल समाप्त हो चुका है। वोट अब बदले नहीं जा सकते।</string>
+  <string name="poll_close_confirm_title">यह पोल समाप्त करें?</string>
+  <string name="poll_close_confirm_body">समूह के सदस्य अब वोट नहीं दे सकेंगे या बदल नहीं सकेंगे।</string>
+  <string name="poll_error_title">पोल लोड नहीं हो सका</string>
+  <string name="poll_error_body">नेटवर्क कनेक्शन विफल रहा। कृपया बाद में फिर कोशिश करें।</string>
+  <string name="poll_create_note">2–12 विकल्प; प्रश्न अधिकतम 500 अक्षर। केवल संदेश सहेजने वाले मानक समूहों में उपलब्ध।</string>
+  <string name="poll_uncertain_title">पोल बनना अपुष्ट</string>
+  <string name="poll_uncertain_note">दोहराव से बचने के लिए यहाँ फिर कोशिश का बटन नहीं दिया गया है।</string>
+  <string name="poll_back_to_chat">जाँचने के लिए चैट पर वापस जाएँ</string>
+  <string name="poll_unavailable_short">इस चैट में पोल उपलब्ध नहीं हैं</string>
+  <string name="sticker_count">%1$d स्टिकर</string>
+  <string name="sticker_added_count">जोड़े गए · %1$d स्टिकर</string>
+  <string name="voice_transcript_note">ट्रांसक्रिप्शन केवल संदर्भ के लिए है। मूल वॉइस संदेश देखें।</string>
+</resources>

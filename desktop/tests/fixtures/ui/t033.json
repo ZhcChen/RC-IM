@@ -1,0 +1,407 @@
+{
+  "format": 1,
+  "about": "022 T033 / T034 界面无头场景与 ui_tests 用的假核心夹具：u-fotos 里有 3 张图片（其中一张带说明、一张已撤回不可查看）、1 个视频（查看器只给占位）、2 个贴纸（extra.sticker；s1 是本人发的 pk-fiesta 包，s2 是对方发的 pk-baile 包（本人没添加，发了服务端 403），动图 GIF：只显示静态帧）；g-otro 初始窗口只有后 2 条（更早的视频要向前翻页，查看器相册边界用）、有 1 张图片（换会话时查看器关闭）、1 个只靠 mime 识别的视频文件、1 张 extra.sticker 不完整的图片（不算贴纸）；u-baja 对方已注销（不能发贴纸）；u-album 有 5 条多图消息（2、3、4、5、7 张，相册排版与点任意一格打开查看器用）；u-exe 有 2 个可执行类文件消息（Instalar.EXE、无扩展名的 ejecutar），文件气泡直接打开的拦截规则用。图片 key 对应 fixtures/images 下的样本（假图片来源按 key 解码）。字段说明见 desktop/src/fake/fake_core.h。",
+  "self": { "id": "me", "name": "Chen" },
+  "open": "u-fotos",
+  "clock": "15:00",
+  "auto_dates": true,
+  "today": "2026-12-08T15:00:00Z",
+  "op_delay": 0.2,
+  "send": { "sent_after": 0.6, "read_after": 1.2 },
+  "auto_reply": { "delay": 999, "replies": [] },
+  "chats": [
+    {
+      "chat": {
+        "room_id": "u-fotos", "room_type": "private", "friend_user_id": "u-lia-id", "friend_nickname": "Lía Gómez", "friend_username": "lia.gomez",
+        "last_message": { "id": "s2", "content": "", "message_type": "image", "created_at": "2026-12-08T14:40:00Z", "sender_id": "u-lia-id" }
+      },
+      "ui": { "av": 4 },
+      "messages": [
+        { "message": { "id": "p1", "room_id": "u-fotos", "sender_id": "u-lia-id", "content": "", "message_type": "image", "created_at": "2026-12-08T14:00:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "viewer-parcel.png", "name": "paquete.png", "mime": "image/png", "size": 91487, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "p2", "room_id": "u-fotos", "sender_id": "me", "content": "El recibo de hoy", "message_type": "image", "status": "read", "created_at": "2026-12-08T14:05:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "viewer-receipt.png", "name": "recibo.png", "mime": "image/png", "size": 5434, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "pdel", "room_id": "u-fotos", "sender_id": "u-lia-id", "content": "", "message_type": "image", "created_at": "2026-12-08T14:08:00Z", "is_deleted": true, "deleted_reason": "recalled",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "face.png", "name": "cara.png", "mime": "image/png", "size": 300, "width": 64, "height": 64 } } ] } },
+        { "message": { "id": "v1", "room_id": "u-fotos", "sender_id": "u-lia-id", "content": "", "message_type": "video", "created_at": "2026-12-08T14:10:00Z",
+                       "parts": [ { "part_type": "video", "attachment": { "key": "clip-tienda.mp4", "name": "clip-tienda.mp4", "mime": "video/mp4", "size": 2485760, "duration_ms": 14000 } } ] } },
+        { "message": { "id": "p3", "room_id": "u-fotos", "sender_id": "u-lia-id", "content": "", "message_type": "image", "created_at": "2026-12-08T14:20:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "face.png", "name": "cara.png", "mime": "image/png", "size": 300, "width": 64, "height": 64 } } ] } },
+        { "message": { "id": "s1", "room_id": "u-fotos", "sender_id": "me", "content": "", "message_type": "image", "created_at": "2026-12-08T14:30:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "sticker-party.png", "name": "fiesta.png", "mime": "image/png", "size": 43142, "width": 240, "height": 240 },
+                                    "extra": { "sticker": { "pack_id": "pk-fiesta", "item_id": "st-party" } } } ] } },
+        { "message": { "id": "s2", "room_id": "u-fotos", "sender_id": "u-lia-id", "content": "", "message_type": "image", "created_at": "2026-12-08T14:40:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "anim.gif", "name": "baile.gif", "mime": "image/gif", "size": 120, "width": 8, "height": 8 },
+                                    "extra": { "sticker": { "pack_id": "pk-baile", "item_id": "st-dance" } } } ],
+                       "quoted_message": { "id": "p1", "sender_id": "me", "message_type": "image", "content": "" },
+                       "forward_message": { "message_id": "x9", "room_id": "u-lia", "sender_id": "u-lia-id", "sender_nickname": "Lia" },
+                       "reactions": [ { "reaction_key": "❤️", "count": 2, "has_self": true } ] } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "g-otro", "room_type": "group", "name": "Otro grupo",
+        "last_message": { "id": "o1", "content": "", "message_type": "image", "created_at": "2026-12-08T13:00:00Z", "sender_id": "p-rai", "sender_nickname": "Rai" }
+      },
+      "ui": { "av": 2, "members": 3, "role": "member", "window": 2 },
+      "messages": [
+        { "message": { "id": "o2", "room_id": "g-otro", "sender_id": "p-rai", "sender_nickname": "Rai", "content": "", "message_type": "file", "created_at": "2026-12-08T12:00:00Z",
+                       "parts": [ { "part_type": "file", "attachment": { "key": "grabacion.mov", "name": "grabacion.mov", "mime": "video/quicktime", "size": 5242880 } } ] } },
+        { "message": { "id": "o3", "room_id": "g-otro", "sender_id": "p-rai", "sender_nickname": "Rai", "content": "", "message_type": "image", "created_at": "2026-12-08T12:30:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "bands.png", "name": "bandas-2.png", "mime": "image/png", "size": 200, "width": 24, "height": 8 },
+                                    "extra": { "sticker": { "pack_id": "pk-fiesta" } } } ] } },
+        { "message": { "id": "o1", "room_id": "g-otro", "sender_id": "p-rai", "sender_nickname": "Rai", "content": "", "message_type": "image", "created_at": "2026-12-08T13:00:00Z",
+                       "parts": [ { "part_type": "image", "attachment": { "key": "bands.png", "name": "bandas.png", "mime": "image/png", "size": 200, "width": 24, "height": 8 } } ] } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-baja", "room_type": "private", "friend_user_id": "u-baja-id", "friend_nickname": "Marta Ruiz", "peer_deleted": true,
+        "last_message": { "id": "b1", "content": "Gracias", "message_type": "text", "created_at": "2026-12-07T12:00:00Z", "sender_id": "u-baja-id" }
+      },
+      "ui": { "av": 3 },
+      "messages": [
+        { "message": { "id": "b1", "room_id": "u-baja", "sender_id": "u-baja-id", "content": "Gracias", "message_type": "text", "created_at": "2026-12-07T12:00:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-exe", "room_type": "private", "friend_user_id": "u-exe-id", "friend_nickname": "Dev Ops",
+        "last_message": { "id": "x2", "content": "", "message_type": "file", "created_at": "2026-12-06T12:05:00Z", "sender_id": "u-exe-id" }
+      },
+      "ui": { "av": 4 },
+      "messages": [
+        { "message": { "id": "x1", "room_id": "u-exe", "sender_id": "u-exe-id", "content": "", "message_type": "file", "created_at": "2026-12-06T12:00:00Z",
+            "parts": [ { "part_type": "file", "attachment": { "key": "setup-key", "name": "Instalar.EXE", "size": 1048576 } } ] } },
+        { "message": { "id": "x2", "room_id": "u-exe", "sender_id": "u-exe-id", "content": "", "message_type": "file", "created_at": "2026-12-06T12:05:00Z",
+            "parts": [ { "part_type": "file", "attachment": { "key": "run-key", "name": "ejecutar", "size": 2048 } } ] } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-detach", "room_type": "private", "friend_user_id": "u-detach-id", "friend_nickname": "Ventana Fotos",
+        "last_message": { "id": "d5", "content": "", "message_type": "image", "created_at": "2026-12-04T10:05:00Z", "sender_id": "u-detach-id" }
+      },
+      "ui": { "av": 6, "detached": true, "newer": 2 },
+      "messages": [
+        { "message": { "id": "d1", "room_id": "u-detach", "sender_id": "u-detach-id", "content": "", "message_type": "image", "created_at": "2026-12-04T10:01:00Z",
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-parcel.png", "name": "d1-viewer-parcel.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "d2", "room_id": "u-detach", "sender_id": "u-detach-id", "content": "", "message_type": "image", "created_at": "2026-12-04T10:02:00Z",
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-receipt.png", "name": "d2-viewer-receipt.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "d3", "room_id": "u-detach", "sender_id": "u-detach-id", "content": "", "message_type": "image", "created_at": "2026-12-04T10:03:00Z",
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-parcel.png", "name": "d3-viewer-parcel.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "d4", "room_id": "u-detach", "sender_id": "u-detach-id", "content": "", "message_type": "image", "created_at": "2026-12-04T10:04:00Z",
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-receipt.png", "name": "d4-viewer-receipt.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "d5", "room_id": "u-detach", "sender_id": "u-detach-id", "content": "", "message_type": "image", "created_at": "2026-12-04T10:05:00Z",
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-parcel.png", "name": "d5-viewer-parcel.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } } ] } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-album",
+        "room_type": "private",
+        "friend_user_id": "u-album-id",
+        "friend_nickname": "Álbum Fotos",
+        "last_message": {
+          "id": "al7",
+          "content": "",
+          "message_type": "image",
+          "created_at": "2026-12-05T10:20:00Z",
+          "sender_id": "u-album-id"
+        }
+      },
+      "ui": {
+        "av": 5
+      },
+      "messages": [
+        {
+          "message": {
+            "id": "al2",
+            "room_id": "u-album",
+            "sender_id": "u-album-id",
+            "content": "",
+            "message_type": "image",
+            "created_at": "2026-12-05T10:00:00Z",
+            "parts": [
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-parcel.png",
+                  "name": "f1-viewer-parcel.png",
+                  "mime": "image/png",
+                  "size": 4000,
+                  "width": 600,
+                  "height": 375
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-receipt.png",
+                  "name": "f2-viewer-receipt.png",
+                  "mime": "image/png",
+                  "size": 4001,
+                  "width": 600,
+                  "height": 375
+                }
+              }
+            ]
+          }
+        },
+        {
+          "message": {
+            "id": "al3",
+            "room_id": "u-album",
+            "sender_id": "me",
+            "content": "Tres fotos",
+            "message_type": "image",
+            "created_at": "2026-12-05T10:05:00Z",
+            "parts": [
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "face.png",
+                  "name": "f1-face.png",
+                  "mime": "image/png",
+                  "size": 4000,
+                  "width": 64,
+                  "height": 64
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "bands.png",
+                  "name": "f2-bands.png",
+                  "mime": "image/png",
+                  "size": 4001,
+                  "width": 24,
+                  "height": 8
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "orient6.jpg",
+                  "name": "f3-orient6.jpg",
+                  "mime": "image/png",
+                  "size": 4002
+                }
+              }
+            ],
+            "status": "read"
+          }
+        },
+        {
+          "message": {
+            "id": "al4",
+            "room_id": "u-album",
+            "sender_id": "u-album-id",
+            "content": "",
+            "message_type": "image",
+            "created_at": "2026-12-05T10:10:00Z",
+            "parts": [
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-receipt.png",
+                  "name": "f1-viewer-receipt.png",
+                  "mime": "image/png",
+                  "size": 4000,
+                  "width": 600,
+                  "height": 375
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "face.png",
+                  "name": "f2-face.png",
+                  "mime": "image/png",
+                  "size": 4001,
+                  "width": 64,
+                  "height": 64
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "bands.png",
+                  "name": "f3-bands.png",
+                  "mime": "image/png",
+                  "size": 4002,
+                  "width": 24,
+                  "height": 8
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "orient6.jpg",
+                  "name": "f4-orient6.jpg",
+                  "mime": "image/png",
+                  "size": 4003
+                }
+              }
+            ]
+          }
+        },
+        {
+          "message": {
+            "id": "al5",
+            "room_id": "u-album",
+            "sender_id": "me",
+            "content": "",
+            "message_type": "image",
+            "created_at": "2026-12-05T10:15:00Z",
+            "parts": [
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "bands.png",
+                  "name": "f1-bands.png",
+                  "mime": "image/png",
+                  "size": 4000,
+                  "width": 24,
+                  "height": 8
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "orient6.jpg",
+                  "name": "f2-orient6.jpg",
+                  "mime": "image/png",
+                  "size": 4001
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "alpha.png",
+                  "name": "f3-alpha.png",
+                  "mime": "image/png",
+                  "size": 4002
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "photo.webp",
+                  "name": "f4-photo.webp",
+                  "mime": "image/png",
+                  "size": 4003
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-parcel.png",
+                  "name": "f5-viewer-parcel.png",
+                  "mime": "image/png",
+                  "size": 4004,
+                  "width": 600,
+                  "height": 375
+                }
+              }
+            ],
+            "status": "read"
+          }
+        },
+        {
+          "message": {
+            "id": "al7",
+            "room_id": "u-album",
+            "sender_id": "u-album-id",
+            "content": "",
+            "message_type": "image",
+            "created_at": "2026-12-05T10:20:00Z",
+            "parts": [
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-parcel.png",
+                  "name": "f1-viewer-parcel.png",
+                  "mime": "image/png",
+                  "size": 4000,
+                  "width": 600,
+                  "height": 375
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "viewer-receipt.png",
+                  "name": "f2-viewer-receipt.png",
+                  "mime": "image/png",
+                  "size": 4001,
+                  "width": 600,
+                  "height": 375
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "face.png",
+                  "name": "f3-face.png",
+                  "mime": "image/png",
+                  "size": 4002,
+                  "width": 64,
+                  "height": 64
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "bands.png",
+                  "name": "f4-bands.png",
+                  "mime": "image/png",
+                  "size": 4003,
+                  "width": 24,
+                  "height": 8
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "orient6.jpg",
+                  "name": "f5-orient6.jpg",
+                  "mime": "image/png",
+                  "size": 4004
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "alpha.png",
+                  "name": "f6-alpha.png",
+                  "mime": "image/png",
+                  "size": 4005
+                }
+              },
+              {
+                "part_type": "image",
+                "attachment": {
+                  "key": "photo.webp",
+                  "name": "f7-photo.webp",
+                  "mime": "image/png",
+                  "size": 4006
+                }
+              }
+            ]
+          }
+        },
+        { "message": { "id": "al8", "room_id": "u-album", "sender_id": "u-album-id", "content": "", "message_type": "image", "created_at": "2026-12-05T10:30:00Z",
+            "forward_message": { "message_id": "x8", "room_id": "u-lia", "sender_id": "u-lia-id", "sender_nickname": "Lia" },
+            "parts": [ { "part_type": "image", "attachment": { "key": "viewer-parcel.png", "name": "g1-viewer-parcel.png", "mime": "image/png", "size": 4000, "width": 600, "height": 375 } },
+                       { "part_type": "image", "attachment": { "key": "viewer-receipt.png", "name": "g2-viewer-receipt.png", "mime": "image/png", "size": 4001, "width": 600, "height": 375 } } ] } },
+        { "message": { "id": "al9", "room_id": "u-album", "sender_id": "me", "content": "Reenviada", "message_type": "image", "created_at": "2026-12-05T10:35:00Z",
+            "forward_message": { "message_id": "x9", "room_id": "u-lia", "sender_id": "u-lia-id", "sender_nickname": "Lia" },
+            "parts": [ { "part_type": "image", "attachment": { "key": "face.png", "name": "cara.png", "mime": "image/png", "size": 300, "width": 64, "height": 64 } } ] } },
+        { "message": { "id": "al10", "room_id": "u-album", "sender_id": "u-album-id", "content": "", "message_type": "video", "created_at": "2026-12-05T10:40:00Z",
+            "forward_message": { "message_id": "x10", "room_id": "u-lia", "sender_id": "u-lia-id" },
+            "parts": [ { "part_type": "video", "attachment": { "key": "clip-tienda.mp4", "name": "clip-tienda.mp4", "mime": "video/mp4", "size": 2485760, "duration_ms": 14000 } } ] } }
+      ]
+    }
+  ]
+}

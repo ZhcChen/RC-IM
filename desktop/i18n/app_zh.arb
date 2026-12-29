@@ -1,0 +1,6240 @@
+{
+  "@@locale": "zh",
+  "contactsRequestDayAccepted": "当日通过 {count} 人",
+  "@contactsRequestDayAccepted": {
+    "description": "好友申请历史按日分组：当日通过人数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDate": "{month}月{day}日",
+  "@contactsRequestDayDate": {
+    "description": "好友申请历史按日分组：当年日期",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDateYear": "{year}年{month}月{day}日",
+  "@contactsRequestDayDateYear": {
+    "description": "好友申请历史按日分组：跨年日期",
+    "placeholders": {
+      "year": {
+        "type": "int"
+      },
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestTimeToday": "今天 {time}",
+  "@contactsRequestTimeToday": {
+    "description": "好友申请行内时间：今天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsRequestTimeYesterday": "昨天 {time}",
+  "@contactsRequestTimeYesterday": {
+    "description": "好友申请行内时间：昨天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "convEmoji": "表情",
+  "convComposerPlaceholder": "输入消息…",
+  "convPinChat": "置顶聊天",
+  "convContactProfile": "联系人资料、备注与举报",
+  "convNotifications": "消息通知",
+  "convNotifyAll": "接收全部通知",
+  "convNotifyMentions": "仅提醒提及我的消息",
+  "convNotifyMuted": "免打扰",
+  "convSettingsFailed": "设置未保存，请检查连接后重试。",
+  "chatMenuTitle": "会话菜单",
+  "chatMenuPin": "置顶会话",
+  "chatMenuUnpin": "取消置顶",
+  "chatMenuArchive": "归档会话",
+  "chatMenuArchiveTitle": "归档会话？",
+  "chatMenuArchiveBody": "会话将从你的列表中移除，群组和消息不会被删除。之后收到新消息时会再次显示。",
+  "appTitle": "Chatly",
+  "desktopReadyTitle": "Chatly 桌面端",
+  "desktopReadyDescription": "桌面端即将就绪",
+  "desktopInstanceAlreadyRunning": "此实例配置已在运行。请先关闭已运行的实例，或用不同的 REDCODE_INSTANCE_ID 重新构建后再启动，避免账号与本地数据相互覆盖。",
+  "desktopInstanceLockUnavailable": "无法初始化本地实例隔离，请检查应用支持目录权限后重试。",
+  "desktopEnvironmentNotConfigured": "这份构建没有配置运行环境，无法连接服务。请使用带 REDCODE_ENV_ID / REDCODE_ENV_KIND / REDCODE_API_BASE_URL / REDCODE_WS_URL 的构建产物。",
+  "desktopEnvironmentInvalid": "构建的运行环境配置无效，无法连接服务。",
+  "sessionRestoring": "数据加载中...",
+  "sessionSigningOut": "正在安全退出…",
+  "sessionLogout": "退出登录",
+  "sessionCleanupFailed": "退出清理未完成，请重试清理后再登录。",
+  "sessionRetryCleanup": "重试清理",
+  "sessionRecoveryFailed": "暂时无法恢复登录状态，可重试恢复或重新登录。",
+  "sessionCredentialsRejected": "保存的登录状态已失效，请重新登录。",
+  "sessionSecureStorageFailed": "本地存储暂不可用，未进入登录状态。",
+  "sessionRetryRecovery": "重试恢复",
+  "unreadCountLabel": "{count} 条未读消息",
+  "@unreadCountLabel": {
+    "description": "Unread message count for screen readers.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "moreActionsTooltip": "更多操作",
+  "authWelcomeTitle": "你好！",
+  "authWelcomeSubtitle": "欢迎来到CHATLY",
+  "authRegisterTitle": "创建账号",
+  "authRegisterSubtitle": "使用账号开始交流",
+  "authAccountLabel": "账号",
+  "authAccountHint": "请输入账号",
+  "authAccountRequired": "请输入账号。",
+  "authPhoneLabel": "手机号",
+  "authPhoneHint": "请输入 {count} 位手机号",
+  "@authPhoneHint": {
+    "description": "Placeholder and validation message for the phone-number account field; count is the required number of local digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "authUseOtherAccountLogin": "使用其他账号登录",
+  "authUsePhoneLogin": "使用手机号登录",
+  "authNicknameLabel": "昵称（选填）",
+  "authNicknameHint": "最多 50 字，可留空",
+  "authPasswordLabel": "密码",
+  "authPasswordHint": "请输入密码",
+  "authPasswordRequired": "请输入密码。",
+  "authConfirmPasswordLabel": "确认密码",
+  "authConfirmPasswordHint": "请再次输入密码",
+  "authConfirmPasswordRequired": "请再次输入密码。",
+  "authPasswordMismatch": "两次输入的密码不一致。",
+  "authAgreementPrefix": "登录/注册即代表同意",
+  "authAgreement": "《用户协议》",
+  "authAgreementTitle": "用户协议",
+  "authAgreementUnavailable": "用户协议当前不可用，请稍后重试。",
+  "authAgreementRequired": "用户协议当前不可用，暂不能注册，请稍后重试。",
+  "authAgreementLoading": "正在加载用户协议…",
+  "authAgreementLoadFailed": "用户协议加载失败，点击此处或协议名称重试。",
+  "authAgreementClose": "关闭",
+  "authConsentRequired": "请先阅读并同意用户协议。",
+  "authAgreementUpdated": "用户协议已更新，请重新阅读并同意。",
+  "authLoginAction": "登录",
+  "authRememberPassword": "记住密码",
+  "authForgetAccount": "从历史中移除该账号",
+  "authAccountHistory": "历史账号",
+  "authSubmittingLogin": "登录中…",
+  "authRegisterAction": "创建账号",
+  "authSubmittingRegister": "创建中…",
+  "authNoAccount": "没有账号？",
+  "authHaveAccount": "已有账号？",
+  "authBackToLogin": "返回登录",
+  "authShowPassword": "显示密码",
+  "authHidePassword": "隐藏密码",
+  "authServiceUnavailable": "认证服务尚未连接，请稍后再试。",
+  "authRequestFailed": "操作未完成，请检查信息后重试。",
+  "authRegisterSuccess": "账号已创建，请使用新账号登录。",
+  "authLoginSuccess": "登录成功。",
+  "navChats": "聊天",
+  "navContacts": "联系人",
+  "navMe": "我的",
+  "workspacePreparing": "数据加载中...",
+  "workspaceOpenFailed": "无法打开本地数据，请检查应用支持目录权限后重试。",
+  "workspaceRetry": "重试",
+  "chatListTitle": "消息",
+  "chatListCount": "{count} 个会话",
+  "@chatListCount": {
+    "description": "Conversation total in the list header.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatListSearchHint": "搜索",
+  "chatListSearchClear": "清除搜索",
+  "chatFilterAll": "全部",
+  "chatFilterUnread": "未读",
+  "chatFilterGroups": "群聊",
+  "chatListLoading": "正在加载会话…",
+  "chatListEmptyTitle": "暂无聊天记录...",
+  "chatListEmptyDescription": "添加好友或加入群聊后，会话会出现在这里。",
+  "chatListNoMatchTitle": "没有匹配的会话",
+  "chatListNoMatchDescription": "试试其他关键词，或切换筛选。",
+  "chatListLoadFailed": "会话加载失败，请检查网络后重试。",
+  "chatListRetry": "重新加载",
+  "chatListSkipped": "有 {count} 个会话缺少标识，未能显示。",
+  "@chatListSkipped": {
+    "description": "Rows dropped because they had no room id.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatDraftPrefix": "[草稿]",
+  "chatMentionAllPrefix": "[@所有人]",
+  "composerMentionAllToken": "@所有人",
+  "chatYesterday": "昨天",
+  "chatMutedLabel": "已静音",
+  "chatPinnedLabel": "已置顶",
+  "chatNoConversationSelectedTitle": "选择一个会话",
+  "chatNoConversationSelectedDescription": "从左侧选择会话开始聊天。",
+  "chatUnnamed": "未命名会话",
+  "chatStorageLimitedNotice": "当前为仅转发模式，不保存服务端历史。",
+  "meFailureNetwork": "网络连接不稳定，请检查网络后重试。",
+  "meFailureTimeout": "请求超时，请稍后重试。",
+  "meFailureUnauthorized": "登录状态已失效，请重新登录。",
+  "meFailureForbidden": "没有权限执行此操作。",
+  "meFailureNotFound": "请求的内容不存在或已被处理。",
+  "meFailureRateLimited": "操作过于频繁，请稍后再试。",
+  "meFailureServer": "服务暂时不可用，请稍后重试。",
+  "meFailureRejected": "提交的内容未通过校验，请检查后重试。",
+  "meFailureUncertain": "操作结果暂未确认：可能已经生效。请先确认实际状态，再决定是否重试。",
+  "meFailureUnknown": "操作失败，请重试。",
+  "meNavSemantics": "我的设置导航",
+  "meGroupAccount": "账号",
+  "meGroupSecurity": "账号安全",
+  "meGroupSettings": "设置",
+  "meGroupHelp": "帮助",
+  "meNavProfile": "个人资料",
+  "meNavPassword": "修改密码",
+  "meNavDevices": "登录设备",
+  "meNavHistory": "登录历史",
+  "meNavDeactivate": "注销账号",
+  "meNavPreferences": "偏好设置",
+  "meNavFeedback": "意见反馈",
+  "meNavAbout": "关于与版本",
+  "meNavAgreement": "用户协议",
+  "meNavPrivacy": "隐私政策",
+  "meRetry": "重试",
+  "meCancel": "取消",
+  "meLoading": "加载中…",
+  "meLoadFailed": "加载失败",
+  "meSave": "保存",
+  "meSaving": "保存中…",
+  "meSubmit": "提交",
+  "meSubmitting": "提交中…",
+  "meProfileTitle": "个人资料",
+  "meProfileAccount": "账号",
+  "meProfileNickname": "昵称",
+  "meProfileNicknameEdit": "修改昵称",
+  "meProfileNicknameHint": "填写新的昵称",
+  "meProfileSignature": "个性签名",
+  "meProfileSaved": "已保存",
+  "meProfileNicknameEmpty": "昵称不能为空",
+  "meProfileNicknameTooLong": "昵称不能超过 50 个字符",
+  "meProfileSignatureTooLong": "个性签名过长，请精简后再保存",
+  "meProfileAvatarChange": "更换头像",
+  "meProfileAvatarUploading": "头像上传中…",
+  "meProfileAvatarChanged": "头像已更新",
+  "meProfileAvatarFailed": "头像上传失败，请重试",
+  "meProfileAvatarRetry": "重试上传",
+  "meProfileAvatarPickerFailed": "无法打开文件选择器",
+  "meProfileAvatarPreviewTitle": "确认头像",
+  "meProfileAvatarConfirm": "确认使用",
+  "meProfileAvatarCancel": "取消",
+  "mePasswordTitle": "修改密码",
+  "mePasswordOld": "当前密码",
+  "mePasswordNew": "新密码",
+  "mePasswordConfirm": "确认新密码",
+  "mePasswordSubmit": "修改密码",
+  "mePasswordSuccess": "密码已修改。",
+  "mePasswordOldEmpty": "请输入当前密码",
+  "mePasswordTooShort": "新密码至少 6 位",
+  "mePasswordMismatch": "两次输入的新密码不一致",
+  "mePasswordSame": "新密码不能与当前密码相同",
+  "mePasswordNote": "修改密码不保证其他设备立即下线。如需处理其他设备，请在“登录设备”中撤销。",
+  "meDevicesTitle": "登录设备",
+  "meDevicesCurrent": "本机",
+  "meDevicesRevoked": "已撤销",
+  "meDevicesRevoke": "撤销",
+  "meDevicesRevoking": "撤销中…",
+  "meDevicesEmpty": "暂无登录设备",
+  "meDevicesLastSeen": "最近活跃",
+  "meDevicesUnnamed": "未命名设备",
+  "meDevicesUnknownTime": "未知",
+  "meDevicesNote": "撤销设备后，该设备无法再续期登录；已签发的访问令牌在到期前可能仍可使用，并不会立即下线。",
+  "meDevicesRevokeTitle": "撤销此设备？",
+  "meHistoryTitle": "登录历史",
+  "meHistoryEmpty": "暂无登录记录",
+  "meHistorySuccess": "登录成功",
+  "meHistoryFailed": "登录失败",
+  "meHistoryUnknownDevice": "未知设备",
+  "meHistoryLoadMore": "加载更多",
+  "meHistoryNoMore": "没有更多记录了",
+  "meDeactivateTitle": "注销账号",
+  "meDeactivateConfirmPhrase": "注销账号",
+  "meDeactivateWarning": "注销后将退出登录，账号无法再使用，此操作无法撤销。",
+  "meDeactivateAction": "注销账号…",
+  "meDeactivateDialogTitle": "确认注销账号",
+  "meDeactivateDialogBody": "请在下方输入“注销账号”四个字以确认。",
+  "meDeactivateInputLabel": "确认文字",
+  "meDeactivateConfirm": "确认注销",
+  "mePrefTitle": "偏好设置",
+  "mePrefTheme": "外观",
+  "mePrefThemeSystem": "跟随系统",
+  "mePrefThemeLight": "浅色",
+  "mePrefThemeDark": "深色",
+  "mePrefSound": "新消息提示音",
+  "mePrefLanguage": "语言",
+  "mePrefLanguageSystem": "跟随系统",
+  "mePrefSendShortcut": "发送快捷键",
+  "mePrefSendShortcutEnter": "Enter 发送",
+  "mePrefSendShortcutCtrlEnter": "Ctrl+Enter 发送",
+  "mePrefDownloadDir": "文件保存位置",
+  "mePrefDownloadDirSystem": "跟随系统下载目录",
+  "mePrefDownloadDirChoose": "选择文件夹…",
+  "mePrefDownloadDirFailed": "无法打开文件夹选择器",
+  "mePrefLocalNote": "偏好仅保存在本机，不会同步到其他设备。",
+  "mePrefSaveFailed": "偏好保存失败，已保留之前的设置。",
+  "meFeedbackTitle": "意见反馈",
+  "meFeedbackContent": "反馈内容",
+  "meFeedbackContact": "联系方式（选填）",
+  "meFeedbackSubmit": "提交反馈",
+  "meFeedbackSuccess": "已收到你的反馈，谢谢。",
+  "meFeedbackEmpty": "请填写反馈内容",
+  "meFeedbackTooLong": "反馈内容过长，请精简后再提交",
+  "meAboutTitle": "关于与版本",
+  "meAboutCurrentVersion": "当前版本",
+  "meAboutCheck": "检查更新",
+  "meAboutChecking": "正在检查…",
+  "meAboutUpToDate": "已是最新版本",
+  "meAboutOptional": "发现新版本",
+  "meAboutMandatory": "发现必须安装的新版本",
+  "meAboutNoPublished": "暂未发布可用版本",
+  "meAboutIndeterminate": "无法比较版本号，请稍后重试",
+  "meAboutLatestVersion": "最新版本",
+  "meAboutReleaseNotes": "更新说明",
+  "meLogExportTitle": "诊断日志",
+  "meLogExportHint": "日志默认保存在本机，不含消息内容、密码、验证码、手机号或邮箱。标记为内部/测试的账号在技术支持下发任务时可能静默自动上报脱敏日志；普通账号始终需您点击确认后才会上传。",
+  "meLogExportDaysLabel": "导出最近天数",
+  "meLogExportDaysHelper": "1–{max} 天，默认 {def} 天",
+  "@meLogExportDaysHelper": {
+    "description": "Helper text under the day-count field of the log export; max is the largest allowed day count, def is the default.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      },
+      "def": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportDaysInvalid": "请输入 1–{max} 之间的整数",
+  "@meLogExportDaysInvalid": {
+    "description": "Validation error when the log export day count is out of range.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportAction": "导出日志",
+  "meLogExportExporting": "正在导出…",
+  "meLogExportSaved": "日志已导出：{path}",
+  "@meLogExportSaved": {
+    "description": "Shown after the diagnostic log zip was saved; path is the file chosen by the user.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "meLogExportFailed": "日志导出失败，请重试。",
+  "meLegalUnconfigured": "内容尚未配置",
+  "meLegalUnconfiguredBody": "管理员尚未配置该文档的内容。",
+  "contactsTitle": "联系人",
+  "contactsSearchHint": "搜索",
+  "contactsSearchClear": "清除搜索",
+  "contactsNewFriends": "新的朋友",
+  "contactsNewFriendsPending": "{count} 条待处理的好友申请",
+  "@contactsNewFriendsPending": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsAddFriend": "添加朋友",
+  "contactsBlockedEntry": "已屏蔽的用户",
+  "contactsGroupsEntry": "群组",
+  "contactsBackToList": "返回联系人列表",
+  "contactsLoading": "正在加载联系人…",
+  "contactsLoadFailed": "联系人加载失败",
+  "contactsRetry": "重试",
+  "contactsRefresh": "刷新",
+  "contactsRefreshing": "正在刷新",
+  "contactsEmptyTitle": "还没有联系人",
+  "contactsEmptyDescription": "添加朋友后，他们会出现在这里。",
+  "contactsNoMatchTitle": "没有匹配的联系人",
+  "contactsNoMatchDescription": "换个关键词试试。",
+  "contactsSkipped": "有 {count} 条数据无法识别，已跳过。",
+  "@contactsSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsNoSelectionTitle": "选择一位联系人",
+  "contactsNoSelectionDescription": "从左侧选择联系人查看详情。",
+  "contactsDetailUsername": "用户名：{username}",
+  "@contactsDetailUsername": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailNickname": "昵称：{nickname}",
+  "@contactsDetailNickname": {
+    "placeholders": {
+      "nickname": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailSignature": "个性签名：{signature}",
+  "@contactsDetailSignature": {
+    "placeholders": {
+      "signature": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsSendMessage": "发消息",
+  "contactsSetRemark": "设置备注",
+  "contactsRemarkHint": "输入备注（最多 24 个字，留空则清除）",
+  "contactsRemarkSave": "保存",
+  "contactsCancel": "取消",
+  "reportTitle": "举报用户",
+  "groupReportTitle": "举报群聊",
+  "groupViewMembers": "点击查看{count}人",
+  "@groupViewMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reportTarget": "举报对象：{name}",
+  "@reportTarget": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportReason": "举报原因",
+  "reportReasonHarassment": "骚扰信息",
+  "reportReasonFraud": "欺诈风险",
+  "reportReasonInappropriate": "不当内容",
+  "reportReasonOther": "其他",
+  "reportDetail": "情况说明",
+  "reportDetailHint": "请描述具体情况",
+  "reportScreenshots": "相关截图",
+  "reportScreenshotLimit": "至少 1 张，最多 4 张",
+  "reportAddScreenshot": "添加截图",
+  "reportRemoveScreenshot": "移除截图",
+  "reportSubmit": "提交举报",
+  "reportSubmitting": "提交中…",
+  "reportInvalid": "请填写情况说明，并选择至少 1 张截图",
+  "reportUploadFailed": "截图上传失败，请重试",
+  "reportSubmitFailed": "举报提交失败，请重试",
+  "reportSubmitted": "举报已提交",
+  "reportSuccessDescription": "我们会尽快审核，并在处理后通知你。",
+  "reportContentTemplate": "原因：{reason}\n情况说明：{detail}",
+  "@reportContentTemplate": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteFriend": "删除好友",
+  "contactsDeleteConfirmTitle": "删除好友",
+  "contactsDeleteConfirmBody": "确定删除好友「{name}」吗？删除后你们将不再是好友，需要重新申请才能恢复。",
+  "@contactsDeleteConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteConfirm": "删除",
+  "contactsBlock": "屏蔽",
+  "contactsUnblock": "取消屏蔽",
+  "contactsBlockConfirmTitle": "屏蔽用户",
+  "contactsBlockConfirmBody": "确定屏蔽「{name}」吗？之后可以在「已屏蔽的用户」中取消。",
+  "@contactsBlockConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsBlockConfirm": "屏蔽",
+  "contactsRequestsTitle": "新的朋友",
+  "contactsTabIncoming": "收到的",
+  "contactsTabOutgoing": "发出的",
+  "contactsTabHistory": "历史",
+  "contactsRequestsEmptyIncoming": "没有待处理的好友申请",
+  "contactsRequestsEmptyOutgoing": "没有等待对方处理的申请",
+  "contactsRequestsEmptyHistory": "还没有处理过的申请",
+  "contactsRequestsLoadFailed": "好友申请加载失败",
+  "contactsAccept": "通过验证",
+  "contactsReject": "拒绝",
+  "contactsWithdraw": "撤回",
+  "contactsRequestMessage": "留言：{message}",
+  "@contactsRequestMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsStatusPending": "等待验证",
+  "contactsStatusAccepted": "已接受",
+  "contactsStatusDeclined": "已拒绝",
+  "contactsStatusWithdrawn": "已撤回",
+  "contactsAddTitle": "添加朋友",
+  "contactsAddSearchHint": "输入用户名",
+  "contactsAddSearch": "搜索",
+  "contactsAddSearchPrompt": "输入用户名后搜索。",
+  "contactsAddNoResult": "没有找到匹配的用户",
+  "contactsAddMessageHint": "验证消息（可选）",
+  "contactsAddSend": "发送申请",
+  "contactsAddSent": "好友申请已发送",
+  "contactsRelationSelf": "这是你自己",
+  "contactsRelationFriend": "已是好友",
+  "contactsRelationRequestSent": "已申请",
+  "contactsRelationRequestReceived": "对方已向你申请",
+  "contactsRelationBlocked": "已屏蔽",
+  "contactsBlockedStillCanMessage": "已屏蔽：对方不能加你为好友，也不能新建私聊；但对方仍可能通过转发或群聊发来消息。",
+  "contactsBlockedTitle": "已屏蔽的用户",
+  "contactsBlockedEmpty": "没有已屏蔽的用户",
+  "contactsBlockedLoadFailed": "屏蔽列表加载失败",
+  "contactsErrorUncertain": "操作结果无法确认，已刷新最新状态，请核对后再决定是否重试。",
+  "contactsErrorNetwork": "网络不稳定，请检查连接后重试。",
+  "contactsErrorSignedOut": "登录状态已失效，请重新登录。",
+  "contactsErrorRejected": "操作被拒绝。",
+  "contactsErrorRejectedWithReason": "操作被拒绝：{reason}",
+  "@contactsErrorRejectedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsErrorServer": "服务暂时不可用，请稍后重试。",
+  "contactsErrorRateLimited": "操作太频繁，请稍后再试。",
+  "contactsErrorWithdrawDisabled": "当前不允许撤回好友申请",
+  "contactsErrorUnexpected": "操作未完成，请稍后重试。",
+  "convLoading": "正在加载消息…",
+  "convLoadFailed": "消息加载失败，请检查网络后重试。",
+  "convRetry": "重新加载",
+  "convRevalidating": "正在更新…",
+  "convCacheStale": "无法更新，显示的是本机缓存",
+  "convEmptyTitle": "还没有消息",
+  "convEmptyDescription": "发送第一条消息，开始聊天。",
+  "convModeUnknownNotice": "暂时无法确认消息模式，已暂停收发。请重新加载后再试。",
+  "convModeUnsupportedNotice": "当前版本不支持此会话，请升级。",
+  "convRelayOnlyNotice": "当前为仅转发模式：不保存服务端历史，也不支持已读。本次发送的消息关闭后不会保留。",
+  "convE2eeNotice": "当前为端到端加密模式，桌面端暂不支持收发加密消息。",
+  "convComposerHint": "输入消息，Enter 发送，Shift+Enter 换行",
+  "convComposerHintCtrlEnter": "输入消息，Ctrl+Enter 发送，Enter 换行",
+  "convComposerDisabledHint": "当前不能发送消息",
+  "convSend": "发送",
+  "convSending": "发送中…",
+  "convSendFailed": "发送失败",
+  "convResendAction": "重新发送",
+  "convDiscardAction": "放弃",
+  "convUncertain": "网络中断，消息可能已送达，请勿重复发送。",
+  "convChecking": "正在向服务端核对…",
+  "convCheckAgain": "重新核对",
+  "convNotFound": "服务端没有这条消息，可以重新发送。",
+  "convLoadOlder": "查看更早的消息",
+  "convLoadNewer": "查看更新的消息",
+  "convLoadingNewer": "正在加载更新的消息…",
+  "convNewerFailed": "更新的消息加载失败，点击重试",
+  "convLoadingOlder": "正在加载更早的消息…",
+  "convOlderFailed": "更早的消息加载失败，点击重试",
+  "convNoMore": "没有更早的消息了",
+  "convJumpToLatest": "回到最新消息",
+  "convMentionedYou": "有人 @ 你",
+  "convJumpToMention": "跳到 @ 我的消息",
+  "convNewMessages": "有新消息",
+  "convDelivered": "已送达",
+  "convRead": "已读",
+  "convReadCount": "{count} 人已读",
+  "@convReadCount": {
+    "description": "Conversation view: convReadCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convDeleted": "此消息已删除",
+  "convEdited": "已编辑",
+  "convUnsupported": "当前版本不支持此消息",
+  "convImage": "[图片]",
+  "convFile": "[文件]",
+  "convAudio": "[语音]",
+  "convVideo": "[视频]",
+  "convMessage": "[消息]",
+  "convEncryptedMessage": "[加密消息]",
+  "convSticker": "[贴纸]",
+  "convSkipped": "有 {count} 条消息格式异常，未能显示。",
+  "@convSkipped": {
+    "description": "Conversation view: convSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convToday": "今天",
+  "convYesterday": "昨天",
+  "convGroupLabel": "群聊",
+  "convClearHistory": "清空聊天记录",
+  "convClearHistoryTitle": "清空聊天记录",
+  "convClearHistoryBody": "清空后，本会话的消息记录将对所有成员不可见，且不可恢复。确定继续吗？",
+  "convClearHistoryConfirm": "清空",
+  "convClearHistoryCancel": "取消",
+  "convClearHistoryFailed": "清空失败，请稍后重试",
+  "msgactTranslationUnavailable": "翻译服务暂不可用",
+  "msgactTranslationHide": "收起译文",
+  "convAutoTranslateFollow": "跟随账号设置",
+  "convAutoTranslateOn": "开启",
+  "convAutoTranslateOff": "关闭",
+  "pollVotesCount": "{count} 票",
+  "@pollVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCloseBody": "结束后所有人都不能再投票或修改选择。",
+  "convSettings": "对话设置",
+  "convSettingsTooltip": "对话设置",
+  "convAutoTranslate": "自动翻译",
+  "convAutoTranslateHint": "自动翻译本会话中检测到的其他语言消息",
+  "convSendAutoTranslate": "发送自动翻译",
+  "convSendAutoTranslateHint": "发送前先翻译，只发送译文；原文仅在本机保留。",
+  "convSendTranslationDirection": "翻译方向",
+  "convSendTranslationChineseHint": "含中文就翻译整条，纯非中文照常发送。",
+  "sendTranslationOriginalLabel": "原文",
+  "sendTranslationFailed": "发送前翻译失败，请重试或取回原文。",
+  "sendTranslationChinese": "中文",
+  "sendTranslationEnglish": "英语",
+  "sendTranslationSpanish": "西班牙语",
+  "sendTranslationToInput": "翻译到输入框",
+  "sendTranslationNotNeeded": "无需翻译，保持原文。",
+  "convRealtimeConnecting": "正在连接，新消息可能延迟",
+  "convRealtimeOffline": "实时连接已断开，正在重连",
+  "convMine": "我",
+  "mediaUploadQueued": "等待上传",
+  "mediaUploadStageSelected": "已选择",
+  "mediaUploadStageValidating": "正在检查文件",
+  "mediaUploadStageSigning": "正在准备上传",
+  "mediaUploadStageUploading": "正在上传",
+  "mediaUploadStageCommitting": "正在完成上传",
+  "mediaUploadDone": "已上传",
+  "mediaUploadCancelled": "已取消",
+  "mediaUploadCancel": "取消上传",
+  "mediaUploadRetry": "重试",
+  "mediaUploadSlowHint": "网络较慢，仍在上传。可以继续等待，或取消并重试。",
+  "mediaUploadCancelAndRetry": "取消并重试",
+  "mediaUploadFailureAtStage": "{stage}失败：{reason}",
+  "@mediaUploadFailureAtStage": {
+    "description": "Failed upload row: stage that failed and the reason.",
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaUploadProgressLabel": "{name}，已上传 {percent}%",
+  "@mediaUploadProgressLabel": {
+    "description": "Screen reader label of an upload row.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaUploadUncertainHint": "请求结果不确定，重试不会重复上传。",
+  "mediaFailureEmpty": "文件是空的",
+  "mediaFailureTooLarge": "文件超过大小上限",
+  "mediaFailureMimeNotAllowed": "不支持该文件类型",
+  "mediaFailureNotImage": "只能选择图片",
+  "mediaFailureNotDecodable": "图片无法打开，可能已损坏",
+  "mediaFailureTooManyAttachments": "附件数量超过上限",
+  "mediaFailureTotalTooLarge": "附件总大小超过上限",
+  "mediaFailureAudioOnly": "语音消息不能与其他内容一起发送",
+  "mediaFailureFileUnreadable": "无法读取文件",
+  "mediaFailureNetwork": "网络不稳定",
+  "mediaFailureTimeout": "请求超时",
+  "mediaFailureServer": "服务暂时不可用",
+  "mediaFailureRateLimited": "操作太频繁，请稍后再试",
+  "mediaFailureForbidden": "没有权限执行此操作",
+  "mediaFailureUnauthorized": "登录已失效，请重新登录",
+  "mediaFailureBusinessRule": "服务器拒绝了该文件",
+  "mediaFailureStorageRejected": "存储服务拒绝了上传",
+  "mediaFailureStorageExpired": "上传凭证已过期",
+  "mediaFailureInsecureTarget": "上传地址不安全，已拒绝",
+  "mediaFailureProtocol": "服务器返回了异常数据",
+  "mediaFailureSessionChanged": "账号已切换，上传已丢弃",
+  "searchTabMessages": "消息",
+  "searchTabFavorites": "收藏",
+  "searchHint": "搜索聊天记录、联系人和群聊",
+  "searchSubmit": "搜索",
+  "searchScopeClear": "改为全局搜索",
+  "searchFilterTypeAll": "全部类型",
+  "searchFilterDateAny": "任意时间",
+  "searchFilterClear": "清除条件",
+  "searchChecking": "正在确认搜索是否可用…",
+  "searchUnsupportedTitle": "当前模式不支持搜索",
+  "searchUnsupportedBody": "服务器当前不保存可检索的明文消息（仅转发或端到端加密），无法搜索聊天记录。",
+  "searchUnknownTitle": "暂时无法确认搜索是否可用",
+  "searchUnknownBody": "读取服务器消息模式失败，为避免误导，暂不显示搜索结果。",
+  "searchRetry": "重试",
+  "searchQueryEmpty": "请输入要搜索的内容",
+  "searchQueryTooLong": "搜索内容过长，请缩短后再试",
+  "searchLoading": "正在搜索…",
+  "searchPromptTitle": "搜索聊天记录",
+  "searchPromptBody": "输入关键词后按回车或点击「搜索」，可按类型与时间筛选。",
+  "searchLoadMore": "加载更多",
+  "searchGroupBadge": "群聊",
+  "searchPrivateBadge": "联系人",
+  "searchUnknownRoom": "未知会话",
+  "searchUnknownSender": "未知发送者",
+  "searchTypeText": "文字",
+  "searchTypeImage": "图片",
+  "searchTypeFile": "文件",
+  "searchTypeVideo": "视频",
+  "searchTypeAudio": "语音",
+  "searchTypeMixed": "图文",
+  "searchTypeSystem": "系统消息",
+  "searchTypeOther": "其他",
+  "searchFavEmptyTitle": "还没有收藏的消息",
+  "searchFavEmptyBody": "在会话中收藏消息后会显示在这里。",
+  "searchFavRemove": "取消收藏",
+  "searchFailureNetwork": "网络不可用，请检查网络后重试",
+  "searchFailureTimeout": "请求超时，请稍后重试",
+  "searchFailureUnauthorized": "登录状态已失效，请重新登录",
+  "searchFailureRateLimited": "操作过于频繁，请稍后再试",
+  "searchFailureServer": "服务器暂时不可用，请稍后重试",
+  "searchFailureRejected": "请求被拒绝",
+  "searchFailureUnknown": "操作失败，请重试",
+  "qrTitle": "扫码登录",
+  "qrBackToPassword": "使用账号密码登录",
+  "qrCreating": "正在生成二维码…",
+  "qrCodeSemantics": "登录二维码",
+  "qrWaitingHint": "请使用已登录的手机端扫描二维码，并在手机上确认登录",
+  "qrRefresh": "刷新二维码",
+  "qrCancel": "取消",
+  "qrSigningIn": "已确认，正在登录…",
+  "qrDone": "登录成功",
+  "qrCancelled": "已取消扫码登录",
+  "qrExpired": "二维码已过期，请刷新后重试",
+  "qrRetry": "重试",
+  "qrFailureNetwork": "网络不可用，请检查网络后重试",
+  "qrFailureTimeout": "请求超时，请稍后重试",
+  "qrFailureRateLimited": "操作过于频繁，请稍后再试",
+  "qrFailureServer": "服务器暂时不可用，请稍后重试",
+  "qrFailureRejected": "登录请求被拒绝，请刷新二维码重试",
+  "qrFailureUnknown": "扫码登录失败，请刷新二维码重试",
+  "searchScopeRoom": "仅搜索：{name}",
+  "@searchScopeRoom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchNoResults": "没有找到与「{query}」相关的结果",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchChatsHeading": "会话（{count}）",
+  "@searchChatsHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchMessagesHeading": "聊天记录（{count}）",
+  "@searchMessagesHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchSkippedNote": "有 {count} 条结果缺少必要信息，已跳过",
+  "@searchSkippedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchFavHeading": "收藏的消息（{count}）",
+  "@searchFavHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "navSearch": "搜索",
+  "authQrLogin": "扫码登录",
+  "msgactMenuTooltip": "消息操作",
+  "msgactCopy": "复制",
+  "msgactReply": "回复",
+  "msgactForward": "转发",
+  "msgactEdit": "编辑",
+  "msgactRecall": "撤回",
+  "msgactSelect": "多选",
+  "msgactCopied": "已复制",
+  "textEntityOpenLink": "打开链接",
+  "textEntityCopyLink": "复制链接",
+  "textEntitySendEmail": "发送邮件",
+  "textEntityCall": "拨打",
+  "textEntityOpenFailed": "无法打开，请复制后手动使用",
+  "msgactCopyImage": "复制图片",
+  "msgactCopyFile": "复制文件",
+  "msgactCopyFailed": "复制失败，请重试",
+  "msgactNothingToCopy": "这条消息没有可复制的文字",
+  "msgactTranslate": "翻译",
+  "msgactTranslating": "翻译中",
+  "msgactTranslationRetry": "重试翻译",
+  "msgactRetranslate": "重新翻译",
+  "msgactTranslationPivot": "经英文中转",
+  "msgactReplyingTo": "回复 {name}",
+  "@msgactReplyingTo": {
+    "description": "Message actions: msgactReplyingTo",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactCancel": "取消",
+  "msgactEditing": "正在编辑消息",
+  "msgactEditSave": "保存",
+  "msgactRecallTitle": "撤回这条消息？",
+  "msgactRecallBody": "撤回后，会话里所有人都会看到“此消息已删除”，无法恢复。",
+  "msgactRecallConfirm": "撤回",
+  "msgactForwardTitle": "转发到",
+  "msgactForwardEmpty": "没有可转发的会话",
+  "msgactForwardConfirm": "转发",
+  "msgactForwardDone": "已转发",
+  "msgactActionFailed": "操作失败：{reason}",
+  "msgactActionUncertain": "操作结果不确定，可能已经生效。请刷新确认后再决定是否重试。",
+  "@msgactActionFailed": {
+    "description": "Message actions: msgactActionFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactSelectedCount": "已选 {count} 条",
+  "@msgactSelectedCount": {
+    "description": "Message actions: msgactSelectedCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "msgactCopySelected": "复制所选",
+  "msgactForwardSelected": "转发所选",
+  "msgactExitSelect": "退出多选",
+  "msgactForwardPartial": "已转发 {done}/{total} 条，其余失败：{reason}",
+  "msgactForwardUncertain": "已转发 {done}/{total} 条，其中一条结果不确定，可能已经生效。请刷新确认后再决定是否重试。",
+  "@msgactForwardUncertain": {
+    "description": "Message actions: msgactForwardUncertain",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgactForwardPartial": {
+    "description": "Message actions: msgactForwardPartial",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactQuoteDeleted": "引用的消息已删除",
+  "attachAdd": "添加附件",
+  "attachImage": "图片",
+  "attachFile": "文件",
+  "attachRemove": "移除",
+  "attachSend": "发送",
+  "attachDownload": "下载",
+  "attachDownloading": "正在下载…",
+  "attachSaved": "已保存到 {path}",
+  "@attachSaved": {
+    "description": "Message actions: attachSaved",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachDownloadFailed": "下载失败",
+  "attachDownloadCancelled": "已取消保存",
+  "v4AttOpenBlocked": "该类型的文件可能不安全，不会直接打开，已在文件夹中显示",
+  "v4AttOpenFailed": "无法打开该文件",
+  "attachOpenFolder": "打开所在目录",
+  "attachOpenFolderFailed": "无法打开所在目录",
+  "attachSendFailed": "附件发送失败：{reason}",
+  "@attachSendFailed": {
+    "description": "Message actions: attachSendFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "attachSendUncertain": "发送结果未确定，请确认对方是否收到。刷新未找到不代表未发送，重发可能产生重复消息。",
+  "attachResend": "仍要重发",
+  "attachDiscard": "放弃",
+  "attachRecoveryFailed": "无法读取附件发送记录，发送已暂停。",
+  "attachRecoveryRetry": "重试读取",
+  "attachPickFailed": "无法打开文件选择器",
+  "attachUploadsPending": "附件还在上传，完成后才能发送",
+  "attachUnavailable": "当前模式不支持发送附件",
+  "attachDeferredUnavailable": "暂时无法添加附件，请在会话恢复后重试",
+  "attachRetryAdd": "重新添加附件",
+  "attachPreviewTitle": "预览",
+  "attachPreviewLoading": "正在加载预览…",
+  "attachPreviewUnsupported": "该格式暂不支持预览，请下载后查看",
+  "attachPreviewClose": "关闭",
+  "attachViewerMeta": "{index} / {total} • {date} {time}",
+  "@attachViewerMeta": {
+    "description": "attachViewerMeta",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "date": {
+        "type": "DateTime",
+        "format": "MMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "Hm"
+      }
+    }
+  },
+  "attachViewerPrev": "上一个",
+  "attachViewerNext": "下一个",
+  "attachViewerZoomIn": "放大",
+  "attachViewerZoomFit": "适应窗口",
+  "attachViewerPause": "暂停",
+  "attachVolume": "音量",
+  "attachMute": "静音",
+  "attachUnmute": "取消静音",
+  "attachSeekBar": "播放进度",
+  "attachViewerUnavailable": "该文件已被撤回或不可用",
+  "attachPlayStart": "播放",
+  "attachPlayStop": "停止播放",
+  "attachPlayFailed": "播放失败",
+  "attachOverwriteTitle": "同名文件已存在",
+  "attachOverwriteBody": "{path} 已存在，要覆盖它吗？",
+  "@attachOverwriteBody": {
+    "description": "Message actions: attachOverwriteBody",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachOverwriteConfirm": "覆盖",
+  "attachOverwriteCancel": "取消",
+  "groupFailureUncertain": "操作结果不确定，可能已经生效。请刷新确认后再决定是否重试。",
+  "groupFailureNetwork": "网络不稳定，请稍后重试。",
+  "groupFailureSignedOut": "登录已失效，请重新登录。",
+  "groupFailureRejected": "服务器拒绝了此操作，权限或成员可能已变化。",
+  "groupFailureRejectedPermission": "当前账号没有权限执行此操作，请确认群主或管理员身份后重试。",
+  "groupFailureRejectedNotFound": "目标群或成员不存在，可能已被移除，请刷新后重试。",
+  "groupFailureRejectedInvalidInput": "提交的内容不符合要求，请检查后重试。",
+  "groupFailureRejectedStateChanged": "当前状态已变化，请刷新后重试。",
+  "groupFailureBlockedLocally": "当前角色不允许此操作（请求未发送），请刷新最新群信息后重试。",
+  "groupFailureServer": "服务暂时不可用，请稍后重试。",
+  "groupFailureRateLimited": "操作太频繁，请稍后再试。",
+  "groupFailureUnexpected": "出了点问题，请重试。",
+  "groupPanelTitle": "群设置",
+  "groupLoading": "正在加载群信息…",
+  "groupLoadFailed": "无法加载群信息",
+  "groupRetry": "重试",
+  "groupCancel": "取消",
+  "groupConfirm": "确定",
+  "groupSave": "确定",
+  "groupClose": "关闭",
+  "groupMembersTitle": "成员 {count}",
+  "@groupMembersTitle": {
+    "description": "groupMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupMembersSkipped": "有 {count} 位成员数据无法识别，已跳过。",
+  "@groupMembersSkipped": {
+    "description": "groupMembersSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupRoleOwner": "群主",
+  "groupRoleAdmin": "管理员",
+  "groupSelfMarker": "（我）",
+  "groupAddMembers": "添加成员",
+  "groupAddMembersTitle": "添加群成员",
+  "groupAddMembersSelectedContacts": "已选择{count}位联系人",
+  "@groupAddMembersSelectedContacts": {
+    "description": "Selected contacts in the add-members dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupAddMembersSubmit": "添加",
+  "groupAddMembersNoCandidates": "没有可添加的好友（好友已全部在群里）",
+  "groupMemberActions": "成员操作",
+  "groupActionRemove": "移出群聊",
+  "groupActionBan": "封禁并移出",
+  "groupBanTitle": "封禁 {name}？",
+  "groupBanBody": "封禁后该成员不能再次加入此群，解除封禁需要管理员操作。",
+  "groupBannedToast": "已封禁 {name}",
+  "@groupBannedToast": {
+    "description": "groupBannedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupActionMute": "禁言",
+  "groupActionUnmute": "解除禁言",
+  "groupActionAppoint": "设为管理员",
+  "groupActionDemote": "取消管理员",
+  "groupActionTransfer": "转让群主",
+  "groupMemberMuted": "禁言中",
+  "groupMemberMutedUntil": "禁言至 {time}",
+  "@groupMemberMutedUntil": {
+    "description": "groupMemberMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMemberMutedForever": "永久禁言",
+  "groupRemoveTitle": "移出 {name}？",
+  "@groupRemoveTitle": {
+    "description": "groupRemoveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRemoveBody": "移出后该成员仍可被管理员再次拉入或重新加入；如需禁止再次加入，请选择封禁并移出。",
+  "groupAppointTitle": "将 {name} 设为管理员？",
+  "@groupAppointTitle": {
+    "description": "groupAppointTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAppointBody": "管理员可以添加或移出成员、禁言成员、编辑群名和公告。",
+  "groupDemoteTitle": "取消 {name} 的管理员身份？",
+  "@groupDemoteTitle": {
+    "description": "groupDemoteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupDemoteBody": "对方将变回普通成员。",
+  "groupTransferTitle": "将群主转让给 {name}？",
+  "@groupTransferTitle": {
+    "description": "groupTransferTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupTransferBody": "转让后你不再是群主，此操作只能由新群主撤销。",
+  "groupMuteTitle": "禁言 {name}",
+  "@groupMuteTitle": {
+    "description": "groupMuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMuteDuration": "禁言时长",
+  "groupMuteHours1": "1 小时",
+  "groupMuteHours24": "1 天",
+  "groupMuteHours168": "7 天",
+  "groupMuteForever": "永久",
+  "groupMuteReason": "原因（可选）",
+  "groupMuteSubmit": "禁言",
+  "groupUnmuteTitle": "解除 {name} 的禁言？",
+  "@groupUnmuteTitle": {
+    "description": "groupUnmuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRename": "群聊名称",
+  "groupNameLabel": "填写新的群聊名称",
+  "groupNameInvalid": "群名称不能为空，且不超过 {max} 个字",
+  "@groupNameInvalid": {
+    "description": "groupNameInvalid",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupAnnouncementTitle": "群公告",
+  "groupAnnouncementEmpty": "暂无群公告",
+  "groupAnnouncementEdit": "群公告",
+  "groupAnnouncementPublish": "确定",
+  "groupAnnouncementClear": "清除公告",
+  "groupAnnouncementHint": "填写群公告内容",
+  "groupAnnouncementBlank": "公告内容不能为空",
+  "groupAnnouncementLoadFailed": "公告加载失败",
+  "groupAnnouncementUpdatedAt": "更新于 {time}",
+  "@groupAnnouncementUpdatedAt": {
+    "description": "groupAnnouncementUpdatedAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAnnouncementClearTitle": "清除群公告？",
+  "groupAnnouncementClearBody": "所有成员将不再看到这条公告。",
+  "groupAvatarChange": "群头像",
+  "groupAvatarChanged": "群头像已更新",
+  "groupAvatarPickerFailed": "无法打开文件选择器",
+  "groupAvatarBusy": "头像上传正在进行，请稍候",
+  "groupGlobalMuteLabel": "全员禁言",
+  "groupGlobalMuteHint": "开启后只有群主和管理员可以发言。",
+  "groupSelfMuted": "你已被禁言，暂时无法发言。",
+  "groupSelfMutedUntil": "你已被禁言至 {time}。",
+  "@groupSelfMutedUntil": {
+    "description": "groupSelfMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupLeave": "退出群聊",
+  "groupLeaveTitle": "退出群聊",
+  "groupLeaveBody": "确定要退出该群聊吗?",
+  "groupOwnerMustTransfer": "当前桌面端限制：群主需先转让群主身份才能退出。",
+  "groupDissolve": "解散群聊",
+  "groupDissolveTitle": "解散该群聊？",
+  "groupDissolveBody": "所有成员都会被移出，此操作不可撤销。",
+  "groupExitLeft": "你已退出该群聊",
+  "groupExitDissolved": "该群聊已解散",
+  "groupExitRemoved": "你已不在该群聊中",
+  "groupCreateTitle": "发起群聊",
+  "groupCreateName": "群名称",
+  "groupCreateNameHint": "给群聊起个名字",
+  "groupCreateSearch": "搜索好友",
+  "groupCreateSelected": "已选 {count} 人",
+  "@groupCreateSelected": {
+    "description": "groupCreateSelected",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateSubmit": "创建",
+  "groupCreateNoFriends": "还没有好友，先去添加好友再建群",
+  "groupCreateNoMatch": "没有匹配的好友",
+  "groupMemberSearchHint": "搜索群成员",
+  "groupMemberNoMatch": "没有匹配的成员",
+  "groupCreateFriendsFailed": "无法加载好友列表",
+  "groupCreateFriendsSkipped": "有 {count} 位好友数据无法识别，已跳过。",
+  "@groupCreateFriendsSkipped": {
+    "description": "groupCreateFriendsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidName": "群名称不能为空，且不超过 {max} 个字",
+  "@groupCreateInvalidName": {
+    "description": "groupCreateInvalidName",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidMembers": "请至少选择一位好友",
+  "groupCreateUncertain": "创建结果不确定，群可能已经建好。请先到会话列表确认，再决定是否重试。",
+  "groupdirTitle": "群聊",
+  "groupdirTabMine": "我的群聊",
+  "groupdirTabInvites": "群邀请",
+  "groupdirTabJoin": "加入群聊",
+  "groupdirNote": "这里列出你所在的群聊，收藏的群排在最前。",
+  "groupdirSearchHint": "搜索群名称",
+  "groupdirMembersCount": "{count} 人",
+  "@groupdirMembersCount": {
+    "description": "groupdirMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirEmpty": "你还没有加入任何群聊",
+  "groupdirNoMatch": "没有匹配的群聊",
+  "groupdirSkipped": "有 {count} 个群聊数据异常，未能显示。",
+  "@groupdirSkipped": {
+    "description": "groupdirSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirFavorite": "收藏",
+  "groupdirUnfavorite": "取消收藏",
+  "groupdirLoadFailed": "群聊列表加载失败",
+  "groupdirRetry": "重试",
+  "groupdirInvitesEmpty": "没有收到群邀请",
+  "groupdirInviteFrom": "{name} 邀请你加入",
+  "@groupdirInviteFrom": {
+    "description": "groupdirInviteFrom",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteExpires": "有效期至 {time}",
+  "@groupdirInviteExpires": {
+    "description": "groupdirInviteExpires",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteAccept": "接受",
+  "groupdirInviteDecline": "拒绝",
+  "groupdirInviteAccepted": "已接受",
+  "groupdirInviteDeclined": "已拒绝",
+  "groupdirInviteExpired": "已过期",
+  "groupdirInvitesLoadFailed": "群邀请加载失败",
+  "groupdirInvitesSkipped": "有 {count} 条群邀请数据异常，未能显示。",
+  "@groupdirInvitesSkipped": {
+    "description": "groupdirInvitesSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirJoinIdLabel": "群 ID",
+  "groupdirJoinIdHint": "粘贴要加入的群 ID",
+  "groupdirJoinLookup": "查找",
+  "groupdirJoinInvalidId": "群 ID 格式不正确",
+  "groupdirJoinNoApproval": "该群无需审批，可以直接加入。",
+  "groupdirJoinNeedApproval": "该群需要群主或管理员审批后才能加入。",
+  "groupdirJoinMessageLabel": "申请留言（选填）",
+  "groupdirJoinApply": "提交申请",
+  "groupdirJoinWaiting": "申请已提交，请等待群主或管理员审批。",
+  "groupdirJoinRejected": "上次申请被拒绝，你可以重新申请。",
+  "groupdirJoinApproved": "申请已通过。点击「加入群聊」后才会进入群聊。",
+  "groupdirJoinReviewNote": "审批说明：{note}",
+  "@groupdirJoinReviewNote": {
+    "description": "groupdirJoinReviewNote",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirJoinNow": "加入群聊",
+  "groupdirJoinMember": "你已经在这个群里了。",
+  "groupdirJoinDone": "已加入群聊",
+  "groupdirJoinOpen": "打开会话",
+  "groupdirJoinRefresh": "刷新状态",
+  "groupdirJoinMessageTooLong": "留言不能超过 {max} 个字",
+  "@groupdirJoinMessageTooLong": {
+    "description": "groupdirJoinMessageTooLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "groupdirInviteTitle": "邀请成员",
+  "groupdirInviteHint": "对方接受邀请后才会进入群聊，邀请 7 天内有效。",
+  "groupdirInviteMessage": "邀请留言（选填）",
+  "groupdirInviteSubmit": "发送邀请",
+  "groupdirInviteNone": "没有可邀请的好友",
+  "groupdirInviteSent": "已发出 {count} 个邀请",
+  "@groupdirInviteSent": {
+    "description": "groupdirInviteSent",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirInviteNoSelection": "请至少选择一位好友",
+  "groupdirInviteClose": "完成",
+  "groupreqManageTitle": "群管理",
+  "groupreqManageOpen": "群规与入群管理",
+  "groupreqTabRequests": "入群申请",
+  "groupreqTabRules": "群规",
+  "groupreqTabLogs": "操作日志",
+  "groupreqTabAccess": "入群设置",
+  "groupreqRequestsEmpty": "暂无入群申请",
+  "groupreqUnknownUser": "用户 {id}",
+  "@groupreqUnknownUser": {
+    "description": "groupreqUnknownUser",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqApprove": "通过",
+  "groupreqReject": "拒绝",
+  "groupreqStatusPending": "待审批",
+  "groupreqStatusApproved": "已通过",
+  "groupreqStatusRejected": "已拒绝",
+  "groupreqApprovedHint": "通过后，申请人需要自己点击「加入群聊」才会进入群聊。",
+  "groupreqMessage": "留言：{text}",
+  "@groupreqMessage": {
+    "description": "groupreqMessage",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewNote": "审批说明（选填）",
+  "groupreqReviewApproveTitle": "通过 {name} 的申请？",
+  "@groupreqReviewApproveTitle": {
+    "description": "groupreqReviewApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewRejectTitle": "拒绝 {name} 的申请？",
+  "@groupreqReviewRejectTitle": {
+    "description": "groupreqReviewRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLoadFailed": "入群申请加载失败",
+  "groupreqSkipped": "有 {count} 条申请数据异常，未能显示。",
+  "@groupreqSkipped": {
+    "description": "groupreqSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqPendingCount": "{count} 条待审批",
+  "@groupreqPendingCount": {
+    "description": "groupreqPendingCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogsEmpty": "暂无操作记录",
+  "groupreqLogsMore": "加载更多",
+  "groupreqLogsLoading": "加载中…",
+  "groupreqLogsLoadFailed": "操作日志加载失败",
+  "groupreqLogsSkipped": "有 {count} 条日志数据异常，未能显示。",
+  "@groupreqLogsSkipped": {
+    "description": "groupreqLogsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogOperator": "{name} · {time}",
+  "@groupreqLogOperator": {
+    "description": "groupreqLogOperator",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogTarget": "对象：{name}",
+  "@groupreqLogTarget": {
+    "description": "groupreqLogTarget",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogRule": "群规：{title}",
+  "@groupreqLogRule": {
+    "description": "groupreqLogRule",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqOpUpdateSettings": "修改群设置",
+  "groupreqOpCreateRule": "新建群规",
+  "groupreqOpUpdateRule": "修改群规",
+  "groupreqOpDeleteRule": "删除群规",
+  "groupreqOpReviewJoin": "审批入群申请",
+  "groupreqOpCreateInvites": "发出群邀请",
+  "groupreqOpRespondInvite": "回应群邀请",
+  "groupreqOpAddMembers": "添加成员",
+  "groupreqOpRemoveMember": "移出成员",
+  "groupreqOpAppointAdmin": "任命管理员",
+  "groupreqOpRemoveAdmin": "撤销管理员",
+  "groupreqOpMuteUser": "禁言成员",
+  "groupreqOpUnmuteUser": "解除禁言",
+  "groupreqOpEnableMuteAll": "开启全员禁言",
+  "groupreqOpDisableMuteAll": "关闭全员禁言",
+  "groupreqOpTransferOwner": "转让群主",
+  "groupreqOpDissolve": "解散群聊",
+  "groupreqOpUnknown": "其他操作（{type}）",
+  "@groupreqOpUnknown": {
+    "description": "groupreqOpUnknown",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqAccessJoinApproval": "加入群聊需要审批",
+  "groupreqAccessJoinApprovalHint": "开启后，他人必须先提交申请并通过审批才能加入。",
+  "groupreqAccessMemberInvite": "允许成员邀请他人",
+  "groupreqAccessMemberInviteHint": "关闭时只有群主和管理员可以邀请。",
+  "groupreqAccessMemberPin": "允许普通成员置顶消息",
+  "groupreqAccessMemberPinHint": "关闭时只有群主和管理员可以置顶或取消置顶消息。",
+  "groupreqAccessLoadFailed": "入群设置加载失败",
+  "groupruleEmpty": "还没有群规",
+  "groupruleEmptyMember": "群主还没有设置群规",
+  "groupruleAdd": "添加群规",
+  "groupruleNew": "新建群规",
+  "groupruleEditTitle": "编辑群规",
+  "groupruleTitleLabel": "标题",
+  "groupruleContentLabel": "内容",
+  "groupruleTitleEmpty": "请填写标题",
+  "groupruleContentEmpty": "请填写内容",
+  "groupruleEdit": "编辑",
+  "groupruleDelete": "删除",
+  "groupruleDeleteTitle": "删除群规「{title}」？",
+  "@groupruleDeleteTitle": {
+    "description": "groupruleDeleteTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupruleDeleteBody": "删除后无法恢复。",
+  "groupruleMoveUp": "上移",
+  "groupruleMoveDown": "下移",
+  "groupruleDisable": "停用",
+  "groupruleEnable": "启用",
+  "groupruleInactive": "已停用，成员看不到",
+  "groupruleLoadFailed": "群规加载失败",
+  "notifHiddenBody": "你收到一条新消息",
+  "notifImageBody": "[图片]",
+  "notifFileBody": "[文件]",
+  "notifVoiceBody": "[语音]",
+  "notifFallbackTitle": "新消息",
+  "notifMissedMessagesBody": "{count} 条新消息",
+  "@notifMissedMessagesBody": {
+    "description": "System notification body after reconnecting: number of messages missed in one chat while offline; the title is the chat name.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMissedRoomsBody": "{count} 个会话有新消息",
+  "@notifMissedRoomsBody": {
+    "description": "System notification body after reconnecting when several chats received messages while offline; count is the number of chats (always more than 3).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupInvitationNotifyTitle": "收到群邀请",
+  "groupInvitationNotifyBody": "{inviter} 邀请你加入群 {group}",
+  "@groupInvitationNotifyBody": {
+    "description": "System notification body when someone invites you to a group; shows the inviter and group names.",
+    "placeholders": {
+      "inviter": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "groupInvitationNotifyBodyAnonymous": "有人邀请你加入群 {group}",
+  "@groupInvitationNotifyBodyAnonymous": {
+    "description": "System notification body for a group invitation when the inviter name is unknown.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSettingTitle": "桌面通知",
+  "notifPreviewSetting": "通知中显示消息内容",
+  "notifPreviewHint": "关闭时通知只提示有新消息，不显示发送者说了什么。",
+  "trayShow": "显示窗口",
+  "trayQuit": "退出",
+  "trayUnreadTooltip": "Chatly · {count} 条未读",
+  "@trayUnreadTooltip": {
+    "description": "Tray icon hover text while there are unread messages; count is the badge label such as 5 or 99+.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "traySetting": "关闭窗口时驻留托盘",
+  "trayHint": "开启后点关闭只会隐藏到托盘，通过托盘图标恢复或退出。",
+  "voiceStart": "录制语音",
+  "voiceStop": "完成并发送",
+  "voiceCancel": "取消录音",
+  "voiceRetry": "重新录制",
+  "voiceRecording": "正在录音",
+  "voiceIssuePermissionDenied": "没有麦克风权限。请在系统设置中允许本应用使用麦克风后重试。",
+  "voiceIssueStartFailed": "无法开始录音，请检查麦克风后重试。",
+  "voiceIssueTooShort": "录音时间太短，已丢弃。",
+  "voiceIssueInterrupted": "录音被中断，已丢弃。",
+  "voiceIssueDeviceLost": "录音设备已断开，已丢弃。",
+  "voiceIssueFinishFailed": "录音文件保存失败，请重新录制。",
+  "msgfavAdd": "收藏",
+  "msgfavRemove": "取消收藏",
+  "msgpinAdd": "置顶",
+  "msgpinRemove": "取消置顶",
+  "msgpinForbidden": "没有权限：只有群主和管理员可以置顶或取消置顶消息",
+  "msgpinBarLabel": "置顶消息",
+  "msgpinBarMore": "共 {count} 条",
+  "msgpinListTitle": "置顶消息",
+  "msgpinListHint": "点击置顶消息可跳转到聊天记录中的原消息。",
+  "msgpinJumpUnavailable": "这条消息已被撤回或无法查看。",
+  "msgpinJumpFailed": "暂时无法定位到这条消息，请稍后重试。",
+  "msgpinOpenList": "查看全部置顶",
+  "msgpinMarker": "已置顶",
+  "msgpinNonText": "[非文字消息]",
+  "msgreactAction": "表情回应",
+  "msgreactTitle": "选择表情",
+  "msgreactChip": "{emoji} {count} 人",
+  "msgreactChipMine": "{emoji} {count} 人，包含你",
+  "msgsearchTooltip": "搜索聊天记录",
+  "msgsearchTitle": "搜索聊天记录",
+  "@msgpinBarMore": {
+    "description": "msgpinBarMore",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChip": {
+    "description": "msgreactChip",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChipMine": {
+    "description": "msgreactChipMine",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreate": "发起投票",
+  "pollQuestion": "投票问题",
+  "pollOption": "选项 {number}",
+  "pollAddOption": "添加选项",
+  "pollRemoveOption": "删除选项",
+  "pollModeSingle": "单选",
+  "pollModeMultiple": "多选",
+  "pollModeSingleHint": "参与者只能选择一项。",
+  "pollModeMultipleHint": "参与者可以选择多项。",
+  "pollCancel": "取消",
+  "pollSubmit": "投票",
+  "pollSubmitting": "提交中…",
+  "pollRevoke": "撤销投票",
+  "pollClose": "结束投票",
+  "pollClosed": "已结束",
+  "pollRetry": "重试",
+  "pollLoadFailed": "投票加载失败",
+  "pollActionFailed": "操作失败，请重试",
+  "pollCreateFailed": "创建失败，请重试",
+  "pollInvalid": "请填写问题和至少两个有效选项",
+  "@pollOption": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreateUncertain": "创建结果尚未确认，请关闭窗口并检查聊天记录，避免重复创建。",
+  "attachDropVirtualUnsupported": "此来源的虚拟文件暂不支持直接拖入，请先保存到本地，再拖入或选择文件。",
+  "voiceIssueNoInputDevice": "未检测到可用麦克风，请连接麦克风并检查系统录音权限后重试。",
+  "navMore": "更多",
+  "navSettings": "设置",
+  "authPasswordLoginTab": "密码登录",
+  "authLoginButton": "登录账号",
+  "contactsDetailMore": "更多操作",
+  "contactsRequestGreeting": "打招呼：",
+  "netDiagTitle": "网络诊断",
+  "netDiagLink": "查看网络诊断",
+  "netDiagCopy": "复制诊断信息",
+  "netDiagIntro": "如果一直连不上，请复制下面的信息发给技术支持，里面不含账号、密码和聊天内容。",
+  "netStatusConnecting": "连接中…",
+  "netStatusUnreachable": "无法连接服务器，正在重试",
+  "netStatusProxied": "已通过代理 {proxy} 连接",
+  "@netStatusProxied": {
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netProxyTitle": "代理设置",
+  "netProxyAuto": "自动",
+  "netProxyDirect": "直连",
+  "netProxyManual": "手动代理",
+  "netProxyHint": "主机:端口，例如 127.0.0.1:7890",
+  "netProxyInvalid": "请输入正确的“主机:端口”",
+  "netProxySave": "保存并检测",
+  "netProxyNote": "自动：优先直连，直连不通且系统设置了代理时改用系统代理。仅支持 HTTP 代理；PAC 脚本和 SOCKS 代理暂不支持。",
+  "updateAvailableTitle": "发现新版本 {version}",
+  "@updateAvailableTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloading": "正在下载更新 {percent}",
+  "@updateDownloading": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloadingIndeterminate": "正在下载更新…",
+  "updateReadyTitle": "新版本 {version} 已就绪",
+  "@updateReadyTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateReadyHint": "重启应用即可完成更新。",
+  "updateRestartNow": "重启并更新",
+  "updateInstallIncompleteHint": "上次自动更新没有完成，请按安装程序的提示手动安装。",
+  "updateInstallManually": "打开安装程序",
+  "updateOpenPackage": "打开安装包",
+  "updateDownloadNow": "立即下载",
+  "updateLater": "稍后",
+  "updateInstalling": "正在安装，应用即将重启…",
+  "updateMandatoryTitle": "需要更新后才能继续使用",
+  "updateRetry": "重试",
+  "updateFailNetwork": "无法连接更新服务器，请检查网络后重试。",
+  "updateFailNoPackage": "该版本没有配置安装包，请联系管理员。",
+  "updateFailMissingChecksum": "该版本缺少完整性校验信息，已拒绝自动安装，请联系管理员。",
+  "updateFailIntegrity": "安装包校验未通过（大小或摘要不符），已丢弃，请重试。",
+  "updateFailStorage": "无法写入本地磁盘，请检查磁盘空间和权限。",
+  "updateFailUnsupported": "当前系统暂不支持自动安装该版本，请联系管理员。",
+  "updateFailInstall": "启动安装失败，请重试。",
+  "updateAutoDownloadLabel": "自动下载更新",
+  "updateAutoDownloadHint": "发现新版本后在后台下载，完成后提示你重启更新。",
+  "groupreqAccessMemberPoll": "允许普通成员发起投票",
+  "groupreqAccessMemberPollHint": "关闭时只有群主和管理员可以发起投票。",
+  "groupreqAccessMemberContactAdmins": "成员可直接联系管理员",
+  "groupreqAccessMemberContactAdminsHint": "开启后，普通成员可点击群主或管理员的头像直接发消息",
+  "groupMemberViewProfile": "查看资料",
+  "groupMemberProfileRestricted": "无权查看该成员资料",
+  "pollCreateForbidden": "没有权限：只有群主和管理员可以发起投票",
+  "groupreqTabInviteApprovals": "入群审核",
+  "groupreqTabInviteApprovalsBadge": "入群审核（{count}）",
+  "@groupreqTabInviteApprovalsBadge": {
+    "description": "groupreqTabInviteApprovalsBadge",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqAccessInviteApproval": "邀请成员需管理员审核",
+  "groupreqAccessInviteApprovalHint": "开启后，普通成员邀请他人时需群主或管理员批准，被邀请的人才会收到邀请。",
+  "invapFilterAll": "全部",
+  "invapEmpty": "暂无入群审核记录",
+  "invapLoadFailed": "无法加载入群审核",
+  "invapInviter": "邀请人：{name}",
+  "@invapInviter": {
+    "description": "invapInviter",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReason": "拒绝原因：{text}",
+  "@invapRejectReason": {
+    "description": "invapRejectReason",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "invapApprovedHint": "已批准，被邀请的人确认后才会入群。",
+  "invapApproveTitle": "批准邀请 {name} 入群？",
+  "@invapApproveTitle": {
+    "description": "invapApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectTitle": "拒绝邀请 {name} 入群？",
+  "@invapRejectTitle": {
+    "description": "invapRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReasonLabel": "拒绝原因（可选，最多 200 字）",
+  "groupdirInvitePendingApproval": "邀请已提交，等待群主/管理员审核",
+  "groupdirInviteSkipSelf": "不能邀请自己",
+  "groupdirInviteSkipUserNotFound": "用户不存在",
+  "groupdirInviteSkipAlreadyMember": "对方已是群成员",
+  "groupdirInviteSkipAlreadyPending": "对方已有待审核的邀请",
+  "groupdirInviteSkipAlreadyInvited": "对方已有待确认的邀请",
+  "groupdirInviteSkipUnknown": "部分用户未能被邀请",
+  "msgactAdminRecall": "撤回该消息",
+  "msgactAdminRecallBody": "撤回后，会话里所有人都会看到“消息已被管理员撤回”，无法恢复。",
+  "msgactAdminRecallForbidden": "没有权限：群主可撤回任何成员的消息，管理员不能撤回群主的消息",
+  "convRecalledByAdmin": "消息已被管理员撤回",
+  "convRecalledTag": "已撤回",
+  "convRecalledByPeer": "对方已撤回",
+  "convRecalledBySelf": "你已撤回",
+  "convRecalledByAdminMeta": "管理员已撤回",
+  "groupMemberLimitFull": "群成员已达到上限",
+  "groupMemberLimitRemaining": "可添加成员数量超出上限，仅剩 {count} 个名额",
+  "@groupMemberLimitRemaining": {
+    "description": "Group member limit: remaining spots",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "convFriendEstablished": "你与 {name} 已成为好友，开始聊天吧！",
+  "@convFriendEstablished": {
+    "description": "Localized form of the fixed server system message sent when a friend request is accepted.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementUpdated": "{name} 更新了群公告",
+  "@convGroupAnnouncementUpdated": {
+    "description": "Localized form of the fixed server system message sent when a group admin publishes or edits the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementDeleted": "{name} 删除了群公告",
+  "@convGroupAnnouncementDeleted": {
+    "description": "Localized form of the fixed server system message sent when a group admin removes the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementView": "查看",
+  "@convGroupAnnouncementView": {
+    "description": "Link after the announcement-updated system message that opens the group announcement."
+  },
+  "convPoll": "投票",
+  "chatPrivateFallback": "私聊",
+  "chatFavoriteTitle": "收藏夹",
+  "semanticsListSeparator": "，",
+  "semanticsSentenceSeparator": "。",
+  "groupNamesSeparator": "、",
+  "outgoingPreparing": "准备中…",
+  "@outgoingPreparing": {
+    "description": "Upload bubble: preparing before transfer."
+  },
+  "outgoingQueued": "排队等待上传",
+  "@outgoingQueued": {
+    "description": "Upload bubble: waiting for a free upload slot."
+  },
+  "outgoingFinishing": "正在完成…",
+  "@outgoingFinishing": {
+    "description": "Upload bubble: bytes are sent, finalizing on the server."
+  },
+  "outgoingWaiting": "等待发送…",
+  "@outgoingWaiting": {
+    "description": "Upload bubble: uploaded, waiting for earlier items to be sent first."
+  },
+  "outgoingPosting": "正在发送…",
+  "@outgoingPosting": {
+    "description": "Upload bubble: the message is being sent."
+  },
+  "outgoingEta": "剩余约 {time}",
+  "@outgoingEta": {
+    "description": "Upload bubble: estimated remaining time, e.g. \"0:42\".",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingFailed": "发送失败",
+  "@outgoingFailed": {
+    "description": "Upload bubble: title when the upload or send failed."
+  },
+  "outgoingRetry": "重试",
+  "@outgoingRetry": {
+    "description": "Upload bubble: retry button."
+  },
+  "outgoingDelete": "删除",
+  "@outgoingDelete": {
+    "description": "Upload bubble: delete a failed item."
+  },
+  "outgoingCancel": "取消上传",
+  "@outgoingCancel": {
+    "description": "Upload bubble: cancel button tooltip."
+  },
+  "outgoingUncertain": "可能已经发出，请先查看会话，确认没有再重新发送。",
+  "@outgoingUncertain": {
+    "description": "Upload bubble: the send may have succeeded; do not retry blindly."
+  },
+  "outgoingPostFailed": "消息发送失败：{reason}",
+  "@outgoingPostFailed": {
+    "description": "Upload bubble: the file uploaded but the message could not be sent.",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingSendOriginal": "原图发送",
+  "@outgoingSendOriginal": {
+    "description": "Attachment tray: send images without compression."
+  },
+  "outgoingSendOriginalHint": "默认压缩到长边 1600 像素以加快发送",
+  "@outgoingSendOriginalHint": {
+    "description": "Attachment tray: explains default image compression."
+  },
+  "mediaFailureTooLargeLimit": "文件超过大小上限（{limit}）",
+  "@mediaFailureTooLargeLimit": {
+    "description": "Pre-check: a single file is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTotalTooLargeLimit": "附件总大小超过上限（{limit}）",
+  "@mediaFailureTotalTooLargeLimit": {
+    "description": "Pre-check: total attachment size is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTooManyLimit": "一条消息最多 {limit} 个附件",
+  "@mediaFailureTooManyLimit": {
+    "description": "Pre-check: too many attachments; shows the maximum count.",
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonCannotEdit": "当前无法编辑这条消息",
+  "reasonEmptyMessage": "消息内容不能为空",
+  "reasonWaitPreviousAction": "请等待上一个操作完成",
+  "reasonCannotRecall": "当前无法撤回这条消息",
+  "reasonCannotForward": "当前无法转发这条消息",
+  "reasonCannotFavorite": "当前无法收藏这条消息",
+  "reasonCannotClearHistory": "当前无法清空聊天记录",
+  "reasonCannotPin": "当前无法置顶这条消息",
+  "reasonCannotReact": "当前无法回应这条消息",
+  "reasonCannotSendAttachment": "当前无法发送附件",
+  "reasonWaitPreviousSend": "请等待上一条消息发送完成",
+  "reasonAttachTranslationMismatch": "附件与已准备的翻译不匹配，未发送",
+  "reasonSendIntentCancelled": "发送意图已取消",
+  "reasonQuoteMismatch": "引用与已冻结的发送意图不匹配",
+  "reasonSessionChangedOrCancelled": "账号会话已变更或发送已取消",
+  "reasonTranslationSaveFailed": "无法保存发送翻译，未发送附件",
+  "reasonConversationClosed": "会话已关闭",
+  "reasonTranslationPrepareFailed": "发送翻译准备失败，请重试",
+  "netRptTitle": "Chatly 网络诊断",
+  "netRptTime": "时间(UTC)：{value}",
+  "@netRptTime": {
+    "description": "netRptTime",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptEnvironment": "环境：{value}",
+  "@netRptEnvironment": {
+    "description": "netRptEnvironment",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptApiHost": "API 主机：{value}",
+  "@netRptApiHost": {
+    "description": "netRptApiHost",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOs": "系统：{value}",
+  "@netRptOs": {
+    "description": "netRptOs",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOsLocale": "系统语言：{value}",
+  "@netRptOsLocale": {
+    "description": "netRptOsLocale",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptProxyEnv": "代理环境变量：{value}",
+  "@netRptProxyEnv": {
+    "description": "netRptProxyEnv",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptRecent": "最近请求（新→旧，最多 {count} 条）：",
+  "@netRptRecent": {
+    "description": "netRptRecent",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "netRptNoRecords": "（暂无记录）",
+  "netRptFailed": "失败 {cause}",
+  "@netRptFailed": {
+    "description": "netRptFailed",
+    "placeholders": {
+      "cause": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptNotSet": "未设置",
+  "netRptSet": "已设置 {names}",
+  "@netRptSet": {
+    "description": "netRptSet",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptUnknown": "未知",
+  "netRptListSeparator": "；",
+  "netCauseTimeout": "连接超时",
+  "netCauseDns": "域名解析失败",
+  "netCauseConnectionRefused": "连接被拒绝",
+  "netCauseConnectionReset": "连接被重置",
+  "netCauseUnreachable": "网络不可达",
+  "netCauseTlsCertificate": "TLS 证书校验失败",
+  "netCauseTlsHandshake": "TLS 握手失败",
+  "netCauseProxy": "代理错误",
+  "netCauseUnknown": "未知网络错误",
+  "netRouteDirect": "直连",
+  "netRouteProxy": "代理 {proxy}",
+  "@netRouteProxy": {
+    "description": "netRouteProxy",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteInvalidProxy": "（无效代理）",
+  "netRouteModeAuto": "自动",
+  "netRouteModeDirect": "强制直连",
+  "netRouteModeManual": "手动代理 {proxy}",
+  "@netRouteModeManual": {
+    "description": "netRouteModeManual",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteManualUnset": "（未填写）",
+  "netRouteLine": "出口：{route}（模式：{mode}）",
+  "@netRouteLine": {
+    "description": "netRouteLine",
+    "placeholders": {
+      "route": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteSystemProxyLine": "系统代理：{value}",
+  "@netRouteSystemProxyLine": {
+    "description": "netRouteSystemProxyLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteProbeNone": "出口探测：尚未执行",
+  "netRouteProbeLine": "出口探测：{value}",
+  "@netRouteProbeLine": {
+    "description": "netRouteProbeLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netProbeOk": "{label}：可用（HTTP {status}，{ms}ms）",
+  "@netProbeOk": {
+    "description": "netProbeOk",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "status": {
+        "type": "int"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netProbeFail": "{label}：不可用（{cause}，{ms}ms）",
+  "@netProbeFail": {
+    "description": "netProbeFail",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "cause": {
+        "type": "String"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netSysProxyEnabled": "已启用 {source} 代理 {summary}{extra}",
+  "@netSysProxyEnabled": {
+    "description": "netSysProxyEnabled",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      },
+      "extra": {
+        "type": "String"
+      }
+    }
+  },
+  "netSysProxyPacExtra": "，另有 PAC 脚本（不支持）",
+  "netSysProxyNoUsable": "（无可用 HTTP 代理；SOCKS 等协议及认证代理不支持）",
+  "netSysProxyPacOnly": "仅配置了 PAC 脚本（客户端不支持，将直连或使用手动代理）",
+  "netSysProxyNone": "未配置",
+  "reportPickerOpenFailed": "无法打开文件选择器",
+  "desktopStartupDetail": "详细信息：{detail}",
+  "@desktopStartupDetail": {
+    "description": "desktopStartupDetail",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "msgReadsTitle": "消息已读详情",
+  "msgReadsReadTab": "已读 {count}",
+  "@msgReadsReadTab": {
+    "description": "msgReadsReadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsUnreadTab": "未读 {count}",
+  "@msgReadsUnreadTab": {
+    "description": "msgReadsUnreadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsEmptyRead": "暂无成员已读",
+  "msgReadsEmptyUnread": "所有成员都已读",
+  "msgReadsLoadFailed": "已读名单加载失败",
+  "msgReadsRetry": "重试",
+  "msgReadsUnavailable": "不可查看",
+  "presenceOnline": "在线",
+  "presenceLongAgo": "很久以前在线",
+  "presenceJustNow": "刚刚在线",
+  "presenceMinutesAgo": "{count} 分钟前在线",
+  "@presenceMinutesAgo": {
+    "description": "presenceMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceHoursAgo": "{count} 小时前在线",
+  "@presenceHoursAgo": {
+    "description": "presenceHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceYesterdayAt": "昨天 {time} 在线",
+  "@presenceYesterdayAt": {
+    "description": "presenceYesterdayAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "presenceDateAt": "{date} 在线",
+  "@presenceDateAt": {
+    "description": "presenceDateAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "peerHistoryCleared": "对方已清空聊天记录",
+  "@peerHistoryCleared": {
+    "description": "peerHistoryCleared"
+  },
+  "peerRemovedYou": "对方已删除你",
+  "@peerRemovedYou": {
+    "description": "peerRemovedYou"
+  },
+  "peerRemovedEvent": "对方已将你删除",
+  "@peerRemovedEvent": {
+    "description": "peerRemovedEvent"
+  },
+  "v4AccentTelegram": "天空蓝",
+  "@v4AccentTelegram": {
+    "description": "v4 主色名：天空蓝 telegram"
+  },
+  "v4AccentChatly": "湖水青",
+  "@v4AccentChatly": {
+    "description": "v4 主色名：湖水青 chatly"
+  },
+  "v4AccentViolet": "紫罗兰",
+  "@v4AccentViolet": {
+    "description": "v4 主色名：紫罗兰 violet"
+  },
+  "v4AccentPink": "樱粉",
+  "@v4AccentPink": {
+    "description": "v4 主色名：樱粉 pink"
+  },
+  "v4AccentOrange": "暖橙",
+  "@v4AccentOrange": {
+    "description": "v4 主色名：暖橙 orange"
+  },
+  "v4AccentGreen": "翠绿",
+  "@v4AccentGreen": {
+    "description": "v4 主色名：翠绿 green"
+  },
+  "v4AccentIndigo": "靛蓝",
+  "@v4AccentIndigo": {
+    "description": "v4 主色名：靛蓝 indigo"
+  },
+  "v4AccentRose": "胭红",
+  "@v4AccentRose": {
+    "description": "v4 主色名：胭红 rose"
+  },
+  "v4AccentGraphite": "石墨",
+  "@v4AccentGraphite": {
+    "description": "v4 主色名：石墨 graphite"
+  },
+  "v4FontScaleSmall": "小",
+  "@v4FontScaleSmall": {
+    "description": "v4 字号档位：小"
+  },
+  "v4FontScaleStandard": "标准",
+  "@v4FontScaleStandard": {
+    "description": "v4 字号档位：标准（默认）"
+  },
+  "v4FontScaleLarge": "大",
+  "@v4FontScaleLarge": {
+    "description": "v4 字号档位：大"
+  },
+  "v4FontScaleExtraLarge": "特大",
+  "@v4FontScaleExtraLarge": {
+    "description": "v4 字号档位：特大"
+  },
+  "v4FolderPrivate": "私聊",
+  "@v4FolderPrivate": {
+    "description": "v4 外壳左侧分组栏：私聊分组"
+  },
+  "v4FolderGroups": "群组",
+  "@v4FolderGroups": {
+    "description": "v4 外壳左侧分组栏：群组分组"
+  },
+  "v4FolderCustomers": "客户",
+  "@v4FolderCustomers": {
+    "description": "v4 外壳左侧分组栏：客户分组（设了好友备注的私聊）"
+  },
+  "v4FolderArchive": "归档",
+  "@v4FolderArchive": {
+    "description": "v4 外壳左侧分组栏：归档分组"
+  },
+  "v4FolderEmptyTitle": "这个分组还没有聊天",
+  "@v4FolderEmptyTitle": {
+    "description": "v4 分组里没有会话时的空态标题"
+  },
+  "v4FolderEmptyDescription": "符合分组条件的聊天会自动出现在这里",
+  "@v4FolderEmptyDescription": {
+    "description": "v4 分组空态说明"
+  },
+  "v4ArchiveEmptyTitle": "没有已归档的聊天",
+  "@v4ArchiveEmptyTitle": {
+    "description": "v4 归档分组空态标题"
+  },
+  "v4ShellMenu": "菜单",
+  "@v4ShellMenu": {
+    "description": "v4 外壳左上角菜单按钮的名称（打开侧边菜单）"
+  },
+  "v4MenuNightMode": "夜间模式",
+  "@v4MenuNightMode": {
+    "description": "v4 侧边菜单：夜间模式开关"
+  },
+  "v4MenuVersion": "版本 {version}",
+  "@v4MenuVersion": {
+    "description": "v4 侧边菜单页脚：当前版本号",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MenuAbout": "关于",
+  "@v4MenuAbout": {
+    "description": "v4 侧边菜单页脚：打开「关于」"
+  },
+  "v4AppearanceTheme": "主题",
+  "@v4AppearanceTheme": {
+    "description": "v4 外观弹窗：主题（浅色/深色/跟随系统）小标题"
+  },
+  "v4AppearanceAccent": "主色",
+  "@v4AppearanceAccent": {
+    "description": "v4 外观弹窗：主色小标题"
+  },
+  "v4AppearanceFontSize": "字号",
+  "@v4AppearanceFontSize": {
+    "description": "v4 外观弹窗：字号小标题"
+  },
+  "v4MenuProfile": "我的资料",
+  "@v4MenuProfile": {
+    "description": "v4 侧边菜单：我的资料（打开设置里的个人资料）"
+  },
+  "v4MenuNewGroup": "新建群组",
+  "@v4MenuNewGroup": {
+    "description": "v4 侧边菜单：新建群组（打开发起群聊弹窗）"
+  },
+  "v4ChatMarkUnread": "标为未读",
+  "@v4ChatMarkUnread": {
+    "description": "v4 会话行右键菜单：标为未读"
+  },
+  "v4ChatMarkRead": "标为已读",
+  "@v4ChatMarkRead": {
+    "description": "v4 会话行右键菜单：标为已读"
+  },
+  "v4ChatReadAll": "全部已读",
+  "@v4ChatReadAll": {
+    "description": "v4 会话列新建菜单：全部已读"
+  },
+  "v4ChatCompose": "新建",
+  "@v4ChatCompose": {
+    "description": "v4 会话列顶部铅笔按钮的提示"
+  },
+  "v4ChatUnreadDivider": "未读消息",
+  "@v4ChatUnreadDivider": {
+    "description": "v4 聊天区未读分隔线"
+  },
+  "v4ChatUpdateApp": "更新 Chatly",
+  "@v4ChatUpdateApp": {
+    "description": "v4 会话列底部的更新按钮（安装包已就绪）"
+  },
+  "v4ChatSavedSubtitle": "仅自己可见",
+  "@v4ChatSavedSubtitle": {
+    "description": "v4 聊天区顶栏：收藏夹的副标题"
+  },
+  "v4ChatForwardedFrom": "转发自 {name}",
+  "@v4ChatForwardedFrom": {
+    "description": "v4 气泡顶部的转发来源",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatTranslationLabel": "译",
+  "@v4ChatTranslationLabel": {
+    "description": "v4 气泡译文块的小标签"
+  },
+  "v4ChatMembers": "{count} 位成员",
+  "@v4ChatMembers": {
+    "description": "v4 聊天区顶栏：群聊副标题（成员数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4MsgViewImage": "查看图片",
+  "@v4MsgViewImage": {
+    "description": "v4 消息菜单：查看图片"
+  },
+  "v4MsgNoReaders": "暂无人已读",
+  "@v4MsgNoReaders": {
+    "description": "v4 消息菜单：群聊本人消息暂无人已读"
+  },
+  "v4MsgReadTime": "已读时间",
+  "@v4MsgReadTime": {
+    "description": "v4 消息菜单与右侧面板：私聊已读时间"
+  },
+  "v4MsgDelete": "删除",
+  "@v4MsgDelete": {
+    "description": "v4 消息菜单：删除发送失败的消息（仅本机）"
+  },
+  "v4MsgCtrlClick": "Ctrl+单击",
+  "@v4MsgCtrlClick": {
+    "description": "v4 消息菜单：选择项的快捷键提示"
+  },
+  "v4SelectTitle": "选择消息",
+  "@v4SelectTitle": {
+    "description": "v4 多选顶栏：尚未选择"
+  },
+  "v4SelectCount": "已选择 {count} 条消息",
+  "@v4SelectCount": {
+    "description": "v4 多选顶栏：已选条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdTitle": "转发给…",
+  "@v4FwdTitle": {
+    "description": "v4 转发弹窗标题"
+  },
+  "v4FwdSearch": "搜索聊天",
+  "@v4FwdSearch": {
+    "description": "v4 转发弹窗：搜索框占位"
+  },
+  "v4FwdNoMatch": "没有找到聊天",
+  "@v4FwdNoMatch": {
+    "description": "v4 转发弹窗：无匹配"
+  },
+  "v4FwdNoMatchHint": "换个名字或备注试试",
+  "@v4FwdNoMatchHint": {
+    "description": "v4 转发弹窗：无匹配说明"
+  },
+  "v4FwdOne": "转发消息",
+  "@v4FwdOne": {
+    "description": "v4 转发弹窗底部：转发一条"
+  },
+  "v4FwdMany": "转发 {count} 条消息",
+  "@v4FwdMany": {
+    "description": "v4 转发弹窗底部：转发多条",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdNote": "添加留言（可选）",
+  "@v4FwdNote": {
+    "description": "v4 转发弹窗：附言输入框占位"
+  },
+  "v4FwdSend": "发送",
+  "@v4FwdSend": {
+    "description": "v4 转发弹窗：发送"
+  },
+  "v4FwdSendCount": "发送 ({count})",
+  "@v4FwdSendCount": {
+    "description": "v4 转发弹窗：发送给多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdDoneMany": "已转发给 {count} 个聊天",
+  "@v4FwdDoneMany": {
+    "description": "v4 转发完成：多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdRemove": "移除",
+  "@v4FwdRemove": {
+    "description": "v4 转发弹窗：已选会话标签的移除提示"
+  },
+  "v4PinnedIndex": "置顶消息 #{index}",
+  "@v4PinnedIndex": {
+    "description": "v4 置顶条：多条置顶时的序号",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsCountTitle": "置顶消息 · {count}",
+  "@v4PinsCountTitle": {
+    "description": "v4 置顶列表侧栏标题（带条数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsEmpty": "没有置顶消息",
+  "@v4PinsEmpty": {
+    "description": "v4 置顶列表侧栏：空态标题"
+  },
+  "v4PinsEmptyHint": "在消息上右键选择“置顶”，重要信息会固定在聊天顶部",
+  "@v4PinsEmptyHint": {
+    "description": "v4 置顶列表侧栏：空态说明"
+  },
+  "v4PinsUnpinAll": "取消全部置顶",
+  "@v4PinsUnpinAll": {
+    "description": "v4 置顶列表侧栏：取消全部置顶"
+  },
+  "v4SearchTitle": "搜索消息",
+  "@v4SearchTitle": {
+    "description": "v4 会话内搜索侧栏标题"
+  },
+  "v4SearchHint": "在此聊天中搜索",
+  "@v4SearchHint": {
+    "description": "v4 会话内搜索：输入框占位"
+  },
+  "v4SearchPrompt": "搜索此聊天",
+  "@v4SearchPrompt": {
+    "description": "v4 会话内搜索：未输入时的标题"
+  },
+  "v4SearchPromptBody": "输入关键词查找与 {name} 的消息",
+  "@v4SearchPromptBody": {
+    "description": "v4 会话内搜索：未输入时的说明",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchNoResult": "未找到相关消息",
+  "@v4SearchNoResult": {
+    "description": "v4 会话内搜索：无结果标题"
+  },
+  "v4SearchNoResultBody": "没有包含“{query}”的消息，换个关键词试试",
+  "@v4SearchNoResultBody": {
+    "description": "v4 会话内搜索：无结果说明",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchCount": "找到 {count} 条结果",
+  "@v4SearchCount": {
+    "description": "v4 会话内搜索：结果条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ReadsTitle": "已读详情",
+  "@v4ReadsTitle": {
+    "description": "v4 已读详情侧栏标题（群聊）"
+  },
+  "v4ReadsSentAt": "{time} 发送",
+  "@v4ReadsSentAt": {
+    "description": "v4 已读详情：消息发送时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsReadAt": "{time} 已读",
+  "@v4ReadsReadAt": {
+    "description": "v4 已读详情：成员已读时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsRead": "已读",
+  "@v4ReadsRead": {
+    "description": "v4 已读时间（私聊）：分段标题已读"
+  },
+  "v4ReadsUnread": "未读",
+  "@v4ReadsUnread": {
+    "description": "v4 已读详情：未读"
+  },
+  "v4ReadsDelivered": "已送达，对方尚未查看",
+  "@v4ReadsDelivered": {
+    "description": "v4 已读时间（私聊）：已送达未读"
+  },
+  "v4ViewerZoomOut": "缩小",
+  "@v4ViewerZoomOut": {
+    "description": "v4 媒体查看器：缩小"
+  },
+  "v4ViewerLocate": "定位到消息",
+  "@v4ViewerLocate": {
+    "description": "v4 媒体查看器与置顶列表：定位到消息"
+  },
+  "v4PanelClose": "关闭",
+  "@v4PanelClose": {
+    "description": "v4 右侧面板与弹窗：关闭"
+  },
+  "v4AppearanceChat": "聊天",
+  "@v4AppearanceChat": {
+    "description": "v4AppearanceChat"
+  },
+  "v4AppearanceBigEmoji": "大表情动画",
+  "@v4AppearanceBigEmoji": {
+    "description": "v4AppearanceBigEmoji"
+  },
+  "v4AppearanceBigEmojiHint": "1–3 个表情的消息放大并播放动效",
+  "@v4AppearanceBigEmojiHint": {
+    "description": "v4AppearanceBigEmojiHint"
+  },
+  "v4AppearanceLinkPreview": "显示链接预览",
+  "@v4AppearanceLinkPreview": {
+    "description": "v4AppearanceLinkPreview"
+  },
+  "v4AppearanceLinkPreviewHint": "链接下方显示网页标题与缩略图，输入时可预览",
+  "@v4AppearanceLinkPreviewHint": {
+    "description": "v4AppearanceLinkPreviewHint"
+  },
+  "v4EmojiCategorySmileys": "笑脸与情绪",
+  "@v4EmojiCategorySmileys": {
+    "description": "v4EmojiCategorySmileys"
+  },
+  "v4EmojiCategoryPeople": "手势与人物",
+  "@v4EmojiCategoryPeople": {
+    "description": "v4EmojiCategoryPeople"
+  },
+  "v4EmojiCategorySymbols": "符号与物件",
+  "@v4EmojiCategorySymbols": {
+    "description": "v4EmojiCategorySymbols"
+  },
+  "v4EmojiRecent": "最近使用",
+  "@v4EmojiRecent": {
+    "description": "v4EmojiRecent"
+  },
+  "v4EmojiAndStickers": "表情与贴纸",
+  "@v4EmojiAndStickers": {
+    "description": "v4EmojiAndStickers"
+  },
+  "v4StickerTab": "贴纸",
+  "@v4StickerTab": {
+    "description": "v4StickerTab"
+  },
+  "v4StickerLoadFailed": "贴纸加载失败",
+  "@v4StickerLoadFailed": {
+    "description": "v4StickerLoadFailed"
+  },
+  "v4StickerEmpty": "还没有添加贴纸",
+  "@v4StickerEmpty": {
+    "description": "v4StickerEmpty"
+  },
+  "v4StickerSend": "发送贴纸",
+  "@v4StickerSend": {
+    "description": "v4StickerSend"
+  },
+  "v4StickerTapToSend": "点击直接发送",
+  "@v4StickerTapToSend": {
+    "description": "v4StickerTapToSend"
+  },
+  "v4StickerSendFailed": "贴纸发送失败，请重试",
+  "@v4StickerSendFailed": {
+    "description": "v4StickerSendFailed"
+  },
+  "v4StickerOriginChatOnly": "只能在原会话发送",
+  "@v4StickerOriginChatOnly": {
+    "description": "Desktop: tooltip / toast on a greyed-out sticker that belongs to another chat (its file key is bound to that chat)."
+  },
+  "v4MacMenuAbout": "关于 {app}",
+  "@v4MacMenuAbout": {
+    "description": "Desktop macOS standard app menu item (About); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuSettings": "设置…",
+  "@v4MacMenuSettings": {
+    "description": "Desktop macOS standard app menu item (Settings); use the system's own menu wording."
+  },
+  "v4MacMenuHide": "隐藏 {app}",
+  "@v4MacMenuHide": {
+    "description": "Desktop macOS standard app menu item (Hide); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuHideOthers": "隐藏其他",
+  "@v4MacMenuHideOthers": {
+    "description": "Desktop macOS standard app menu item (HideOthers); use the system's own menu wording."
+  },
+  "v4MacMenuShowAll": "全部显示",
+  "@v4MacMenuShowAll": {
+    "description": "Desktop macOS standard app menu item (ShowAll); use the system's own menu wording."
+  },
+  "v4MacMenuEdit": "编辑",
+  "@v4MacMenuEdit": {
+    "description": "Desktop macOS standard app menu item (Edit); use the system's own menu wording."
+  },
+  "v4MacMenuUndo": "撤销",
+  "@v4MacMenuUndo": {
+    "description": "Desktop macOS standard app menu item (Undo); use the system's own menu wording."
+  },
+  "v4MacMenuRedo": "重做",
+  "@v4MacMenuRedo": {
+    "description": "Desktop macOS standard app menu item (Redo); use the system's own menu wording."
+  },
+  "v4MacMenuCut": "剪切",
+  "@v4MacMenuCut": {
+    "description": "Desktop macOS standard app menu item (Cut); use the system's own menu wording."
+  },
+  "v4MacMenuCopy": "拷贝",
+  "@v4MacMenuCopy": {
+    "description": "Desktop macOS standard app menu item (Copy); use the system's own menu wording."
+  },
+  "v4MacMenuPaste": "粘贴",
+  "@v4MacMenuPaste": {
+    "description": "Desktop macOS standard app menu item (Paste); use the system's own menu wording."
+  },
+  "v4MacMenuSelectAll": "全选",
+  "@v4MacMenuSelectAll": {
+    "description": "Desktop macOS standard app menu item (SelectAll); use the system's own menu wording."
+  },
+  "v4MacMenuWindow": "窗口",
+  "@v4MacMenuWindow": {
+    "description": "Desktop macOS standard app menu item (Window); use the system's own menu wording."
+  },
+  "v4MacMenuMinimize": "最小化",
+  "@v4MacMenuMinimize": {
+    "description": "Desktop macOS standard app menu item (Minimize); use the system's own menu wording."
+  },
+  "v4MacMenuZoom": "缩放",
+  "@v4MacMenuZoom": {
+    "description": "Desktop macOS standard app menu item (Zoom); use the system's own menu wording."
+  },
+  "v4MacMenuClose": "关闭窗口",
+  "@v4MacMenuClose": {
+    "description": "Desktop macOS standard app menu item (Close); use the system's own menu wording."
+  },
+  "v4SetMenuBarIcon": "在菜单栏显示图标",
+  "@v4SetMenuBarIcon": {
+    "description": "Desktop macOS: notification settings switch that shows or hides the app icon in the menu bar (status item with unread dot and a small menu)."
+  },
+  "v4SetEmojiAnim": "大表情动画",
+  "@v4SetEmojiAnim": {
+    "description": "Desktop settings, chat page: switch for playing large animated emoji; off shows still images."
+  },
+  "v4SetEmojiAnimHint": "关闭后大表情显示为静态图，可减少闲置时的 CPU 占用。仅作用于本机。",
+  "@v4SetEmojiAnimHint": {
+    "description": "Desktop settings, chat page: hint under the large emoji animation switch."
+  },
+  "v4GsearchViewAll": "查看全部搜索结果",
+  "@v4GsearchViewAll": {
+    "description": "Desktop chat list: button under the list while the search box has text; opens the global search (chats, contacts, messages)."
+  },
+  "v4AttachPhotoOrVideo": "图片或视频",
+  "@v4AttachPhotoOrVideo": {
+    "description": "v4AttachPhotoOrVideo"
+  },
+  "v4AttachFile": "文件",
+  "@v4AttachFile": {
+    "description": "v4AttachFile"
+  },
+  "v4AttachDropHint": "也可以把文件直接拖到聊天区",
+  "@v4AttachDropHint": {
+    "description": "v4AttachDropHint"
+  },
+  "v4LinkPreviewLoading": "正在获取链接预览…",
+  "@v4LinkPreviewLoading": {
+    "description": "v4LinkPreviewLoading"
+  },
+  "v4LinkPreviewLabel": "链接预览",
+  "@v4LinkPreviewLabel": {
+    "description": "v4LinkPreviewLabel"
+  },
+  "v4LinkPreviewRemove": "不显示预览",
+  "@v4LinkPreviewRemove": {
+    "description": "v4LinkPreviewRemove"
+  },
+  "v4VoiceHint": "Esc 取消 · Enter 发送",
+  "@v4VoiceHint": {
+    "description": "v4VoiceHint"
+  },
+  "presenceRecently": "最近在线",
+  "@presenceRecently": {
+    "description": "v4 联系人（T028）：presenceRecently"
+  },
+  "presenceWithinWeek": "一周内在线",
+  "@presenceWithinWeek": {
+    "description": "v4 联系人（T028）：presenceWithinWeek"
+  },
+  "presenceWithinMonth": "一个月内在线",
+  "@presenceWithinMonth": {
+    "description": "v4 联系人（T028）：presenceWithinMonth"
+  },
+  "v4ContactsAccept": "接受",
+  "@v4ContactsAccept": {
+    "description": "v4 联系人（T028）：v4ContactsAccept"
+  },
+  "v4ContactsAddFriend": "添加好友",
+  "@v4ContactsAddFriend": {
+    "description": "v4 联系人（T028）：v4ContactsAddFriend"
+  },
+  "v4ContactsBack": "返回",
+  "@v4ContactsBack": {
+    "description": "v4 联系人（T028）：v4ContactsBack"
+  },
+  "v4ContactsBio": "简介",
+  "@v4ContactsBio": {
+    "description": "v4 联系人（T028）：v4ContactsBio"
+  },
+  "v4ContactsBlock": "拉黑",
+  "@v4ContactsBlock": {
+    "description": "v4 联系人（T028）：v4ContactsBlock"
+  },
+  "v4ContactsBlockBody": "拉黑后对方无法添加你为好友，也不能和你新建私聊。可在 联系人 → 黑名单 中解除。",
+  "@v4ContactsBlockBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockBody"
+  },
+  "v4ContactsBlockTitle": "拉黑 {name}？",
+  "@v4ContactsBlockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsBlockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlocked": "黑名单",
+  "@v4ContactsBlocked": {
+    "description": "v4 联系人（T028）：v4ContactsBlocked"
+  },
+  "v4ContactsBlockedAt": "{date} 拉黑",
+  "@v4ContactsBlockedAt": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlockedEmpty": "黑名单为空",
+  "@v4ContactsBlockedEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmpty"
+  },
+  "v4ContactsBlockedEmptyBody": "你拉黑的用户会显示在这里。在用户资料中可以拉黑对方。",
+  "@v4ContactsBlockedEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmptyBody"
+  },
+  "v4ContactsBlockedHint": "被拉黑的用户无法添加你为好友，也不能和你新建私聊；对方仍可能通过转发或群聊发来消息。",
+  "@v4ContactsBlockedHint": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedHint"
+  },
+  "v4ContactsBlockedSection": "已拉黑 · {count}",
+  "@v4ContactsBlockedSection": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsBlockedTag": "已拉黑",
+  "@v4ContactsBlockedTag": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedTag"
+  },
+  "v4ContactsBlockedToast": "已拉黑 {name}",
+  "@v4ContactsBlockedToast": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsByPhone": "手机号",
+  "@v4ContactsByPhone": {
+    "description": "v4 联系人（T028）：v4ContactsByPhone"
+  },
+  "v4ContactsByUsername": "用户名",
+  "@v4ContactsByUsername": {
+    "description": "v4 联系人（T028）：v4ContactsByUsername"
+  },
+  "v4ContactsCannotAdd": "无法添加",
+  "@v4ContactsCannotAdd": {
+    "description": "v4 联系人（T028）：v4ContactsCannotAdd"
+  },
+  "v4ContactsCopied": "已复制",
+  "@v4ContactsCopied": {
+    "description": "v4 联系人（T028）：v4ContactsCopied"
+  },
+  "v4ContactsDeleteBody": "删除后对方会从你的联系人中移除，需要重新申请才能恢复好友关系。对方不会收到通知。",
+  "@v4ContactsDeleteBody": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteBody"
+  },
+  "v4ContactsDeleteTitle": "删除好友 {name}？",
+  "@v4ContactsDeleteTitle": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsDeleted": "已删除好友 {name}",
+  "@v4ContactsDeleted": {
+    "description": "v4 联系人（T028）：v4ContactsDeleted",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsEmptyBody": "通过手机号或用户名添加好友后，他们会显示在这里。",
+  "@v4ContactsEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsEmptyBody"
+  },
+  "v4ContactsInBlacklist": "已加入黑名单",
+  "@v4ContactsInBlacklist": {
+    "description": "v4 联系人（T028）：v4ContactsInBlacklist"
+  },
+  "v4ContactsIncomingCount": "收到的 · {count}",
+  "@v4ContactsIncomingCount": {
+    "description": "v4 联系人（T028）：v4ContactsIncomingCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsNewChat": "新建聊天",
+  "@v4ContactsNewChat": {
+    "description": "v4 联系人（T028）：v4ContactsNewChat"
+  },
+  "v4ContactsNewChatEmpty": "没有找到联系人",
+  "@v4ContactsNewChatEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmpty"
+  },
+  "v4ContactsNewChatEmptyBody": "可以通过“添加好友”按手机号或用户名查找。",
+  "@v4ContactsNewChatEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmptyBody"
+  },
+  "v4ContactsNoMatch": "没有找到匹配的联系人",
+  "@v4ContactsNoMatch": {
+    "description": "v4 联系人（T028）：v4ContactsNoMatch"
+  },
+  "v4ContactsNotFound": "未找到该用户",
+  "@v4ContactsNotFound": {
+    "description": "v4 联系人（T028）：v4ContactsNotFound"
+  },
+  "v4ContactsNotFoundBody": "请确认手机号或用户名是否正确；对方也可能关闭了“通过手机号找到我”。",
+  "@v4ContactsNotFoundBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFoundBody"
+  },
+  "v4ContactsNotFriendBody": "添加为好友后可以互相发消息。",
+  "@v4ContactsNotFriendBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendBody"
+  },
+  "v4ContactsNotFriendTitle": "对方还不是你的好友",
+  "@v4ContactsNotFriendTitle": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendTitle"
+  },
+  "v4ContactsPhoneFreePlaceholder": "完整手机号（含国家码）",
+  "@v4ContactsPhoneFreePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneFreePlaceholder"
+  },
+  "v4ContactsPhoneHint": "国家码 +{code}，本地 {count} 位",
+  "@v4ContactsPhoneHint": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneIncomplete": "请输入 {count} 位本地号码",
+  "@v4ContactsPhoneIncomplete": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneIncomplete",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneInvalid": "请输入数字手机号",
+  "@v4ContactsPhoneInvalid": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneInvalid"
+  },
+  "v4ContactsPhoneLabel": "手机号",
+  "@v4ContactsPhoneLabel": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneLabel"
+  },
+  "v4ContactsPhonePlaceholder": "{count} 位本地号码",
+  "@v4ContactsPhonePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhonePlaceholder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneRow": "手机号",
+  "@v4ContactsPhoneRow": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneRow"
+  },
+  "v4ContactsPrivacyRejected": "对方的隐私设置不允许添加好友",
+  "@v4ContactsPrivacyRejected": {
+    "description": "v4 联系人（T028）：v4ContactsPrivacyRejected"
+  },
+  "v4ContactsProfileTitle": "用户信息",
+  "@v4ContactsProfileTitle": {
+    "description": "v4 联系人（T028）：v4ContactsProfileTitle"
+  },
+  "v4ContactsRemarkCleared": "已清除备注",
+  "@v4ContactsRemarkCleared": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkCleared"
+  },
+  "v4ContactsRemarkInput": "输入备注",
+  "@v4ContactsRemarkInput": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkInput"
+  },
+  "v4ContactsRemarkLabel": "备注 · 仅自己可见",
+  "@v4ContactsRemarkLabel": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkLabel"
+  },
+  "v4ContactsRemarkNote": "备注仅自己可见，最多 {count} 字",
+  "@v4ContactsRemarkNote": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkNote",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsRemarkPlaceholder": "添加备注",
+  "@v4ContactsRemarkPlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkPlaceholder"
+  },
+  "v4ContactsRemarkSaved": "备注已保存",
+  "@v4ContactsRemarkSaved": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkSaved"
+  },
+  "v4ContactsRemarkShort": "备注",
+  "@v4ContactsRemarkShort": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkShort"
+  },
+  "v4ContactsReport": "举报",
+  "@v4ContactsReport": {
+    "description": "v4 联系人（T028）：v4ContactsReport"
+  },
+  "v4ContactsRequests": "好友申请",
+  "@v4ContactsRequests": {
+    "description": "v4 联系人（T028）：v4ContactsRequests"
+  },
+  "v4ContactsRequestsEmpty": "暂无好友申请",
+  "@v4ContactsRequestsEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmpty"
+  },
+  "v4ContactsRequestsEmptyIn": "收到的好友申请会显示在这里。",
+  "@v4ContactsRequestsEmptyIn": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyIn"
+  },
+  "v4ContactsRequestsEmptyOut": "你发出的好友申请会显示在这里。",
+  "@v4ContactsRequestsEmptyOut": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyOut"
+  },
+  "v4ContactsSearchContacts": "搜索联系人",
+  "@v4ContactsSearchContacts": {
+    "description": "v4 联系人（T028）：v4ContactsSearchContacts"
+  },
+  "v4ContactsSearchHint": "搜索备注、昵称、用户名或手机号",
+  "@v4ContactsSearchHint": {
+    "description": "v4 联系人（T028）：v4ContactsSearchHint"
+  },
+  "v4ContactsSearchSection": "搜索结果 · {count}",
+  "@v4ContactsSearchSection": {
+    "description": "v4 联系人（T028）：v4ContactsSearchSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSection": "联系人 · {count}",
+  "@v4ContactsSection": {
+    "description": "v4 联系人（T028）：v4ContactsSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSelf": "这是你自己 · 编辑资料",
+  "@v4ContactsSelf": {
+    "description": "v4 联系人（T028）：v4ContactsSelf"
+  },
+  "v4ContactsSentWaiting": "已发送申请 · 等待对方验证",
+  "@v4ContactsSentWaiting": {
+    "description": "v4 联系人（T028）：v4ContactsSentWaiting"
+  },
+  "v4ContactsStatusAdded": "已添加",
+  "@v4ContactsStatusAdded": {
+    "description": "v4 联系人（T028）：v4ContactsStatusAdded"
+  },
+  "v4ContactsStatusPassed": "已通过",
+  "@v4ContactsStatusPassed": {
+    "description": "v4 联系人（T028）：v4ContactsStatusPassed"
+  },
+  "v4ContactsTagIncoming": "对方请求添加你为好友",
+  "@v4ContactsTagIncoming": {
+    "description": "v4 联系人（T028）：v4ContactsTagIncoming"
+  },
+  "v4ContactsUnblock": "移出黑名单",
+  "@v4ContactsUnblock": {
+    "description": "v4 联系人（T028）：v4ContactsUnblock"
+  },
+  "v4ContactsUnblockBody": "解除后对方可以重新添加你为好友、和你新建私聊。",
+  "@v4ContactsUnblockBody": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockBody"
+  },
+  "v4ContactsUnblockShort": "解除",
+  "@v4ContactsUnblockShort": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockShort"
+  },
+  "v4ContactsUnblockTitle": "将 {name} 移出黑名单？",
+  "@v4ContactsUnblockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUnblocked": "已将 {name} 移出黑名单",
+  "@v4ContactsUnblocked": {
+    "description": "v4 联系人（T028）：v4ContactsUnblocked",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUsernameCopy": "用户名 · 点击复制",
+  "@v4ContactsUsernameCopy": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameCopy"
+  },
+  "v4ContactsUsernameLabel": "用户名",
+  "@v4ContactsUsernameLabel": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameLabel"
+  },
+  "v4ContactsUsernamePlaceholder": "输入用户名",
+  "@v4ContactsUsernamePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsUsernamePlaceholder"
+  },
+  "v4GroupMutedTag": "禁言",
+  "@v4GroupMutedTag": {
+    "description": "v4 群组（T029）：v4GroupMutedTag"
+  },
+  "v4GrpAddSubmit": "添加（{count}）",
+  "@v4GrpAddSubmit": {
+    "description": "v4 群组（T029）：v4GrpAddSubmit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdded": "已添加 {count} 位成员",
+  "@v4GrpAdded": {
+    "description": "v4 群组（T029）：v4GrpAdded",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdminOnly": "仅群主和管理员可用",
+  "@v4GrpAdminOnly": {
+    "description": "v4 群组（T029）：v4GrpAdminOnly"
+  },
+  "v4GrpAdminOnlyBody": "你在该群中是普通成员，无法进行管理操作。",
+  "@v4GrpAdminOnlyBody": {
+    "description": "v4 群组（T029）：v4GrpAdminOnlyBody"
+  },
+  "v4GrpAnnEdit": "编辑公告",
+  "@v4GrpAnnEdit": {
+    "description": "v4 群组（T029）：v4GrpAnnEdit"
+  },
+  "v4GrpAnnEmptyAdmin": "发布公告后，成员进入群聊时会在顶部看到。",
+  "@v4GrpAnnEmptyAdmin": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyAdmin"
+  },
+  "v4GrpAnnEmptyMember": "管理员还没有发布公告。",
+  "@v4GrpAnnEmptyMember": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyMember"
+  },
+  "v4GrpAnnNew": "发布公告",
+  "@v4GrpAnnNew": {
+    "description": "v4 群组（T029）：v4GrpAnnNew"
+  },
+  "v4GrpAnnPublishBtn": "发布",
+  "@v4GrpAnnPublishBtn": {
+    "description": "v4 群组（T029）：v4GrpAnnPublishBtn"
+  },
+  "v4GrpAnnPublished": "已发布",
+  "@v4GrpAnnPublished": {
+    "description": "v4 群组（T029）：v4GrpAnnPublished"
+  },
+  "v4GrpAnnUnset": "未设置",
+  "@v4GrpAnnUnset": {
+    "description": "v4 群组（T029）：v4GrpAnnUnset"
+  },
+  "v4GrpAnnouncementPublish": "发布群公告",
+  "@v4GrpAnnouncementPublish": {
+    "description": "v4 群组（T029）：v4GrpAnnouncementPublish"
+  },
+  "v4GrpApplied": "申请已提交，等待管理员审核",
+  "@v4GrpApplied": {
+    "description": "v4 群组（T029）：v4GrpApplied"
+  },
+  "v4GrpApplyBtn": "申请加入",
+  "@v4GrpApplyBtn": {
+    "description": "v4 群组（T029）：v4GrpApplyBtn"
+  },
+  "v4GrpApproveAll": "全部同意",
+  "@v4GrpApproveAll": {
+    "description": "v4 群组（T029）：v4GrpApproveAll"
+  },
+  "v4GrpApproveAllTitle": "同意全部 {count} 条申请？",
+  "@v4GrpApproveAllTitle": {
+    "description": "v4 群组（T029）：v4GrpApproveAllTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpApproveToggle": "入群需要审批",
+  "@v4GrpApproveToggle": {
+    "description": "v4 群组（T029）：v4GrpApproveToggle"
+  },
+  "v4GrpApproveToggleHint": "通过邀请链接加入时需管理员同意",
+  "@v4GrpApproveToggleHint": {
+    "description": "v4 群组（T029）：v4GrpApproveToggleHint"
+  },
+  "v4GrpApprovedAll": "已同意 {count} 条申请",
+  "@v4GrpApprovedAll": {
+    "description": "v4 群组（T029）：v4GrpApprovedAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpBackToInfo": "返回群组信息",
+  "@v4GrpBackToInfo": {
+    "description": "v4 群组（T029）：v4GrpBackToInfo"
+  },
+  "v4GrpCannotJoin": "无法加入",
+  "@v4GrpCannotJoin": {
+    "description": "v4 群组（T029）：v4GrpCannotJoin"
+  },
+  "v4GrpCopyLink": "复制链接",
+  "@v4GrpCopyLink": {
+    "description": "v4 群组（T029）：v4GrpCopyLink"
+  },
+  "v4GrpCreateAnother": "按以上设置再建一个链接",
+  "@v4GrpCreateAnother": {
+    "description": "v4 群组（T029）：v4GrpCreateAnother"
+  },
+  "v4GrpCreateLink": "创建邀请链接",
+  "@v4GrpCreateLink": {
+    "description": "v4 群组（T029）：v4GrpCreateLink"
+  },
+  "v4GrpCreated": "群组已创建",
+  "@v4GrpCreated": {
+    "description": "v4 群组（T029）：v4GrpCreated"
+  },
+  "v4GrpCreatedPartial": "群组已创建，部分设置未能保存，可在群管理中修改",
+  "@v4GrpCreatedPartial": {
+    "description": "v4 群组（T029）：v4GrpCreatedPartial"
+  },
+  "v4GrpDateMonthDay": "{month}月{day}日",
+  "@v4GrpDateMonthDay": {
+    "description": "v4 群组（T029）：v4GrpDateMonthDay",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpDeleteBody": "删除后该链接将无法再打开。",
+  "@v4GrpDeleteBody": {
+    "description": "v4 群组（T029）：v4GrpDeleteBody"
+  },
+  "v4GrpDeleteLink": "删除链接",
+  "@v4GrpDeleteLink": {
+    "description": "v4 群组（T029）：v4GrpDeleteLink"
+  },
+  "v4GrpDeleteTitle": "删除这个邀请链接？",
+  "@v4GrpDeleteTitle": {
+    "description": "v4 群组（T029）：v4GrpDeleteTitle"
+  },
+  "v4GrpDeleted": "链接已删除",
+  "@v4GrpDeleted": {
+    "description": "v4 群组（T029）：v4GrpDeleted"
+  },
+  "v4GrpDescEmpty": "暂无群介绍",
+  "@v4GrpDescEmpty": {
+    "description": "v4 群组（T029）：v4GrpDescEmpty"
+  },
+  "v4GrpDescField": "群简介",
+  "@v4GrpDescField": {
+    "description": "v4 群组（T029）：v4GrpDescField"
+  },
+  "v4GrpDescLabel": "简介",
+  "@v4GrpDescLabel": {
+    "description": "v4 群组（T029）：v4GrpDescLabel"
+  },
+  "v4GrpDescOptional": "群简介（可选）",
+  "@v4GrpDescOptional": {
+    "description": "v4 群组（T029）：v4GrpDescOptional"
+  },
+  "v4GrpDescPlaceholder": "介绍一下这个群",
+  "@v4GrpDescPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpDescPlaceholder"
+  },
+  "v4GrpDissolve": "解散群组",
+  "@v4GrpDissolve": {
+    "description": "v4 群组（T029）：v4GrpDissolve"
+  },
+  "v4GrpDissolveBody": "群组解散后所有成员将被移出，聊天记录无法恢复。",
+  "@v4GrpDissolveBody": {
+    "description": "v4 群组（T029）：v4GrpDissolveBody"
+  },
+  "v4GrpDissolveTitle": "解散 {name}？",
+  "@v4GrpDissolveTitle": {
+    "description": "v4 群组（T029）：v4GrpDissolveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpDone": "已完成",
+  "@v4GrpDone": {
+    "description": "v4 群组（T029）：v4GrpDone"
+  },
+  "v4GrpEdit": "编辑群资料",
+  "@v4GrpEdit": {
+    "description": "v4 群组（T029）：v4GrpEdit"
+  },
+  "v4GrpEditHint": "修改群名称后，群内会显示系统消息通知全体成员。",
+  "@v4GrpEditHint": {
+    "description": "v4 群组（T029）：v4GrpEditHint"
+  },
+  "v4GrpErrAlreadyMember": "你已在该群中",
+  "@v4GrpErrAlreadyMember": {
+    "description": "v4 群组（T029）：v4GrpErrAlreadyMember"
+  },
+  "v4GrpErrBanned": "你已被该群封禁，无法加入",
+  "@v4GrpErrBanned": {
+    "description": "v4 群组（T029）：v4GrpErrBanned"
+  },
+  "v4GrpErrDissolved": "该群已解散",
+  "@v4GrpErrDissolved": {
+    "description": "v4 群组（T029）：v4GrpErrDissolved"
+  },
+  "v4GrpErrExpired": "邀请链接已过期",
+  "@v4GrpErrExpired": {
+    "description": "v4 群组（T029）：v4GrpErrExpired"
+  },
+  "v4GrpErrExpiryRange": "有效期必须在 60 秒到 365 天之间",
+  "@v4GrpErrExpiryRange": {
+    "description": "v4 群组（T029）：v4GrpErrExpiryRange"
+  },
+  "v4GrpErrForbidden": "只有群主或管理员可以管理邀请链接",
+  "@v4GrpErrForbidden": {
+    "description": "v4 群组（T029）：v4GrpErrForbidden"
+  },
+  "v4GrpErrFull": "邀请链接已达到人数上限",
+  "@v4GrpErrFull": {
+    "description": "v4 群组（T029）：v4GrpErrFull"
+  },
+  "v4GrpErrInvalid": "邀请链接参数不合法",
+  "@v4GrpErrInvalid": {
+    "description": "v4 群组（T029）：v4GrpErrInvalid"
+  },
+  "v4GrpErrLimitNumber": "请输入 1 到 100000 之间的数字",
+  "@v4GrpErrLimitNumber": {
+    "description": "v4 群组（T029）：v4GrpErrLimitNumber"
+  },
+  "v4GrpErrLimitRange": "人数上限必须在 1 到 100000 之间",
+  "@v4GrpErrLimitRange": {
+    "description": "v4 群组（T029）：v4GrpErrLimitRange"
+  },
+  "v4GrpErrNotFound": "邀请链接不存在",
+  "@v4GrpErrNotFound": {
+    "description": "v4 群组（T029）：v4GrpErrNotFound"
+  },
+  "v4GrpErrRevoked": "邀请链接已失效，请向管理员索取新链接",
+  "@v4GrpErrRevoked": {
+    "description": "v4 群组（T029）：v4GrpErrRevoked"
+  },
+  "v4GrpExpDay": "1 天",
+  "@v4GrpExpDay": {
+    "description": "v4 群组（T029）：v4GrpExpDay"
+  },
+  "v4GrpExpForever": "永久",
+  "@v4GrpExpForever": {
+    "description": "v4 群组（T029）：v4GrpExpForever"
+  },
+  "v4GrpExpHour": "1 小时",
+  "@v4GrpExpHour": {
+    "description": "v4 群组（T029）：v4GrpExpHour"
+  },
+  "v4GrpExpMonth": "30 天",
+  "@v4GrpExpMonth": {
+    "description": "v4 群组（T029）：v4GrpExpMonth"
+  },
+  "v4GrpExpWeek": "7 天",
+  "@v4GrpExpWeek": {
+    "description": "v4 群组（T029）：v4GrpExpWeek"
+  },
+  "v4GrpExpiry": "有效期",
+  "@v4GrpExpiry": {
+    "description": "v4 群组（T029）：v4GrpExpiry"
+  },
+  "v4GrpFilterAdmins": "管理员",
+  "@v4GrpFilterAdmins": {
+    "description": "v4 群组（T029）：v4GrpFilterAdmins"
+  },
+  "v4GrpFilterAll": "全部",
+  "@v4GrpFilterAll": {
+    "description": "v4 群组（T029）：v4GrpFilterAll"
+  },
+  "v4GrpFilterMuted": "已禁言",
+  "@v4GrpFilterMuted": {
+    "description": "v4 群组（T029）：v4GrpFilterMuted"
+  },
+  "v4GrpGoDissolve": "去解散",
+  "@v4GrpGoDissolve": {
+    "description": "v4 群组（T029）：v4GrpGoDissolve"
+  },
+  "v4GrpGotIt": "知道了",
+  "@v4GrpGotIt": {
+    "description": "v4 群组（T029）：v4GrpGotIt"
+  },
+  "v4GrpHours": "{hours} 小时",
+  "@v4GrpHours": {
+    "description": "v4 群组（T029）：v4GrpHours",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpInfoTitle": "群组信息",
+  "@v4GrpInfoTitle": {
+    "description": "v4 群组（T029）：v4GrpInfoTitle"
+  },
+  "v4GrpInviteByLink": "通过链接邀请",
+  "@v4GrpInviteByLink": {
+    "description": "v4 群组（T029）：v4GrpInviteByLink"
+  },
+  "v4GrpInviteLinks": "邀请链接",
+  "@v4GrpInviteLinks": {
+    "description": "v4 群组（T029）：v4GrpInviteLinks"
+  },
+  "v4GrpInviteRowLabel": "邀请链接 · 点击复制",
+  "@v4GrpInviteRowLabel": {
+    "description": "v4 群组（T029）：v4GrpInviteRowLabel"
+  },
+  "v4GrpJoinApprovalHint": "关闭后通过链接可直接加入",
+  "@v4GrpJoinApprovalHint": {
+    "description": "v4 群组（T029）：v4GrpJoinApprovalHint"
+  },
+  "v4GrpJoinApproved": "申请已通过，可以加入群聊",
+  "@v4GrpJoinApproved": {
+    "description": "v4 群组（T029）：v4GrpJoinApproved"
+  },
+  "v4GrpJoinBannedBody": "被封禁后无法通过邀请链接加入，如有疑问请联系群管理员。",
+  "@v4GrpJoinBannedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedBody"
+  },
+  "v4GrpJoinBannedTitle": "你已被该群封禁",
+  "@v4GrpJoinBannedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedTitle"
+  },
+  "v4GrpJoinBtn": "加入群聊",
+  "@v4GrpJoinBtn": {
+    "description": "v4 群组（T029）：v4GrpJoinBtn"
+  },
+  "v4GrpJoinById": "按群 ID 加入",
+  "@v4GrpJoinById": {
+    "description": "v4 群组（T029）：v4GrpJoinById"
+  },
+  "v4GrpJoinByLink": "通过链接加入",
+  "@v4GrpJoinByLink": {
+    "description": "v4 群组（T029）：v4GrpJoinByLink"
+  },
+  "v4GrpJoinCode": "邀请码 {code}",
+  "@v4GrpJoinCode": {
+    "description": "v4 群组（T029）：v4GrpJoinCode",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpJoinDissolvedBody": "群主已解散该群，无法再加入。",
+  "@v4GrpJoinDissolvedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinDissolvedBody"
+  },
+  "v4GrpJoinExpiredBody": "请向群成员索取新的邀请链接。",
+  "@v4GrpJoinExpiredBody": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredBody"
+  },
+  "v4GrpJoinExpiredTitle": "邀请链接已过期",
+  "@v4GrpJoinExpiredTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredTitle"
+  },
+  "v4GrpJoinFailedTitle": "无法获取群信息",
+  "@v4GrpJoinFailedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinFailedTitle"
+  },
+  "v4GrpJoinLinkInvalid": "不是有效的邀请链接",
+  "@v4GrpJoinLinkInvalid": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkInvalid"
+  },
+  "v4GrpJoinLinkLabel": "邀请链接",
+  "@v4GrpJoinLinkLabel": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkLabel"
+  },
+  "v4GrpJoinLinkPlaceholder": "粘贴 www.imchatly.com/g/… 链接或邀请码",
+  "@v4GrpJoinLinkPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkPlaceholder"
+  },
+  "v4GrpJoinLoading": "正在获取群信息…",
+  "@v4GrpJoinLoading": {
+    "description": "v4 群组（T029）：v4GrpJoinLoading"
+  },
+  "v4GrpJoinLookup": "查看群信息",
+  "@v4GrpJoinLookup": {
+    "description": "v4 群组（T029）：v4GrpJoinLookup"
+  },
+  "v4GrpJoinMember": "你已加入该群聊",
+  "@v4GrpJoinMember": {
+    "description": "v4 群组（T029）：v4GrpJoinMember"
+  },
+  "v4GrpJoinNotFoundBody": "请检查链接是否完整。",
+  "@v4GrpJoinNotFoundBody": {
+    "description": "v4 群组（T029）：v4GrpJoinNotFoundBody"
+  },
+  "v4GrpJoinOk": "此群无需审核，可以直接加入",
+  "@v4GrpJoinOk": {
+    "description": "v4 群组（T029）：v4GrpJoinOk"
+  },
+  "v4GrpJoinPending": "申请已提交，等待管理员审核",
+  "@v4GrpJoinPending": {
+    "description": "v4 群组（T029）：v4GrpJoinPending"
+  },
+  "v4GrpJoinReview": "加入此群需要管理员审核",
+  "@v4GrpJoinReview": {
+    "description": "v4 群组（T029）：v4GrpJoinReview"
+  },
+  "v4GrpJoinRevokedBody": "该链接已被管理员重置或删除。请向群成员索取新的邀请链接。",
+  "@v4GrpJoinRevokedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedBody"
+  },
+  "v4GrpJoinRevokedTitle": "邀请链接已失效",
+  "@v4GrpJoinRevokedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedTitle"
+  },
+  "v4GrpJoinTitle": "加入群聊",
+  "@v4GrpJoinTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinTitle"
+  },
+  "v4GrpJoinUnsupportedBody": "当前服务器还没有邀请链接功能，可以改用群 ID 加入。",
+  "@v4GrpJoinUnsupportedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinUnsupportedBody"
+  },
+  "v4GrpJoined": "已加入群聊",
+  "@v4GrpJoined": {
+    "description": "v4 群组（T029）：v4GrpJoined"
+  },
+  "v4GrpLeave": "退出群组",
+  "@v4GrpLeave": {
+    "description": "v4 群组（T029）：v4GrpLeave"
+  },
+  "v4GrpLeaveBody": "退出后将不再接收此群消息，再次加入需要重新申请。",
+  "@v4GrpLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpLeaveBody"
+  },
+  "v4GrpLeaveTitle": "退出 {name}？",
+  "@v4GrpLeaveTitle": {
+    "description": "v4 群组（T029）：v4GrpLeaveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLimit": "人数上限",
+  "@v4GrpLimit": {
+    "description": "v4 群组（T029）：v4GrpLimit"
+  },
+  "v4GrpLimitCustom": "自定义",
+  "@v4GrpLimitCustom": {
+    "description": "v4 群组（T029）：v4GrpLimitCustom"
+  },
+  "v4GrpLimitNone": "不限",
+  "@v4GrpLimitNone": {
+    "description": "v4 群组（T029）：v4GrpLimitNone"
+  },
+  "v4GrpLimitPlaceholder": "输入人数（1～100000）",
+  "@v4GrpLimitPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpLimitPlaceholder"
+  },
+  "v4GrpLinkActive": "有效",
+  "@v4GrpLinkActive": {
+    "description": "v4 群组（T029）：v4GrpLinkActive"
+  },
+  "v4GrpLinkCopied": "链接已复制",
+  "@v4GrpLinkCopied": {
+    "description": "v4 群组（T029）：v4GrpLinkCopied"
+  },
+  "v4GrpLinkCreated": "已创建邀请链接",
+  "@v4GrpLinkCreated": {
+    "description": "v4 群组（T029）：v4GrpLinkCreated"
+  },
+  "v4GrpLinkDissolved": "群已解散",
+  "@v4GrpLinkDissolved": {
+    "description": "v4 群组（T029）：v4GrpLinkDissolved"
+  },
+  "v4GrpLinkExpired": "已过期",
+  "@v4GrpLinkExpired": {
+    "description": "v4 群组（T029）：v4GrpLinkExpired"
+  },
+  "v4GrpLinkExpiresAt": "{time} 过期",
+  "@v4GrpLinkExpiresAt": {
+    "description": "v4 群组（T029）：v4GrpLinkExpiresAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLinkForever": "永久有效",
+  "@v4GrpLinkForever": {
+    "description": "v4 群组（T029）：v4GrpLinkForever"
+  },
+  "v4GrpLinkFull": "已满员",
+  "@v4GrpLinkFull": {
+    "description": "v4 群组（T029）：v4GrpLinkFull"
+  },
+  "v4GrpLinkLimit": "每个群最多保留 {max} 个有效邀请链接",
+  "@v4GrpLinkLimit": {
+    "description": "v4 群组（T029）：v4GrpLinkLimit",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkNeedsReview": "需审核",
+  "@v4GrpLinkNeedsReview": {
+    "description": "v4 群组（T029）：v4GrpLinkNeedsReview"
+  },
+  "v4GrpLinkRevoked": "已撤销",
+  "@v4GrpLinkRevoked": {
+    "description": "v4 群组（T029）：v4GrpLinkRevoked"
+  },
+  "v4GrpLinkSettings": "链接设置",
+  "@v4GrpLinkSettings": {
+    "description": "v4 群组（T029）：v4GrpLinkSettings"
+  },
+  "v4GrpLinkUses": "已加入 {used}/{max} 人",
+  "@v4GrpLinkUses": {
+    "description": "v4 群组（T029）：v4GrpLinkUses",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkUsesUnlimited": "已加入 {used} 人 · 不限人数",
+  "@v4GrpLinkUsesUnlimited": {
+    "description": "v4 群组（T029）：v4GrpLinkUsesUnlimited",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinksLoadFailed": "邀请链接加载失败",
+  "@v4GrpLinksLoadFailed": {
+    "description": "v4 群组（T029）：v4GrpLinksLoadFailed"
+  },
+  "v4GrpLinksUnsupported": "当前服务器不支持邀请链接",
+  "@v4GrpLinksUnsupported": {
+    "description": "v4 群组（T029）：v4GrpLinksUnsupported"
+  },
+  "v4GrpManage": "管理群组",
+  "@v4GrpManage": {
+    "description": "v4 群组（T029）：v4GrpManage"
+  },
+  "v4GrpManageHint": "成员、管理员、入群审核与群权限",
+  "@v4GrpManageHint": {
+    "description": "v4 群组（T029）：v4GrpManageHint"
+  },
+  "v4GrpManageMeta": "{count} 位成员 · 我的身份：{role}",
+  "@v4GrpManageMeta": {
+    "description": "v4 群组（T029）：v4GrpManageMeta",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMemberSearch": "搜索备注、昵称或 @用户名",
+  "@v4GrpMemberSearch": {
+    "description": "v4 群组（T029）：v4GrpMemberSearch"
+  },
+  "v4GrpMembersCount": "{count} 位成员",
+  "@v4GrpMembersCount": {
+    "description": "v4 群组（T029）：v4GrpMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersHint": "右键成员或点击 ⋯ 可设为管理员、禁言或移出。",
+  "@v4GrpMembersHint": {
+    "description": "v4 群组（T029）：v4GrpMembersHint"
+  },
+  "v4GrpMembersRow": "群成员",
+  "@v4GrpMembersRow": {
+    "description": "v4 群组（T029）：v4GrpMembersRow"
+  },
+  "v4GrpMembersSec": "成员 · {count}",
+  "@v4GrpMembersSec": {
+    "description": "v4 群组（T029）：v4GrpMembersSec",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersTitle": "群成员 · {count}",
+  "@v4GrpMembersTitle": {
+    "description": "v4 群组（T029）：v4GrpMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMuteFor": "禁言 {duration}",
+  "@v4GrpMuteFor": {
+    "description": "v4 群组（T029）：v4GrpMuteFor",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMutedEmpty": "暂无禁言成员",
+  "@v4GrpMutedEmpty": {
+    "description": "v4 群组（T029）：v4GrpMutedEmpty"
+  },
+  "v4GrpMutedToast": "已禁言 {name}",
+  "@v4GrpMutedToast": {
+    "description": "v4 群组（T029）：v4GrpMutedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMyGroups": "我的群组",
+  "@v4GrpMyGroups": {
+    "description": "v4 群组（T029）：v4GrpMyGroups"
+  },
+  "v4GrpMyGroupsCount": "群组 · {count}",
+  "@v4GrpMyGroupsCount": {
+    "description": "v4 群组（T029）：v4GrpMyGroupsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpNameAndDesc": "群名称与简介",
+  "@v4GrpNameAndDesc": {
+    "description": "v4 群组（T029）：v4GrpNameAndDesc"
+  },
+  "v4GrpNameField": "群名称",
+  "@v4GrpNameField": {
+    "description": "v4 群组（T029）：v4GrpNameField"
+  },
+  "v4GrpNamePlaceholder": "输入群名称",
+  "@v4GrpNamePlaceholder": {
+    "description": "v4 群组（T029）：v4GrpNamePlaceholder"
+  },
+  "v4GrpNext": "下一步",
+  "@v4GrpNext": {
+    "description": "v4 群组（T029）：v4GrpNext"
+  },
+  "v4GrpNoLink": "暂无有效链接",
+  "@v4GrpNoLink": {
+    "description": "v4 群组（T029）：v4GrpNoLink"
+  },
+  "v4GrpNoLinkBody": "创建一个邀请链接，分享给想加入的人。",
+  "@v4GrpNoLinkBody": {
+    "description": "v4 群组（T029）：v4GrpNoLinkBody"
+  },
+  "v4GrpNone": "无",
+  "@v4GrpNone": {
+    "description": "v4 群组（T029）：v4GrpNone"
+  },
+  "v4GrpNotify": "通知",
+  "@v4GrpNotify": {
+    "description": "v4 群组（T029）：v4GrpNotify"
+  },
+  "v4GrpNotifyMuted": "已静音",
+  "@v4GrpNotifyMuted": {
+    "description": "v4 群组（T029）：v4GrpNotifyMuted"
+  },
+  "v4GrpNotifyOn": "已开启",
+  "@v4GrpNotifyOn": {
+    "description": "v4 群组（T029）：v4GrpNotifyOn"
+  },
+  "v4GrpOpenChat": "打开群聊",
+  "@v4GrpOpenChat": {
+    "description": "v4 群组（T029）：v4GrpOpenChat"
+  },
+  "v4GrpOtherLinks": "其他邀请链接",
+  "@v4GrpOtherLinks": {
+    "description": "v4 群组（T029）：v4GrpOtherLinks"
+  },
+  "v4GrpOwnerLeaveBody": "你是群主。退出前需要先转让群主，或直接解散群组。",
+  "@v4GrpOwnerLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpOwnerLeaveBody"
+  },
+  "v4GrpPickPlaceholder": "选择要加入群组的联系人",
+  "@v4GrpPickPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpPickPlaceholder"
+  },
+  "v4GrpPicked": "已选 {count} / {max}",
+  "@v4GrpPicked": {
+    "description": "v4 群组（T029）：v4GrpPicked",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpPrev": "上一步",
+  "@v4GrpPrev": {
+    "description": "v4 群组（T029）：v4GrpPrev"
+  },
+  "v4GrpQr": "二维码",
+  "@v4GrpQr": {
+    "description": "v4 群组（T029）：v4GrpQr"
+  },
+  "v4GrpRefreshStatus": "刷新状态",
+  "@v4GrpRefreshStatus": {
+    "description": "v4 群组（T029）：v4GrpRefreshStatus"
+  },
+  "v4GrpReport": "举报群组",
+  "@v4GrpReport": {
+    "description": "v4 群组（T029）：v4GrpReport"
+  },
+  "v4GrpRequestsEmptyBody": "有人通过邀请链接申请加入时会显示在这里。",
+  "@v4GrpRequestsEmptyBody": {
+    "description": "v4 群组（T029）：v4GrpRequestsEmptyBody"
+  },
+  "v4GrpRequireReview": "通过链接加入需管理员审批",
+  "@v4GrpRequireReview": {
+    "description": "v4 群组（T029）：v4GrpRequireReview"
+  },
+  "v4GrpResetBody": "旧链接将立即失效，新链接沿用相同设置。",
+  "@v4GrpResetBody": {
+    "description": "v4 群组（T029）：v4GrpResetBody"
+  },
+  "v4GrpResetDone": "已生成新链接",
+  "@v4GrpResetDone": {
+    "description": "v4 群组（T029）：v4GrpResetDone"
+  },
+  "v4GrpResetLink": "重置链接",
+  "@v4GrpResetLink": {
+    "description": "v4 群组（T029）：v4GrpResetLink"
+  },
+  "v4GrpResetTitle": "重置邀请链接？",
+  "@v4GrpResetTitle": {
+    "description": "v4 群组（T029）：v4GrpResetTitle"
+  },
+  "v4GrpReviewForced": "群已开启入群审批，通过链接加入都需要审核。",
+  "@v4GrpReviewForced": {
+    "description": "v4 群组（T029）：v4GrpReviewForced"
+  },
+  "v4GrpRoleMember": "成员",
+  "@v4GrpRoleMember": {
+    "description": "v4 群组（T029）：v4GrpRoleMember"
+  },
+  "v4GrpRulesRow": "群规则",
+  "@v4GrpRulesRow": {
+    "description": "v4 群组（T029）：v4GrpRulesRow"
+  },
+  "v4GrpSave": "保存",
+  "@v4GrpSave": {
+    "description": "v4 群组（T029）：v4GrpSave"
+  },
+  "v4GrpSaved": "已保存",
+  "@v4GrpSaved": {
+    "description": "v4 群组（T029）：v4GrpSaved"
+  },
+  "v4GrpSearchContacts": "搜索联系人",
+  "@v4GrpSearchContacts": {
+    "description": "v4 群组（T029）：v4GrpSearchContacts"
+  },
+  "v4GrpSecContacts": "联系人",
+  "@v4GrpSecContacts": {
+    "description": "v4 群组（T029）：v4GrpSecContacts"
+  },
+  "v4GrpSecMembers": "成员",
+  "@v4GrpSecMembers": {
+    "description": "v4 群组（T029）：v4GrpSecMembers"
+  },
+  "v4GrpSecMembersN": "成员 · {count}",
+  "@v4GrpSecMembersN": {
+    "description": "v4 群组（T029）：v4GrpSecMembersN",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSecPermissions": "群权限",
+  "@v4GrpSecPermissions": {
+    "description": "v4 群组（T029）：v4GrpSecPermissions"
+  },
+  "v4GrpSecProfile": "群资料",
+  "@v4GrpSecProfile": {
+    "description": "v4 群组（T029）：v4GrpSecProfile"
+  },
+  "v4GrpSecStaff": "群主与管理员 · {count}",
+  "@v4GrpSecStaff": {
+    "description": "v4 群组（T029）：v4GrpSecStaff",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSendMessage": "发消息",
+  "@v4GrpSendMessage": {
+    "description": "v4 群组（T029）：v4GrpSendMessage"
+  },
+  "v4GrpSetAvatar": "设置群头像",
+  "@v4GrpSetAvatar": {
+    "description": "v4 群组（T029）：v4GrpSetAvatar"
+  },
+  "v4GrpSettingsNewOnly": "设置只作用于新建的链接，已有链接不会改变。",
+  "@v4GrpSettingsNewOnly": {
+    "description": "v4 群组（T029）：v4GrpSettingsNewOnly"
+  },
+  "v4GrpTransferHint": "选择新群主。转让后你将成为普通成员。",
+  "@v4GrpTransferHint": {
+    "description": "v4 群组（T029）：v4GrpTransferHint"
+  },
+  "v4GrpViewAll": "查看全部 {count} 位成员",
+  "@v4GrpViewAll": {
+    "description": "v4 群组（T029）：v4GrpViewAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpYou": "你",
+  "@v4GrpYou": {
+    "description": "v4 群组（T029）：v4GrpYou"
+  },
+  "v4GrpYouAre": "你是{role}",
+  "@v4GrpYouAre": {
+    "description": "v4 群组（T029）：v4GrpYouAre",
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SetNotifications": "通知与声音",
+  "@v4SetNotifications": {
+    "description": "v4SetNotifications"
+  },
+  "v4SetPrivacy": "隐私与安全",
+  "@v4SetPrivacy": {
+    "description": "v4SetPrivacy"
+  },
+  "v4SetData": "数据与存储",
+  "@v4SetData": {
+    "description": "v4SetData"
+  },
+  "v4SetAppearance": "外观",
+  "@v4SetAppearance": {
+    "description": "v4SetAppearance"
+  },
+  "v4SetFolders": "聊天分组",
+  "@v4SetFolders": {
+    "description": "v4SetFolders"
+  },
+  "v4SetAbout": "关于 Chatly",
+  "@v4SetAbout": {
+    "description": "v4SetAbout"
+  },
+  "v4SetSaveFailed": "保存失败，已恢复原设置",
+  "@v4SetSaveFailed": {
+    "description": "v4SetSaveFailed"
+  },
+  "v4SetServerUnsupported": "当前服务器暂不支持该设置",
+  "@v4SetServerUnsupported": {
+    "description": "v4SetServerUnsupported"
+  },
+  "v4PrivEveryone": "所有人",
+  "@v4PrivEveryone": {
+    "description": "v4PrivEveryone"
+  },
+  "v4PrivContacts": "我的联系人",
+  "@v4PrivContacts": {
+    "description": "v4PrivContacts"
+  },
+  "v4PrivNobody": "没有人",
+  "@v4PrivNobody": {
+    "description": "v4PrivNobody"
+  },
+  "v4PrivFriendsOfFriends": "好友的好友",
+  "@v4PrivFriendsOfFriends": {
+    "description": "v4PrivFriendsOfFriends"
+  },
+  "v4PrivPhone": "手机号",
+  "@v4PrivPhone": {
+    "description": "v4PrivPhone"
+  },
+  "v4PrivLastSeen": "最后在线时间",
+  "@v4PrivLastSeen": {
+    "description": "v4PrivLastSeen"
+  },
+  "v4PrivFriendRequests": "谁能加我为好友",
+  "@v4PrivFriendRequests": {
+    "description": "v4PrivFriendRequests"
+  },
+  "v4PrivFindByPhone": "允许通过手机号找到我",
+  "@v4PrivFindByPhone": {
+    "description": "v4PrivFindByPhone"
+  },
+  "v4PrivPhoneTitle": "谁可以看到我的手机号",
+  "@v4PrivPhoneTitle": {
+    "description": "v4PrivPhoneTitle"
+  },
+  "v4PrivLastSeenTitle": "谁可以看到我的最后在线时间",
+  "@v4PrivLastSeenTitle": {
+    "description": "v4PrivLastSeenTitle"
+  },
+  "v4PrivFriendRequestsTitle": "谁可以向我发送好友申请",
+  "@v4PrivFriendRequestsTitle": {
+    "description": "v4PrivFriendRequestsTitle"
+  },
+  "v4PrivLastSeenFooter": "看不到你最后在线时间的人，只会看到“最近在线”“一周内在线”这类模糊描述。",
+  "@v4PrivLastSeenFooter": {
+    "description": "v4PrivLastSeenFooter"
+  },
+  "v4PrivMessages": "消息",
+  "@v4PrivMessages": {
+    "description": "v4PrivMessages"
+  },
+  "v4PrivReadReceipts": "已读回执",
+  "@v4PrivReadReceipts": {
+    "description": "v4PrivReadReceipts"
+  },
+  "v4PrivReadReceiptsHint": "关闭后，对方看不到你的已读状态，你也看不到对方的已读状态。",
+  "@v4PrivReadReceiptsHint": {
+    "description": "v4PrivReadReceiptsHint"
+  },
+  "v4PrivSecurity": "安全",
+  "@v4PrivSecurity": {
+    "description": "v4PrivSecurity"
+  },
+  "v4PrivBlockedFooter": "被加入黑名单的用户无法向你发送消息或好友申请。",
+  "@v4PrivBlockedFooter": {
+    "description": "v4PrivBlockedFooter"
+  },
+  "v4NotifPrivate": "私聊",
+  "@v4NotifPrivate": {
+    "description": "v4NotifPrivate"
+  },
+  "v4NotifPrivateToggle": "私聊消息通知",
+  "@v4NotifPrivateToggle": {
+    "description": "v4NotifPrivateToggle"
+  },
+  "v4NotifPreview": "显示消息预览",
+  "@v4NotifPreview": {
+    "description": "v4NotifPreview"
+  },
+  "v4NotifPreviewHint": "推送通知中显示消息内容",
+  "@v4NotifPreviewHint": {
+    "description": "v4NotifPreviewHint"
+  },
+  "v4NotifGroup": "群聊",
+  "@v4NotifGroup": {
+    "description": "v4NotifGroup"
+  },
+  "v4NotifGroupToggle": "群聊消息通知",
+  "@v4NotifGroupToggle": {
+    "description": "v4NotifGroupToggle"
+  },
+  "v4NotifDevice": "本机",
+  "@v4NotifDevice": {
+    "description": "v4NotifDevice"
+  },
+  "v4NotifDeviceFooter": "以上选项只对本机生效。",
+  "@v4NotifDeviceFooter": {
+    "description": "v4NotifDeviceFooter"
+  },
+  "v4NotifReset": "重置所有通知设置",
+  "@v4NotifReset": {
+    "description": "v4NotifReset"
+  },
+  "v4NotifResetFooter": "恢复默认提醒方式，并清除所有会话单独设置的通知与静音。",
+  "@v4NotifResetFooter": {
+    "description": "v4NotifResetFooter"
+  },
+  "v4NotifResetTitle": "重置通知设置？",
+  "@v4NotifResetTitle": {
+    "description": "v4NotifResetTitle"
+  },
+  "v4NotifResetConfirm": "重置",
+  "@v4NotifResetConfirm": {
+    "description": "v4NotifResetConfirm"
+  },
+  "v4NotifResetDone": "通知设置已重置",
+  "@v4NotifResetDone": {
+    "description": "v4NotifResetDone"
+  },
+  "v4ApAccentFooter": "深色主题下主色会自动提亮，保证对比度。",
+  "@v4ApAccentFooter": {
+    "description": "v4ApAccentFooter"
+  },
+  "v4ApFont": "聊天字号",
+  "@v4ApFont": {
+    "description": "v4ApFont"
+  },
+  "v4ApPreviewIn": "你好，我的订单发货了吗？📦",
+  "@v4ApPreviewIn": {
+    "description": "v4ApPreviewIn"
+  },
+  "v4ApPreviewOut": "发了，单号 MX7781203 🙌",
+  "@v4ApPreviewOut": {
+    "description": "v4ApPreviewOut"
+  },
+  "v4ApWallpaper": "聊天背景",
+  "@v4ApWallpaper": {
+    "description": "v4ApWallpaper"
+  },
+  "v4ApLinkSend": "发送链接预览",
+  "@v4ApLinkSend": {
+    "description": "v4ApLinkSend"
+  },
+  "v4ApLinkSendHint": "发送链接时附带预览卡片",
+  "@v4ApLinkSendHint": {
+    "description": "v4ApLinkSendHint"
+  },
+  "v4ApLinkFooter": "“显示”只影响本机；“发送”对账号的所有设备生效。",
+  "@v4ApLinkFooter": {
+    "description": "v4ApLinkFooter"
+  },
+  "v4WallClassic": "经典",
+  "@v4WallClassic": {
+    "description": "v4WallClassic"
+  },
+  "v4WallSky": "晴空",
+  "@v4WallSky": {
+    "description": "v4WallSky"
+  },
+  "v4WallMint": "薄荷",
+  "@v4WallMint": {
+    "description": "v4WallMint"
+  },
+  "v4WallPeach": "蜜桃",
+  "@v4WallPeach": {
+    "description": "v4WallPeach"
+  },
+  "v4WallViolet": "暮紫",
+  "@v4WallViolet": {
+    "description": "v4WallViolet"
+  },
+  "v4WallPlain": "纯色",
+  "@v4WallPlain": {
+    "description": "v4WallPlain"
+  },
+  "v4DataCacheFooter": "清除后图片、视频和文件需要时会重新下载，聊天记录不受影响。",
+  "@v4DataCacheFooter": {
+    "description": "v4DataCacheFooter"
+  },
+  "v4FoldersHero": "创建分组，把私聊、群组和客户分开管理。分组显示在左侧分组栏，点击即可切换。",
+  "@v4FoldersHero": {
+    "description": "v4FoldersHero"
+  },
+  "v4FoldersBuiltin": "默认分组",
+  "@v4FoldersBuiltin": {
+    "description": "v4FoldersBuiltin"
+  },
+  "v4FoldersDefaultTag": "默认",
+  "@v4FoldersDefaultTag": {
+    "description": "v4FoldersDefaultTag"
+  },
+  "v4FoldersMine": "我的分组 · {count}/{max}",
+  "@v4FoldersMine": {
+    "description": "v4FoldersMine",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FoldersNew": "新建分组",
+  "@v4FoldersNew": {
+    "description": "v4FoldersNew"
+  },
+  "v4FolderLimitReached": "最多只能创建 {max} 个会话分组",
+  "@v4FolderLimitReached": {
+    "description": "v4FolderLimitReached",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderNewTitle": "新建分组",
+  "@v4FolderNewTitle": {
+    "description": "v4FolderNewTitle"
+  },
+  "v4FolderEditTitle": "编辑分组",
+  "@v4FolderEditTitle": {
+    "description": "v4FolderEditTitle"
+  },
+  "v4FolderName": "分组名称",
+  "@v4FolderName": {
+    "description": "v4FolderName"
+  },
+  "v4FolderNamePlaceholder": "例如：工作、客户",
+  "@v4FolderNamePlaceholder": {
+    "description": "v4FolderNamePlaceholder"
+  },
+  "v4FolderIcon": "图标（可选）",
+  "@v4FolderIcon": {
+    "description": "v4FolderIcon"
+  },
+  "v4FolderIconPlaceholder": "一个表情，例如 💼",
+  "@v4FolderIconPlaceholder": {
+    "description": "v4FolderIconPlaceholder"
+  },
+  "v4FolderTypes": "包含的聊天类型",
+  "@v4FolderTypes": {
+    "description": "v4FolderTypes"
+  },
+  "v4FolderTypePrivate": "私聊",
+  "@v4FolderTypePrivate": {
+    "description": "v4FolderTypePrivate"
+  },
+  "v4FolderTypeGroups": "群组",
+  "@v4FolderTypeGroups": {
+    "description": "v4FolderTypeGroups"
+  },
+  "v4FolderTypeUnread": "未读",
+  "@v4FolderTypeUnread": {
+    "description": "v4FolderTypeUnread"
+  },
+  "v4FolderTypeCustomers": "有备注的客户",
+  "@v4FolderTypeCustomers": {
+    "description": "v4FolderTypeCustomers"
+  },
+  "v4FolderTypeMuted": "已静音",
+  "@v4FolderTypeMuted": {
+    "description": "v4FolderTypeMuted"
+  },
+  "v4FolderNoInclusion": "未选择类型和会话时，此分组显示全部聊天（排除项除外）。",
+  "@v4FolderNoInclusion": {
+    "description": "v4FolderNoInclusion"
+  },
+  "v4FolderIncludedChats": "指定会话",
+  "@v4FolderIncludedChats": {
+    "description": "v4FolderIncludedChats"
+  },
+  "v4FolderIncludedFooter": "无论类型条件如何，指定会话总会出现在这个分组里。",
+  "@v4FolderIncludedFooter": {
+    "description": "v4FolderIncludedFooter"
+  },
+  "v4FolderAddChats": "添加会话",
+  "@v4FolderAddChats": {
+    "description": "v4FolderAddChats"
+  },
+  "v4FolderExclude": "排除",
+  "@v4FolderExclude": {
+    "description": "v4FolderExclude"
+  },
+  "v4FolderExcludeMuted": "已静音",
+  "@v4FolderExcludeMuted": {
+    "description": "v4FolderExcludeMuted"
+  },
+  "v4FolderExcludeRead": "已读",
+  "@v4FolderExcludeRead": {
+    "description": "v4FolderExcludeRead"
+  },
+  "v4FolderExcludeArchived": "已归档",
+  "@v4FolderExcludeArchived": {
+    "description": "v4FolderExcludeArchived"
+  },
+  "v4FolderExcludedChats": "排除会话",
+  "@v4FolderExcludedChats": {
+    "description": "v4FolderExcludedChats"
+  },
+  "v4FolderAddExcluded": "添加排除会话",
+  "@v4FolderAddExcluded": {
+    "description": "v4FolderAddExcluded"
+  },
+  "v4FolderDelete": "删除分组",
+  "@v4FolderDelete": {
+    "description": "v4FolderDelete"
+  },
+  "v4FolderDeleteTitle": "删除这个分组？",
+  "@v4FolderDeleteTitle": {
+    "description": "v4FolderDeleteTitle"
+  },
+  "v4FolderDeleteMessage": "会话不会被删除，只会在你的所有设备上移除这个分组。",
+  "@v4FolderDeleteMessage": {
+    "description": "v4FolderDeleteMessage"
+  },
+  "v4FolderErrorNameEmpty": "请填写分组名称",
+  "@v4FolderErrorNameEmpty": {
+    "description": "v4FolderErrorNameEmpty"
+  },
+  "v4FolderErrorNameLong": "名称最多 {max} 个字符",
+  "@v4FolderErrorNameLong": {
+    "description": "v4FolderErrorNameLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorEmojiLong": "图标太长",
+  "@v4FolderErrorEmojiLong": {
+    "description": "v4FolderErrorEmojiLong"
+  },
+  "v4FolderErrorRooms": "最多选择 {max} 个会话",
+  "@v4FolderErrorRooms": {
+    "description": "v4FolderErrorRooms",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorGone": "该分组已在其他设备上删除",
+  "@v4FolderErrorGone": {
+    "description": "v4FolderErrorGone"
+  },
+  "v4FolderSummaryChats": "{count} 个会话",
+  "@v4FolderSummaryChats": {
+    "description": "v4FolderSummaryChats",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderSummaryExclude": "排除{items}",
+  "@v4FolderSummaryExclude": {
+    "description": "v4FolderSummaryExclude",
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "v4FolderSummaryNone": "未设置条件",
+  "@v4FolderSummaryNone": {
+    "description": "v4FolderSummaryNone"
+  },
+  "v4FolderPickerEmpty": "暂无会话",
+  "@v4FolderPickerEmpty": {
+    "description": "v4FolderPickerEmpty"
+  },
+  "v4FolderPickerSelected": "已选 {count} 个",
+  "@v4FolderPickerSelected": {
+    "description": "v4FolderPickerSelected",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4LangInterface": "界面语言",
+  "@v4LangInterface": {
+    "description": "v4LangInterface"
+  },
+  "v4LangFooter": "界面语言只影响本机显示，与翻译语言相互独立。",
+  "@v4LangFooter": {
+    "description": "v4LangFooter"
+  },
+  "v4MinePhone": "手机号",
+  "@v4MinePhone": {
+    "description": "v4MinePhone"
+  },
+  "v4MineUsername": "用户名",
+  "@v4MineUsername": {
+    "description": "v4MineUsername"
+  },
+  "v4SetAccount": "账号",
+  "@v4SetAccount": {
+    "description": "v4SetAccount"
+  },
+  "v4SetChat": "聊天设置",
+  "@v4SetChat": {
+    "description": "v4SetChat"
+  },
+  "v4SetMyQr": "我的二维码",
+  "@v4SetMyQr": {
+    "description": "v4SetMyQr"
+  },
+  "v4SetQrHint": "用 Chatly 扫一扫，加我为好友",
+  "@v4SetQrHint": {
+    "description": "v4SetQrHint"
+  },
+  "v4SetLogoutTitle": "退出登录？",
+  "@v4SetLogoutTitle": {
+    "description": "v4SetLogoutTitle"
+  },
+  "v4SetLogoutBody": "将退出本设备上的登录，聊天记录保留在服务器上。",
+  "@v4SetLogoutBody": {
+    "description": "v4SetLogoutBody"
+  },
+  "v4SetShortcuts": "快捷键",
+  "@v4SetShortcuts": {
+    "description": "v4SetShortcuts"
+  },
+  "v4SetShortcutSearch": "搜索消息",
+  "@v4SetShortcutSearch": {
+    "description": "v4SetShortcutSearch"
+  },
+  "v4SetShortcutClose": "关闭弹窗或侧栏",
+  "@v4SetShortcutClose": {
+    "description": "v4SetShortcutClose"
+  },
+  "v4SetSend": "发送消息",
+  "@v4SetSend": {
+    "description": "v4SetSend"
+  },
+  "v4SetPhoneHint": "手机号不可修改，如需更换请联系管理员",
+  "@v4SetPhoneHint": {
+    "description": "v4SetPhoneHint"
+  },
+  "v4SetCopyHint": "点击复制",
+  "@v4SetCopyHint": {
+    "description": "v4SetCopyHint"
+  },
+  "v4SetCacheClear": "清除媒体缓存",
+  "@v4SetCacheClear": {
+    "description": "v4SetCacheClear"
+  },
+  "v4SetCacheCleared": "媒体缓存已清除",
+  "@v4SetCacheCleared": {
+    "description": "v4SetCacheCleared"
+  },
+  "v4SetCacheFailed": "清除失败，请稍后重试",
+  "@v4SetCacheFailed": {
+    "description": "v4SetCacheFailed"
+  },
+  "v4SetStorage": "存储",
+  "@v4SetStorage": {
+    "description": "v4SetStorage"
+  },
+  "v4SetDownloads": "下载",
+  "@v4SetDownloads": {
+    "description": "v4SetDownloads"
+  },
+  "v4SetLoadFailed": "加载设置失败",
+  "@v4SetLoadFailed": {
+    "description": "v4SetLoadFailed"
+  },
+  "v4SetLocalOnly": "以上选项只保存在本机。",
+  "@v4SetLocalOnly": {
+    "description": "v4SetLocalOnly"
+  },
+  "v4FolderSaveFailed": "保存失败，请稍后重试",
+  "@v4FolderSaveFailed": {
+    "description": "v4FolderSaveFailed"
+  },
+  "v4FoldersDragFooter": "拖动左侧把手调整顺序，默认分组固定在前。修改会同步到你的其他设备。",
+  "@v4FoldersDragFooter": {
+    "description": "v4FoldersDragFooter"
+  },
+  "v4FolderMoveUp": "上移",
+  "@v4FolderMoveUp": {
+    "description": "v4FolderMoveUp"
+  },
+  "v4FolderMoveDown": "下移",
+  "@v4FolderMoveDown": {
+    "description": "v4FolderMoveDown"
+  },
+  "v4FolderMatching": "当前条件下共 {count} 个聊天。",
+  "@v4FolderMatching": {
+    "description": "v4FolderMatching",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysUpdateForcedTitle": "需要更新 {app}",
+  "@v4SysUpdateForcedTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedTitle",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedBody": "当前版本 {current} 已停止支持，请更新到 {latest} 后继续使用。聊天记录不会丢失。",
+  "@v4SysUpdateForcedBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedBody",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedUnknown": "当前版本已停止支持，请更新后继续使用。聊天记录不会丢失。",
+  "@v4SysUpdateForcedUnknown": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedUnknown"
+  },
+  "v4SysUpdateNoInfoTitle": "暂时拿不到新版本",
+  "@v4SysUpdateNoInfoTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoTitle"
+  },
+  "v4SysUpdateNoInfoBody": "没有找到可安装的新版本，请检查网络后重新检查，或联系管理员。",
+  "@v4SysUpdateNoInfoBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoBody"
+  },
+  "v4SysUpdateRecheck": "重新检查",
+  "@v4SysUpdateRecheck": {
+    "description": "v4 系统页（T031）：v4SysUpdateRecheck"
+  },
+  "v4SysUpdateChecking": "正在检查…",
+  "@v4SysUpdateChecking": {
+    "description": "v4 系统页（T031）：v4SysUpdateChecking"
+  },
+  "v4SysUpdateNotesTitle": "{version} 更新内容",
+  "@v4SysUpdateNotesTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNotesTitle",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateProgress": "正在下载 {percent} · {received} / {total}",
+  "@v4SysUpdateProgress": {
+    "description": "v4 系统页（T031）：v4SysUpdateProgress",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateVerified": "下载完成，已通过完整性校验",
+  "@v4SysUpdateVerified": {
+    "description": "v4 系统页（T031）：v4SysUpdateVerified"
+  },
+  "v4SysUpdateQuit": "退出 {app}",
+  "@v4SysUpdateQuit": {
+    "description": "v4 系统页（T031）：v4SysUpdateQuit",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthPhoneTitle": "手机号登录",
+  "@v4SysAuthPhoneTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneTitle"
+  },
+  "v4SysAuthPhoneLead": "请输入手机号和登录密码",
+  "@v4SysAuthPhoneLead": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLead"
+  },
+  "v4SysAuthAccountTitle": "账号登录",
+  "@v4SysAuthAccountTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountTitle"
+  },
+  "v4SysAuthAccountLead": "使用账号和密码登录",
+  "@v4SysAuthAccountLead": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountLead"
+  },
+  "v4SysAuthPhoneLocalHint": "登录名为 {code} + {count} 位手机号",
+  "@v4SysAuthPhoneLocalHint": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLocalHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneRemaining": "还需输入 {count} 位",
+  "@v4SysAuthPhoneRemaining": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneRemaining",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneSavedAs": "登录名：{account}",
+  "@v4SysAuthPhoneSavedAs": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneSavedAs",
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthForgot": "忘记密码？",
+  "@v4SysAuthForgot": {
+    "description": "v4 系统页（T031）：v4SysAuthForgot"
+  },
+  "v4SysAuthAgreePrefix": "我已阅读并同意",
+  "@v4SysAuthAgreePrefix": {
+    "description": "v4 系统页（T031）：v4SysAuthAgreePrefix"
+  },
+  "v4SysAuthTermsTitle": "请先同意用户协议",
+  "@v4SysAuthTermsTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsTitle"
+  },
+  "v4SysAuthTermsBody": "继续前请阅读并同意用户协议。",
+  "@v4SysAuthTermsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBody"
+  },
+  "v4SysAuthTermsBack": "返回勾选",
+  "@v4SysAuthTermsBack": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBack"
+  },
+  "v4SysAuthTermsAgree": "同意并继续",
+  "@v4SysAuthTermsAgree": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsAgree"
+  },
+  "v4SysAuthWrongCredentials": "账号或密码错误",
+  "@v4SysAuthWrongCredentials": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentials"
+  },
+  "v4SysAuthWrongCredentialsBody": "请检查后重试。忘记密码请联系管理员。",
+  "@v4SysAuthWrongCredentialsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentialsBody"
+  },
+  "v4SysAuthNetworkTitle": "无法连接到服务器",
+  "@v4SysAuthNetworkTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkTitle"
+  },
+  "v4SysAuthNetworkBody": "请检查网络连接或代理设置后重试。",
+  "@v4SysAuthNetworkBody": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkBody"
+  },
+  "v4SysAuthUpgradeTitle": "当前版本过低",
+  "@v4SysAuthUpgradeTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthUpgradeTitle"
+  },
+  "v4SysResetTitle": "找回密码",
+  "@v4SysResetTitle": {
+    "description": "v4 系统页（T031）：v4SysResetTitle"
+  },
+  "v4SysResetLead": "为保障账号安全，不支持自助重置密码，请联系管理员协助。",
+  "@v4SysResetLead": {
+    "description": "v4 系统页（T031）：v4SysResetLead"
+  },
+  "v4SysResetStep1Title": "联系所在组织的管理员或客服",
+  "@v4SysResetStep1Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Title"
+  },
+  "v4SysResetStep1Body": "说明你的手机号和遇到的问题",
+  "@v4SysResetStep1Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Body"
+  },
+  "v4SysResetStep2Title": "核验身份",
+  "@v4SysResetStep2Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Title"
+  },
+  "v4SysResetStep2Body": "管理员会确认手机号、昵称和最近联系人等信息",
+  "@v4SysResetStep2Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Body"
+  },
+  "v4SysResetStep3Title": "重新设置密码",
+  "@v4SysResetStep3Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Title"
+  },
+  "v4SysResetStep3Body": "收到临时密码后登录，并在 设置 → 修改密码 中设置新密码",
+  "@v4SysResetStep3Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Body"
+  },
+  "v4SysResetNoticeTitle": "不提供短信自助找回",
+  "@v4SysResetNoticeTitle": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeTitle"
+  },
+  "v4SysResetNoticeBody": "请勿把密码或临时密码告诉任何自称客服的人。",
+  "@v4SysResetNoticeBody": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeBody"
+  },
+  "v4SysNetChecks": "检查项",
+  "@v4SysNetChecks": {
+    "description": "v4 系统页（T031）：v4SysNetChecks"
+  },
+  "v4SysNetReport": "诊断信息",
+  "@v4SysNetReport": {
+    "description": "v4 系统页（T031）：v4SysNetReport"
+  },
+  "v4SysNetOkTitle": "网络正常",
+  "@v4SysNetOkTitle": {
+    "description": "v4 系统页（T031）：v4SysNetOkTitle"
+  },
+  "v4SysNetOkBody": "可以正常连接服务器。",
+  "@v4SysNetOkBody": {
+    "description": "v4 系统页（T031）：v4SysNetOkBody"
+  },
+  "v4SysNetFailTitle": "无法连接到服务器",
+  "@v4SysNetFailTitle": {
+    "description": "v4 系统页（T031）：v4SysNetFailTitle"
+  },
+  "v4SysNetFailBody": "请检查网络连接或代理设置后重新检测。",
+  "@v4SysNetFailBody": {
+    "description": "v4 系统页（T031）：v4SysNetFailBody"
+  },
+  "v4SysNetApi": "服务器接口",
+  "@v4SysNetApi": {
+    "description": "v4 系统页（T031）：v4SysNetApi"
+  },
+  "v4SysNetRealtime": "消息长连接",
+  "@v4SysNetRealtime": {
+    "description": "v4 系统页（T031）：v4SysNetRealtime"
+  },
+  "v4SysNetExit": "网络出口",
+  "@v4SysNetExit": {
+    "description": "v4 系统页（T031）：v4SysNetExit"
+  },
+  "v4SysNetNoRequest": "尚无请求",
+  "@v4SysNetNoRequest": {
+    "description": "v4 系统页（T031）：v4SysNetNoRequest"
+  },
+  "v4SysNetAfterLogin": "登录后检测",
+  "@v4SysNetAfterLogin": {
+    "description": "v4 系统页（T031）：v4SysNetAfterLogin"
+  },
+  "v4SysNetConnected": "已连接",
+  "@v4SysNetConnected": {
+    "description": "v4 系统页（T031）：v4SysNetConnected"
+  },
+  "v4SysNetDisconnected": "未连接",
+  "@v4SysNetDisconnected": {
+    "description": "v4 系统页（T031）：v4SysNetDisconnected"
+  },
+  "v4SysNetDetect": "重新检测",
+  "@v4SysNetDetect": {
+    "description": "v4 系统页（T031）：v4SysNetDetect"
+  },
+  "v4SysNetDetecting": "正在检测…",
+  "@v4SysNetDetecting": {
+    "description": "v4 系统页（T031）：v4SysNetDetecting"
+  },
+  "v4SysBootFooter": "{app} 桌面版 {version}",
+  "@v4SysBootFooter": {
+    "description": "v4 系统页（T031）：v4SysBootFooter",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermTitle": "系统通知",
+  "@v4SysPermTitle": {
+    "description": "v4 系统页（T031）：v4SysPermTitle"
+  },
+  "v4SysPermHeadline": "开启消息通知",
+  "@v4SysPermHeadline": {
+    "description": "v4 系统页（T031）：v4SysPermHeadline"
+  },
+  "v4SysPermBody": "新消息的桌面提醒由系统显示。如果在系统设置里关闭了 {app} 的通知，就看不到提醒。",
+  "@v4SysPermBody": {
+    "description": "v4 系统页（T031）：v4SysPermBody",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermSample": "你好，我的订单发货了吗？📦",
+  "@v4SysPermSample": {
+    "description": "v4 系统页（T031）：v4SysPermSample"
+  },
+  "v4SysPermStepsTitle": "开启方法",
+  "@v4SysPermStepsTitle": {
+    "description": "v4 系统页（T031）：v4SysPermStepsTitle"
+  },
+  "v4SysPermMacStep1": "点击下方“打开通知设置”（系统设置 → 通知）",
+  "@v4SysPermMacStep1": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep1"
+  },
+  "v4SysPermMacStep2": "在应用列表中找到 {app}",
+  "@v4SysPermMacStep2": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermMacStep3": "打开“允许通知”，并选择横幅或提醒",
+  "@v4SysPermMacStep3": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep3"
+  },
+  "v4SysPermWinStep1": "点击下方“打开通知设置”（设置 → 系统 → 通知）",
+  "@v4SysPermWinStep1": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep1"
+  },
+  "v4SysPermWinStep2": "确认“通知”已打开，并在列表中找到 {app}",
+  "@v4SysPermWinStep2": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermWinStep3": "打开它的开关；必要时关闭“免打扰”",
+  "@v4SysPermWinStep3": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep3"
+  },
+  "v4SysPermFooter": "应用运行时才会收到通知。通知内容与提示音可在“通知与声音”中设置。",
+  "@v4SysPermFooter": {
+    "description": "v4 系统页（T031）：v4SysPermFooter"
+  },
+  "v4SysPermOpenSettings": "打开通知设置",
+  "@v4SysPermOpenSettings": {
+    "description": "v4 系统页（T031）：v4SysPermOpenSettings"
+  },
+  "v4SysPermLater": "稍后",
+  "@v4SysPermLater": {
+    "description": "v4 系统页（T031）：v4SysPermLater"
+  },
+  "v4SysPermOpenFailed": "无法打开系统设置，请手动打开。",
+  "@v4SysPermOpenFailed": {
+    "description": "v4 系统页（T031）：v4SysPermOpenFailed"
+  },
+  "v4SysPermEntry": "系统通知权限",
+  "@v4SysPermEntry": {
+    "description": "v4 系统页（T031）：v4SysPermEntry"
+  },
+  "v4SysPermEntryHint": "收不到提醒？在这里检查",
+  "@v4SysPermEntryHint": {
+    "description": "v4 系统页（T031）：v4SysPermEntryHint"
+  },
+  "v4AcctProfileInfo": "账号信息",
+  "@v4AcctProfileInfo": {
+    "description": "v4AcctProfileInfo"
+  },
+  "v4AcctBioHint": "好友可在你的资料中看到",
+  "@v4AcctBioHint": {
+    "description": "v4AcctBioHint"
+  },
+  "v4AcctPasswordHint": "至少 6 个字符，建议包含字母和数字",
+  "@v4AcctPasswordHint": {
+    "description": "v4AcctPasswordHint"
+  },
+  "v4AcctDevicesCurrent": "当前设备",
+  "@v4AcctDevicesCurrent": {
+    "description": "v4AcctDevicesCurrent"
+  },
+  "v4AcctDevicesOthers": "其他设备 · {count}",
+  "@v4AcctDevicesOthers": {
+    "description": "v4AcctDevicesOthers",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AcctDevicesNoOthers": "没有其他登录设备",
+  "@v4AcctDevicesNoOthers": {
+    "description": "v4AcctDevicesNoOthers"
+  },
+  "v4AcctDevicesNoOthersHint": "在手机或其他电脑上登录后会显示在这里。",
+  "@v4AcctDevicesNoOthersHint": {
+    "description": "v4AcctDevicesNoOthersHint"
+  },
+  "v4AcctHistoryHint": "如有异常登录，请立即修改密码并撤销对应设备。",
+  "@v4AcctHistoryHint": {
+    "description": "v4AcctHistoryHint"
+  },
+  "v4AcctDeactivateHero": "账号注销不可撤销",
+  "@v4AcctDeactivateHero": {
+    "description": "v4AcctDeactivateHero"
+  },
+  "v4AcctFeedbackPlaceholder": "请详细描述你的体验或建议",
+  "@v4AcctFeedbackPlaceholder": {
+    "description": "v4AcctFeedbackPlaceholder"
+  },
+  "v4AcctFeedbackDone": "反馈已提交",
+  "@v4AcctFeedbackDone": {
+    "description": "v4AcctFeedbackDone"
+  },
+  "v4AcctFeedbackAgain": "继续反馈",
+  "@v4AcctFeedbackAgain": {
+    "description": "v4AcctFeedbackAgain"
+  },
+  "v4AcctAboutCheckFailed": "检查更新失败",
+  "@v4AcctAboutCheckFailed": {
+    "description": "v4AcctAboutCheckFailed"
+  },
+  "v4GrpXRulesEmptyAdmin": "添加群规则，帮助成员了解群内约定。",
+  "@v4GrpXRulesEmptyAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXRulesEmptyAdmin"
+  },
+  "v4GrpXRuleEditSection": "编辑规则 {index}",
+  "@v4GrpXRuleEditSection": {
+    "description": "v4 群子页（T031）：v4GrpXRuleEditSection",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXRuleAddBtn": "添加",
+  "@v4GrpXRuleAddBtn": {
+    "description": "v4 群子页（T031）：v4GrpXRuleAddBtn"
+  },
+  "v4GrpXLogsHint": "记录群主和管理员的管理操作，仅群主和管理员可见。",
+  "@v4GrpXLogsHint": {
+    "description": "v4 群子页（T031）：v4GrpXLogsHint"
+  },
+  "v4GrpXLogsMember": "成员",
+  "@v4GrpXLogsMember": {
+    "description": "v4 群子页（T031）：v4GrpXLogsMember"
+  },
+  "v4GrpXLogsAdmin": "管理",
+  "@v4GrpXLogsAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXLogsAdmin"
+  },
+  "v4GrpXLogsSettings": "设置",
+  "@v4GrpXLogsSettings": {
+    "description": "v4 群子页（T031）：v4GrpXLogsSettings"
+  },
+  "v4GrpXLogsEmptyBody": "管理员的操作会记录在这里。",
+  "@v4GrpXLogsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXLogsEmptyBody"
+  },
+  "v4GrpXLogsNoMatch": "此分类下暂无记录",
+  "@v4GrpXLogsNoMatch": {
+    "description": "v4 群子页（T031）：v4GrpXLogsNoMatch"
+  },
+  "v4GrpXLogsUndated": "日期未知",
+  "@v4GrpXLogsUndated": {
+    "description": "v4 群子页（T031）：v4GrpXLogsUndated"
+  },
+  "v4GrpXApprovalsHint": "开启“邀请成员需管理员审核”后，普通成员发出的入群邀请需要群主或管理员批准。",
+  "@v4GrpXApprovalsHint": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsHint"
+  },
+  "v4GrpXApprovalsEmptyBody": "成员邀请好友入群时会显示在这里。",
+  "@v4GrpXApprovalsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsEmptyBody"
+  },
+  "v4GrpXInvitedBy": "由 {name} 邀请",
+  "@v4GrpXInvitedBy": {
+    "description": "v4 群子页（T031）：v4GrpXInvitedBy",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpXRejectConfirm": "确认拒绝",
+  "@v4GrpXRejectConfirm": {
+    "description": "v4 群子页（T031）：v4GrpXRejectConfirm"
+  },
+  "v4GrpXInvEmptyBody": "有人邀请你加入群组时会显示在这里。",
+  "@v4GrpXInvEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXInvEmptyBody"
+  },
+  "v4GrpXInvPendingSection": "待处理 · {count}",
+  "@v4GrpXInvPendingSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvPendingSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXInvDoneSection": "已处理",
+  "@v4GrpXInvDoneSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvDoneSection"
+  },
+  "v4GrpXInvDetailTitle": "邀请详情",
+  "@v4GrpXInvDetailTitle": {
+    "description": "v4 群子页（T031）：v4GrpXInvDetailTitle"
+  },
+  "v4GrpXInvStatus": "状态",
+  "@v4GrpXInvStatus": {
+    "description": "v4 群子页（T031）：v4GrpXInvStatus"
+  },
+  "v4GrpXInvInviter": "邀请人",
+  "@v4GrpXInvInviter": {
+    "description": "v4 群子页（T031）：v4GrpXInvInviter"
+  },
+  "v4GrpXInvInvitedAt": "邀请时间",
+  "@v4GrpXInvInvitedAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvInvitedAt"
+  },
+  "v4GrpXInvExpiresAt": "有效期至",
+  "@v4GrpXInvExpiresAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvExpiresAt"
+  },
+  "v4GrpXInvMessage": "附言",
+  "@v4GrpXInvMessage": {
+    "description": "v4 群子页（T031）：v4GrpXInvMessage"
+  },
+  "v4ReportIntro": "请选择举报原因，我们会对举报内容严格保密。",
+  "@v4ReportIntro": {
+    "description": "v4 举报（T031）：v4ReportIntro"
+  },
+  "v4ReportDone": "完成",
+  "@v4ReportDone": {
+    "description": "v4 举报（T031）：v4ReportDone"
+  },
+  "v4PollQuestionPlaceholder": "提一个问题",
+  "v4PollOptionsLabel": "选项",
+  "v4PollModeLabel": "投票方式",
+  "v4StickerNotFound": "贴纸已不存在或无权使用",
+  "v4StickerFetchFailed": "贴纸图片获取失败，请检查网络后重试",
+  "v4StickerFormatUnsupported": "不支持这个贴纸的格式",
+  "v4StickerEmptyHint": "点击下方“＋”添加贴纸包",
+  "v4StkpackManage": "贴纸包管理",
+  "v4StkpackMine": "我的贴纸包",
+  "v4StkpackStore": "贴纸商店",
+  "v4StkpackSearch": "搜索贴纸包",
+  "v4StkpackAdd": "添加",
+  "v4StkpackRemove": "移除",
+  "v4StkpackWorking": "处理中",
+  "v4StkpackCount": "{count} 个贴纸",
+  "@v4StkpackCount": {
+    "description": "v4 贴纸包：贴纸个数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4StkpackMineEmpty": "还没有添加贴纸包",
+  "v4StkpackMineEmptyHint": "到贴纸商店挑选喜欢的贴纸包",
+  "v4StkpackStoreEmpty": "暂时没有可添加的贴纸包",
+  "v4StkpackNoMatch": "没有找到匹配的贴纸包",
+  "v4StkpackNoMatchHint": "换个关键词试试",
+  "v4StkpackLoading": "加载中…",
+  "v4StkpackLoadFailed": "加载失败，请稍后重试",
+  "v4StkpackRetry": "重试",
+  "v4StkpackAddFailed": "添加贴纸包失败",
+  "v4StkpackRemoveFailed": "移除贴纸包失败",
+  "chatMuteTitle": "静音通知",
+  "@chatMuteTitle": {
+    "description": "chatMuteTitle"
+  },
+  "chatMute1h": "静音 1 小时",
+  "@chatMute1h": {
+    "description": "chatMute1h"
+  },
+  "chatMute8h": "静音 8 小时",
+  "@chatMute8h": {
+    "description": "chatMute8h"
+  },
+  "chatMute1d": "静音 1 天",
+  "@chatMute1d": {
+    "description": "chatMute1d"
+  },
+  "chatMute7d": "静音 7 天",
+  "@chatMute7d": {
+    "description": "chatMute7d"
+  },
+  "chatMuteForever": "永久静音",
+  "@chatMuteForever": {
+    "description": "chatMuteForever"
+  },
+  "chatMutedUntil": "静音至 {time}",
+  "@chatMutedUntil": {
+    "description": "chatMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "chatUnmuted": "已取消静音",
+  "@chatUnmuted": {
+    "description": "chatUnmuted"
+  },
+  "v4MsgCopyText": "复制文本",
+  "v4ChatDeleteTitle": "删除聊天？",
+  "v4ChatDeleteBody": "将从你的设备上删除与“{name}”的全部聊天记录，并从聊天列表移除。",
+  "@v4ChatDeleteBody": {
+    "description": "删除私聊确认正文",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatDeleteForPeer": "同时为 {name} 删除",
+  "@v4ChatDeleteForPeer": {
+    "description": "删除私聊时的“同时为对方删除”勾选项",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4AutoTranslateDetect": "自动识别",
+  "@v4AutoTranslateDetect": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateDetect"
+  },
+  "v4AutoTranslateFollowUi": "跟随界面语言",
+  "@v4AutoTranslateFollowUi": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFollowUi"
+  },
+  "v4AutoTranslateFooter": "设置跟随账号，在你的所有设备上生效；可在聊天里单独调整。",
+  "@v4AutoTranslateFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFooter"
+  },
+  "v4AutoTranslateHero": "收到的消息自动译成你的语言，原文与译文同时显示；发送的消息可译成对方的语言。",
+  "@v4AutoTranslateHero": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateHero"
+  },
+  "v4AutoTranslateKeepOriginal": "发出翻译时保留原文",
+  "@v4AutoTranslateKeepOriginal": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateKeepOriginal"
+  },
+  "v4AutoTranslateNote": "开启端到端加密的会话不提供翻译；译文由机器生成，仅供参考，重要信息请以原文为准。",
+  "@v4AutoTranslateNote": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateNote"
+  },
+  "v4AutoTranslateReceive": "接收消息自动翻译",
+  "@v4AutoTranslateReceive": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateReceive"
+  },
+  "v4AutoTranslateSkip": "不翻译的语言",
+  "@v4AutoTranslateSkip": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkip"
+  },
+  "v4AutoTranslateSkipFooter": "这些语言的消息不会自动翻译。",
+  "@v4AutoTranslateSkipFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipFooter"
+  },
+  "v4AutoTranslateSkipNone": "无",
+  "@v4AutoTranslateSkipNone": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipNone"
+  },
+  "v4AutoTranslateTarget": "翻译为",
+  "@v4AutoTranslateTarget": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTarget"
+  },
+  "v4AutoTranslateTitle": "自动翻译",
+  "@v4AutoTranslateTitle": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTitle"
+  },
+  "v4PrivacyAlwaysAllow": "总是允许",
+  "@v4PrivacyAlwaysAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyAlwaysAllow"
+  },
+  "v4PrivacyExceptionLimit": "每个名单最多 {count} 人",
+  "@v4PrivacyExceptionLimit": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionLimit",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptions": "例外",
+  "@v4PrivacyExceptions": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptions"
+  },
+  "v4PrivacyExceptionsAdd": "添加联系人",
+  "@v4PrivacyExceptionsAdd": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsAdd"
+  },
+  "v4PrivacyExceptionsCount": "{count} 人",
+  "@v4PrivacyExceptionsCount": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptionsDiscoveryTitle": "通过手机号找到我 · 例外",
+  "@v4PrivacyExceptionsDiscoveryTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsDiscoveryTitle"
+  },
+  "v4PrivacyExceptionsEmpty": "还没有添加任何人",
+  "@v4PrivacyExceptionsEmpty": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsEmpty"
+  },
+  "v4PrivacyExceptionsFooter": "例外名单优先于上方设置；同一个人只能在一个名单里。",
+  "@v4PrivacyExceptionsFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsFooter"
+  },
+  "v4PrivacyExceptionsGroupTitle": "拉我进群 · 例外",
+  "@v4PrivacyExceptionsGroupTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsGroupTitle"
+  },
+  "v4PrivacyExceptionsPhoneTitle": "手机号 · 例外",
+  "@v4PrivacyExceptionsPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsPhoneTitle"
+  },
+  "v4PrivacyExceptionsRemove": "移除",
+  "@v4PrivacyExceptionsRemove": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsRemove"
+  },
+  "v4PrivacyGroupInvite": "谁可以拉我进群",
+  "@v4PrivacyGroupInvite": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInvite"
+  },
+  "v4PrivacyGroupInviteFooter": "不允许直接拉你进群的人会改为向你发送群邀请；拉黑的人无法邀请你。",
+  "@v4PrivacyGroupInviteFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInviteFooter"
+  },
+  "v4PrivacyNeverAllow": "从不允许",
+  "@v4PrivacyNeverAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNeverAllow"
+  },
+  "v4PrivacyEveryone": "所有人",
+  "@v4PrivacyEveryone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyEveryone"
+  },
+  "v4PrivacyContacts": "我的联系人",
+  "@v4PrivacyContacts": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyContacts"
+  },
+  "v4PrivacyNobody": "没有人",
+  "@v4PrivacyNobody": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNobody"
+  },
+  "v4PrivacyPhone": "手机号",
+  "@v4PrivacyPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhone"
+  },
+  "v4PrivacyLastSeen": "最后在线时间",
+  "@v4PrivacyLastSeen": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeen"
+  },
+  "v4PrivacyFriendRequests": "谁能加我为好友",
+  "@v4PrivacyFriendRequests": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequests"
+  },
+  "v4PrivacyFindByPhone": "允许通过手机号找到我",
+  "@v4PrivacyFindByPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFindByPhone"
+  },
+  "v4PrivacyPhoneTitle": "谁可以看到我的手机号",
+  "@v4PrivacyPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhoneTitle"
+  },
+  "v4PrivacyLastSeenTitle": "谁可以看到我的最后在线时间",
+  "@v4PrivacyLastSeenTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenTitle"
+  },
+  "v4PrivacyFriendRequestsTitle": "谁可以向我发送好友申请",
+  "@v4PrivacyFriendRequestsTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequestsTitle"
+  },
+  "v4PrivacyLastSeenFooter": "看不到你最后在线时间的人，只会看到“最近在线”“一周内在线”这类模糊描述。",
+  "@v4PrivacyLastSeenFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenFooter"
+  },
+  "v4PrivacyMessages": "消息",
+  "@v4PrivacyMessages": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyMessages"
+  },
+  "v4PrivacyReadReceiptsHint": "关闭后，对方看不到你的已读状态，你也看不到对方的已读状态。",
+  "@v4PrivacyReadReceiptsHint": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyReadReceiptsHint"
+  },
+  "v4PrivacyBlockedFooter": "被加入黑名单的用户无法向你发送消息或好友申请。",
+  "@v4PrivacyBlockedFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyBlockedFooter"
+  },
+  "v4NotificationsPrivate": "私聊",
+  "@v4NotificationsPrivate": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivate"
+  },
+  "v4NotificationsPrivateToggle": "私聊消息通知",
+  "@v4NotificationsPrivateToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivateToggle"
+  },
+  "v4NotificationsPreview": "显示消息预览",
+  "@v4NotificationsPreview": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreview"
+  },
+  "v4NotificationsPreviewHint": "推送通知中显示消息内容",
+  "@v4NotificationsPreviewHint": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreviewHint"
+  },
+  "v4NotificationsGroup": "群聊",
+  "@v4NotificationsGroup": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroup"
+  },
+  "v4NotificationsGroupToggle": "群聊消息通知",
+  "@v4NotificationsGroupToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroupToggle"
+  },
+  "v4NotificationsReset": "重置所有通知设置",
+  "@v4NotificationsReset": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsReset"
+  },
+  "v4NotificationsResetFooter": "恢复默认提醒方式，并清除所有会话单独设置的通知与静音。",
+  "@v4NotificationsResetFooter": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetFooter"
+  },
+  "v4NotificationsResetTitle": "重置通知设置？",
+  "@v4NotificationsResetTitle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetTitle"
+  },
+  "v4NotificationsResetConfirm": "重置",
+  "@v4NotificationsResetConfirm": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetConfirm"
+  },
+  "v4NotificationsResetDone": "通知设置已重置",
+  "@v4NotificationsResetDone": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetDone"
+  },
+  "v4AppearanceLinkSend": "发送链接预览",
+  "@v4AppearanceLinkSend": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSend"
+  },
+  "v4AppearanceLinkSendHint": "发送链接时附带预览卡片",
+  "@v4AppearanceLinkSendHint": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSendHint"
+  },
+  "usPrivacySection": "隐私",
+  "@usPrivacySection": {
+    "description": "桌面端用户设置（022 T050）：usPrivacySection"
+  },
+  "usReadReceipts": "已读回执",
+  "@usReadReceipts": {
+    "description": "桌面端用户设置（022 T050）：usReadReceipts"
+  },
+  "usBlockedUsers": "黑名单",
+  "@usBlockedUsers": {
+    "description": "桌面端用户设置（022 T050）：usBlockedUsers"
+  },
+  "usSaveFailed": "保存失败，已恢复原设置。",
+  "@usSaveFailed": {
+    "description": "桌面端用户设置（022 T050）：usSaveFailed"
+  },
+  "usPickDone": "完成",
+  "@usPickDone": {
+    "description": "桌面端用户设置（022 T050）：usPickDone"
+  },
+  "usPolicyTitle": "隐私政策",
+  "@usPolicyTitle": {
+    "description": "桌面端用户设置（022 T050）：usPolicyTitle"
+  },
+  "usPolicyUpdated": "更新于 {date}",
+  "@usPolicyUpdated": {
+    "description": "桌面端用户设置（022 T050）：usPolicyUpdated",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "usExcOtherList": "已在“{list}”",
+  "@usExcOtherList": {
+    "description": "桌面端用户设置（022 T050）：usExcOtherList",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "usNotSupported": "当前服务器不支持",
+  "@usNotSupported": {
+    "description": "桌面端用户设置（022 T050）：usNotSupported"
+  },
+  "v4PrivacyFriendsOfFriends": "好友的好友",
+  "@v4PrivacyFriendsOfFriends": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendsOfFriends"
+  },
+  "v4DevicesHero": "你的账号已在以下设备登录。发现陌生设备请立即下线并修改密码。",
+  "@v4DevicesHero": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesHero"
+  },
+  "v4DevicesOthersSection": "其他设备 · {count}",
+  "@v4DevicesOthersSection": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersSection",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4DevicesNoOthers": "没有其他设备登录你的账号",
+  "@v4DevicesNoOthers": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesNoOthers"
+  },
+  "v4DevicesOthersFooter": "下线后该设备的登录会话立即失效。",
+  "@v4DevicesOthersFooter": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersFooter"
+  },
+  "v4HistoryFailedNote": "最近有 {count} 次失败的登录尝试。如果不是你本人操作，建议立即修改密码。",
+  "@v4HistoryFailedNote": {
+    "description": "桌面端用户设置（022 T050）：v4HistoryFailedNote",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackCategory": "反馈类型",
+  "@v4FeedbackCategory": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategory"
+  },
+  "v4FeedbackCategoryExperience": "使用体验",
+  "@v4FeedbackCategoryExperience": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryExperience"
+  },
+  "v4FeedbackCategoryFeature": "功能建议",
+  "@v4FeedbackCategoryFeature": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryFeature"
+  },
+  "v4FeedbackCategoryPerformance": "性能问题",
+  "@v4FeedbackCategoryPerformance": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryPerformance"
+  },
+  "v4FeedbackCategoryOther": "其他",
+  "@v4FeedbackCategoryOther": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryOther"
+  },
+  "v4FeedbackScreenshots": "截图（最多 {count} 张）",
+  "@v4FeedbackScreenshots": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackScreenshots",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackAddScreenshot": "添加截图",
+  "@v4FeedbackAddScreenshot": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAddScreenshot"
+  },
+  "v4FeedbackAttachLog": "附带诊断日志",
+  "@v4FeedbackAttachLog": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLog"
+  },
+  "v4FeedbackAttachLogFooter": "日志已脱敏：不含登录令牌、消息内容和手机号。",
+  "@v4FeedbackAttachLogFooter": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLogFooter"
+  },
+  "v4FeedbackDeviceInfo": "同时提交应用版本、系统版本和设备型号。",
+  "@v4FeedbackDeviceInfo": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackDeviceInfo"
+  },
+  "v4FeedbackContentTooLong": "反馈内容最多 {count} 字",
+  "@v4FeedbackContentTooLong": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackContentTooLong",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mineDeactivateAgree": "我已了解注销后的影响",
+  "@mineDeactivateAgree": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateAgree"
+  },
+  "mineDeactivateWarningTitle": "账号注销不可撤销",
+  "@mineDeactivateWarningTitle": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningTitle"
+  },
+  "mineDeactivateWarningBody": "个人资料、好友关系和服务端账号数据将被永久删除。",
+  "@mineDeactivateWarningBody": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningBody"
+  },
+  "mineDeactivateInputPrompt": "输入“{phrase}”确认",
+  "@mineDeactivateInputPrompt": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateInputPrompt",
+    "placeholders": {
+      "phrase": {
+        "type": "String"
+      }
+    }
+  },
+  "mineDeactivateFailed": "注销请求失败，账号仍保持正常状态。",
+  "@mineDeactivateFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateFailed"
+  },
+  "usDeactivateSubmit": "永久注销账号",
+  "@usDeactivateSubmit": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateSubmit"
+  },
+  "usDeactivateConfirmTitle": "永久注销账号？",
+  "@usDeactivateConfirmTitle": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmTitle"
+  },
+  "usDeactivateConfirmBody": "账号、好友关系及服务端数据将被永久删除，此操作无法撤销。",
+  "@usDeactivateConfirmBody": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmBody"
+  },
+  "mineHistoryAbnormal": "异常",
+  "@mineHistoryAbnormal": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryAbnormal"
+  },
+  "mineHistoryMethodPassword": "账号密码",
+  "@mineHistoryMethodPassword": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodPassword"
+  },
+  "mineHistoryMethodQr": "扫码",
+  "@mineHistoryMethodQr": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodQr"
+  },
+  "mineHistoryMethodRefresh": "自动刷新",
+  "@mineHistoryMethodRefresh": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodRefresh"
+  },
+  "mineHistoryMethodSms": "短信验证码",
+  "@mineHistoryMethodSms": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodSms"
+  },
+  "mineHistoryMethodUnknown": "未知方式",
+  "@mineHistoryMethodUnknown": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodUnknown"
+  },
+  "mineHistoryMethodWebsocket": "会话恢复",
+  "@mineHistoryMethodWebsocket": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodWebsocket"
+  },
+  "mineDevicesRevokeFailed": "撤销失败，请稍后重试。",
+  "@mineDevicesRevokeFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeFailed"
+  },
+  "mineDevicesRevokeBody": "撤销后，该设备需要重新登录。",
+  "@mineDevicesRevokeBody": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeBody"
+  },
+  "mineDevicesRevokedOk": "设备已撤销，对应登录会话已失效。",
+  "@mineDevicesRevokedOk": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokedOk"
+  },
+  "mineHistoryEmptyHint": "登录后这里会显示设备、IP 和登录结果。",
+  "@mineHistoryEmptyHint": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryEmptyHint"
+  },
+  "mineProfileAvatarTooLarge": "头像不能超过 5MB",
+  "@mineProfileAvatarTooLarge": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarTooLarge"
+  },
+  "mineProfileAvatarEmpty": "头像文件为空",
+  "@mineProfileAvatarEmpty": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarEmpty"
+  },
+  "usRevokeOthers": "退出其他所有设备",
+  "@usRevokeOthers": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthers"
+  },
+  "usRevokeOthersTitle": "退出其他所有设备？",
+  "@usRevokeOthersTitle": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersTitle"
+  },
+  "usRevokeOthersDone": "已退出 {count} 台设备",
+  "@usRevokeOthersDone": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersDone",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usRevokeOthersPartial": "有 {failed} 台设备未能退出，列表已刷新。",
+  "@usRevokeOthersPartial": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersPartial",
+    "placeholders": {
+      "failed": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usHistoryFailureTag": "失败",
+  "@usHistoryFailureTag": {
+    "description": "桌面端用户设置（022 T050）：usHistoryFailureTag"
+  },
+  "usPasswordChangedHint": "下次登录请使用新密码。",
+  "@usPasswordChangedHint": {
+    "description": "桌面端用户设置（022 T050）：usPasswordChangedHint"
+  },
+  "usPasswordWrongOld": "当前密码不正确",
+  "@usPasswordWrongOld": {
+    "description": "桌面端用户设置（022 T050）：usPasswordWrongOld"
+  },
+  "usFeedbackSubmitted": "反馈已提交",
+  "@usFeedbackSubmitted": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackSubmitted"
+  },
+  "usFeedbackFailed": "反馈提交失败，请重试。",
+  "@usFeedbackFailed": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackFailed"
+  },
+  "usFeedbackContinue": "继续反馈",
+  "@usFeedbackContinue": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackContinue"
+  },
+  "usAgreementTitle": "用户协议",
+  "@usAgreementTitle": {
+    "description": "桌面端用户设置（022 T050）：usAgreementTitle"
+  },
+  "usAccountRowHint": "密码、设备与登录记录",
+  "@usAccountRowHint": {
+    "description": "桌面端用户设置（022 T050）：usAccountRowHint"
+  },
+  "v4QrSaveImage": "保存图片",
+  "@v4QrSaveImage": {
+    "description": "v4QrSaveImage"
+  },
+  "v4QrSaved": "二维码已保存",
+  "@v4QrSaved": {
+    "description": "v4QrSaved"
+  },
+  "v4QrSaveFailed": "保存图片失败",
+  "@v4QrSaveFailed": {
+    "description": "v4QrSaveFailed"
+  },
+  "v4GrpQrHint": "扫描二维码加入群聊",
+  "@v4GrpQrHint": {
+    "description": "v4GrpQrHint"
+  },
+  "v4PeerDeletedHistory": "对方已删除聊天记录",
+  "v4PeerAccountDeleted": "对方已注销账号",
+  "v4PeerAccountDeletedSend": "对方已注销账号，无法发送消息",
+  "v4NameAccountDeleted": "{name}（已注销）",
+  "@v4NameAccountDeleted": {
+    "description": "名字后加已注销标记",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4InfoTabLinks": "链接",
+  "v4InfoTabVoice": "语音",
+  "v4InfoEmptyMedia": "暂无媒体",
+  "v4InfoEmptyFiles": "暂无文件",
+  "v4InfoEmptyLinks": "暂无链接",
+  "v4InfoEmptyVoice": "暂无语音",
+  "v4InfoVoiceMessage": "语音消息",
+  "v4AvatarCropTitle": "调整头像",
+  "@v4AvatarCropTitle": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropTitle"
+  },
+  "v4AvatarCropHint": "拖动调整位置，滚轮或按钮缩放",
+  "@v4AvatarCropHint": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropHint"
+  },
+  "v4AvatarCropUse": "使用这张图片",
+  "@v4AvatarCropUse": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropUse"
+  },
+  "v4AvatarCropZoomIn": "放大",
+  "@v4AvatarCropZoomIn": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomIn"
+  },
+  "v4AvatarCropZoomOut": "缩小",
+  "@v4AvatarCropZoomOut": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomOut"
+  },
+  "v4SetAutoDownload": "自动下载",
+  "v4StorageUsed": "已用空间",
+  "v4StorageImages": "图片与缩略图",
+  "v4StorageImagesSub": "头像、聊天图片和链接预览封面",
+  "v4StorageDownloads": "附件下载",
+  "v4StorageDownloadsSub": "自动下载的图片和文件",
+  "v4StorageMedia": "语音与视频",
+  "v4StorageMediaSub": "自动下载的语音和视频",
+  "v4StorageStickers": "贴纸",
+  "v4StorageStickersSub": "已缓存的贴纸图片",
+  "v4StorageOther": "其他",
+  "v4StorageOtherSub": "上传时的临时文件",
+  "v4StorageClear": "清除",
+  "v4StorageClearTitle": "清除缓存",
+  "v4StorageClearBody": "清除“{name}”（{size}）？聊天记录不会被删除，需要时会重新下载。",
+  "@v4StorageClearBody": {
+    "description": "v4StorageClearBody",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageClearAll": "清除全部缓存",
+  "v4StorageClearAllBody": "清除全部缓存（{size}）？聊天记录不会被删除，另存为的文件也不受影响，需要时会重新下载。",
+  "@v4StorageClearAllBody": {
+    "description": "v4StorageClearAllBody",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFreed": "已释放 {size}",
+  "@v4StorageFreed": {
+    "description": "v4StorageFreed",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFailed": "清除失败，请重试",
+  "v4StorageClearing": "正在清除…",
+  "v4StorageLoadFailed": "读取缓存占用失败",
+  "v4StorageNote": "仅清除本机缓存，不会删除聊天记录，也不会删除你另存为或下载到下载目录的文件。",
+  "v4AutoDlHint": "收到新消息时，自动下载符合条件的附件到本机缓存。关闭后，点击附件时再下载。",
+  "v4AutoDlImage": "图片",
+  "v4AutoDlVoice": "语音",
+  "v4AutoDlVideo": "视频",
+  "v4AutoDlFile": "文件",
+  "v4AutoDlPrivate": "私聊",
+  "v4AutoDlGroup": "群聊",
+  "v4AutoDlMax": "大小上限",
+  "v4AutoDlMaxValue": "{mb} MB",
+  "@v4AutoDlMaxValue": {
+    "description": "v4AutoDlMaxValue",
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AutoDlNoLimit": "不限制",
+  "v4AutoDlMaxHint": "超过上限的附件不会自动下载，仍可手动点击下载。",
+  "groupreqAccessMemberAddFriends": "允许成员互加好友",
+  "@groupreqAccessMemberAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriends"
+  },
+  "groupreqAccessMemberAddFriendsHint": "关闭后，成员不能在本群内互相发送好友申请",
+  "@groupreqAccessMemberAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriendsHint"
+  },
+  "groupreqAccessRequireAdminAddFriends": "加好友需管理员审批",
+  "@groupreqAccessRequireAdminAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriends"
+  },
+  "groupreqAccessRequireAdminAddFriendsHint": "本群成员之间的好友申请需先经管理员审批",
+  "@groupreqAccessRequireAdminAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriendsHint"
+  },
+  "v4ContactsPasteCard": "粘贴名片链接",
+  "@v4ContactsPasteCard": {
+    "description": "添加好友页：从剪贴板粘贴名片链接按钮"
+  },
+  "v4ContactsPasteCardInvalid": "剪贴板里没有有效的名片链接",
+  "@v4ContactsPasteCardInvalid": {
+    "description": "剪贴板里没有可用的名片链接"
+  },
+  "v4SubTitle": "订阅与兑换",
+  "@v4SubTitle": {
+    "description": "订阅与兑换页标题与设置入口"
+  },
+  "v4SubCurrent": "我的订阅",
+  "@v4SubCurrent": {
+    "description": "我的订阅分节标题"
+  },
+  "v4SubEmpty": "暂无有效订阅",
+  "@v4SubEmpty": {
+    "description": "没有有效订阅"
+  },
+  "v4SubEmptyHint": "兑换码兑换后，套餐会显示在这里。",
+  "@v4SubEmptyHint": {
+    "description": "没有订阅时的说明"
+  },
+  "v4SubPermanent": "长期有效",
+  "@v4SubPermanent": {
+    "description": "长期有效的套餐"
+  },
+  "v4SubExpires": "到期：{date}",
+  "@v4SubExpires": {
+    "description": "套餐到期时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubRedeemSec": "兑换码",
+  "@v4SubRedeemSec": {
+    "description": "兑换码分节标题"
+  },
+  "v4SubCodeHint": "输入兑换码（4–32 位）",
+  "@v4SubCodeHint": {
+    "description": "兑换码输入框占位"
+  },
+  "v4SubRedeem": "兑换",
+  "@v4SubRedeem": {
+    "description": "兑换按钮"
+  },
+  "v4SubOk": "兑换成功：{plan}",
+  "@v4SubOk": {
+    "description": "兑换成功",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkUntil": "兑换成功：{plan}，有效期至 {date}",
+  "@v4SubOkUntil": {
+    "description": "兑换成功并给出到期时间",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkPermanent": "兑换成功：{plan}（长期有效）",
+  "@v4SubOkPermanent": {
+    "description": "兑换成功且长期有效",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotFound": "兑换码不存在。",
+  "@v4SubErrNotFound": {
+    "description": "兑换码不存在"
+  },
+  "v4SubErrNotStarted": "兑换码还没到开始时间（{date}）。",
+  "@v4SubErrNotStarted": {
+    "description": "兑换码未到开始时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotStartedNoDate": "兑换码还没到开始时间。",
+  "@v4SubErrNotStartedNoDate": {
+    "description": "兑换码未到开始时间（没有给出时间）"
+  },
+  "v4SubErrRedeemed": "本账号已兑换过该码。",
+  "@v4SubErrRedeemed": {
+    "description": "本账号已兑换过"
+  },
+  "v4SubErrPermanent": "你已长期拥有该套餐。",
+  "@v4SubErrPermanent": {
+    "description": "已长期拥有该套餐"
+  },
+  "v4SubErrPlan": "该套餐暂不可用。",
+  "@v4SubErrPlan": {
+    "description": "套餐不可用"
+  },
+  "v4SubErrExpired": "兑换码已过期。",
+  "@v4SubErrExpired": {
+    "description": "兑换码已过期"
+  },
+  "v4SubErrExhausted": "兑换码次数已用完。",
+  "@v4SubErrExhausted": {
+    "description": "兑换码次数已用完"
+  },
+  "v4SubErrVoided": "兑换码已作废。",
+  "@v4SubErrVoided": {
+    "description": "兑换码已作废"
+  },
+  "v4SubErrRate": "尝试太频繁，请 {seconds} 秒后再试。",
+  "@v4SubErrRate": {
+    "description": "兑换太频繁",
+    "placeholders": {
+      "seconds": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4SubErrRateNoWait": "尝试太频繁，请稍后再试。",
+  "@v4SubErrRateNoWait": {
+    "description": "兑换太频繁（没有等待时间）"
+  },
+  "v4SubErrFormat": "兑换码格式不对（4–32 位字母或数字）。",
+  "@v4SubErrFormat": {
+    "description": "兑换码格式不对"
+  },
+  "v4SubErrUnavailable": "当前服务器还不支持兑换码。",
+  "@v4SubErrUnavailable": {
+    "description": "服务端还没有兑换功能"
+  },
+  "v4SubErrUncertain": "请求没有完成，结果不确定，请看“我的订阅”是否已更新。",
+  "@v4SubErrUncertain": {
+    "description": "结果不确定"
+  },
+  "v4SubErrGeneric": "兑换失败，请稍后再试。",
+  "@v4SubErrGeneric": {
+    "description": "兑换失败的通用提示"
+  },
+  "v4ChatTypingStatus": "正在输入…",
+  "@v4ChatTypingStatus": {
+    "description": "会话头部副标题：对方正在输入"
+  },
+  "v4ChatTypingNamed": "{names} 正在输入…",
+  "@v4ChatTypingNamed": {
+    "description": "会话头部副标题与会话列表：群聊里有人正在输入（names 为最多 2 个名字，超出加 +N）",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "v4PrivacyTypingStatus": "正在输入",
+  "@v4PrivacyTypingStatus": {
+    "description": "隐私设置：向对方显示“正在输入”的开关标题"
+  },
+  "v4PrivacyTypingStatusHint": "允许好友查看输入状态",
+  "@v4PrivacyTypingStatusHint": {
+    "description": "隐私设置：向对方显示“正在输入”的开关说明"
+  },
+  "v4GrpApproveAllResult": "已同意 {ok} 条，失败 {fail} 条",
+  "@v4GrpApproveAllResult": {
+    "description": "桌面端（022 T041）：全部同意结束后的汇总提示",
+    "placeholders": {
+      "ok": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "fail": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FwdRecent": "最近聊天",
+  "@v4FwdRecent": {
+    "description": "桌面端（022 T030）：转发目标弹窗“最近聊天”分组标题"
+  },
+  "v4E2eeQuoteUnsupported": "E2EE 引用消息将在后续版本支持",
+  "@v4E2eeQuoteUnsupported": {
+    "description": "桌面端（022 T030）：加密会话暂不支持引用回复的提示"
+  },
+  "v4AttachPhotosTitle": "照片与视频",
+  "@v4AttachPhotosTitle": {
+    "description": "桌面端（022 T032）：待发送托盘标题（全是图片或视频）"
+  },
+  "v4AttachFilesTitle": "发送文件",
+  "@v4AttachFilesTitle": {
+    "description": "桌面端（022 T032）：待发送托盘标题（含文件）"
+  },
+  "v4AttachSaveAs": "另存为…",
+  "@v4AttachSaveAs": {
+    "description": "桌面端（022 T032）：附件消息菜单“另存为…”"
+  },
+  "v4AttachDropImageSub": "作为照片或视频发送（压缩）",
+  "@v4AttachDropImageSub": {
+    "description": "桌面端（022 T032）：拖放区“图片”副标题"
+  },
+  "v4AttachDropFileSub": "以文件发送（保留原画质）",
+  "@v4AttachDropFileSub": {
+    "description": "桌面端（022 T032）：拖放区“文件”副标题"
+  },
+  "v4AttachMediaPackMissing": "播放需要 Windows 媒体功能包，请安装后重试",
+  "@v4AttachMediaPackMissing": {
+    "description": "桌面端（022 T032）：Windows N 版缺媒体功能包，无法播放"
+  },
+  "groupBansTitle": "封禁名单",
+  "groupBansEntryHint": "查看被封禁的成员并解除封禁",
+  "groupBansHint": "被封禁的成员在到期前无法再次加入本群。解除封禁后，对方可以重新加入。",
+  "groupBansLoading": "正在加载封禁名单…",
+  "groupBansLoadFailed": "封禁名单加载失败",
+  "groupBansLoadingMore": "正在加载更多…",
+  "groupBansMoreFailed": "加载更多失败，点击重试",
+  "groupBansEmpty": "没有被封禁的成员",
+  "groupBansEmptyBody": "被封禁的成员会显示在这里。",
+  "groupBansReason": "原因：{reason}",
+  "@groupBansReason": {
+    "description": "groupBansReason",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "groupBansNoReason": "未填写原因",
+  "groupBansBy": "{name} 于 {time} 封禁",
+  "@groupBansBy": {
+    "description": "groupBansBy",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupBansAt": "封禁于 {time}",
+  "@groupBansAt": {
+    "description": "groupBansAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupBansPermanent": "永久",
+  "groupBansUntil": "{time} 到期",
+  "@groupBansUntil": {
+    "description": "groupBansUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupBansUnban": "解除封禁",
+  "groupBansUnbanTitle": "解除对 {name} 的封禁？",
+  "@groupBansUnbanTitle": {
+    "description": "groupBansUnbanTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupBansUnbanBody": "解除后对方可以再次加入本群，但不会自动回到群里。",
+  "groupBansUnbanToast": "已解除对 {name} 的封禁",
+  "@groupBansUnbanToast": {
+    "description": "groupBansUnbanToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpAddReadded": "其中 {count} 人曾被移出",
+  "@v4GrpAddReadded": {
+    "description": "v4 群组：添加成员时其中曾被移出的人数提示",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4NewLoginWindow": "新建登录窗口",
+  "@v4NewLoginWindow": {
+    "description": "应用菜单：新开一个独立进程进入全新登录态"
+  },
+  "diagReqTitle": "诊断日志上报请求",
+  "@diagReqTitle": {
+    "description": "管理后台诊断日志上报确认弹窗标题"
+  },
+  "diagReqBody": "技术支持请求上传最近 {days} 天的脱敏诊断日志，用于排查问题。日志不含消息正文、密码、验证码、令牌、手机号或邮箱。",
+  "@diagReqBody": {
+    "description": "管理后台诊断日志上报确认弹窗正文",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "diagReqReason": "原因：{reason}",
+  "@diagReqReason": {
+    "description": "管理后台诊断日志上报原因说明",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "diagReqConfirm": "同意上传",
+  "@diagReqConfirm": {
+    "description": "同意上传诊断日志"
+  },
+  "diagReqDecline": "暂不",
+  "@diagReqDecline": {
+    "description": "拒绝上传诊断日志"
+  },
+  "diagReqUploading": "上传中…",
+  "@diagReqUploading": {
+    "description": "正在上传诊断日志"
+  }
+}

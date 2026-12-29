@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">登入已過期</string>
+    <string name="auth_session_expired_body">請重新登入。</string>
+    <string name="auth_session_revoked_title">登入已失效</string>
+    <string name="auth_session_revoked_body">帳號可能已在其他裝置登入，或本裝置已被移除。請重新登入。</string>
+    <string name="auth_account_banned_title">帳號已被封鎖</string>
+    <string name="auth_account_banned_session_body">已登出。如有疑問請聯絡管理員。</string>
+    <string name="auth_account_banned_login_body">無法登入。如有疑問請聯絡管理員。</string>
+    <string name="auth_account_deleted_title">帳號已刪除</string>
+    <string name="auth_account_deleted_session_body">此帳號不存在或已被刪除，已登出。</string>
+    <string name="auth_notice_format">%1$s：%2$s</string>
+    <string name="auth_account_deleted_login_title">此帳號不存在或已被刪除</string>
+    <string name="auth_account_deleted_login_body">請確認帳號是否正確，或使用其他帳號登入。</string>
+    <string name="v4_chat_group_removed_composer">你已不在此群組中，無法傳送訊息</string>
+    <string name="v4_chat_group_global_mute_composer">全員禁言中，僅群主和管理員可以發言</string>
+</resources>

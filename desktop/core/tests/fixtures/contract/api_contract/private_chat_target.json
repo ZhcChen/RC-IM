@@ -1,0 +1,9 @@
+{
+  "friend_avatar": "http://external-mock:19080/mock-bucket/avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+  "friend_avatar_object_key": "avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+  "friend_id": "00000000-0000-4000-8000-000000000006",
+  "friend_name": "Bob",
+  "room_id": "00000000-0000-4000-8000-000000000008",
+  "room_name": "Bob",
+  "room_type": "private"
+}

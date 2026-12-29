@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">Verbindungstest</string>
+    <string name="v4_t052_netdiag_probe_hint">Sendet eine Statusabfrage an den Server, um zu prüfen, ob er über dieses Netzwerk erreichbar ist.</string>
+    <string name="v4_t052_netdiag_probe_action">Serververbindung prüfen</string>
+    <string name="v4_t052_netdiag_probe_running">Wird geprüft…</string>
+    <string name="v4_t052_netdiag_probe_ok">Server erreichbar · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">Server antwortete mit HTTP %1$d · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">Server nicht erreichbar: %1$s</string>
+    <string name="v4_t052_attach_image_as_file">Bild als Datei senden</string>
+    <string name="v4_t052_media_copy_image">Bild kopieren</string>
+    <string name="v4_t052_media_image_copied">Bild kopiert</string>
+    <string name="v4_t052_media_delete_title">Diese Nachricht löschen?</string>
+    <string name="v4_t052_media_delete_text">Sie wird von all deinen Geräten entfernt. Andere im Chat sind nicht betroffen.</string>
+    <string name="v4_t052_chat_empty_greet_text">Sende eine Nachricht oder tippe oben auf den Gruß, um loszulegen.</string>
+    <string name="v4_t052_banner_notify_title">Mitteilungen sind aus</string>
+    <string name="v4_t052_banner_notify_text">Schalte sie ein, um neue Nachrichten rechtzeitig zu erhalten.</string>
+    <string name="v4_t052_banner_close">Schließen</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="one">%1$d Mitglied</item>
+        <item quantity="other">%1$d Mitglieder</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="one">%1$d Mitglied anzeigen</item>
+        <item quantity="other">Alle %1$d Mitglieder anzeigen</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="one">%1$d Nachricht gelöscht</item>
+        <item quantity="other">%1$d Nachrichten gelöscht</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="one">%1$d Nachricht zurückgezogen</item>
+        <item quantity="other">%1$d Nachrichten zurückgezogen</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="one">%1$d Nachricht löschen?</item>
+        <item quantity="other">%1$d Nachrichten löschen?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="one">%1$d Nachricht zurückziehen?</item>
+        <item quantity="other">%1$d Nachrichten zurückziehen?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="one">%1$d Chat löschen?</item>
+        <item quantity="other">%1$d Chats löschen?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="one">An %1$d Chat weitergeleitet</item>
+        <item quantity="other">An %1$d Chats weitergeleitet</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="one">%1$d Kontakt</item>
+        <item quantity="other">%1$d Kontakte</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="one">%1$d angeheftete Nachricht</item>
+        <item quantity="other">%1$d angeheftete Nachrichten</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="one">%1$d Chat</item>
+        <item quantity="other">%1$d Chats</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="one">%1$d Nachricht konnte nicht gelöscht werden</item>
+        <item quantity="other">%1$d Nachrichten konnten nicht gelöscht werden</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="one">%1$d Nachricht konnte nicht zurückgezogen werden</item>
+        <item quantity="other">%1$d Nachrichten konnten nicht zurückgezogen werden</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="one">%1$d Nachricht zu Favoriten hinzugefügt</item>
+        <item quantity="other">%1$d Nachrichten zu Favoriten hinzugefügt</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="one">%1$d Nachricht konnte nicht zu Favoriten hinzugefügt werden</item>
+        <item quantity="other">%1$d Nachrichten konnten nicht zu Favoriten hinzugefügt werden</item>
+    </plurals>
+</resources>

@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "用於把語音訊息轉成文字。僅在裝置上離線辨識語音，不會上傳。";
+"NSMicrophoneUsageDescription" = "用於錄製並傳送語音訊息。";
+"NSCameraUsageDescription" = "用於掃描 QR 碼（新增好友、加入群組、確認登入），以及在聊天中拍照或錄影。";
+"NSPhotoLibraryAddUsageDescription" = "用於將聊天中的圖片和影片儲存到系統相簿。";
+"NSPhotoLibraryUsageDescription" = "用於從相簿選擇圖片和影片傳送給聯絡人。";

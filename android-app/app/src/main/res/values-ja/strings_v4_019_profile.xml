@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">通知をミュート</string>
+    <string name="v4_019p_mute_1h">1時間ミュート</string>
+    <string name="v4_019p_mute_8h">8時間ミュート</string>
+    <string name="v4_019p_mute_1d">1日ミュート</string>
+    <string name="v4_019p_mute_7d">7日間ミュート</string>
+    <string name="v4_019p_mute_forever">ずっとミュート</string>
+    <string name="v4_019p_muted_until">%1$s までミュート</string>
+    <string name="v4_019p_toast_muted">通知をミュートしました</string>
+    <string name="v4_019p_toast_unmuted">ミュートを解除しました</string>
+    <string name="v4_019p_mute_failed">通知設定を更新できませんでした</string>
+    <string name="v4_019p_translate_title">自動翻訳</string>
+    <string name="v4_019p_translate_follow">アカウント設定に従う</string>
+    <string name="v4_019p_translate_on">オン</string>
+    <string name="v4_019p_translate_off">オフ</string>
+    <string name="v4_019p_translate_peer_lang">相手の言語</string>
+    <string name="v4_019p_lang_auto">自動検出</string>
+    <string name="v4_019p_lang_zh">中国語</string>
+    <string name="v4_019p_lang_en">英語</string>
+    <string name="v4_019p_lang_es">スペイン語</string>
+    <string name="v4_019p_translate_saved">翻訳設定を保存しました</string>
+    <string name="v4_019p_translate_failed">翻訳設定を保存できませんでした</string>
+    <string name="v4_019p_tab_media">メディア</string>
+    <string name="v4_019p_tab_files">ファイル</string>
+    <string name="v4_019p_tab_links">リンク</string>
+    <string name="v4_019p_tab_voice">音声</string>
+    <string name="v4_019p_empty_media">メディアはまだありません</string>
+    <string name="v4_019p_empty_files">ファイルはまだありません</string>
+    <string name="v4_019p_empty_links">リンクはまだありません</string>
+    <string name="v4_019p_empty_voice">音声メッセージはまだありません</string>
+    <string name="v4_019p_local_only_note">この端末にダウンロード済みの内容のみ表示しています</string>
+    <string name="v4_019p_load_more">さらに読み込む</string>
+    <string name="v4_019p_voice_message">音声メッセージ</string>
+    <string name="v4_019p_open_failed">この項目を開けませんでした</string>
+    <string name="v4_019p_downloading">ダウンロード中…</string>
+    <string name="v4_019p_bio_label">自己紹介</string>
+    <string name="v4_019p_bio_placeholder">自己紹介を書いてみましょう</string>
+    <string name="v4_019p_bio_remaining">残り %1$d 文字</string>
+    <string name="v4_019p_bio_too_long">自己紹介は %1$d 文字までです</string>
+    <string name="v4_019p_qr_reset">QRコードをリセット</string>
+    <string name="v4_019p_qr_reset_title">QRコードをリセットしますか？</string>
+    <string name="v4_019p_qr_reset_text">現在のQRコードとリンクはすぐに無効になります。追加してもらうには新しいコードが必要です。</string>
+    <string name="v4_019p_qr_reset_confirm">リセット</string>
+    <string name="v4_019p_qr_reset_done">QRコードをリセットしました</string>
+    <string name="v4_019p_qr_reset_failed">QRコードをリセットできませんでした</string>
+    <string name="v4_019p_qr_expired">このQRコードは無効です</string>
+    <string name="v4_019p_qr_loading">QRコードを読み込み中…</string>
+    <string name="v4_019p_report_include_recent">直近20件のメッセージを添付</string>
+    <string name="v4_019p_report_include_recent_note">審査担当者が状況を把握しやすくなります。スクリーンショットは任意になります。</string>
+    <string name="v4_019p_report_no_common_chat">この相手とのチャットがないため、メッセージを添付できません。スクリーンショットを1枚以上追加してください。</string>
+    <string name="v4_019p_report_context_forbidden">このチャットのメッセージは通報に添付できません。</string>
+    <string name="v4_019p_report_screenshots_optional">直近20件のメッセージを添付する場合は任意</string>
+</resources>

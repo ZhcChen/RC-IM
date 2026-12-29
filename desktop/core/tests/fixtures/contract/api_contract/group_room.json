@@ -1,0 +1,15 @@
+{
+  "room": {
+    "avatar_object_key": "rooms/00000000-0000-4000-8000-000000000004/20261105000000_roomavatar.png",
+    "avatar_url": "http://external-mock:19080/mock-bucket/rooms/00000000-0000-4000-8000-000000000004/20261105000000_roomavatar.png",
+    "created_at": "2026-01-01T00:00:06Z",
+    "deleted_at": null,
+    "description": "用于契约夹具",
+    "id": "00000000-0000-4000-8000-000000000004",
+    "name": "契约测试群",
+    "owner_id": "00000000-0000-4000-8000-000000000002",
+    "room_type": "group",
+    "updated_at": "2026-01-01T00:00:06Z"
+  },
+  "success": true
+}

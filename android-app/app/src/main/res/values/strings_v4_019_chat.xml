@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019 消息与隐私补齐（Android）：删除 / 撤回拆分、删除聊天、保留原文标注、对方已注销。键名前缀 v4_019c_。 -->
+<resources>
+    <string name="v4_019c_delete_message_title">Delete message?</string>
+    <string name="v4_019c_delete_messages_title">Delete %1$d messages?</string>
+    <string name="v4_019c_delete_message_body">They will be removed only from your devices. Others can still see them.</string>
+    <string name="v4_019c_delete_for_peer">Also delete for %1$s</string>
+    <string name="v4_019c_recall">Recall</string>
+    <string name="v4_019c_recall_title">Recall message?</string>
+    <string name="v4_019c_recall_many_title">Recall %1$d messages?</string>
+    <string name="v4_019c_recall_body">Recalled messages disappear for everyone in the chat.</string>
+    <string name="v4_019c_recalled_count">%1$d messages recalled</string>
+    <string name="v4_019c_recall_partial">%1$d messages couldn\'t be recalled</string>
+    <string name="v4_019c_recall_failed">Couldn\'t recall the message</string>
+    <string name="v4_019c_delete_failed">Couldn\'t delete the message</string>
+    <string name="v4_019c_delete_chat_text">All messages with “%1$s” will be deleted from your devices and the chat removed from your list.</string>
+    <string name="v4_019c_delete_chats_text">Messages in the selected chats will be deleted from your devices. You\'ll leave the selected groups.</string>
+    <string name="v4_019c_delete_chat_leave_text">You\'ll leave “%1$s” and its messages will be deleted from your devices.</string>
+    <string name="v4_019c_retained_recalled">Recalled</string>
+    <string name="v4_019c_retained_peer_deleted">Chat deleted by the other person</string>
+    <string name="v4_019c_retained_peer_cleared">Chat history cleared by the other person</string>
+    <string name="v4_019c_peer_removed_you">The other person removed you</string>
+    <string name="v4_019c_name_account_deleted">%1$s (deleted)</string>
+    <string name="v4_019c_account_deleted_tag">Deleted</string>
+    <string name="v4_019c_peer_account_deleted">This account has been deleted</string>
+    <string name="v4_019c_peer_account_deleted_send">This account has been deleted. You can\'t send messages.</string>
+</resources>

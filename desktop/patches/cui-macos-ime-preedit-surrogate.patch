@@ -1,0 +1,12 @@
+--- a/src/platform/cui_app_cocoa.m
++++ b/src/platform/cui_app_cocoa.m
+@@ -208,6 +208,9 @@
+     /* chatly: hand the composing text to the UI so an app-drawn editor can show it inline;
+      * the caret is the selected range's location, converted from UTF-16 units to UTF-8 bytes */
+     NSUInteger at = a.location == NSNotFound ? str.length : MIN(a.location, str.length);
++    /* chatly: never cut a surrogate pair (or another composed sequence) in half: the cut half has no
++     * UTF-8 form, UTF8String returns NULL and the caret would jump to the start */
++    if (at > 0 && at < str.length) at = [str rangeOfComposedCharacterSequenceAtIndex:at].location;
+     const char *pre = str.UTF8String;
+     const char *head = [str substringToIndex:at].UTF8String;
+     cui_input_preedit(self.app->ui, pre ? pre : "", head ? (int)strlen(head) : 0);

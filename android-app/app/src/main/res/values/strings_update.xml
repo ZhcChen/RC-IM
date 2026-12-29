@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">Downloading update %1$d%%</string>
+  <string name="update_banner_ready">Version %1$s is ready to install</string>
+  <string name="update_banner_failed">Update failed</string>
+  <string name="update_action_install">Install now</string>
+  <string name="update_action_update">Update</string>
+  <string name="update_action_later">Later</string>
+  <string name="update_action_retry">Retry</string>
+  <string name="update_installing">Installing…</string>
+  <string name="update_awaiting_permission">Allow this app to install packages in system settings, then return here to continue.</string>
+  <string name="update_forced_title">Update required</string>
+  <string name="update_forced_body">This version is no longer supported. Please update to continue using the app.</string>
+  <string name="update_auto_download">Download updates automatically</string>
+  <string name="update_auto_download_desc">Download new versions as soon as they are found</string>
+  <string name="update_release_notes">What\'s new</string>
+  <string name="update_downloaded_verified">Downloaded and verified</string>
+  <string name="update_failure_network">Network error. Check your connection and try again.</string>
+  <string name="update_failure_no_package">The update package is missing. Please try again.</string>
+  <string name="update_failure_missing_checksum">This release has no integrity checksum. Please contact the administrator.</string>
+  <string name="update_failure_size_mismatch">The downloaded file size does not match. Please try again.</string>
+  <string name="update_failure_checksum_mismatch">The downloaded file failed the integrity check and was deleted. Please try again.</string>
+  <string name="update_failure_storage">Cannot save the update. Check the available storage.</string>
+  <string name="update_failure_install_permission">Installing apps from Chatly is not allowed. Enable it in system settings and try again.</string>
+  <string name="update_failure_install_failed">Could not open the system installer. Please try again.</string>
+  <string name="update_action_open_store">Update on Google Play</string>
+  <string name="update_failure_store_unavailable">Google Play is unavailable on this device. Open Google Play and update Chatly manually.</string>
+  <string name="update_distribution_google_play">Google Play version</string>
+</resources>

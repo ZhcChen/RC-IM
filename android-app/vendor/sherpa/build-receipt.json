@@ -1,0 +1,81 @@
+{
+  "version": "v1.13.5",
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "ndk": "28.2.13676358",
+  "cmake": "3.22.1-g37088a8",
+  "sourceHash": "99f520db7364a06be0c174a385d03f9ccdbfe08f61146055229e4a990e285262",
+  "sourceCommit": "3dc7c569f31ca2cd4a20ed6f7db780327e6714c5",
+  "runtimeHash": "defade26209f72cf4fa9769b18052c842833d6bef12924595d26f03b995548ca",
+  "kotlinReferenceAarHash": "6419cd8bc983e0c4fab06067f0fe0313fdc0f7103818ac1e7a08d50787b7a82b",
+  "aarHash": "73492c37befe4f4f585a8962755684a4a3b12c3afc1257f638068399201aad32",
+  "verifiedAbis": [
+    {
+      "abi": "arm64-v8a",
+      "tts": false,
+      "diarization": false,
+      "websocket": false,
+      "binary": false,
+      "cApi": false,
+      "eigenMpl2Only": true,
+      "cacheFlagsVerified": true,
+      "elfMachineVerified": true,
+      "neededAllowlistVerified": true,
+      "loadAlignment": "0x4000",
+      "forbiddenComponentsAbsent": true
+    },
+    {
+      "abi": "armeabi-v7a",
+      "tts": false,
+      "diarization": false,
+      "websocket": false,
+      "binary": false,
+      "cApi": false,
+      "eigenMpl2Only": true,
+      "cacheFlagsVerified": true,
+      "elfMachineVerified": true,
+      "neededAllowlistVerified": true,
+      "loadAlignment": "0x4000",
+      "forbiddenComponentsAbsent": true
+    },
+    {
+      "abi": "x86",
+      "tts": false,
+      "diarization": false,
+      "websocket": false,
+      "binary": false,
+      "cApi": false,
+      "eigenMpl2Only": true,
+      "cacheFlagsVerified": true,
+      "elfMachineVerified": true,
+      "neededAllowlistVerified": true,
+      "loadAlignment": "0x4000",
+      "forbiddenComponentsAbsent": true
+    },
+    {
+      "abi": "x86_64",
+      "tts": false,
+      "diarization": false,
+      "websocket": false,
+      "binary": false,
+      "cApi": false,
+      "eigenMpl2Only": true,
+      "cacheFlagsVerified": true,
+      "elfMachineVerified": true,
+      "neededAllowlistVerified": true,
+      "loadAlignment": "0x4000",
+      "forbiddenComponentsAbsent": true
+    }
+  ],
+  "tts": false,
+  "diarization": false,
+  "websocket": false,
+  "binary": false,
+  "cApi": false,
+  "eigenMpl2Only": true,
+  "realTranscriptionAcceptance": "pending"
+}

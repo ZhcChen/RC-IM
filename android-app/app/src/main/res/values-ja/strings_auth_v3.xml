@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">パスワードを忘れた場合</string>
+  <string name="auth_forgot_password_description">アカウントを復旧</string>
+  <string name="auth_reset_notice_title">管理者にご連絡ください</string>
+  <string name="auth_reset_notice_body">所属組織の管理者が本人確認のうえ、アカウントの復旧を行います。</string>
+  <string name="auth_reset_notice_warning">パスワードやログイン認証コードを他人に教えないでください。ここではSMSによる自己リセットは提供していません。</string>
+  <string name="auth_view_reset_help">復旧の案内を見る</string>
+  <string name="auth_terms_prompt_title">先にお読みいただき同意してください</string>
+  <string name="auth_terms_prompt_body">利用規約とプライバシーポリシーをお読みのうえ、チェックを入れてから進んでください。</string>
+  <string name="auth_terms_prompt_confirm">チェックに戻る</string>
+  <string name="auth_password_hint">パスワードは6文字以上で入力してください。</string>
+  <string name="auth_password_login">パスワードでログイン</string>
+  <string name="qr_confirm_reject_caption">拒否はこの端末での確認を止めるだけです。デスクトップのリクエストは期限切れまで待機し続けます。</string>
+</resources>

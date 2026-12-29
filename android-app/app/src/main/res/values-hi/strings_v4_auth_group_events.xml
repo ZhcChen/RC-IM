@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">सत्र समाप्त हो गया</string>
+    <string name="auth_session_expired_body">कृपया फिर से साइन इन करें।</string>
+    <string name="auth_session_revoked_title">सत्र अब मान्य नहीं है</string>
+    <string name="auth_session_revoked_body">हो सकता है आपके खाते में किसी दूसरे डिवाइस पर साइन इन किया गया हो, या यह डिवाइस हटा दिया गया हो। कृपया फिर से साइन इन करें।</string>
+    <string name="auth_account_banned_title">खाता प्रतिबंधित है</string>
+    <string name="auth_account_banned_session_body">आपको साइन आउट कर दिया गया है। कोई प्रश्न हो तो व्यवस्थापक से संपर्क करें।</string>
+    <string name="auth_account_banned_login_body">आप साइन इन नहीं कर सकते। कोई प्रश्न हो तो व्यवस्थापक से संपर्क करें।</string>
+    <string name="auth_account_deleted_title">खाता हटा दिया गया</string>
+    <string name="auth_account_deleted_session_body">यह खाता मौजूद नहीं है या हटा दिया गया है। आपको साइन आउट कर दिया गया है।</string>
+    <string name="auth_notice_format">%1$s। %2$s</string>
+    <string name="auth_account_deleted_login_title">यह खाता मौजूद नहीं है या हटा दिया गया है</string>
+    <string name="auth_account_deleted_login_body">खाते का नाम जाँचें या किसी दूसरे खाते से लॉग इन करें।</string>
+    <string name="v4_chat_group_removed_composer">आप अब इस समूह के सदस्य नहीं हैं और संदेश नहीं भेज सकते।</string>
+    <string name="v4_chat_group_global_mute_composer">सभी सदस्य म्यूट हैं। केवल मालिक और व्यवस्थापक संदेश भेज सकते हैं।</string>
+</resources>

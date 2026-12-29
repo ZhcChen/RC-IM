@@ -1,0 +1,26 @@
+[
+  {
+    "joined_at": "2026-01-01T00:00:07Z",
+    "nickname": "Alice",
+    "role": "owner",
+    "user_id": "00000000-0000-4000-8000-000000000002",
+    "username": "alice_user"
+  },
+  {
+    "avatar_object_key": "avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+    "avatar_url": "http://external-mock:19080/mock-bucket/avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+    "joined_at": "2026-01-01T00:00:08Z",
+    "nickname": "Bob",
+    "role": "member",
+    "user_id": "00000000-0000-4000-8000-000000000006",
+    "username": "bob_user"
+  },
+  {
+    "avatar_object_key": "avatars/00000000-0000-4000-8000-000000000011/20261105000000_carolavatar.png",
+    "joined_at": "2026-01-01T00:00:09Z",
+    "nickname": "Carol",
+    "role": "member",
+    "user_id": "00000000-0000-4000-8000-000000000011",
+    "username": "carol_user"
+  }
+]

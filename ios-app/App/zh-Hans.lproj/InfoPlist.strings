@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "用于把语音消息转成文字。仅在设备上离线识别语音，不会上传。";
+"NSMicrophoneUsageDescription" = "用于录制并发送语音消息。";
+"NSCameraUsageDescription" = "用于扫描二维码（添加好友、加入群聊、确认登录），以及在聊天中拍照或录像。";
+"NSPhotoLibraryAddUsageDescription" = "用于将聊天中的图片和视频保存到系统相册。";
+"NSPhotoLibraryUsageDescription" = "用于从相册选择图片和视频发送给联系人。";

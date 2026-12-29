@@ -1,0 +1,10 @@
+{
+  "avatar_object_key": "avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+  "avatar_url": "http://external-mock:19080/mock-bucket/avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+  "email": "<redacted-email>",
+  "id": "00000000-0000-4000-8000-000000000006",
+  "nickname": "Bob",
+  "signature": "Bob 的个性签名",
+  "status": "active",
+  "username": "bob_user"
+}

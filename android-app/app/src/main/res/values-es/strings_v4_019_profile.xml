@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">Silenciar notificaciones</string>
+    <string name="v4_019p_mute_1h">Silenciar 1 hora</string>
+    <string name="v4_019p_mute_8h">Silenciar 8 horas</string>
+    <string name="v4_019p_mute_1d">Silenciar 1 día</string>
+    <string name="v4_019p_mute_7d">Silenciar 7 días</string>
+    <string name="v4_019p_mute_forever">Silenciar siempre</string>
+    <string name="v4_019p_muted_until">Silenciado hasta %1$s</string>
+    <string name="v4_019p_toast_muted">Notificaciones silenciadas</string>
+    <string name="v4_019p_toast_unmuted">Notificaciones activadas</string>
+    <string name="v4_019p_mute_failed">No se pudieron actualizar las notificaciones</string>
+    <string name="v4_019p_translate_title">Traducción automática</string>
+    <string name="v4_019p_translate_follow">Según la cuenta</string>
+    <string name="v4_019p_translate_on">Activada</string>
+    <string name="v4_019p_translate_off">Desactivada</string>
+    <string name="v4_019p_translate_peer_lang">Idioma del contacto</string>
+    <string name="v4_019p_lang_auto">Detectar automáticamente</string>
+    <string name="v4_019p_lang_zh">Chino</string>
+    <string name="v4_019p_lang_en">Inglés</string>
+    <string name="v4_019p_lang_es">Español</string>
+    <string name="v4_019p_translate_saved">Configuración de traducción guardada</string>
+    <string name="v4_019p_translate_failed">No se pudo guardar la configuración de traducción</string>
+    <string name="v4_019p_tab_media">Multimedia</string>
+    <string name="v4_019p_tab_files">Archivos</string>
+    <string name="v4_019p_tab_links">Enlaces</string>
+    <string name="v4_019p_tab_voice">Voz</string>
+    <string name="v4_019p_empty_media">Aún no hay multimedia</string>
+    <string name="v4_019p_empty_files">Aún no hay archivos</string>
+    <string name="v4_019p_empty_links">Aún no hay enlaces</string>
+    <string name="v4_019p_empty_voice">Aún no hay mensajes de voz</string>
+    <string name="v4_019p_local_only_note">Solo se muestra el contenido descargado en este dispositivo</string>
+    <string name="v4_019p_load_more">Cargar más</string>
+    <string name="v4_019p_voice_message">Mensaje de voz</string>
+    <string name="v4_019p_open_failed">No se pudo abrir este elemento</string>
+    <string name="v4_019p_downloading">Descargando…</string>
+    <string name="v4_019p_bio_label">Biografía</string>
+    <string name="v4_019p_bio_placeholder">Cuenta algo sobre ti</string>
+    <string name="v4_019p_bio_remaining">Quedan %1$d caracteres</string>
+    <string name="v4_019p_bio_too_long">La biografía puede tener hasta %1$d caracteres</string>
+    <string name="v4_019p_qr_reset">Restablecer código QR</string>
+    <string name="v4_019p_qr_reset_title">¿Restablecer tu código QR?</string>
+    <string name="v4_019p_qr_reset_text">Tu código QR y enlace actuales dejarán de funcionar de inmediato. Para agregarte necesitarán el código nuevo.</string>
+    <string name="v4_019p_qr_reset_confirm">Restablecer</string>
+    <string name="v4_019p_qr_reset_done">Código QR restablecido</string>
+    <string name="v4_019p_qr_reset_failed">No se pudo restablecer el código QR</string>
+    <string name="v4_019p_qr_expired">Este código QR ya no es válido</string>
+    <string name="v4_019p_qr_loading">Cargando código QR…</string>
+    <string name="v4_019p_report_include_recent">Adjuntar los últimos 20 mensajes</string>
+    <string name="v4_019p_report_include_recent_note">Ayuda al equipo de revisión a entender el contexto. Las capturas pasan a ser opcionales.</string>
+    <string name="v4_019p_report_no_common_chat">No tienes un chat con esta persona, así que no se pueden adjuntar mensajes. Agrega al menos una captura.</string>
+    <string name="v4_019p_report_context_forbidden">No se pueden adjuntar al reporte los mensajes de este chat.</string>
+    <string name="v4_019p_report_screenshots_optional">Opcional si adjuntas los últimos 20 mensajes</string>
+</resources>

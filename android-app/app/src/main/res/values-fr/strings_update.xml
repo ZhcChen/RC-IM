@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">Téléchargement de la mise à jour %1$d%%</string>
+  <string name="update_banner_ready">La version %1$s est prête à être installée</string>
+  <string name="update_banner_failed">Échec de la mise à jour</string>
+  <string name="update_action_install">Installer maintenant</string>
+  <string name="update_action_update">Mettre à jour</string>
+  <string name="update_action_later">Plus tard</string>
+  <string name="update_action_retry">Réessayer</string>
+  <string name="update_installing">Installation…</string>
+  <string name="update_awaiting_permission">Autorisez cette application à installer des applications dans les réglages du système, puis revenez ici.</string>
+  <string name="update_forced_title">Mise à jour requise</string>
+  <string name="update_forced_body">Cette version n’est plus prise en charge. Mettez à jour pour continuer à utiliser l’application.</string>
+  <string name="update_auto_download">Télécharger les mises à jour automatiquement</string>
+  <string name="update_auto_download_desc">Télécharger les nouvelles versions dès qu’elles sont détectées</string>
+  <string name="update_release_notes">Nouveautés</string>
+  <string name="update_downloaded_verified">Téléchargé et vérifié</string>
+  <string name="update_failure_network">Erreur réseau. Vérifiez votre connexion et réessayez.</string>
+  <string name="update_failure_no_package">Le paquet de mise à jour est introuvable. Veuillez réessayer.</string>
+  <string name="update_failure_missing_checksum">Cette version n’a pas de somme de contrôle. Contactez l’administrateur.</string>
+  <string name="update_failure_size_mismatch">La taille du fichier téléchargé ne correspond pas. Veuillez réessayer.</string>
+  <string name="update_failure_checksum_mismatch">Le fichier téléchargé a échoué au contrôle d’intégrité et a été supprimé. Veuillez réessayer.</string>
+  <string name="update_failure_storage">Impossible d’enregistrer la mise à jour. Vérifiez l’espace de stockage.</string>
+  <string name="update_failure_install_permission">L’installation d’applications depuis Chatly n’est pas autorisée. Activez-la dans les réglages et réessayez.</string>
+  <string name="update_failure_install_failed">Impossible d’ouvrir l’installateur du système. Veuillez réessayer.</string>
+  <string name="update_action_open_store">Mettre à jour sur Google Play</string>
+  <string name="update_failure_store_unavailable">Google Play n’est pas disponible sur cet appareil. Ouvrez Google Play et mettez à jour Chatly manuellement.</string>
+  <string name="update_distribution_google_play">Version Google Play</string>
+</resources>

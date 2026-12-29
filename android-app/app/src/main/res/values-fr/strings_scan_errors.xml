@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_error_invalid_qr">Ce n\'est pas un code QR Chatly. Scannez un QR d\'utilisateur ou de connexion.</string>
+  <string name="scan_error_no_permission">Vous n\'avez pas l\'autorisation de voir cet utilisateur.</string>
+  <string name="scan_error_user_not_found">Cet utilisateur n\'existe pas ou est indisponible.</string>
+  <string name="scan_error_network">Erreur réseau. Vérifiez votre connexion et réessayez.</string>
+  <string name="scan_error_load_failed">Impossible de charger les informations de l\'utilisateur. Réessayez plus tard.</string>
+  <string name="scan_user_failed_title">Impossible d\'ouvrir cet utilisateur</string>
+</resources>

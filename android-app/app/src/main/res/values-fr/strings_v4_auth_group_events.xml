@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">Session expirée</string>
+    <string name="auth_session_expired_body">Veuillez vous reconnecter.</string>
+    <string name="auth_session_revoked_title">Session invalide</string>
+    <string name="auth_session_revoked_body">Votre compte s\'est peut-être connecté sur un autre appareil, ou cet appareil a été retiré. Veuillez vous reconnecter.</string>
+    <string name="auth_account_banned_title">Compte bloqué</string>
+    <string name="auth_account_banned_session_body">Vous avez été déconnecté. Pour toute question, contactez l\'administrateur.</string>
+    <string name="auth_account_banned_login_body">Connexion impossible. Pour toute question, contactez l\'administrateur.</string>
+    <string name="auth_account_deleted_title">Compte supprimé</string>
+    <string name="auth_account_deleted_session_body">Ce compte n\'existe pas ou a été supprimé. Vous avez été déconnecté.</string>
+    <string name="auth_notice_format">%1$s. %2$s</string>
+    <string name="auth_account_deleted_login_title">Ce compte n’existe pas ou a été supprimé</string>
+    <string name="auth_account_deleted_login_body">Vérifiez le nom du compte ou connectez-vous avec un autre compte.</string>
+    <string name="v4_chat_group_removed_composer">Vous ne faites plus partie de ce groupe et ne pouvez plus envoyer de messages.</string>
+    <string name="v4_chat_group_global_mute_composer">Tous les membres sont en sourdine. Seuls le propriétaire et les administrateurs peuvent envoyer des messages.</string>
+</resources>

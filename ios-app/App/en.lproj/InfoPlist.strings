@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "Used to turn voice messages into text. Speech is recognized offline on this device only and is never uploaded.";
+"NSMicrophoneUsageDescription" = "Used to record and send voice messages.";
+"NSCameraUsageDescription" = "Used to scan QR codes (add friends, join groups and confirm sign-in) and to take photos or record videos in chats.";
+"NSPhotoLibraryAddUsageDescription" = "Used to save images and videos from chats to your photo library.";
+"NSPhotoLibraryUsageDescription" = "Used to choose images and videos from your photo library to send to contacts.";

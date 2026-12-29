@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">Nouveaux messages (son uniquement)</string>
+  <string name="v4_t050_channel_vibrate_only">Nouveaux messages (vibration uniquement)</string>
+  <string name="v4_t050_channel_silent">Nouveaux messages (silencieux)</string>
+  <string name="v4_t050_notification_reply">Répondre</string>
+  <string name="v4_t050_notification_reply_hint">Message</string>
+  <string name="v4_t050_notification_reply_failed">Impossible d\'envoyer la réponse. Ouvrez l\'application et réessayez.</string>
+  <string name="v4_t050_notification_me">Vous</string>
+  <string name="v4_t050_notification_summary">Discussions : %1$d</string>
+  <string name="v4_t050_chat_settings">Paramètres des discussions</string>
+  <string name="v4_t050_chat_section_messages">Messages</string>
+  <string name="v4_t050_chat_enter_to_send">Envoyer avec Entrée</string>
+  <string name="v4_t050_chat_enter_to_send_hint">Désactivé, Entrée ajoute une ligne et l\'envoi se fait avec le bouton. Les discussions modifiées séparément gardent leur réglage.</string>
+  <string name="v4_t050_chat_section_media">Emoji et médias</string>
+  <string name="v4_t050_chat_compress">Compresser les photos à l\'envoi</string>
+  <string name="v4_t050_chat_compress_hint">Désactivé, les photos sont envoyées en qualité d\'origine et consomment plus de données.</string>
+  <string name="v4_t050_chat_section_links">Liens</string>
+  <string name="v4_t050_chat_links_footer">Affiche le titre et la miniature de la page sous les liens envoyés et reçus.</string>
+  <string name="v4_t050_notif_sound_section">Son et vibration</string>
+  <string name="v4_t050_notif_sound">Son</string>
+  <string name="v4_t050_notif_tone">Sonnerie de notification</string>
+  <string name="v4_t050_notif_tone_system">Réglages système</string>
+  <string name="v4_t050_notif_vibrate">Vibreur</string>
+  <string name="v4_t050_notif_in_app_section">Alertes dans l\'application</string>
+  <string name="v4_t050_notif_in_app_banner">Bannières dans l\'application</string>
+  <string name="v4_t050_notif_in_app_sound">Sons dans l\'application</string>
+  <string name="v4_t050_notif_in_app_footer">Lorsque vous utilisez Chatly, les nouveaux messages d\'autres discussions s\'affichent en bannière en haut sans vous interrompre.</string>
+  <string name="v4_t050_notif_badge_section">Pastille des non-lus</string>
+  <string name="v4_t050_notif_badge_muted">Inclure les discussions en sourdine</string>
+  <string name="v4_t050_share_title">Envoyer à…</string>
+  <string name="v4_t050_share_search">Rechercher une discussion</string>
+  <string name="v4_t050_share_empty">Aucune discussion trouvée</string>
+  <string name="v4_t050_share_confirm_title">Envoyer à %1$s ?</string>
+  <string name="v4_t050_share_attachments">Pièces jointes : %1$d</string>
+  <string name="v4_t050_share_send">Envoyer</string>
+  <string name="v4_t050_share_send_failed">Impossible d\'envoyer le texte partagé</string>
+</resources>

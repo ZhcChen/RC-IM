@@ -1,0 +1,15 @@
+/* 011 T052 iOS 低优先级缺漏补齐。由 ios-app/scripts/l10n/generate_polish_strings.py 生成，请改脚本后重新生成。 */
+
+"v4_chat_draft_prefix" = "[Черновик]";
+"v4_chat_empty_greet" = "Отправить приветствие";
+"v4_chat_empty_greet_hint" = "Отправьте сообщение или нажмите на приветствие выше, чтобы начать чат.";
+"v4_chat_empty_saved_hint" = "Пересылайте сюда сообщения или отправьте себе заметку.";
+"v4_delete_album_note" = "Это альбом из %d фото или видео. Будет удалён весь альбом.";
+"v4_logging_out" = "Выход…";
+"v4_media_copy_failed" = "Не удалось скопировать изображение";
+"v4_media_copy_image" = "Копировать изображение";
+"v4_media_image_copied" = "Изображение скопировано";
+"v4_recall_reedit" = "Изменить снова";
+"v4_recalled_by_name" = "%@ отозвал(а) сообщение";
+"v4_recalled_by_someone" = "Собеседник отозвал сообщение";
+"v4_recalled_by_you" = "Вы отозвали сообщение";

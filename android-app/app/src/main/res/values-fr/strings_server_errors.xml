@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T051：服务端错误按业务码 / 分类本地化（与 iOS 共享包 Localizable.strings 同文）。 -->
+<resources>
+    <string name="server_error_forbidden">Vous n\'avez pas l\'autorisation d\'effectuer cette action.</string>
+    <string name="server_error_not_found">Le contenu demandé n\'existe plus.</string>
+    <string name="server_error_conflict">Conflit avec l\'état actuel. Actualisez et réessayez.</string>
+    <string name="server_error_invalid_request">Certaines informations ne sont pas valides. Vérifiez-les et réessayez.</string>
+    <string name="server_error_account_deleted">Ce compte n\'existe pas ou a été supprimé.</string>
+    <string name="server_error_upgrade_required">Cette version n\'est plus prise en charge. Mettez l\'app à jour pour continuer.</string>
+    <string name="server_error_with_detail">%1$s (%2$s)</string>
+</resources>

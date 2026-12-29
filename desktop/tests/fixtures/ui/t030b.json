@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "about": "022 T030（第二部分）无头场景与 ui_tests 用的假核心夹具：编辑消息（本人已发出的文字、已编辑标注、已删除的本人消息不可编辑、对方消息不可编辑）、会话草稿（g-obra 带初始草稿）、会话列表行本机发送状态（u-tomas 失败、u-ines 发送中、u-raul 不确定）。字段说明见 desktop/src/fake/fake_core.h。",
+  "self": { "id": "me", "name": "Chen" },
+  "open": "u-eva",
+  "clock": "15:00",
+  "auto_dates": true,
+  "today": "2026-11-20T15:00:00Z",
+  "op_delay": 0.2,
+  "send": { "sent_after": 0.6, "read_after": 1.2 },
+  "auto_reply": { "delay": 999, "replies": [] },
+  "chats": [
+    {
+      "chat": {
+        "room_id": "u-eva", "room_type": "private", "friend_user_id": "u-eva-id", "friend_nickname": "Eva Ruiz",
+        "last_message": { "id": "e5", "content": "Te llamo luego", "message_type": "text", "created_at": "2026-11-20T14:40:00Z", "sender_id": "me" }
+      },
+      "ui": { "av": 3, "online": true, "last_status": "sent" },
+      "messages": [
+        { "message": { "id": "e1", "room_id": "u-eva", "sender_id": "u-eva-id", "content": "Hola, ¿me mandas la dirección?", "message_type": "text", "created_at": "2026-11-20T14:30:00Z" } },
+        { "message": { "id": "e2", "room_id": "u-eva", "sender_id": "me", "content": "Calle Mayor 12, 3º B", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:31:00Z" } },
+        { "message": { "id": "e3", "room_id": "u-eva", "sender_id": "u-eva-id", "content": "Gracias. ¿Y el código postal?", "message_type": "text", "created_at": "2026-11-20T14:33:00Z" } },
+        { "message": { "id": "e4", "room_id": "u-eva", "sender_id": "me", "content": "28013", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:34:00Z", "is_edited": true, "edited_at": "2026-11-20T14:35:00Z" } },
+        { "message": { "id": "e5", "room_id": "u-eva", "sender_id": "me", "content": "Te llamo luego", "message_type": "text", "status": "sent", "created_at": "2026-11-20T14:40:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "g-obra", "room_type": "group", "name": "Obra Centro",
+        "last_message": { "id": "o3", "content": "Mañana a las 9", "message_type": "text", "created_at": "2026-11-20T14:20:00Z", "sender_id": "p-luis", "sender_nickname": "Luis" }
+      },
+      "ui": { "av": 6, "members": 12, "draft": "  \nRevisar planos del lunes\nsegunda línea" },
+      "messages": [
+        { "message": { "id": "o1", "room_id": "g-obra", "sender_id": "me", "content": "Llego tarde", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:10:00Z", "is_deleted": true, "deleted_reason": 1 } },
+        { "message": { "id": "o2", "room_id": "g-obra", "sender_id": "me", "content": "¿A qué hora empezamos?", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:15:00Z" } },
+        { "message": { "id": "o3", "room_id": "g-obra", "sender_id": "p-luis", "sender_nickname": "Luis", "content": "Mañana a las 9", "message_type": "text", "created_at": "2026-11-20T14:20:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-tomas", "room_type": "private", "friend_user_id": "u-tomas-id", "friend_nickname": "Tomás Vidal",
+        "last_message": { "id": "t1", "content": "Hola Tomás", "message_type": "text", "created_at": "2026-11-20T13:00:00Z", "sender_id": "u-tomas-id" }
+      },
+      "ui": { "av": 2, "last_status": "failed" },
+      "messages": [
+        { "message": { "id": "t1", "room_id": "u-tomas", "sender_id": "u-tomas-id", "content": "Hola Tomás", "message_type": "text", "created_at": "2026-11-20T13:00:00Z" } },
+        { "message": { "id": "local-t2", "room_id": "u-tomas", "sender_id": "me", "content": "¿Recibiste el paquete?", "message_type": "text", "created_at": "2026-11-20T13:05:00Z" }, "delivery": "failed" }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-ines", "room_type": "private", "friend_user_id": "u-ines-id", "friend_nickname": "Inés Mora",
+        "last_message": { "id": "i1", "content": "Vale, hasta luego", "message_type": "text", "created_at": "2026-11-20T12:00:00Z", "sender_id": "u-ines-id" }
+      },
+      "ui": { "av": 4 },
+      "messages": [
+        { "message": { "id": "i1", "room_id": "u-ines", "sender_id": "u-ines-id", "content": "Vale, hasta luego", "message_type": "text", "created_at": "2026-11-20T12:00:00Z" } },
+        { "message": { "id": "local-i2", "room_id": "u-ines", "sender_id": "me", "content": "Te envío la factura", "message_type": "text", "created_at": "2026-11-20T12:05:00Z" }, "delivery": "sending" }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-raul", "room_type": "private", "friend_user_id": "u-raul-id", "friend_nickname": "Raúl Sanz",
+        "last_message": { "id": "r1", "content": "¿Confirmas?", "message_type": "text", "created_at": "2026-11-20T11:00:00Z", "sender_id": "u-raul-id" }
+      },
+      "ui": { "av": 7, "last_status": "uncertain" },
+      "messages": [
+        { "message": { "id": "r1", "room_id": "u-raul", "sender_id": "u-raul-id", "content": "¿Confirmas?", "message_type": "text", "created_at": "2026-11-20T11:00:00Z" } },
+        { "message": { "id": "r2", "room_id": "u-raul", "sender_id": "me", "content": "Mira \u0001www.obra.es\u0002 antes", "message_type": "text", "status": "read", "created_at": "2026-11-20T11:02:00Z" } }
+      ]
+    }
+  ]
+}

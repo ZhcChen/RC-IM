@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">Sitzung abgelaufen</string>
+    <string name="auth_session_expired_body">Bitte melden Sie sich erneut an.</string>
+    <string name="auth_session_revoked_title">Sitzung ungültig</string>
+    <string name="auth_session_revoked_body">Ihr Konto wurde möglicherweise auf einem anderen Gerät angemeldet oder dieses Gerät wurde entfernt. Bitte melden Sie sich erneut an.</string>
+    <string name="auth_account_banned_title">Konto gesperrt</string>
+    <string name="auth_account_banned_session_body">Sie wurden abgemeldet. Wenden Sie sich bei Fragen an den Administrator.</string>
+    <string name="auth_account_banned_login_body">Anmeldung nicht möglich. Wenden Sie sich bei Fragen an den Administrator.</string>
+    <string name="auth_account_deleted_title">Konto gelöscht</string>
+    <string name="auth_account_deleted_session_body">Dieses Konto existiert nicht oder wurde gelöscht. Sie wurden abgemeldet.</string>
+    <string name="auth_notice_format">%1$s. %2$s</string>
+    <string name="auth_account_deleted_login_title">Dieses Konto existiert nicht oder wurde gelöscht</string>
+    <string name="auth_account_deleted_login_body">Überprüfen Sie den Kontonamen oder melden Sie sich mit einem anderen Konto an.</string>
+    <string name="v4_chat_group_removed_composer">Sie sind nicht mehr Mitglied dieser Gruppe und können keine Nachrichten senden.</string>
+    <string name="v4_chat_group_global_mute_composer">Alle Mitglieder sind stummgeschaltet. Nur Eigentümer und Administratoren können Nachrichten senden.</string>
+</resources>

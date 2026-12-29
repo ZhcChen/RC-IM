@@ -1,0 +1,87 @@
+/* 键名规则见 docs/reference/guides/ios-localization.md；同名键沿用 Android strings.xml */
+"app_name" = "Chatly";
+"nav_chats" = "聊天";
+"nav_contacts" = "联系人";
+"nav_discover" = "发现";
+"nav_me" = "我的";
+"discover_placeholder_hint" = "更多功能即将上线";
+"settings" = "设置";
+"language" = "语言";
+"language_description" = "选择应用使用的语言";
+"language_follow_system" = "跟随系统";
+"cancel" = "取消";
+"confirm" = "确定";
+"retry" = "重试";
+"save" = "保存";
+"delete" = "删除";
+"close" = "关闭";
+"loading" = "加载中";
+"network_unstable" = "网络连接不稳定，请重试。";
+"network_request_timeout" = "请求超时，请重试";
+"error_generic" = "出了点问题，请重试";
+"error_unauthorized" = "登录已失效，请重新登录。";
+"error_forbidden" = "没有权限执行此操作。";
+"error_rate_limited" = "操作过于频繁，请稍后再试。";
+"error_not_found" = "请求的内容不存在或已被删除。";
+"error_server" = "服务暂时不可用，请稍后重试。";
+"error_e2ee" = "加密功能暂时不可用，请稍后重试。";
+"auth_account_invalid" = "账号格式不正确";
+"settings_account_required" = "账号不能为空";
+"settings_code_required" = "验证码不能为空";
+"settings_nickname_updated" = "昵称已更新";
+"settings_password_reset_done" = "密码已重置，请使用新密码登录";
+"settings_default_user_name" = "Chatly 用户";
+"chat_default_private" = "私聊";
+"chat_default_group" = "群聊";
+"chat_encrypted_message" = "加密消息";
+"chat_encrypted_attachment" = "加密附件";
+"chat_decrypt_failed" = "无法解密的消息";
+"push_hidden_preview" = "收到一条新消息";
+"push_encrypted_placeholder" = "你收到一条加密消息";
+"chat_upload_state_incomplete" = "附件上传状态不完整，请重新选择文件";
+"chat_thumbnail_invalid" = "预览图无效或大小超出限制";
+"chat_upload_room_ended" = "上传所属会话已结束";
+"chat_message_mode_changed" = "消息模式已变化，请重新选择附件";
+"chat_quote_unsupported_e2ee" = "加密聊天暂不支持引用消息";
+"common_back" = "返回";
+"diag_report_title" = "Chatly 网络诊断（iOS）";
+"diag_report_time" = "时间(UTC)：%@";
+"diag_report_app_version" = "应用版本：%@";
+"diag_report_system" = "系统：%@ %@，机型：%@";
+"diag_report_timezone" = "时区：%@";
+"diag_report_api" = "API 地址：%@";
+"diag_report_ws_address" = "实时连接地址：%@";
+"diag_report_ws_status" = "实时连接状态：%@";
+"diag_report_disconnected" = "未连接";
+"diag_report_probe_ok" = "可达（HTTP %d，%dms）";
+"diag_report_probe_fail" = "不可达（%@，%dms）";
+"diag_report_probe_line" = "连通性检测（GET %@）：%@";
+"diag_report_recent" = "最近请求（新→旧，共 %d 条）：";
+"diag_report_no_records" = "（暂无记录）";
+"diag_report_failed" = "失败";
+
+/* 018 T091：会话被动结束与封禁登录提示 */
+"auth_session_expired_title" = "登录已过期";
+"auth_session_expired_body" = "请重新登录。";
+"auth_session_revoked_title" = "登录已失效";
+"auth_session_revoked_body" = "账号可能已在其他设备登录，或本设备已被移除。请重新登录。";
+"auth_account_banned_title" = "账号已被封禁";
+"auth_account_banned_session_body" = "已退出登录。如有疑问请联系管理员。";
+"auth_account_banned_login_body" = "无法登录。如有疑问请联系管理员。";
+"auth_account_deleted_title" = "账号已删除";
+"auth_account_deleted_session_body" = "该账号不存在或已被删除，已退出登录。";
+"auth_notice_format" = "%1$@：%2$@";
+
+/* 011 T043 启动错误页 */
+"startup_config_title" = "配置无效";
+"startup_config_body" = "应用的运行环境配置有误，请安装最新版本后重试。";
+"startup_database_title" = "无法打开本地数据";
+"startup_database_body" = "Chatly 无法打开本地数据库。请检查设备剩余存储空间后重试。";
+"startup_retry" = "重试";
+
+/* T051 服务端错误按业务码 / 分类本地化 */
+"error_conflict" = "与当前状态冲突，请刷新后重试。";
+"error_invalid_request" = "提交的内容无效，请检查后重试。";
+"error_account_deleted" = "账号不存在或已被删除。";
+"error_upgrade_required" = "当前版本已不再支持，请更新应用后继续使用。";
+"error_with_server_detail" = "%1$@（%2$@）";

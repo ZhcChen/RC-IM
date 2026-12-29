@@ -1,0 +1,65 @@
+[
+  {
+    "avatar_url": null,
+    "description": "保存重要消息、文件与提醒的私人收藏夹",
+    "is_muted": false,
+    "is_pinned": false,
+    "last_read_at": null,
+    "last_read_message_id": null,
+    "name": "收藏夹",
+    "notification_settings": 0,
+    "room_id": "00000000-0000-4000-8000-000000000003",
+    "room_type": "favorite",
+    "unread_count": 0
+  },
+  {
+    "avatar_url": "http://external-mock:19080/mock-bucket/rooms/00000000-0000-4000-8000-000000000004/20261105000000_roomavatar.png",
+    "description": "用于契约夹具",
+    "is_muted": false,
+    "is_pinned": false,
+    "last_message": {
+      "content": "群里大家好",
+      "created_at": "2026-01-01T00:00:10Z",
+      "id": "00000000-0000-4000-8000-000000000005",
+      "message_type": "text",
+      "sender_id": "00000000-0000-4000-8000-000000000006",
+      "sender_nickname": "Bob",
+      "sender_username": "bob_user"
+    },
+    "last_read_at": null,
+    "last_read_message_id": null,
+    "name": "契约测试群",
+    "notification_settings": 0,
+    "room_avatar_object_key": "rooms/00000000-0000-4000-8000-000000000004/20261105000000_roomavatar.png",
+    "room_id": "00000000-0000-4000-8000-000000000004",
+    "room_type": "group",
+    "unread_count": 1
+  },
+  {
+    "avatar_url": null,
+    "description": null,
+    "friend_avatar_object_key": "avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+    "friend_nickname": "Bob",
+    "friend_remark": "Bobby",
+    "friend_user_id": "00000000-0000-4000-8000-000000000006",
+    "friend_username": "bob_user",
+    "is_muted": false,
+    "is_pinned": false,
+    "last_message": {
+      "content": "收到，回复你",
+      "created_at": "2026-01-01T00:00:05Z",
+      "id": "00000000-0000-4000-8000-000000000007",
+      "message_type": "text",
+      "sender_id": "00000000-0000-4000-8000-000000000002",
+      "sender_nickname": "Alice",
+      "sender_username": "alice_user"
+    },
+    "last_read_at": null,
+    "last_read_message_id": null,
+    "name": "Bob",
+    "notification_settings": 0,
+    "room_id": "00000000-0000-4000-8000-000000000008",
+    "room_type": "private",
+    "unread_count": 1
+  }
+]

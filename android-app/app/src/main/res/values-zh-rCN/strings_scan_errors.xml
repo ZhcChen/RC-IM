@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_error_invalid_qr">这不是本应用的二维码，请扫描用户或登录二维码。</string>
+  <string name="scan_error_no_permission">你没有权限查看该用户。</string>
+  <string name="scan_error_user_not_found">该用户不存在或已不可用。</string>
+  <string name="scan_error_network">网络异常，请检查网络后重试。</string>
+  <string name="scan_error_load_failed">加载用户信息失败，请稍后重试。</string>
+  <string name="scan_user_failed_title">无法打开该用户</string>
+</resources>

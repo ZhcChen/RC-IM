@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">Abrir con otra app</string>
+  <string name="video_pause">Pausar video</string>
+  <string name="video_mute">Silenciar video</string>
+  <string name="video_unmute">Activar sonido del video</string>
+  <string name="video_seek">Progreso de reproducci&#xF3;n</string>
+  <string name="poll_kind_single">Encuesta grupal &#xB7; Opci&#xF3;n &#xFA;nica</string>
+  <string name="poll_kind_multiple">Encuesta grupal &#xB7; Opci&#xF3;n m&#xFA;ltiple</string>
+  <string name="poll_kind_closed">Encuesta grupal &#xB7; Finalizada</string>
+  <string name="poll_hint_single">Elige una opci&#xF3;n</string>
+  <string name="poll_hint_multiple">Elige una o m&#xE1;s opciones</string>
+  <string name="poll_total_votes">%1$d votos</string>
+  <string name="poll_my_choice">Tu elecci&#xF3;n: %1$s</string>
+  <string name="poll_closed_note">Esta encuesta finaliz&#xF3;. Ya no se pueden cambiar los votos.</string>
+  <string name="poll_close_confirm_title">&#xBF;Finalizar esta encuesta?</string>
+  <string name="poll_close_confirm_body">Los miembros del grupo ya no podr&#xE1;n enviar ni cambiar votos.</string>
+  <string name="poll_error_title">No se pudo cargar la encuesta</string>
+  <string name="poll_error_body">Fall&#xF3; la conexi&#xF3;n de red. Int&#xE9;ntalo de nuevo m&#xE1;s tarde.</string>
+  <string name="poll_create_note">De 2 a 12 opciones; pregunta de hasta 500 caracteres. Disponible solo en grupos est&#xE1;ndar que guardan mensajes.</string>
+  <string name="poll_uncertain_title">Creaci&#xF3;n de la encuesta sin confirmar</string>
+  <string name="poll_uncertain_note">Aqu&#xED; no se ofrece un bot&#xF3;n de reintento, para evitar crear duplicados.</string>
+  <string name="poll_back_to_chat">Volver al chat para verificar</string>
+  <string name="poll_unavailable_short">Las encuestas no est&#xE1;n disponibles en este chat</string>
+  <string name="sticker_count">%1$d stickers</string>
+  <string name="sticker_added_count">Agregados &#xB7; %1$d stickers</string>
+  <string name="voice_transcript_note">La transcripci&#xF3;n es solo de referencia. Consulta el mensaje de voz original.</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">Загрузка обновления %1$d%%</string>
+  <string name="update_banner_ready">Версия %1$s готова к установке</string>
+  <string name="update_banner_failed">Не удалось обновить</string>
+  <string name="update_action_install">Установить сейчас</string>
+  <string name="update_action_update">Обновить</string>
+  <string name="update_action_later">Позже</string>
+  <string name="update_action_retry">Повторить</string>
+  <string name="update_installing">Установка…</string>
+  <string name="update_awaiting_permission">Разрешите этому приложению устанавливать приложения в системных настройках, затем вернитесь сюда.</string>
+  <string name="update_forced_title">Требуется обновление</string>
+  <string name="update_forced_body">Эта версия больше не поддерживается. Обновите приложение, чтобы продолжить.</string>
+  <string name="update_auto_download">Загружать обновления автоматически</string>
+  <string name="update_auto_download_desc">Загружать новые версии сразу после обнаружения</string>
+  <string name="update_release_notes">Что нового</string>
+  <string name="update_downloaded_verified">Загружено и проверено</string>
+  <string name="update_failure_network">Ошибка сети. Проверьте подключение и повторите попытку.</string>
+  <string name="update_failure_no_package">Пакет обновления отсутствует. Повторите попытку.</string>
+  <string name="update_failure_missing_checksum">У этой версии нет контрольной суммы. Свяжитесь с администратором.</string>
+  <string name="update_failure_size_mismatch">Размер загруженного файла не совпадает. Повторите попытку.</string>
+  <string name="update_failure_checksum_mismatch">Загруженный файл не прошёл проверку целостности и был удалён. Повторите попытку.</string>
+  <string name="update_failure_storage">Не удаётся сохранить обновление. Проверьте свободное место.</string>
+  <string name="update_failure_install_permission">Установка приложений из Chatly запрещена. Включите её в системных настройках и повторите попытку.</string>
+  <string name="update_failure_install_failed">Не удалось открыть системный установщик. Повторите попытку.</string>
+  <string name="update_action_open_store">Обновить в Google Play</string>
+  <string name="update_failure_store_unavailable">Google Play недоступен на этом устройстве. Откройте Google Play и обновите Chatly вручную.</string>
+  <string name="update_distribution_google_play">Версия из Google Play</string>
+</resources>

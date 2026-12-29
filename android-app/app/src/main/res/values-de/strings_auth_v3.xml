@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">Passwort vergessen</string>
+  <string name="auth_forgot_password_description">Konto wiederherstellen</string>
+  <string name="auth_reset_notice_title">Wenden Sie sich an Ihren Administrator</string>
+  <string name="auth_reset_notice_body">Der Administrator Ihrer Organisation prüft Ihre Identität und stellt den Zugang zu Ihrem Konto wieder her.</string>
+  <string name="auth_reset_notice_warning">Geben Sie Ihr Passwort und Anmeldecodes niemals weiter. Eine SMS-Selbstzurücksetzung ist hier nicht verfügbar.</string>
+  <string name="auth_view_reset_help">Hilfe zur Wiederherstellung</string>
+  <string name="auth_terms_prompt_title">Bitte zuerst lesen und zustimmen</string>
+  <string name="auth_terms_prompt_body">Lesen Sie die Nutzungsbedingungen und die Datenschutzerklärung und setzen Sie den Haken, um fortzufahren.</string>
+  <string name="auth_terms_prompt_confirm">Zurück zum Kontrollkästchen</string>
+  <string name="auth_password_hint">Das Passwort muss mindestens 6 Zeichen lang sein.</string>
+  <string name="auth_password_login">Anmeldung per Passwort</string>
+  <string name="qr_confirm_reject_caption">Ablehnen beendet nur die Bestätigung auf diesem Telefon; die Desktop-Anfrage wartet weiter, bis sie abläuft.</string>
+</resources>

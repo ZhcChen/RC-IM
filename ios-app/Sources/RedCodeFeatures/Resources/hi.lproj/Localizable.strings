@@ -1,0 +1,87 @@
+/* Localizable - hi。来源：Android values-hi 同名词条，缺失项为人工翻译。 */
+"app_name" = "Chatly";
+"nav_chats" = "चैट";
+"nav_contacts" = "संपर्क";
+"nav_discover" = "खोजें";
+"nav_me" = "मैं";
+"discover_placeholder_hint" = "और सुविधाएँ जल्द आ रही हैं";
+"settings" = "सेटिंग";
+"language" = "भाषा";
+"language_description" = "ऐप की भाषा चुनें";
+"language_follow_system" = "सिस्टम के अनुसार";
+"cancel" = "रद्द करें";
+"confirm" = "ठीक है";
+"retry" = "फिर से कोशिश करें";
+"save" = "सहेजें";
+"delete" = "हटाएँ";
+"close" = "बंद करें";
+"loading" = "लोड हो रहा है";
+"network_unstable" = "नेटवर्क कनेक्शन अस्थिर है। कृपया फिर कोशिश करें।";
+"network_request_timeout" = "अनुरोध का समय समाप्त हुआ। फिर से प्रयास करें।";
+"error_generic" = "कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।";
+"error_unauthorized" = "आपका सत्र समाप्त हो गया है। कृपया फिर से साइन इन करें।";
+"error_forbidden" = "आपके पास यह कार्रवाई करने की अनुमति नहीं है।";
+"error_rate_limited" = "बहुत अधिक अनुरोध। कृपया कुछ देर बाद फिर से प्रयास करें।";
+"error_not_found" = "अनुरोधित सामग्री अब मौजूद नहीं है।";
+"error_server" = "सेवा अस्थायी रूप से उपलब्ध नहीं है। कृपया बाद में पुनः प्रयास करें।";
+"error_e2ee" = "एन्क्रिप्शन अभी तैयार नहीं है। कृपया बाद में पुनः प्रयास करें।";
+"auth_account_invalid" = "खाते का प्रारूप गलत है";
+"settings_account_required" = "खाता खाली नहीं हो सकता";
+"settings_code_required" = "सत्यापन कोड खाली नहीं हो सकता";
+"settings_nickname_updated" = "उपनाम अपडेट हो गया";
+"settings_password_reset_done" = "पासवर्ड रीसेट हो गया। नए पासवर्ड से साइन इन करें।";
+"settings_default_user_name" = "Chatly उपयोगकर्ता";
+"chat_default_private" = "निजी चैट";
+"chat_default_group" = "समूह चैट";
+"chat_encrypted_message" = "एन्क्रिप्टेड संदेश";
+"chat_encrypted_attachment" = "एन्क्रिप्टेड अटैचमेंट";
+"chat_decrypt_failed" = "संदेश को डिक्रिप्ट नहीं किया जा सका";
+"push_hidden_preview" = "आपको एक नया संदेश मिला";
+"push_encrypted_placeholder" = "आपको एक एन्क्रिप्टेड संदेश मिला";
+"chat_upload_state_incomplete" = "अटैचमेंट अपलोड की स्थिति अधूरी है। कृपया फ़ाइलें फिर से चुनें।";
+"chat_thumbnail_invalid" = "पूर्वावलोकन चित्र अमान्य है या बहुत बड़ा है।";
+"chat_upload_room_ended" = "इस अपलोड की चैट अब सक्रिय नहीं है।";
+"chat_message_mode_changed" = "संदेश मोड बदल गया है। कृपया अटैचमेंट फिर से चुनें।";
+"chat_quote_unsupported_e2ee" = "एन्क्रिप्टेड चैट में उद्धृत उत्तर अभी समर्थित नहीं हैं।";
+"common_back" = "वापस";
+"diag_report_title" = "Chatly नेटवर्क निदान (iOS)";
+"diag_report_time" = "समय (UTC): %@";
+"diag_report_app_version" = "ऐप संस्करण: %@";
+"diag_report_system" = "सिस्टम: %@ %@, मॉडल: %@";
+"diag_report_timezone" = "समय क्षेत्र: %@";
+"diag_report_api" = "API पता: %@";
+"diag_report_ws_address" = "रीयल-टाइम कनेक्शन पता: %@";
+"diag_report_ws_status" = "रीयल-टाइम कनेक्शन की स्थिति: %@";
+"diag_report_disconnected" = "कनेक्ट नहीं है";
+"diag_report_probe_ok" = "पहुँच योग्य (HTTP %d, %dms)";
+"diag_report_probe_fail" = "पहुँच योग्य नहीं (%@, %dms)";
+"diag_report_probe_line" = "कनेक्टिविटी जाँच (GET %@): %@";
+"diag_report_recent" = "हाल के अनुरोध (नए से पुराने, कुल %d):";
+"diag_report_no_records" = "(अभी कोई रिकॉर्ड नहीं)";
+"diag_report_failed" = "विफल";
+
+/* 018 T091：会话被动结束与封禁登录提示 */
+"auth_session_expired_title" = "सत्र समाप्त हो गया";
+"auth_session_expired_body" = "कृपया फिर से साइन इन करें।";
+"auth_session_revoked_title" = "सत्र अब मान्य नहीं है";
+"auth_session_revoked_body" = "हो सकता है आपके खाते में किसी दूसरे डिवाइस पर साइन इन किया गया हो, या यह डिवाइस हटा दिया गया हो। कृपया फिर से साइन इन करें।";
+"auth_account_banned_title" = "खाता प्रतिबंधित है";
+"auth_account_banned_session_body" = "आपको साइन आउट कर दिया गया है। कोई प्रश्न हो तो व्यवस्थापक से संपर्क करें।";
+"auth_account_banned_login_body" = "आप साइन इन नहीं कर सकते। कोई प्रश्न हो तो व्यवस्थापक से संपर्क करें।";
+"auth_account_deleted_title" = "खाता हटा दिया गया";
+"auth_account_deleted_session_body" = "यह खाता मौजूद नहीं है या हटा दिया गया है। आपको साइन आउट कर दिया गया है।";
+"auth_notice_format" = "%1$@। %2$@";
+
+/* 011 T043 启动错误页 */
+"startup_config_title" = "अमान्य कॉन्फ़िगरेशन";
+"startup_config_body" = "ऐप का एनवायरनमेंट कॉन्फ़िगरेशन अमान्य है। नया वर्शन इंस्टॉल करें और फिर दोबारा कोशिश करें।";
+"startup_database_title" = "लोकल डेटा नहीं खुल सका";
+"startup_database_body" = "Chatly अपना लोकल डेटाबेस नहीं खोल सका। कृपया स्टोरेज में खाली जगह जाँचें, फिर दोबारा कोशिश करें।";
+"startup_retry" = "फिर कोशिश करें";
+
+/* T051 服务端错误按业务码 / 分类本地化 */
+"error_conflict" = "यह मौजूदा स्थिति से मेल नहीं खाता। रीफ़्रेश करके फिर कोशिश करें।";
+"error_invalid_request" = "कुछ जानकारी अमान्य है। जाँचकर फिर कोशिश करें।";
+"error_account_deleted" = "यह खाता मौजूद नहीं है या हटा दिया गया है।";
+"error_upgrade_required" = "यह संस्करण अब समर्थित नहीं है। जारी रखने के लिए ऐप अपडेट करें।";
+"error_with_server_detail" = "%1$@ (%2$@)";

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">अपडेट डाउनलोड हो रहा है %1$d%%</string>
+  <string name="update_banner_ready">संस्करण %1$s इंस्टॉल के लिए तैयार है</string>
+  <string name="update_banner_failed">अपडेट विफल रहा</string>
+  <string name="update_action_install">अभी इंस्टॉल करें</string>
+  <string name="update_action_update">अपडेट करें</string>
+  <string name="update_action_later">बाद में</string>
+  <string name="update_action_retry">पुनः प्रयास करें</string>
+  <string name="update_installing">इंस्टॉल हो रहा है…</string>
+  <string name="update_awaiting_permission">सिस्टम सेटिंग में इस ऐप को ऐप इंस्टॉल करने की अनुमति दें, फिर यहाँ लौटें।</string>
+  <string name="update_forced_title">अपडेट आवश्यक है</string>
+  <string name="update_forced_body">यह संस्करण अब समर्थित नहीं है। ऐप का उपयोग जारी रखने के लिए अपडेट करें।</string>
+  <string name="update_auto_download">अपडेट अपने आप डाउनलोड करें</string>
+  <string name="update_auto_download_desc">नया संस्करण मिलते ही डाउनलोड करें</string>
+  <string name="update_release_notes">नया क्या है</string>
+  <string name="update_downloaded_verified">डाउनलोड और सत्यापित</string>
+  <string name="update_failure_network">नेटवर्क त्रुटि। कनेक्शन जाँचें और पुनः प्रयास करें।</string>
+  <string name="update_failure_no_package">अपडेट पैकेज नहीं मिला। कृपया पुनः प्रयास करें।</string>
+  <string name="update_failure_missing_checksum">इस संस्करण में अखंडता चेकसम नहीं है। कृपया व्यवस्थापक से संपर्क करें।</string>
+  <string name="update_failure_size_mismatch">डाउनलोड की गई फ़ाइल का आकार मेल नहीं खाता। कृपया पुनः प्रयास करें।</string>
+  <string name="update_failure_checksum_mismatch">डाउनलोड की गई फ़ाइल अखंडता जाँच में विफल रही और हटा दी गई। कृपया पुनः प्रयास करें।</string>
+  <string name="update_failure_storage">अपडेट सहेजा नहीं जा सका। उपलब्ध स्टोरेज जाँचें।</string>
+  <string name="update_failure_install_permission">Chatly को ऐप इंस्टॉल करने की अनुमति नहीं है। सिस्टम सेटिंग में चालू करें और पुनः प्रयास करें।</string>
+  <string name="update_failure_install_failed">सिस्टम इंस्टॉलर नहीं खुल सका। कृपया पुनः प्रयास करें।</string>
+  <string name="update_action_open_store">Google Play पर अपडेट करें</string>
+  <string name="update_failure_store_unavailable">इस डिवाइस पर Google Play उपलब्ध नहीं है। Google Play खोलकर Chatly को मैन्युअल रूप से अपडेट करें।</string>
+  <string name="update_distribution_google_play">Google Play संस्करण</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">Сессия истекла</string>
+    <string name="auth_session_expired_body">Войдите снова.</string>
+    <string name="auth_session_revoked_title">Сессия недействительна</string>
+    <string name="auth_session_revoked_body">Возможно, в ваш аккаунт вошли на другом устройстве или это устройство было удалено. Войдите снова.</string>
+    <string name="auth_account_banned_title">Аккаунт заблокирован</string>
+    <string name="auth_account_banned_session_body">Вы вышли из аккаунта. По вопросам обращайтесь к администратору.</string>
+    <string name="auth_account_banned_login_body">Войти невозможно. По вопросам обращайтесь к администратору.</string>
+    <string name="auth_account_deleted_title">Аккаунт удалён</string>
+    <string name="auth_account_deleted_session_body">Этот аккаунт не существует или был удалён. Вы вышли из аккаунта.</string>
+    <string name="auth_notice_format">%1$s. %2$s</string>
+    <string name="auth_account_deleted_login_title">Этот аккаунт не существует или был удалён</string>
+    <string name="auth_account_deleted_login_body">Проверьте имя аккаунта или войдите с другим аккаунтом.</string>
+    <string name="v4_chat_group_removed_composer">Вы больше не участник этой группы и не можете отправлять сообщения.</string>
+    <string name="v4_chat_group_global_mute_composer">Для всех участников включён запрет на сообщения. Писать могут только владелец и администраторы.</string>
+</resources>

@@ -1,0 +1,15 @@
+/* 011 T052 iOS 低优先级缺漏补齐。由 ios-app/scripts/l10n/generate_polish_strings.py 生成，请改脚本后重新生成。 */
+
+"v4_chat_draft_prefix" = "[Draft]";
+"v4_chat_empty_greet" = "Send a greeting";
+"v4_chat_empty_greet_hint" = "Send a message, or tap the greeting above to start chatting.";
+"v4_chat_empty_saved_hint" = "Forward messages here, or send yourself a note.";
+"v4_delete_album_note" = "This is an album of %d photos or videos. The whole album will be deleted.";
+"v4_logging_out" = "Logging out…";
+"v4_media_copy_failed" = "Couldn't copy this image";
+"v4_media_copy_image" = "Copy image";
+"v4_media_image_copied" = "Image copied";
+"v4_recall_reedit" = "Edit again";
+"v4_recalled_by_name" = "%@ recalled a message";
+"v4_recalled_by_someone" = "Someone recalled a message";
+"v4_recalled_by_you" = "You recalled a message";

@@ -1,0 +1,57 @@
+[
+  {
+    "addressee": {
+      "avatar_object_key": null,
+      "avatar_url": null,
+      "email": "<redacted-email>",
+      "id": "00000000-0000-4000-8000-000000000002",
+      "nickname": "Alice",
+      "signature": null,
+      "status": "active",
+      "username": "alice_user"
+    },
+    "created_at": "2026-01-01T00:00:03Z",
+    "id": "00000000-0000-4000-8000-000000000010",
+    "is_incoming": true,
+    "message": "加个好友",
+    "requester": {
+      "avatar_object_key": "avatars/00000000-0000-4000-8000-000000000011/20261105000000_carolavatar.png",
+      "avatar_url": null,
+      "email": "<redacted-email>",
+      "id": "00000000-0000-4000-8000-000000000011",
+      "nickname": "Carol",
+      "signature": null,
+      "status": "active",
+      "username": "carol_user"
+    },
+    "status": "pending"
+  },
+  {
+    "addressee": {
+      "avatar_object_key": "avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+      "avatar_url": "http://external-mock:19080/mock-bucket/avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png",
+      "email": "<redacted-email>",
+      "id": "00000000-0000-4000-8000-000000000006",
+      "nickname": "Bob",
+      "signature": "Bob 的个性签名",
+      "status": "active",
+      "username": "bob_user"
+    },
+    "created_at": "2026-01-01T00:00:00Z",
+    "id": "00000000-0000-4000-8000-000000000012",
+    "is_incoming": false,
+    "message": "你好，我是 Alice",
+    "requester": {
+      "avatar_object_key": null,
+      "avatar_url": null,
+      "email": "<redacted-email>",
+      "id": "00000000-0000-4000-8000-000000000002",
+      "nickname": "Alice",
+      "signature": null,
+      "status": "active",
+      "username": "alice_user"
+    },
+    "responded_at": "2026-01-01T00:00:01Z",
+    "status": "accepted"
+  }
+]

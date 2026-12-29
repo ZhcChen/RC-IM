@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">Descargando actualización %1$d%%</string>
+  <string name="update_banner_ready">La versión %1$s está lista para instalar</string>
+  <string name="update_banner_failed">Error en la actualización</string>
+  <string name="update_action_install">Instalar ahora</string>
+  <string name="update_action_update">Actualizar</string>
+  <string name="update_action_later">Más tarde</string>
+  <string name="update_action_retry">Reintentar</string>
+  <string name="update_installing">Instalando…</string>
+  <string name="update_awaiting_permission">Permite que esta app instale aplicaciones en los ajustes del sistema y vuelve aquí para continuar.</string>
+  <string name="update_forced_title">Actualización obligatoria</string>
+  <string name="update_forced_body">Esta versión ya no es compatible. Actualiza para seguir usando la app.</string>
+  <string name="update_auto_download">Descargar actualizaciones automáticamente</string>
+  <string name="update_auto_download_desc">Descargar las nuevas versiones en cuanto se encuentren</string>
+  <string name="update_release_notes">Novedades</string>
+  <string name="update_downloaded_verified">Descargado y verificado</string>
+  <string name="update_failure_network">Error de red. Comprueba tu conexión e inténtalo de nuevo.</string>
+  <string name="update_failure_no_package">Falta el paquete de actualización. Inténtalo de nuevo.</string>
+  <string name="update_failure_missing_checksum">Esta versión no tiene suma de verificación. Contacta con el administrador.</string>
+  <string name="update_failure_size_mismatch">El tamaño del archivo descargado no coincide. Inténtalo de nuevo.</string>
+  <string name="update_failure_checksum_mismatch">El archivo descargado no superó la comprobación de integridad y se eliminó. Inténtalo de nuevo.</string>
+  <string name="update_failure_storage">No se puede guardar la actualización. Revisa el almacenamiento disponible.</string>
+  <string name="update_failure_install_permission">No se permite instalar apps desde Chatly. Actívalo en los ajustes del sistema e inténtalo de nuevo.</string>
+  <string name="update_failure_install_failed">No se pudo abrir el instalador del sistema. Inténtalo de nuevo.</string>
+  <string name="update_action_open_store">Actualizar en Google Play</string>
+  <string name="update_failure_store_unavailable">Google Play no está disponible en este dispositivo. Abre Google Play y actualiza Chatly manualmente.</string>
+  <string name="update_distribution_google_play">Versión de Google Play</string>
+</resources>

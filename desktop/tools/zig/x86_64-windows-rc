@@ -1,0 +1,3 @@
+#!/bin/sh
+# 资源编译输出 COFF 目标文件（不是 .res）：zig cc 的 lld 按内容识别，不接受 .res 格式（022 T062）
+exec zig rc /:output-format coff /:target x86_64 "$@"

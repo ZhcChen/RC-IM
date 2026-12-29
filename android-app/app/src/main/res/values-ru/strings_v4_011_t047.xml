@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T047（Android）：全局搜索分段（聊天 / 联系人与群成员 / @用户名 / 消息）。键名前缀 v4_011m_search_。 -->
+<resources>
+    <string name="v4_011m_search_placeholder">Поиск чатов, контактов и сообщений</string>
+    <string name="v4_011m_search_seg_chats">Чаты</string>
+    <string name="v4_011m_search_seg_contacts">Контакты</string>
+    <string name="v4_011m_search_seg_messages">Сообщения</string>
+    <string name="v4_011m_search_section_people">Контакты и участники групп</string>
+    <string name="v4_011m_search_section_usernames">\@Имя пользователя</string>
+    <string name="v4_011m_search_idle_title">Ищите чаты, контакты и сообщения</string>
+    <string name="v4_011m_search_idle_text">Ищите по нику, заметке, @имени пользователя или тексту сообщения.</string>
+    <string name="v4_011m_search_none_title">Ничего не найдено</string>
+    <string name="v4_011m_search_none_text">По запросу «%1$s» ничего нет. Попробуйте другое слово.</string>
+    <string name="v4_011m_search_empty_chats">Подходящих чатов нет</string>
+    <string name="v4_011m_search_empty_contacts">Подходящих контактов нет</string>
+    <string name="v4_011m_search_empty_messages">Подходящих сообщений нет</string>
+    <string name="v4_011m_search_empty_text">Попробуйте другую категорию или другое слово.</string>
+    <string name="v4_011m_search_member_of">Участник группы · %1$s</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T047（Android）：全局搜索分段（聊天 / 联系人与群成员 / @用户名 / 消息）。键名前缀 v4_011m_search_。 -->
+<resources>
+    <string name="v4_011m_search_placeholder">चैट, संपर्क और संदेश खोजें</string>
+    <string name="v4_011m_search_seg_chats">चैट</string>
+    <string name="v4_011m_search_seg_contacts">संपर्क</string>
+    <string name="v4_011m_search_seg_messages">संदेश</string>
+    <string name="v4_011m_search_section_people">संपर्क और समूह सदस्य</string>
+    <string name="v4_011m_search_section_usernames">\@उपयोगकर्ता नाम</string>
+    <string name="v4_011m_search_idle_title">चैट, संपर्क और संदेश खोजें</string>
+    <string name="v4_011m_search_idle_text">उपनाम, नोट, @उपयोगकर्ता नाम या संदेश के पाठ से खोजें।</string>
+    <string name="v4_011m_search_none_title">कोई परिणाम नहीं</string>
+    <string name="v4_011m_search_none_text">“%1$s” से जुड़ा कुछ नहीं मिला। कोई दूसरा शब्द आज़माएँ।</string>
+    <string name="v4_011m_search_empty_chats">कोई मिलती-जुलती चैट नहीं</string>
+    <string name="v4_011m_search_empty_contacts">कोई मिलता-जुलता संपर्क नहीं</string>
+    <string name="v4_011m_search_empty_messages">कोई मिलता-जुलता संदेश नहीं</string>
+    <string name="v4_011m_search_empty_text">कोई दूसरी श्रेणी या दूसरा शब्द आज़माएँ।</string>
+    <string name="v4_011m_search_member_of">समूह सदस्य · %1$s</string>
+</resources>

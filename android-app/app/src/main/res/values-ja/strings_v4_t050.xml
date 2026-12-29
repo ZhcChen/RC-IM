@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">新着メッセージ（サウンドのみ）</string>
+  <string name="v4_t050_channel_vibrate_only">新着メッセージ（バイブのみ）</string>
+  <string name="v4_t050_channel_silent">新着メッセージ（サイレント）</string>
+  <string name="v4_t050_notification_reply">返信</string>
+  <string name="v4_t050_notification_reply_hint">メッセージ</string>
+  <string name="v4_t050_notification_reply_failed">返信を送信できませんでした。アプリを開いてもう一度お試しください。</string>
+  <string name="v4_t050_notification_me">自分</string>
+  <string name="v4_t050_notification_summary">チャット：%1$d</string>
+  <string name="v4_t050_chat_settings">チャット設定</string>
+  <string name="v4_t050_chat_section_messages">メッセージ</string>
+  <string name="v4_t050_chat_enter_to_send">Enter キーで送信</string>
+  <string name="v4_t050_chat_enter_to_send_hint">オフのときは Enter で改行し、送信ボタンで送信します。チャットで個別に変更した設定はそのまま使われます。</string>
+  <string name="v4_t050_chat_section_media">絵文字とメディア</string>
+  <string name="v4_t050_chat_compress">画像を送信時に圧縮</string>
+  <string name="v4_t050_chat_compress_hint">オフにすると既定で元の画質で送信され、通信量が増えます。</string>
+  <string name="v4_t050_chat_section_links">リンク</string>
+  <string name="v4_t050_chat_links_footer">送受信したリンクの下にページのタイトルとサムネイルを表示します。</string>
+  <string name="v4_t050_notif_sound_section">サウンドとバイブレーション</string>
+  <string name="v4_t050_notif_sound">サウンド</string>
+  <string name="v4_t050_notif_tone">通知音</string>
+  <string name="v4_t050_notif_tone_system">システム設定</string>
+  <string name="v4_t050_notif_vibrate">バイブレーション</string>
+  <string name="v4_t050_notif_in_app_section">アプリ内通知</string>
+  <string name="v4_t050_notif_in_app_banner">アプリ内バナー</string>
+  <string name="v4_t050_notif_in_app_sound">アプリ内サウンド</string>
+  <string name="v4_t050_notif_in_app_footer">Chatly の使用中、他のチャットの新着メッセージは画面上部にバナーで表示され、操作を中断しません。</string>
+  <string name="v4_t050_notif_badge_section">未読バッジ</string>
+  <string name="v4_t050_notif_badge_muted">ミュート中のチャットを含める</string>
+  <string name="v4_t050_share_title">送信先…</string>
+  <string name="v4_t050_share_search">チャットを検索</string>
+  <string name="v4_t050_share_empty">チャットが見つかりません</string>
+  <string name="v4_t050_share_confirm_title">%1$s に送信しますか？</string>
+  <string name="v4_t050_share_attachments">添付ファイル：%1$d 件</string>
+  <string name="v4_t050_share_send">送信</string>
+  <string name="v4_t050_share_send_failed">共有されたテキストを送信できませんでした</string>
+</resources>

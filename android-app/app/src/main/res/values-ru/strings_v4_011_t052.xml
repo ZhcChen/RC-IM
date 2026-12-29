@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">Проверка соединения</string>
+    <string name="v4_t052_netdiag_probe_hint">Отправляет на сервер одну проверку, чтобы узнать, доступен ли он из этой сети.</string>
+    <string name="v4_t052_netdiag_probe_action">Проверить связь с сервером</string>
+    <string name="v4_t052_netdiag_probe_running">Проверка…</string>
+    <string name="v4_t052_netdiag_probe_ok">Сервер доступен · %1$d мс</string>
+    <string name="v4_t052_netdiag_probe_http">Сервер ответил HTTP %1$d · %2$d мс</string>
+    <string name="v4_t052_netdiag_probe_failed">Сервер недоступен: %1$s</string>
+    <string name="v4_t052_attach_image_as_file">Отправить изображение файлом</string>
+    <string name="v4_t052_media_copy_image">Копировать изображение</string>
+    <string name="v4_t052_media_image_copied">Изображение скопировано</string>
+    <string name="v4_t052_media_delete_title">Удалить это сообщение?</string>
+    <string name="v4_t052_media_delete_text">Оно будет удалено со всех ваших устройств. У других участников чата оно останется.</string>
+    <string name="v4_t052_chat_empty_greet_text">Отправьте сообщение или нажмите на приветствие выше, чтобы начать.</string>
+    <string name="v4_t052_banner_notify_title">Уведомления отключены</string>
+    <string name="v4_t052_banner_notify_text">Включите их, чтобы вовремя получать новые сообщения.</string>
+    <string name="v4_t052_banner_close">Закрыть</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="one">%1$d участник</item>
+        <item quantity="few">%1$d участника</item>
+        <item quantity="many">%1$d участников</item>
+        <item quantity="other">%1$d участника</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="one">Все участники (%1$d)</item>
+        <item quantity="few">Все участники (%1$d)</item>
+        <item quantity="many">Все участники (%1$d)</item>
+        <item quantity="other">Все участники (%1$d)</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="one">Удалено %1$d сообщение</item>
+        <item quantity="few">Удалено %1$d сообщения</item>
+        <item quantity="many">Удалено %1$d сообщений</item>
+        <item quantity="other">Удалено %1$d сообщения</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="one">Отозвано %1$d сообщение</item>
+        <item quantity="few">Отозвано %1$d сообщения</item>
+        <item quantity="many">Отозвано %1$d сообщений</item>
+        <item quantity="other">Отозвано %1$d сообщения</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="one">Удалить %1$d сообщение?</item>
+        <item quantity="few">Удалить %1$d сообщения?</item>
+        <item quantity="many">Удалить %1$d сообщений?</item>
+        <item quantity="other">Удалить %1$d сообщения?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="one">Отозвать %1$d сообщение?</item>
+        <item quantity="few">Отозвать %1$d сообщения?</item>
+        <item quantity="many">Отозвать %1$d сообщений?</item>
+        <item quantity="other">Отозвать %1$d сообщения?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="one">Удалить %1$d чат?</item>
+        <item quantity="few">Удалить %1$d чата?</item>
+        <item quantity="many">Удалить %1$d чатов?</item>
+        <item quantity="other">Удалить %1$d чата?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="one">Переслано в %1$d чат</item>
+        <item quantity="few">Переслано в %1$d чата</item>
+        <item quantity="many">Переслано в %1$d чатов</item>
+        <item quantity="other">Переслано в %1$d чата</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="one">%1$d контакт</item>
+        <item quantity="few">%1$d контакта</item>
+        <item quantity="many">%1$d контактов</item>
+        <item quantity="other">%1$d контакта</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="one">%1$d закреплённое сообщение</item>
+        <item quantity="few">%1$d закреплённых сообщения</item>
+        <item quantity="many">%1$d закреплённых сообщений</item>
+        <item quantity="other">%1$d закреплённых сообщения</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="one">%1$d чат</item>
+        <item quantity="few">%1$d чата</item>
+        <item quantity="many">%1$d чатов</item>
+        <item quantity="other">%1$d чата</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="one">Не удалось удалить %1$d сообщение</item>
+        <item quantity="few">Не удалось удалить %1$d сообщения</item>
+        <item quantity="many">Не удалось удалить %1$d сообщений</item>
+        <item quantity="other">Не удалось удалить %1$d сообщения</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="one">Не удалось отозвать %1$d сообщение</item>
+        <item quantity="few">Не удалось отозвать %1$d сообщения</item>
+        <item quantity="many">Не удалось отозвать %1$d сообщений</item>
+        <item quantity="other">Не удалось отозвать %1$d сообщения</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="one">%1$d сообщение добавлено в избранное</item>
+        <item quantity="few">%1$d сообщения добавлены в избранное</item>
+        <item quantity="many">%1$d сообщений добавлено в избранное</item>
+        <item quantity="other">%1$d сообщения добавлены в избранное</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="one">Не удалось добавить в избранное %1$d сообщение</item>
+        <item quantity="few">Не удалось добавить в избранное %1$d сообщения</item>
+        <item quantity="many">Не удалось добавить в избранное %1$d сообщений</item>
+        <item quantity="other">Не удалось добавить в избранное %1$d сообщения</item>
+    </plurals>
+</resources>

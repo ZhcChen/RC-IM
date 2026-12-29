@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 023 兑换码：设置“我的订阅”页与兑换提示。键前缀 v4_023r_。 -->
+<resources>
+    <string name="v4_023r_title">मेरी सदस्यता</string>
+    <string name="v4_023r_current">वर्तमान प्लान</string>
+    <string name="v4_023r_empty">कोई सक्रिय प्लान नहीं</string>
+    <string name="v4_023r_expires">%1$s को समाप्त</string>
+    <string name="v4_023r_permanent">आजीवन</string>
+    <string name="v4_023r_redeem_section">रिडीम कोड</string>
+    <string name="v4_023r_placeholder">रिडीम कोड दर्ज करें</string>
+    <string name="v4_023r_hint">बड़े-छोटे अक्षर से फ़र्क नहीं पड़ता। स्पेस और डैश अनदेखे किए जाते हैं।</string>
+    <string name="v4_023r_redeem_button">रिडीम करें</string>
+    <string name="v4_023r_redeeming">रिडीम हो रहा है…</string>
+    <string name="v4_023r_success_title">रिडीम हो गया</string>
+    <string name="v4_023r_success_until">आपको “%1$s” मिला। %2$s तक मान्य।</string>
+    <string name="v4_023r_success_extended">आपको “%1$s” मिला। समाप्ति तिथि %2$s तक बढ़ा दी गई है।</string>
+    <string name="v4_023r_success_permanent">आपको “%1$s” आजीवन मिला।</string>
+    <string name="v4_023r_err_not_found">यह कोड मौजूद नहीं है। जाँचकर फिर से कोशिश करें।</string>
+    <string name="v4_023r_err_not_started">यह कोड अभी रिडीम नहीं किया जा सकता।</string>
+    <string name="v4_023r_err_not_started_at">यह कोड %1$s से रिडीम किया जा सकेगा।</string>
+    <string name="v4_023r_err_expired">यह कोड समाप्त हो चुका है।</string>
+    <string name="v4_023r_err_exhausted">इस कोड की रिडीम सीमा पूरी हो चुकी है।</string>
+    <string name="v4_023r_err_voided">यह कोड अब मान्य नहीं है।</string>
+    <string name="v4_023r_err_already_redeemed">आप यह कोड पहले ही रिडीम कर चुके हैं।</string>
+    <string name="v4_023r_err_already_permanent">आपके पास यह प्लान पहले से आजीवन है।</string>
+    <string name="v4_023r_err_plan_unavailable">इस कोड का प्लान अभी उपलब्ध नहीं है।</string>
+    <string name="v4_023r_err_rate_limited">बहुत अधिक प्रयास। बाद में फिर से कोशिश करें।</string>
+    <string name="v4_023r_err_invalid">कोड का फ़ॉर्मैट सही नहीं है।</string>
+    <string name="v4_023r_err_service_missing">रिडीम सुविधा अभी उपलब्ध नहीं है। बाद में फिर से कोशिश करें।</string>
+    <string name="v4_023r_err_network">नेटवर्क त्रुटि। कनेक्शन जाँचकर फिर से कोशिश करें।</string>
+    <string name="v4_023r_err_server">सेवा अस्थायी रूप से उपलब्ध नहीं है। बाद में फिर से कोशिश करें।</string>
+    <string name="v4_023r_err_unknown">कोड रिडीम नहीं हो सका। बाद में फिर से कोशिश करें।</string>
+    <plurals name="v4_023r_pl_retry_minutes">
+        <item quantity="one">बहुत अधिक प्रयास। %1$d मिनट बाद फिर से कोशिश करें।</item>
+        <item quantity="other">बहुत अधिक प्रयास। %1$d मिनट बाद फिर से कोशिश करें।</item>
+    </plurals>
+    <plurals name="v4_023r_pl_retry_seconds">
+        <item quantity="one">बहुत अधिक प्रयास। %1$d सेकंड बाद फिर से कोशिश करें।</item>
+        <item quantity="other">बहुत अधिक प्रयास। %1$d सेकंड बाद फिर से कोशिश करें।</item>
+    </plurals>
+</resources>

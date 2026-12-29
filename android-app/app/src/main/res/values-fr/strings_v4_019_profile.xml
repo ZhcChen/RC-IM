@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">Désactiver les notifications</string>
+    <string name="v4_019p_mute_1h">Silence pendant 1 heure</string>
+    <string name="v4_019p_mute_8h">Silence pendant 8 heures</string>
+    <string name="v4_019p_mute_1d">Silence pendant 1 jour</string>
+    <string name="v4_019p_mute_7d">Silence pendant 7 jours</string>
+    <string name="v4_019p_mute_forever">Silence permanent</string>
+    <string name="v4_019p_muted_until">En silence jusqu\'au %1$s</string>
+    <string name="v4_019p_toast_muted">Notifications désactivées</string>
+    <string name="v4_019p_toast_unmuted">Notifications réactivées</string>
+    <string name="v4_019p_mute_failed">Impossible de mettre à jour les notifications</string>
+    <string name="v4_019p_translate_title">Traduction automatique</string>
+    <string name="v4_019p_translate_follow">Selon le compte</string>
+    <string name="v4_019p_translate_on">Activée</string>
+    <string name="v4_019p_translate_off">Désactivée</string>
+    <string name="v4_019p_translate_peer_lang">Langue du contact</string>
+    <string name="v4_019p_lang_auto">Détection automatique</string>
+    <string name="v4_019p_lang_zh">Chinois</string>
+    <string name="v4_019p_lang_en">Anglais</string>
+    <string name="v4_019p_lang_es">Espagnol</string>
+    <string name="v4_019p_translate_saved">Réglage de traduction enregistré</string>
+    <string name="v4_019p_translate_failed">Impossible d\'enregistrer le réglage de traduction</string>
+    <string name="v4_019p_tab_media">Médias</string>
+    <string name="v4_019p_tab_files">Fichiers</string>
+    <string name="v4_019p_tab_links">Liens</string>
+    <string name="v4_019p_tab_voice">Vocal</string>
+    <string name="v4_019p_empty_media">Aucun média</string>
+    <string name="v4_019p_empty_files">Aucun fichier</string>
+    <string name="v4_019p_empty_links">Aucun lien</string>
+    <string name="v4_019p_empty_voice">Aucun message vocal</string>
+    <string name="v4_019p_local_only_note">Seul le contenu téléchargé sur cet appareil est affiché</string>
+    <string name="v4_019p_load_more">Charger plus</string>
+    <string name="v4_019p_voice_message">Message vocal</string>
+    <string name="v4_019p_open_failed">Impossible d\'ouvrir cet élément</string>
+    <string name="v4_019p_downloading">Téléchargement…</string>
+    <string name="v4_019p_bio_label">Bio</string>
+    <string name="v4_019p_bio_placeholder">Présentez-vous en quelques mots</string>
+    <string name="v4_019p_bio_remaining">%1$d caractères restants</string>
+    <string name="v4_019p_bio_too_long">La bio peut contenir jusqu\'à %1$d caractères</string>
+    <string name="v4_019p_qr_reset">Réinitialiser le code QR</string>
+    <string name="v4_019p_qr_reset_title">Réinitialiser votre code QR ?</string>
+    <string name="v4_019p_qr_reset_text">Votre code QR et votre lien actuels cesseront immédiatement de fonctionner. Il faudra le nouveau code pour vous ajouter.</string>
+    <string name="v4_019p_qr_reset_confirm">Réinitialiser</string>
+    <string name="v4_019p_qr_reset_done">Code QR réinitialisé</string>
+    <string name="v4_019p_qr_reset_failed">Impossible de réinitialiser le code QR</string>
+    <string name="v4_019p_qr_expired">Ce code QR n\'est plus valide</string>
+    <string name="v4_019p_qr_loading">Chargement du code QR…</string>
+    <string name="v4_019p_report_include_recent">Joindre les 20 derniers messages</string>
+    <string name="v4_019p_report_include_recent_note">Aide l\'équipe de modération à comprendre le contexte. Les captures deviennent facultatives.</string>
+    <string name="v4_019p_report_no_common_chat">Vous n\'avez pas de discussion avec cette personne : impossible de joindre des messages. Ajoutez au moins une capture.</string>
+    <string name="v4_019p_report_context_forbidden">Les messages de cette discussion ne peuvent pas être joints au signalement.</string>
+    <string name="v4_019p_report_screenshots_optional">Facultatif si les 20 derniers messages sont joints</string>
+</resources>

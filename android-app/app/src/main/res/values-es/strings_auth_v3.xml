@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">Olvidé mi contraseña</string>
+  <string name="auth_forgot_password_description">Recupera tu cuenta</string>
+  <string name="auth_reset_notice_title">Contacta con tu administrador</string>
+  <string name="auth_reset_notice_body">El administrador de tu organización verificará tu identidad y restablecerá el acceso a tu cuenta.</string>
+  <string name="auth_reset_notice_warning">No compartas nunca tu contraseña ni códigos de inicio de sesión. Aquí no hay restablecimiento por SMS.</string>
+  <string name="auth_view_reset_help">Ver ayuda de recuperación</string>
+  <string name="auth_terms_prompt_title">Lee y acepta primero</string>
+  <string name="auth_terms_prompt_body">Lee el Acuerdo de usuario y la Política de privacidad y marca la casilla para continuar.</string>
+  <string name="auth_terms_prompt_confirm">Volver a la casilla</string>
+  <string name="auth_password_hint">La contraseña debe tener al menos 6 caracteres.</string>
+  <string name="auth_password_login">Iniciar con contraseña</string>
+  <string name="qr_confirm_reject_caption">Rechazar solo detiene la confirmación en este teléfono; la solicitud del escritorio sigue esperando hasta que caduque.</string>
+</resources>

@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "about": "022 T025 / T030 无头场景与 ui_tests 用的假核心夹具：资料面板（私聊有备注 / 用户名 / 手机 / 简介，私聊只有昵称，群有简介与成员数，收藏夹）；撤回与删除（本人 / 对方 / 管理员撤回占位、清除占位、对方清空后保留原文、对方操作记录提示）、群主 / 管理员 / 普通成员角色、删除聊天与退群；对方已注销（u-baja）、引用的消息已删除（p0）。字段说明见 desktop/src/fake/fake_core.h。",
+  "self": { "id": "me", "name": "Chen" },
+  "open": "u-lucia",
+  "clock": "15:00",
+  "auto_dates": true,
+  "today": "2026-11-20T15:00:00Z",
+  "op_delay": 0.2,
+  "entitlements": { "view_recalled": false, "peer_history": true },
+  "send": { "sent_after": 0.6, "read_after": 1.2 },
+  "auto_reply": { "delay": 999, "replies": [] },
+  "chats": [
+    {
+      "chat": {
+        "room_id": "u-lucia", "room_type": "private", "friend_user_id": "u-lucia-id", "friend_nickname": "Lucía Gómez",
+        "friend_username": "lucia.gomez", "friend_remark": "Lucía · Proveedora",
+        "last_message": { "id": "lu8", "content": "Te paso el número de guía", "message_type": "text", "created_at": "2026-11-20T14:58:00Z", "sender_id": "me" }
+      },
+      "ui": { "av": 5, "online": true, "phone": "+34 612 345 678", "bio": "Logística y envíos internacionales", "peer_notice": "history_cleared" },
+      "messages": [
+        { "message": { "id": "lu1", "room_id": "u-lucia", "sender_id": "u-lucia-id", "content": "Hola, ¿ya salió el pedido?", "message_type": "text", "created_at": "2026-11-20T14:30:00Z", "is_deleted": true, "deleted_reason": 3 } },
+        { "message": { "id": "lu2", "room_id": "u-lucia", "sender_id": "me", "content": "", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:35:00Z", "is_deleted": true, "deleted_reason": 1 } },
+        { "message": { "id": "lu3", "room_id": "u-lucia", "sender_id": "u-lucia-id", "content": "", "message_type": "text", "created_at": "2026-11-20T14:40:00Z", "is_deleted": true, "deleted_reason": 1 } },
+        { "message": { "id": "lu4", "room_id": "u-lucia", "sender_id": "u-lucia-id", "content": "", "message_type": "text", "created_at": "2026-11-20T14:42:00Z", "is_deleted": true, "deleted_reason": 5 } },
+        { "message": { "id": "lu5", "room_id": "u-lucia", "sender_id": "u-lucia-id", "content": "¿Me confirmas la dirección de entrega?", "message_type": "text", "created_at": "2026-11-20T14:50:00Z" } },
+        { "message": { "id": "lu6", "room_id": "u-lucia", "sender_id": "me", "content": "Calle Mayor 12, Madrid", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:52:00Z" } },
+        { "message": { "id": "lu7", "room_id": "u-lucia", "sender_id": "me", "content": "Entre las 9 y las 14", "message_type": "text", "status": "read", "created_at": "2026-11-20T14:55:00Z" } },
+        { "message": { "id": "lu8", "room_id": "u-lucia", "sender_id": "me", "content": "Te paso el número de guía", "message_type": "text", "status": "sent", "created_at": "2026-11-20T14:58:00Z" } },
+        { "message": { "id": "local-90", "room_id": "u-lucia", "sender_id": "me", "content": "No salió este mensaje", "message_type": "text", "created_at": "2026-11-20T14:59:00Z" }, "delivery": "failed" }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "g-equipo", "room_type": "group", "name": "Equipo Norte", "description": "Coordinación de envíos de la zona norte. Avisos antes de las 18:00.",
+        "last_message": { "id": "ge5", "content": "Mañana hay inventario", "message_type": "text", "created_at": "2026-11-20T13:20:00Z", "sender_id": "u-owner", "sender_nickname": "Rosa" }
+      },
+      "ui": { "av": 3, "members": 12, "role": "admin", "owner_id": "u-owner" },
+      "messages": [
+        { "message": { "id": "ge1", "room_id": "g-equipo", "sender_id": "u-ivan", "sender_nickname": "Iván", "content": "", "message_type": "text", "created_at": "2026-11-20T12:00:00Z", "is_deleted": true, "deleted_reason": 2, "recalled_by_admin": true } },
+        { "message": { "id": "ge2", "room_id": "g-equipo", "sender_id": "u-ivan", "sender_nickname": "Iván", "content": "Llegan 40 cajas hoy", "message_type": "text", "created_at": "2026-11-20T12:30:00Z" } },
+        { "message": { "id": "ge3", "room_id": "g-equipo", "sender_id": "me", "content": "Las recibo yo", "message_type": "text", "status": "read", "created_at": "2026-11-20T12:40:00Z" } },
+        { "message": { "id": "ge4", "room_id": "g-equipo", "sender_id": "u-ana", "sender_nickname": "Ana", "content": "Yo ayudo con la descarga", "message_type": "text", "created_at": "2026-11-20T13:00:00Z" } },
+        { "message": { "id": "ge5", "room_id": "g-equipo", "sender_id": "u-owner", "sender_nickname": "Rosa", "content": "Mañana hay inventario", "message_type": "text", "created_at": "2026-11-20T13:20:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "g-socios", "room_type": "group", "name": "Socios 2026",
+        "last_message": { "id": "gs2", "content": "Nos vemos el lunes", "message_type": "text", "created_at": "2026-11-20T10:00:00Z", "sender_id": "u-mario", "sender_nickname": "Mario" }
+      },
+      "ui": { "av": 6, "role": "member", "owner_id": "u-mario" },
+      "messages": [
+        { "message": { "id": "gs1", "room_id": "g-socios", "sender_id": "me", "content": "¿Confirmamos la reunión?", "message_type": "text", "status": "read", "created_at": "2026-11-20T09:50:00Z" } },
+        { "message": { "id": "gs2", "room_id": "g-socios", "sender_id": "u-mario", "sender_nickname": "Mario", "content": "Nos vemos el lunes", "message_type": "text", "created_at": "2026-11-20T10:00:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-pablo", "room_type": "private", "friend_user_id": "u-pablo-id", "friend_nickname": "Pablo Díaz",
+        "last_message": { "id": "p1", "content": "Perfecto", "message_type": "text", "created_at": "2026-11-19T18:00:00Z", "sender_id": "u-pablo-id" }
+      },
+      "ui": { "av": 4 },
+      "messages": [
+        { "message": { "id": "p0", "room_id": "u-pablo", "sender_id": "me", "content": "¿Lo de ayer sigue en pie?", "message_type": "text", "status": "read", "created_at": "2026-11-19T17:50:00Z",
+                       "quoted_message": { "id": "p-old", "sender_id": "u-pablo-id", "sender_nickname": "Pablo Díaz", "message_type": "text", "content": "", "is_deleted": true } } },
+        { "message": { "id": "p1", "room_id": "u-pablo", "sender_id": "u-pablo-id", "content": "Perfecto", "message_type": "text", "created_at": "2026-11-19T18:00:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "u-baja", "room_type": "private", "friend_user_id": "u-baja-id", "friend_nickname": "Marta Ruiz", "peer_deleted": true,
+        "last_message": { "id": "mb1", "content": "Gracias por todo", "message_type": "text", "created_at": "2026-11-17T12:00:00Z", "sender_id": "u-baja-id" }
+      },
+      "ui": { "av": 2 },
+      "messages": [
+        { "message": { "id": "mb1", "room_id": "u-baja", "sender_id": "u-baja-id", "content": "Gracias por todo", "message_type": "text", "created_at": "2026-11-17T12:00:00Z" } }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "saved", "room_type": "favorite", "name": "Mensajes guardados",
+        "last_message": { "id": "s1", "content": "Dirección del almacén", "message_type": "text", "created_at": "2026-11-18T09:00:00Z", "sender_id": "me" }
+      },
+      "ui": { "av": 1 },
+      "messages": [
+        { "message": { "id": "s1", "room_id": "saved", "sender_id": "me", "content": "Dirección del almacén", "message_type": "text", "status": "read", "created_at": "2026-11-18T09:00:00Z" } }
+      ]
+    }
+  ]
+}

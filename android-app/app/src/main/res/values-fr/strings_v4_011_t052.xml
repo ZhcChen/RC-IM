@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">Test de connexion</string>
+    <string name="v4_t052_netdiag_probe_hint">Envoie une vérification au serveur pour savoir si ce réseau peut l’atteindre.</string>
+    <string name="v4_t052_netdiag_probe_action">Tester la connexion au serveur</string>
+    <string name="v4_t052_netdiag_probe_running">Test en cours…</string>
+    <string name="v4_t052_netdiag_probe_ok">Serveur joignable · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">Le serveur a répondu HTTP %1$d · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">Serveur injoignable : %1$s</string>
+    <string name="v4_t052_attach_image_as_file">Envoyer l’image comme fichier</string>
+    <string name="v4_t052_media_copy_image">Copier l’image</string>
+    <string name="v4_t052_media_image_copied">Image copiée</string>
+    <string name="v4_t052_media_delete_title">Supprimer ce message ?</string>
+    <string name="v4_t052_media_delete_text">Il sera supprimé de tous vos appareils. Les autres participants ne sont pas concernés.</string>
+    <string name="v4_t052_chat_empty_greet_text">Envoyez un message ou touchez le salut ci-dessus pour commencer.</string>
+    <string name="v4_t052_banner_notify_title">Les notifications sont désactivées</string>
+    <string name="v4_t052_banner_notify_text">Activez-les pour recevoir les nouveaux messages à temps.</string>
+    <string name="v4_t052_banner_close">Fermer</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="one">%1$d membre</item>
+        <item quantity="many">%1$d membres</item>
+        <item quantity="other">%1$d membres</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="one">Voir %1$d membre</item>
+        <item quantity="many">Voir les %1$d membres</item>
+        <item quantity="other">Voir les %1$d membres</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="one">%1$d message supprimé</item>
+        <item quantity="many">%1$d messages supprimés</item>
+        <item quantity="other">%1$d messages supprimés</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="one">%1$d message retiré</item>
+        <item quantity="many">%1$d messages retirés</item>
+        <item quantity="other">%1$d messages retirés</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="one">Supprimer %1$d message ?</item>
+        <item quantity="many">Supprimer %1$d messages ?</item>
+        <item quantity="other">Supprimer %1$d messages ?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="one">Retirer %1$d message ?</item>
+        <item quantity="many">Retirer %1$d messages ?</item>
+        <item quantity="other">Retirer %1$d messages ?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="one">Supprimer %1$d discussion ?</item>
+        <item quantity="many">Supprimer %1$d discussions ?</item>
+        <item quantity="other">Supprimer %1$d discussions ?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="one">Transféré à %1$d discussion</item>
+        <item quantity="many">Transféré à %1$d discussions</item>
+        <item quantity="other">Transféré à %1$d discussions</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="many">%1$d contacts</item>
+        <item quantity="other">%1$d contacts</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="one">%1$d message épinglé</item>
+        <item quantity="many">%1$d messages épinglés</item>
+        <item quantity="other">%1$d messages épinglés</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="one">%1$d discussion</item>
+        <item quantity="many">%1$d discussions</item>
+        <item quantity="other">%1$d discussions</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="one">%1$d message n’a pas pu être supprimé</item>
+        <item quantity="many">%1$d messages n’ont pas pu être supprimés</item>
+        <item quantity="other">%1$d messages n’ont pas pu être supprimés</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="one">%1$d message n’a pas pu être retiré</item>
+        <item quantity="many">%1$d messages n’ont pas pu être retirés</item>
+        <item quantity="other">%1$d messages n’ont pas pu être retirés</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="one">%1$d message ajouté aux favoris</item>
+        <item quantity="many">%1$d messages ajoutés aux favoris</item>
+        <item quantity="other">%1$d messages ajoutés aux favoris</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="one">%1$d message n’a pas pu être ajouté aux favoris</item>
+        <item quantity="many">%1$d messages n’ont pas pu être ajoutés aux favoris</item>
+        <item quantity="other">%1$d messages n’ont pas pu être ajoutés aux favoris</item>
+    </plurals>
+</resources>

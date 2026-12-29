@@ -1,0 +1,5 @@
+#!/bin/sh
+# CMake 用的 C/Objective-C 编译器包装：zig cc 编译 macOS x86_64。
+# 显式传入本机 Xcode 命令行工具的 macOS SDK（框架、头文件、tbd 链接存根）；SDK 只在本机 Mac 上使用。
+SDK="$("$(dirname "$0")/macos-sdk")"
+exec zig cc -target x86_64-macos.13.0 --sysroot "$SDK" -isystem "$SDK/usr/include" -iframework "$SDK/System/Library/Frameworks" -F "$SDK/System/Library/Frameworks" "$@"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">Neue Nachrichten (nur Ton)</string>
+  <string name="v4_t050_channel_vibrate_only">Neue Nachrichten (nur Vibration)</string>
+  <string name="v4_t050_channel_silent">Neue Nachrichten (lautlos)</string>
+  <string name="v4_t050_notification_reply">Antworten</string>
+  <string name="v4_t050_notification_reply_hint">Nachricht</string>
+  <string name="v4_t050_notification_reply_failed">Antwort konnte nicht gesendet werden. Öffne die App und versuche es erneut.</string>
+  <string name="v4_t050_notification_me">Du</string>
+  <string name="v4_t050_notification_summary">Chats: %1$d</string>
+  <string name="v4_t050_chat_settings">Chat-Einstellungen</string>
+  <string name="v4_t050_chat_section_messages">Nachrichten</string>
+  <string name="v4_t050_chat_enter_to_send">Mit Eingabetaste senden</string>
+  <string name="v4_t050_chat_enter_to_send_hint">Wenn aus, fügt die Eingabetaste eine neue Zeile ein; gesendet wird mit der Senden-Taste. Separat geänderte Chats behalten ihre Einstellung.</string>
+  <string name="v4_t050_chat_section_media">Emoji und Medien</string>
+  <string name="v4_t050_chat_compress">Fotos beim Senden komprimieren</string>
+  <string name="v4_t050_chat_compress_hint">Wenn aus, werden Fotos standardmäßig im Original gesendet und verbrauchen mehr Daten.</string>
+  <string name="v4_t050_chat_section_links">Links</string>
+  <string name="v4_t050_chat_links_footer">Zeigt Seitentitel und Vorschaubild unter gesendeten und empfangenen Links an.</string>
+  <string name="v4_t050_notif_sound_section">Ton und Vibration</string>
+  <string name="v4_t050_notif_sound">Ton</string>
+  <string name="v4_t050_notif_tone">Benachrichtigungston</string>
+  <string name="v4_t050_notif_tone_system">Systemeinstellungen</string>
+  <string name="v4_t050_notif_vibrate">Vibration</string>
+  <string name="v4_t050_notif_in_app_section">Hinweise in der App</string>
+  <string name="v4_t050_notif_in_app_banner">Banner in der App</string>
+  <string name="v4_t050_notif_in_app_sound">Töne in der App</string>
+  <string name="v4_t050_notif_in_app_footer">Während du Chatly nutzt, erscheinen neue Nachrichten aus anderen Chats oben als Banner, ohne dich zu unterbrechen.</string>
+  <string name="v4_t050_notif_badge_section">Ungelesen-Badge</string>
+  <string name="v4_t050_notif_badge_muted">Stummgeschaltete Chats einbeziehen</string>
+  <string name="v4_t050_share_title">Senden an…</string>
+  <string name="v4_t050_share_search">Chats suchen</string>
+  <string name="v4_t050_share_empty">Keine Chats gefunden</string>
+  <string name="v4_t050_share_confirm_title">An %1$s senden?</string>
+  <string name="v4_t050_share_attachments">Anhänge: %1$d</string>
+  <string name="v4_t050_share_send">Senden</string>
+  <string name="v4_t050_share_send_failed">Geteilter Text konnte nicht gesendet werden</string>
+</resources>

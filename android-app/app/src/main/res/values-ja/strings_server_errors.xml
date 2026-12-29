@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T051：服务端错误按业务码 / 分类本地化（与 iOS 共享包 Localizable.strings 同文）。 -->
+<resources>
+    <string name="server_error_forbidden">この操作を行う権限がありません。</string>
+    <string name="server_error_not_found">リクエストされたコンテンツは存在しないか、削除されました。</string>
+    <string name="server_error_conflict">現在の状態と競合しています。更新してからもう一度お試しください。</string>
+    <string name="server_error_invalid_request">入力内容に誤りがあります。確認してもう一度お試しください。</string>
+    <string name="server_error_account_deleted">このアカウントは存在しないか、削除されています。</string>
+    <string name="server_error_upgrade_required">このバージョンはサポートが終了しました。続けるにはアプリを更新してください。</string>
+    <string name="server_error_with_detail">%1$s（%2$s）</string>
+</resources>

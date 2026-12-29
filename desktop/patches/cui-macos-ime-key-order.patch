@@ -1,0 +1,54 @@
+--- a/src/platform/cui_app_cocoa.m
++++ b/src/platform/cui_app_cocoa.m
+@@ -91,6 +91,7 @@
+ @property (nonatomic, assign) cui_app *app;
+ @property (nonatomic, strong) NSTrackingArea *tracking;
+ @property (nonatomic, assign) NSRect caret;   /* the focused text field's caret in view points, for the input method */
++@property (nonatomic, assign) NSUInteger markedLength;   /* chatly: length of the input method's marked (composing) text */
+ @end
+ 
+ @implementation CUIView
+@@ -159,8 +160,17 @@
+ - (void)keyDown:(NSEvent *)e {
+     cui_key k = cui__mac_key(e);
+     int mods = cui__mac_mods(e.modifierFlags);
+-    if (k) cui_input_key(self.app->ui, k, true, mods);
+-    if (!(mods & (CUI_MOD_SUPER | CUI_MOD_CTRL))) [self interpretKeyEvents:@[ e ]];
++    if (mods & (CUI_MOD_SUPER | CUI_MOD_CTRL)) {
++        if (k) cui_input_key(self.app->ui, k, true, mods);
++        return;
++    }
++    /* chatly: the input method sees the key first. While it is composing (or when this key starts
++     * a composition) the key belongs to it: Return commits the raw letters, Backspace edits the
++     * pinyin, arrows move in the candidate list. Forwarding those to the UI as well would send a
++     * message or delete text in the field. */
++    BOOL composing = self.markedLength > 0;
++    [self interpretKeyEvents:@[ e ]];
++    if (k && !composing && self.markedLength == 0) cui_input_key(self.app->ui, k, true, mods);
+ }
+ - (void)keyUp:(NSEvent *)e {
+     cui_key k = cui__mac_key(e);
+@@ -186,14 +196,19 @@
+     (void)r;
+     NSString *s = [string isKindOfClass:[NSAttributedString class]] ? [(NSAttributedString *)string string] : (NSString *)string;
+     const char *utf8 = s.UTF8String;
++    self.markedLength = 0;
+     if (utf8) cui_input_text(self.app->ui, utf8);
+ }
+ - (void)doCommandBySelector:(SEL)sel { (void)sel; }
+-- (void)setMarkedText:(id)s selectedRange:(NSRange)a replacementRange:(NSRange)b { (void)s; (void)a; (void)b; }
+-- (void)unmarkText {}
++- (void)setMarkedText:(id)s selectedRange:(NSRange)a replacementRange:(NSRange)b {
++    (void)a; (void)b;
++    NSString *str = [s isKindOfClass:[NSAttributedString class]] ? [(NSAttributedString *)s string] : (NSString *)s;
++    self.markedLength = str.length;
++}
++- (void)unmarkText { self.markedLength = 0; }
+ - (NSRange)selectedRange { return NSMakeRange(NSNotFound, 0); }
+-- (NSRange)markedRange { return NSMakeRange(NSNotFound, 0); }
+-- (BOOL)hasMarkedText { return NO; }
++- (NSRange)markedRange { return self.markedLength ? NSMakeRange(0, self.markedLength) : NSMakeRange(NSNotFound, 0); }
++- (BOOL)hasMarkedText { return self.markedLength > 0; }
+ - (NSAttributedString *)attributedSubstringForProposedRange:(NSRange)r actualRange:(NSRangePointer)a { (void)r; (void)a; return nil; }
+ - (NSArray<NSAttributedStringKey> *)validAttributesForMarkedText { return @[]; }
+ - (NSRect)firstRectForCharacterRange:(NSRange)r actualRange:(NSRangePointer)a {

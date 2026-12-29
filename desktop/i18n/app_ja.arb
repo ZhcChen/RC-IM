@@ -1,0 +1,6077 @@
+{
+  "@@locale": "ja",
+  "contactsRequestDayAccepted": "当日承認 {count} 人",
+  "@contactsRequestDayAccepted": {
+    "description": "好友申请历史按日分组：当日通过人数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDate": "{month}月{day}日",
+  "@contactsRequestDayDate": {
+    "description": "好友申请历史按日分组：当年日期",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestDayDateYear": "{year}年{month}月{day}日",
+  "@contactsRequestDayDateYear": {
+    "description": "好友申请历史按日分组：跨年日期",
+    "placeholders": {
+      "year": {
+        "type": "int"
+      },
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsRequestTimeToday": "今日 {time}",
+  "@contactsRequestTimeToday": {
+    "description": "好友申请行内时间：今天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsRequestTimeYesterday": "昨日 {time}",
+  "@contactsRequestTimeYesterday": {
+    "description": "好友申请行内时间：昨天",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "convEmoji": "絵文字",
+  "convComposerPlaceholder": "メッセージを入力してください…",
+  "convPinChat": "チャットをピン留めする",
+  "convContactProfile": "連絡先プロフィール、備考、通報",
+  "convNotifications": "メッセージ通知",
+  "convNotifyAll": "すべての通知",
+  "convNotifyMentions": "言及のみ",
+  "convNotifyMuted": "通知をミュートする",
+  "convSettingsFailed": "設定が保存されませんでした。接続を確認して再試行してください。",
+  "appTitle": "Chatly",
+  "desktopReadyTitle": "Chatly デスクトップ",
+  "desktopReadyDescription": "デスクトップアプリはほぼ準備完了です",
+  "desktopInstanceAlreadyRunning": "このインスタンス プロファイルはすでに実行されています。再起動する前に、実行中のインスタンスを閉じるか、別の REDCODE_INSTANCE_ID で再構築してください。これにより、アカウントとローカル データが相互に上書きされなくなります。",
+  "desktopInstanceLockUnavailable": "ローカル インスタンスの分離を設定できませんでした。アプリのサポート ディレクトリの権限を確認して、再試行してください。",
+  "desktopEnvironmentNotConfigured": "このビルドにはランタイム環境が構成されていないため、どのサービスにもアクセスできません。 REDCODE_ENV_ID / REDCODE_ENV_KIND / REDCODE_API_BASE_URL / REDCODE_WS_URL を渡すビルドを使用します。",
+  "desktopEnvironmentInvalid": "このビルドには無効なランタイム環境があるため、どのサービスにもアクセスできません。",
+  "sessionRestoring": "セッションを復元しています…",
+  "sessionSigningOut": "安全にサインアウトしています…",
+  "sessionLogout": "サインアウト",
+  "sessionCleanupFailed": "サインアウトのクリーンアップが完了していません。再度サインインする前に、クリーンアップを再試行してください。",
+  "sessionRetryCleanup": "クリーンアップを再試行します",
+  "sessionRecoveryFailed": "現在セッションを復元できません。もう一度試すか、再度サインインしてください。",
+  "sessionCredentialsRejected": "保存したセッションの有効期限が切れました。再度サインインしてください。",
+  "sessionSecureStorageFailed": "ローカル ストレージが利用できないため、セッションは開始されませんでした。",
+  "sessionRetryRecovery": "もう一度やり直してください",
+  "unreadCountLabel": "{count} の未読メッセージ",
+  "@unreadCountLabel": {
+    "description": "Unread message count for screen readers.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "moreActionsTooltip": "さらなるアクション",
+  "authWelcomeTitle": "こんにちは！",
+  "authWelcomeSubtitle": "CHATLYへようこそ",
+  "authRegisterTitle": "アカウントを作成する",
+  "authRegisterSubtitle": "アカウントを作成して始めましょう",
+  "authAccountLabel": "アカウント",
+  "authAccountHint": "アカウントを入力してください",
+  "authAccountRequired": "アカウントを入力してください。",
+  "authPhoneLabel": "電話番号",
+  "authPhoneHint": "{count} 桁の電話番号を入力してください",
+  "@authPhoneHint": {
+    "description": "Placeholder and validation message for the phone-number account field; count is the required number of local digits.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "authUseOtherAccountLogin": "別のアカウントでログイン",
+  "authUsePhoneLogin": "電話番号でログイン",
+  "authNicknameLabel": "ニックネーム（任意）",
+  "authNicknameHint": "最大 50 文字、空白のままスキップします",
+  "authPasswordLabel": "パスワード",
+  "authPasswordHint": "パスワードを入力してください",
+  "authPasswordRequired": "パスワードを入力してください。",
+  "authConfirmPasswordLabel": "パスワードの確認",
+  "authConfirmPasswordHint": "パスワードをもう一度入力してください",
+  "authConfirmPasswordRequired": "パスワードをもう一度入力してください。",
+  "authPasswordMismatch": "2 つのパスワードが一致しません。",
+  "authAgreementPrefix": "以下を読み、同意します：",
+  "authAgreement": "利用規約",
+  "authAgreementTitle": "利用規約",
+  "authAgreementUnavailable": "現在、利用規約は利用できません。後でもう一度試してください。",
+  "authAgreementRequired": "利用規約が表示されないため、登録は一時停止されています。後でもう一度試してください。",
+  "authAgreementLoading": "利用規約を読み込んでいます…",
+  "authAgreementLoadFailed": "利用規約を読み込めませんでした。ドキュメント名をタップして再試行します。",
+  "authAgreementClose": "閉じる",
+  "authConsentRequired": "まず利用規約を読んで同意してください。",
+  "authAgreementUpdated": "利用規約が更新されました。もう一度お読みになり、同意してください。",
+  "authLoginAction": "サインイン",
+  "authRememberPassword": "パスワードを記憶する",
+  "authForgetAccount": "このアカウントを履歴から削除",
+  "authAccountHistory": "最近のアカウント",
+  "authSubmittingLogin": "サインイン中…",
+  "authRegisterAction": "サインアップ",
+  "authSubmittingRegister": "アカウントを作成中…",
+  "authNoAccount": "アカウントをお持ちでないですか？",
+  "authHaveAccount": "すでにアカウントをお持ちですか?",
+  "authBackToLogin": "サインインに戻る",
+  "authShowPassword": "パスワードを表示",
+  "authHidePassword": "パスワードを隠す",
+  "authServiceUnavailable": "認証サービスはまだ接続されていません。後でもう一度試してください。",
+  "authRequestFailed": "処理に失敗しました。入力内容を確認して、もう一度お試しください。",
+  "authRegisterSuccess": "アカウントが作成されました。新しいアカウントでサインインしてください。",
+  "authLoginSuccess": "サインインしました。",
+  "navChats": "チャット",
+  "navContacts": "連絡先",
+  "navMe": "マイページ",
+  "workspacePreparing": "ワークスペースを準備しています…",
+  "workspaceOpenFailed": "ローカルデータを開けませんでした。アプリのサポート ディレクトリの権限を確認して、再試行してください。",
+  "workspaceRetry": "再試行",
+  "chatListTitle": "チャット",
+  "chatListCount": "{count}件の会話",
+  "@chatListCount": {
+    "description": "Conversation total in the list header.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatListSearchHint": "検索",
+  "chatListSearchClear": "検索をクリア",
+  "chatFilterAll": "すべて",
+  "chatFilterUnread": "未読",
+  "chatFilterGroups": "グループ",
+  "chatListLoading": "会話を読み込んでいます…",
+  "chatListEmptyTitle": "まだ会話はありません",
+  "chatListEmptyDescription": "友達を追加するかグループに参加すると、会話がここに表示されます。",
+  "chatListNoMatchTitle": "一致する会話はありません",
+  "chatListNoMatchDescription": "別のキーワードを試すか、フィルターを変更してください。",
+  "chatListLoadFailed": "会話を読み込めませんでした。接続を確認して、もう一度試してください。",
+  "chatListRetry": "再読み込み",
+  "chatListSkipped": "{count} の会話には識別子がないため、表示できませんでした。",
+  "@chatListSkipped": {
+    "description": "Rows dropped because they had no room id.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "chatDraftPrefix": "[下書き]",
+  "chatMentionAllPrefix": "[@全員]",
+  "composerMentionAllToken": "@all",
+  "chatYesterday": "昨日",
+  "chatMutedLabel": "ミュート",
+  "chatPinnedLabel": "ピン留め",
+  "chatNoConversationSelectedTitle": "会話を選択してください",
+  "chatNoConversationSelectedDescription": "左側で会話を選択してチャットを開始します。",
+  "chatUnnamed": "名前のない会話",
+  "chatStorageLimitedNotice": "リレー専用モードになっているため、サーバー履歴は保存されません。",
+  "meFailureNetwork": "ネットワーク接続が不安定です。確認してもう一度試してください。",
+  "meFailureTimeout": "リクエストがタイムアウトになりました。後でもう一度試してください。",
+  "meFailureUnauthorized": "セッションの有効期限が切れました。再度サインインしてください。",
+  "meFailureForbidden": "あなたにはそれをする許可がありません。",
+  "meFailureNotFound": "要求されたアイテムは存在しないか、すでに処理されています。",
+  "meFailureRateLimited": "操作が速すぎます。後でもう一度試してください。",
+  "meFailureServer": "サービスは一時的にご利用いただけません。後でもう一度試してください。",
+  "meFailureRejected": "送信されたコンテンツは検証に失敗しました。確認してもう一度お試しください。",
+  "meFailureUncertain": "結果は未確認です。有効になっている可能性があります。再試行する前に実際の状態を確認してください。",
+  "meFailureUnknown": "アクションは失敗しました。もう一度試してください。",
+  "meNavSemantics": "設定ナビゲーション",
+  "meGroupAccount": "アカウント",
+  "meGroupSecurity": "セキュリティ",
+  "meGroupSettings": "設定",
+  "meGroupHelp": "ヘルプ",
+  "meNavProfile": "プロフィール",
+  "meNavPassword": "パスワードを変更する",
+  "meNavDevices": "サインインしたデバイス",
+  "meNavHistory": "サインイン履歴",
+  "meNavDeactivate": "アカウントを削除",
+  "meNavPreferences": "設定",
+  "meNavFeedback": "フィードバック",
+  "meNavAbout": "概要とバージョン",
+  "meNavAgreement": "利用規約",
+  "meNavPrivacy": "プライバシーポリシー",
+  "meRetry": "再試行",
+  "meCancel": "キャンセル",
+  "meLoading": "読み込み中…",
+  "meLoadFailed": "読み込めませんでした",
+  "meSave": "保存",
+  "meSaving": "保存中…",
+  "meSubmit": "送信",
+  "meSubmitting": "送信中…",
+  "meProfileTitle": "プロフィール",
+  "meProfileAccount": "アカウント",
+  "meProfileNickname": "ニックネーム",
+  "meProfileNicknameEdit": "ニックネームの変更",
+  "meProfileNicknameHint": "新しいニックネームを入力",
+  "meProfileSignature": "状態",
+  "meProfileSaved": "保存されました",
+  "meProfileNicknameEmpty": "ニックネームを空にすることはできません",
+  "meProfileNicknameTooLong": "ニックネームは50文字を超えることはできません",
+  "meProfileSignatureTooLong": "ステータスが長すぎます。保存する前に短くしてください",
+  "meProfileAvatarChange": "写真を変更する",
+  "meProfileAvatarUploading": "写真をアップロード中…",
+  "meProfileAvatarChanged": "写真を更新しました",
+  "meProfileAvatarFailed": "写真をアップロードできませんでした。もう一度試してください",
+  "meProfileAvatarRetry": "アップロードを再試行します",
+  "meProfileAvatarPickerFailed": "ファイルピッカーを開けませんでした",
+  "meProfileAvatarPreviewTitle": "写真の確認",
+  "meProfileAvatarConfirm": "この写真を使用してください",
+  "meProfileAvatarCancel": "キャンセル",
+  "mePasswordTitle": "パスワードを変更する",
+  "mePasswordOld": "現在のパスワード",
+  "mePasswordNew": "新しいパスワード",
+  "mePasswordConfirm": "新しいパスワードを確認します",
+  "mePasswordSubmit": "パスワードを変更する",
+  "mePasswordSuccess": "パスワードが変更されました。",
+  "mePasswordOldEmpty": "現在のパスワードを入力してください",
+  "mePasswordTooShort": "新しいパスワードには少なくとも 6 文字が必要です",
+  "mePasswordMismatch": "2 つの新しいパスワードが一致しません",
+  "mePasswordSame": "新しいパスワードは現在のパスワードとは異なる必要があります",
+  "mePasswordNote": "パスワードを変更しても、他のデバイスはすぐにサインアウトされません。それらを取り消すには、「サインインしたデバイス」を使用します。",
+  "meDevicesTitle": "サインインしたデバイス",
+  "meDevicesCurrent": "このデバイス",
+  "meDevicesRevoked": "無効化済み",
+  "meDevicesRevoke": "取り消す",
+  "meDevicesRevoking": "取り消し中…",
+  "meDevicesEmpty": "サインインしているデバイスがありません",
+  "meDevicesLastSeen": "最終アクティブ",
+  "meDevicesUnnamed": "名前のないデバイス",
+  "meDevicesUnknownTime": "不明",
+  "meDevicesNote": "デバイスを取り消すと、セッションの更新が停止されます。すでに発行されたアクセス トークンは、有効期限が切れるまで引き続き機能する可能性があります。デバイスはすぐにはサインアウトされません。",
+  "meDevicesRevokeTitle": "このデバイスを取り消しますか?",
+  "meHistoryTitle": "サインイン履歴",
+  "meHistoryEmpty": "まだサインイン記録がありません",
+  "meHistorySuccess": "サインインしました",
+  "meHistoryFailed": "サインインに失敗しました",
+  "meHistoryUnknownDevice": "不明なデバイス",
+  "meHistoryLoadMore": "さらに読み込む",
+  "meHistoryNoMore": "これ以上の記録はありません",
+  "meDeactivateTitle": "アカウントを削除",
+  "meDeactivateConfirmPhrase": "アカウントを削除",
+  "meDeactivateWarning": "削除するとサインアウトされ、アカウントは再度使用できなくなります。この操作は取り消せません。",
+  "meDeactivateAction": "アカウントを削除…",
+  "meDeactivateDialogTitle": "アカウントの削除を確認",
+  "meDeactivateDialogBody": "確認するには、下の欄に「アカウントを削除」と入力してください。",
+  "meDeactivateInputLabel": "確認テキスト",
+  "meDeactivateConfirm": "アカウントを削除",
+  "mePrefTitle": "設定",
+  "mePrefTheme": "外観",
+  "mePrefThemeSystem": "システム",
+  "mePrefThemeLight": "ライト",
+  "mePrefThemeDark": "ダーク",
+  "mePrefSound": "新しいメッセージ音",
+  "mePrefLanguage": "言語",
+  "mePrefLanguageSystem": "システムに従う",
+  "mePrefSendShortcut": "送信ショートカット",
+  "mePrefSendShortcutEnter": "Enterキーで送信",
+  "mePrefSendShortcutCtrlEnter": "Ctrl+Enterで送信",
+  "mePrefDownloadDir": "ファイルの保存先",
+  "mePrefDownloadDirSystem": "システムダウンロードフォルダー",
+  "mePrefDownloadDirChoose": "フォルダを選択してください…",
+  "mePrefDownloadDirFailed": "フォルダーピッカーを開けませんでした",
+  "mePrefLocalNote": "設定はこのデバイスにのみ保存され、他のデバイスには同期されません。",
+  "mePrefSaveFailed": "設定を保存できなかったため、以前の設定が保持されました。",
+  "meFeedbackTitle": "フィードバック",
+  "meFeedbackContent": "あなたのフィードバック",
+  "meFeedbackContact": "連絡先の詳細 (オプション)",
+  "meFeedbackSubmit": "フィードバックを送信する",
+  "meFeedbackSuccess": "ありがとうございます。フィードバックをいただきました。",
+  "meFeedbackEmpty": "考えていることを教えてください",
+  "meFeedbackTooLong": "フィードバックが長すぎます。送信する前に短くしてください",
+  "meAboutTitle": "概要とバージョン",
+  "meAboutCurrentVersion": "現在のバージョン",
+  "meAboutCheck": "アップデートをチェックする",
+  "meAboutChecking": "チェック中…",
+  "meAboutUpToDate": "最新情報を入手しました",
+  "meAboutOptional": "新しいバージョンが利用可能です",
+  "meAboutMandatory": "必要なアップデートが利用可能です",
+  "meAboutNoPublished": "まだ公開バージョンはありません",
+  "meAboutIndeterminate": "バージョンを比較できませんでした。後でもう一度試してください",
+  "meAboutLatestVersion": "最新バージョン",
+  "meAboutReleaseNotes": "リリースノート",
+  "meLogExportTitle": "診断ログ",
+  "meLogExportHint": "ログは既定でこのコンピューターに保存され、メッセージの内容、パスワード、認証コード、電話番号、メールアドレスは含まれません。指定されたテストアカウントはサポートからの依頼で匿名化ログを自動送信する場合があります。通常アカウントでは必ず事前に確認を求めます。",
+  "meLogExportDaysLabel": "エクスポートする日数",
+  "meLogExportDaysHelper": "1～{max} 日、既定 {def} 日",
+  "@meLogExportDaysHelper": {
+    "description": "Helper text under the day-count field of the log export; max is the largest allowed day count, def is the default.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      },
+      "def": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportDaysInvalid": "1～{max} の整数を入力してください",
+  "@meLogExportDaysInvalid": {
+    "description": "Validation error when the log export day count is out of range.",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "meLogExportAction": "ログをエクスポート",
+  "meLogExportExporting": "エクスポート中…",
+  "meLogExportSaved": "ログをエクスポートしました：{path}",
+  "@meLogExportSaved": {
+    "description": "Shown after the diagnostic log zip was saved; path is the file chosen by the user.",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "meLogExportFailed": "ログをエクスポートできませんでした。もう一度お試しください。",
+  "meLegalUnconfigured": "コンテンツはまだ構成されていません",
+  "meLegalUnconfiguredBody": "管理者はこのドキュメントのコンテンツをまだ設定していません。",
+  "contactsTitle": "連絡先",
+  "contactsSearchHint": "連絡先の検索",
+  "contactsSearchClear": "検索をクリア",
+  "contactsNewFriends": "新しい友達",
+  "contactsNewFriendsPending": "{count}件の友達リクエストが返信を待っています",
+  "@contactsNewFriendsPending": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsAddFriend": "友達を追加",
+  "contactsBlockedEntry": "ブロックされたユーザー",
+  "contactsGroupsEntry": "グループ",
+  "contactsBackToList": "連絡先に戻る",
+  "contactsLoading": "連絡先を読み込んでいます…",
+  "contactsLoadFailed": "連絡先を読み込めませんでした",
+  "contactsRetry": "再試行",
+  "contactsEmptyTitle": "まだ連絡先がありません",
+  "contactsEmptyDescription": "友達を追加すると、ここに表示されます。",
+  "contactsNoMatchTitle": "一致する連絡先がありません",
+  "contactsNoMatchDescription": "別のキーワードを試してください。",
+  "contactsSkipped": "{count} エントリは読み取れなかったため、スキップされました。",
+  "@contactsSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "contactsNoSelectionTitle": "連絡先を選択してください",
+  "contactsNoSelectionDescription": "左側で連絡先を選択すると、詳細が表示されます。",
+  "contactsDetailUsername": "ユーザー名: {username}",
+  "@contactsDetailUsername": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailNickname": "ニックネーム：{nickname}",
+  "@contactsDetailNickname": {
+    "placeholders": {
+      "nickname": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDetailSignature": "ステータス: {signature}",
+  "@contactsDetailSignature": {
+    "placeholders": {
+      "signature": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsSendMessage": "メッセージを送信する",
+  "contactsSetRemark": "備考を設定",
+  "contactsRemarkHint": "備考を入力してください（最大24文字、空白のままにするとクリアされます）",
+  "contactsRemarkSave": "保存",
+  "contactsCancel": "キャンセル",
+  "reportTitle": "ユーザーを通報",
+  "groupReportTitle": "グループを通報",
+  "groupViewMembers": "{count}人のメンバーを表示",
+  "@groupViewMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reportTarget": "通報対象: {name}",
+  "@reportTarget": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportReason": "理由",
+  "reportReasonHarassment": "嫌がらせ",
+  "reportReasonFraud": "詐欺・スパム",
+  "reportReasonInappropriate": "不適切なコンテンツ",
+  "reportReasonOther": "その他",
+  "reportDetail": "詳細",
+  "reportDetailHint": "何が起こったのか説明してください",
+  "reportScreenshots": "スクリーンショット",
+  "reportScreenshotLimit": "1～4枚の画像",
+  "reportAddScreenshot": "スクリーンショットを追加",
+  "reportRemoveScreenshot": "スクリーンショットを削除する",
+  "reportSubmit": "通報を送信",
+  "reportSubmitting": "送信中…",
+  "reportInvalid": "説明とスクリーンショットを1枚以上追加してください",
+  "reportUploadFailed": "スクリーンショットをアップロードできませんでした。もう一度試してください",
+  "reportSubmitFailed": "レポートを提出できませんでした。もう一度試してください",
+  "reportSubmitted": "通報を送信しました",
+  "reportSuccessDescription": "できるだけ早く確認し、処理され次第お知らせいたします。",
+  "reportContentTemplate": "理由: {reason} \n 詳細: {detail}",
+  "@reportContentTemplate": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteFriend": "友達から削除",
+  "contactsDeleteConfirmTitle": "友達から削除",
+  "contactsDeleteConfirmBody": "{name} を友達から削除しますか?再び友達になるには、新しいリクエストを送信する必要があります。",
+  "@contactsDeleteConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsDeleteConfirm": "削除",
+  "contactsBlock": "ブロック",
+  "contactsUnblock": "ブロックを解除する",
+  "contactsBlockConfirmTitle": "ユーザーをブロックする",
+  "contactsBlockConfirmBody": "{name}をブロックしますか？これは「ブロックされたユーザー」で元に戻すことができます。",
+  "@contactsBlockConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsBlockConfirm": "ブロック",
+  "contactsRequestsTitle": "新しい友達",
+  "contactsTabIncoming": "受信",
+  "contactsTabOutgoing": "送信",
+  "contactsTabHistory": "履歴",
+  "contactsRequestsEmptyIncoming": "応答を待っている友達リクエストはありません",
+  "contactsRequestsEmptyOutgoing": "応答を待っているリクエストはありません",
+  "contactsRequestsEmptyHistory": "まだ処理されたリクエストはありません",
+  "contactsRequestsLoadFailed": "友達リクエストを読み込めませんでした",
+  "contactsAccept": "受け入れる",
+  "contactsReject": "拒否",
+  "contactsWithdraw": "取り消し",
+  "contactsRequestMessage": "メッセージ: {message}",
+  "@contactsRequestMessage": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsStatusPending": "応答を待っています",
+  "contactsStatusAccepted": "承認されました",
+  "contactsStatusDeclined": "拒否されました",
+  "contactsStatusWithdrawn": "撤回されました",
+  "contactsAddTitle": "友達追加",
+  "contactsAddSearchHint": "ユーザー名を入力してください",
+  "contactsAddSearch": "検索",
+  "contactsAddSearchPrompt": "検索するユーザー名を入力します。",
+  "contactsAddNoResult": "一致するユーザーが見つかりませんでした",
+  "contactsAddMessageHint": "確認メッセージ（任意）",
+  "contactsAddSend": "申請を送信",
+  "contactsAddSent": "友達申請を送信しました",
+  "contactsRelationSelf": "あなた自身です",
+  "contactsRelationFriend": "すでに友達",
+  "contactsRelationRequestSent": "リクエストを送信しました",
+  "contactsRelationRequestReceived": "相手から友達申請が届いています",
+  "contactsRelationBlocked": "ブロックされました",
+  "contactsBlockedStillCanMessage": "ブロック済み: あなたを追加したり、新しい直接チャットを開始したりすることはできませんが、転送またはグループ チャットを通じてあなたに連絡を取る可能性はあります。",
+  "contactsBlockedTitle": "ブロックされたユーザー",
+  "contactsBlockedEmpty": "ブロックされたユーザーはいません",
+  "contactsBlockedLoadFailed": "ブロックリストを読み込めませんでした",
+  "contactsErrorUncertain": "結果は確認できません。最新の状態が再ロードされました。再試行するかどうかを決定する前に確認してください。",
+  "contactsErrorNetwork": "ネットワークが不安定です。接続を確認して、もう一度試してください。",
+  "contactsErrorSignedOut": "セッションの有効期限が切れました。再度サインインしてください。",
+  "contactsErrorRejected": "リクエストは拒否されました。",
+  "contactsErrorRejectedWithReason": "リクエストは拒否されました: {reason}",
+  "@contactsErrorRejectedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "contactsErrorServer": "サービスは一時的にご利用いただけません。後でもう一度試してください。",
+  "contactsErrorRateLimited": "操作が速すぎます。後でもう一度試してください。",
+  "contactsErrorWithdrawDisabled": "現在、友だち申請の取り消しは許可されていません。",
+  "contactsErrorUnexpected": "それは通じませんでした。後でもう一度試してください。",
+  "convLoading": "メッセージを読み込んでいます…",
+  "convLoadFailed": "メッセージを読み込めませんでした。接続を確認して、もう一度試してください。",
+  "convRetry": "再読み込み",
+  "convRevalidating": "更新中…",
+  "convCacheStale": "更新できません。この端末のキャッシュを表示しています",
+  "convEmptyTitle": "まだメッセージはありません",
+  "convEmptyDescription": "最初のメッセージを送信して会話を開始します。",
+  "convModeUnknownNotice": "現時点ではメッセージモードを確認できないため、送受信を一時停止しています。再読み込みして再試行してください。",
+  "convModeUnsupportedNotice": "このバージョンではこの会話に対応していません。アプリを更新してください。",
+  "convRelayOnlyNotice": "リレー専用モードになっています。サーバー履歴は保存されず、開封確認もサポートされていません。送信したメッセージはチャットを閉じると消えます。",
+  "convE2eeNotice": "このチャットはエンドツーエンドで暗号化されており、デスクトップ アプリはまだ暗号化されたメッセージを送受信できません。",
+  "convComposerHint": "メッセージを入力（Enterキーで送信、Shift+Enterで改行）",
+  "convComposerHintCtrlEnter": "メッセージを入力（Ctrl+Enterで送信、Enterで改行）",
+  "convComposerDisabledHint": "現在メッセージを送信できません",
+  "convSend": "送信",
+  "convSending": "送信中…",
+  "convSendFailed": "送信に失敗しました",
+  "convResendAction": "再送信",
+  "convDiscardAction": "破棄",
+  "convUncertain": "ネットワークが切断されました。メッセージは送信された可能性があるため、再送信しないでください。",
+  "convChecking": "サーバーに確認中…",
+  "convCheckAgain": "もう一度確認してください",
+  "convNotFound": "サーバーにはこのメッセージがないため、再度送信できます。",
+  "convLoadOlder": "以前のメッセージを読み込む",
+  "convLoadNewer": "新しいメッセージを表示",
+  "convLoadingNewer": "新しいメッセージを読み込み中…",
+  "convNewerFailed": "新しいメッセージを読み込めませんでした。クリックして再試行",
+  "convLoadingOlder": "以前のメッセージを読み込んでいます…",
+  "convOlderFailed": "以前のメッセージを読み込めませんでした。クリックして再試行してください",
+  "convNoMore": "以前のメッセージはありません",
+  "convJumpToLatest": "最新にジャンプ",
+  "convMentionedYou": "メンションされました",
+  "convJumpToMention": "メンションにジャンプ",
+  "convNewMessages": "新しいメッセージ",
+  "convDelivered": "配信済み",
+  "convRead": "既読",
+  "convReadCount": "{count}人が既読",
+  "@convReadCount": {
+    "description": "Conversation view: convReadCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convDeleted": "このメッセージは削除されました",
+  "convEdited": "編集済み",
+  "convUnsupported": "このバージョンではサポートされていないメッセージです",
+  "convImage": "[画像]",
+  "convFile": "[ファイル]",
+  "convAudio": "[音声]",
+  "convVideo": "[動画]",
+  "convMessage": "[メッセージ]",
+  "convEncryptedMessage": "[暗号化されたメッセージ]",
+  "convSticker": "[ステッカー]",
+  "convSkipped": "{count} メッセージの形式が正しくないため、表示できませんでした。",
+  "@convSkipped": {
+    "description": "Conversation view: convSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "convToday": "今日",
+  "convYesterday": "昨日",
+  "convGroupLabel": "グループ",
+  "convClearHistory": "チャット履歴をクリアする",
+  "convClearHistoryTitle": "チャット履歴をクリアする",
+  "convClearHistoryBody": "クリアすると、このチャットのメッセージ履歴はすべてのメンバーに表示されなくなり、復元することはできません。続く？",
+  "convClearHistoryConfirm": "削除",
+  "convClearHistoryCancel": "キャンセル",
+  "convClearHistoryFailed": "履歴を削除できませんでした。しばらくしてからもう一度お試しください。",
+  "msgactTranslationUnavailable": "現在翻訳は利用できません",
+  "msgactTranslationHide": "翻訳を隠す",
+  "convAutoTranslateFollow": "アカウント設定に従う",
+  "convAutoTranslateOn": "オン",
+  "convAutoTranslateOff": "オフ",
+  "pollVotesCount": "{count} 票",
+  "@pollVotesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCloseBody": "終了すると、投票や選択の変更はできなくなります。",
+  "convSettings": "会話設定",
+  "convSettingsTooltip": "会話設定",
+  "convAutoTranslate": "自動翻訳",
+  "convAutoTranslateHint": "別の言語で検出されたメッセージを自動的に翻訳します",
+  "convSendAutoTranslate": "送信前に自動翻訳",
+  "convSendAutoTranslateHint": "訳文のみ送信します。原文はこの端末にのみ保存します。",
+  "convSendTranslationDirection": "翻訳の方向",
+  "convSendTranslationChineseHint": "中国語を含む場合は全文を翻訳し、それ以外はそのまま送信します。",
+  "sendTranslationOriginalLabel": "原文",
+  "sendTranslationFailed": "送信前の翻訳に失敗しました。再試行するか原文を取り戻してください。",
+  "sendTranslationChinese": "中国語",
+  "sendTranslationEnglish": "英語",
+  "sendTranslationSpanish": "スペイン語",
+  "sendTranslationToInput": "入力欄に翻訳",
+  "sendTranslationNotNeeded": "翻訳は不要です。原文のままにします。",
+  "convRealtimeConnecting": "接続中 — 新しいメッセージは遅延する可能性があります",
+  "convRealtimeOffline": "ライブ接続が切断されました、再接続します…",
+  "convMine": "あなた",
+  "mediaUploadQueued": "アップロードを待っています",
+  "mediaUploadStageSelected": "選択済み",
+  "mediaUploadStageValidating": "ファイルを検証中",
+  "mediaUploadStageSigning": "アップロードの準備中",
+  "mediaUploadStageUploading": "アップロード中",
+  "mediaUploadStageCommitting": "アップロードを確定中",
+  "mediaUploadDone": "アップロード完了",
+  "mediaUploadCancelled": "キャンセル",
+  "mediaUploadCancel": "アップロードをキャンセル",
+  "mediaUploadRetry": "再試行",
+  "mediaUploadSlowHint": "ネットワークが遅く、アップロード中です。待つか、キャンセルして再試行できます。",
+  "mediaUploadCancelAndRetry": "キャンセルして再試行",
+  "mediaUploadFailureAtStage": "{stage} が失敗しました: {reason}",
+  "@mediaUploadFailureAtStage": {
+    "description": "Failed upload row: stage that failed and the reason.",
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaUploadProgressLabel": "{name}、{percent}%アップロード済み",
+  "@mediaUploadProgressLabel": {
+    "description": "Screen reader label of an upload row.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaUploadUncertainHint": "結果は不確かですが、再試行しても 2 回アップロードされることはありません。",
+  "mediaFailureEmpty": "ファイルが空です",
+  "mediaFailureTooLarge": "ファイルが大きすぎます",
+  "mediaFailureMimeNotAllowed": "そのファイル形式はサポートされていません",
+  "mediaFailureNotImage": "ここでは画像のみが許可されています",
+  "mediaFailureNotDecodable": "画像を開けませんでした - 破損している可能性があります",
+  "mediaFailureTooManyAttachments": "添付ファイルが多すぎます",
+  "mediaFailureTotalTooLarge": "添付ファイルの合計が大きすぎます",
+  "mediaFailureAudioOnly": "音声メッセージを他のコンテンツと一緒に送信することはできません",
+  "mediaFailureFileUnreadable": "ファイルを読み取れませんでした",
+  "mediaFailureNetwork": "ネットワークが不安定です",
+  "mediaFailureTimeout": "リクエストがタイムアウトしました",
+  "mediaFailureServer": "サービスは一時的に利用できません",
+  "mediaFailureRateLimited": "操作が速すぎます。後でもう一度試してください",
+  "mediaFailureForbidden": "あなたにはそれをする許可がありません",
+  "mediaFailureUnauthorized": "セッションの有効期限が切れました。もう一度サインインしてください",
+  "mediaFailureBusinessRule": "サーバーがファイルを拒否しました",
+  "mediaFailureStorageRejected": "ストレージ サービスがアップロードを拒否しました",
+  "mediaFailureStorageExpired": "アップロード認証情報の有効期限が切れています",
+  "mediaFailureInsecureTarget": "アップロード URL は安全ではないため、拒否されました",
+  "mediaFailureProtocol": "サーバーが予期しないデータを返しました",
+  "mediaFailureSessionChanged": "アカウントが変更されたため、アップロードは破棄されました",
+  "searchTabMessages": "メッセージ",
+  "searchTabFavorites": "お気に入り",
+  "searchHint": "メッセージ、連絡先、グループを検索する",
+  "searchSubmit": "検索",
+  "searchScopeClear": "グローバル検索に切り替える",
+  "searchFilterTypeAll": "すべての種類",
+  "searchFilterDateAny": "すべての期間",
+  "searchFilterClear": "フィルターをクリアする",
+  "searchChecking": "検索が利用可能かどうかを確認しています…",
+  "searchUnsupportedTitle": "このモードでは検索は利用できません",
+  "searchUnsupportedBody": "このモード (リレー専用またはエンドツーエンド暗号化) では、サーバーは検索可能なメッセージ テキストを保持しないため、チャット履歴を検索することはできません。",
+  "searchUnknownTitle": "検索が可能かどうかは確認できません",
+  "searchUnknownBody": "サーバーのメッセージ モードの読み取りに失敗したため、誤解を招かないように検索結果は非表示になっています。",
+  "searchRetry": "再試行",
+  "searchQueryEmpty": "検索するものを入力してください",
+  "searchQueryTooLong": "検索語が長すぎます - 短くしてもう一度お試しください",
+  "searchLoading": "検索中…",
+  "searchPromptTitle": "チャット履歴を検索する",
+  "searchPromptBody": "キーワードを入力して Enter キーを押すか、「検索」をクリックします。種類や時間帯で絞り込むことができます。",
+  "searchLoadMore": "さらに読み込む",
+  "searchGroupBadge": "グループ",
+  "searchPrivateBadge": "連絡先",
+  "searchUnknownRoom": "不明な会話",
+  "searchUnknownSender": "不明な送信者",
+  "searchTypeText": "テキスト",
+  "searchTypeImage": "画像",
+  "searchTypeFile": "ファイル",
+  "searchTypeVideo": "ビデオ",
+  "searchTypeAudio": "音声",
+  "searchTypeMixed": "画像とテキスト",
+  "searchTypeSystem": "システムメッセージ",
+  "searchTypeOther": "その他",
+  "searchFavEmptyTitle": "お気に入りのメッセージはまだありません",
+  "searchFavEmptyBody": "会話内のメッセージをお気に入りにすると、ここに表示されます。",
+  "searchFavRemove": "お気に入りから削除",
+  "searchFailureNetwork": "ネットワークが利用できません。接続を確認して再試行してください",
+  "searchFailureTimeout": "リクエストがタイムアウトになりました。後でもう一度試してください",
+  "searchFailureUnauthorized": "セッションの有効期限が切れました。もう一度サインインしてください",
+  "searchFailureRateLimited": "操作が速すぎます。後でもう一度試してください",
+  "searchFailureServer": "サーバーが一時的に利用できなくなりました。後でもう一度試してください",
+  "searchFailureRejected": "リクエストは拒否されました",
+  "searchFailureUnknown": "アクションは失敗しました。もう一度試してください",
+  "qrTitle": "スキャンしてサインインする",
+  "qrBackToPassword": "アカウントとパスワードでサインインする",
+  "qrCreating": "QRコードを生成中…",
+  "qrCodeSemantics": "サインイン用QRコード",
+  "qrWaitingHint": "サインインしているモバイル アプリでコードをスキャンし、そこでサインインを確認します。",
+  "qrRefresh": "QRコードを更新",
+  "qrCancel": "キャンセル",
+  "qrSigningIn": "確認しました、サインインしています…",
+  "qrDone": "サインインしました",
+  "qrCancelled": "QRサインインがキャンセルされました",
+  "qrExpired": "QRコードの有効期限が切れています。更新してもう一度お試しください",
+  "qrRetry": "再試行",
+  "qrFailureNetwork": "ネットワークが利用できません。接続を確認して再試行してください",
+  "qrFailureTimeout": "リクエストがタイムアウトになりました。後でもう一度試してください",
+  "qrFailureRateLimited": "操作が速すぎます。後でもう一度試してください",
+  "qrFailureServer": "サーバーが一時的に利用できなくなりました。後でもう一度試してください",
+  "qrFailureRejected": "サインイン要求は拒否されました。 QRコードを更新して再試行してください",
+  "qrFailureUnknown": "QRサインインに失敗しました。 QRコードを更新して再試行してください",
+  "searchScopeRoom": "{name}のみを検索",
+  "@searchScopeRoom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchNoResults": "「{query}」の検索結果はありません",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchChatsHeading": "チャット（{count}）",
+  "@searchChatsHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchMessagesHeading": "メッセージ（{count}）",
+  "@searchMessagesHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchSkippedNote": "{count} の結果には必要な詳細が欠落しており、スキップされました",
+  "@searchSkippedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchFavHeading": "お気に入り（{count}）",
+  "@searchFavHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "navSearch": "検索",
+  "authQrLogin": "QRコードをスキャンします",
+  "msgactMenuTooltip": "メッセージアクション",
+  "msgactCopy": "コピー",
+  "msgactReply": "返信",
+  "msgactForward": "転送",
+  "msgactEdit": "編集",
+  "msgactRecall": "取り消し",
+  "msgactSelect": "選択",
+  "msgactCopied": "コピーされました",
+  "textEntityOpenLink": "リンクを開く",
+  "textEntityCopyLink": "リンクをコピー",
+  "textEntitySendEmail": "メールを送信",
+  "textEntityCall": "電話をかける",
+  "textEntityOpenFailed": "開けませんでした。コピーして手動で使用してください。",
+  "msgactCopyImage": "画像をコピー",
+  "msgactCopyFile": "ファイルをコピー",
+  "msgactCopyFailed": "コピーできませんでした。もう一度お試しください",
+  "msgactNothingToCopy": "このメッセージにはコピーするテキストがありません",
+  "msgactTranslate": "翻訳",
+  "msgactTranslating": "翻訳中",
+  "msgactTranslationRetry": "翻訳を再試行",
+  "msgactRetranslate": "再翻訳",
+  "msgactTranslationPivot": "英語を介して翻訳",
+  "msgactReplyingTo": "{name}への返信",
+  "@msgactReplyingTo": {
+    "description": "Message actions: msgactReplyingTo",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactCancel": "キャンセル",
+  "msgactEditing": "メッセージの編集",
+  "msgactEditSave": "保存",
+  "msgactRecallTitle": "このメッセージを取り消しますか？",
+  "msgactRecallBody": "一度取り消されると、チャットの参加者全員に「このメッセージは削除されました」というメッセージが表示され、復元することはできません。",
+  "msgactRecallConfirm": "取り消す",
+  "msgactForwardTitle": "転送先",
+  "msgactForwardEmpty": "転送できる会話はありません",
+  "msgactForwardConfirm": "転送",
+  "msgactForwardDone": "転送されました",
+  "msgactActionFailed": "アクションが失敗しました: {reason}",
+  "msgactActionUncertain": "結果は確認できませんが、反映されている可能性があります。再試行する前に再読み込みして確認してください。",
+  "@msgactActionFailed": {
+    "description": "Message actions: msgactActionFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactSelectedCount": "{count}が選択されました",
+  "@msgactSelectedCount": {
+    "description": "Message actions: msgactSelectedCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "msgactCopySelected": "選択したものをコピー",
+  "msgactForwardSelected": "選択したメッセージを転送",
+  "msgactExitSelect": "選択を終了する",
+  "msgactForwardPartial": "{total} の {done} を転送しました。残りは失敗しました: {reason}",
+  "msgactForwardUncertain": "{total} の {done} を転送しました。 1 つの結果は不確実であり、有効になっている可能性があります。再試行する前に更新して確認してください。",
+  "@msgactForwardUncertain": {
+    "description": "Message actions: msgactForwardUncertain",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgactForwardPartial": {
+    "description": "Message actions: msgactForwardPartial",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "msgactQuoteDeleted": "引用されたメッセージは削除されました",
+  "attachAdd": "添付ファイルを追加する",
+  "attachImage": "画像",
+  "attachFile": "ファイル",
+  "attachRemove": "削除",
+  "attachSend": "送信",
+  "attachDownload": "ダウンロード",
+  "attachDownloading": "ダウンロード中…",
+  "attachSaved": "{path}に保存されました",
+  "@attachSaved": {
+    "description": "Message actions: attachSaved",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachDownloadFailed": "ダウンロードに失敗しました",
+  "attachDownloadCancelled": "保存をキャンセルしました",
+  "v4AttOpenBlocked": "このファイル形式は安全でない可能性があるため、直接開きません。フォルダ内に表示しました",
+  "v4AttOpenFailed": "ファイルを開けませんでした",
+  "attachOpenFolder": "保存先フォルダーを開く",
+  "attachOpenFolderFailed": "フォルダーを開けませんでした",
+  "attachSendFailed": "添付ファイルを送信できませんでした: {reason}",
+  "@attachSendFailed": {
+    "description": "Message actions: attachSendFailed",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "attachSendUncertain": "送信結果を確認できません。受信を確認してください。更新後に表示されなくても、送信されなかったとは限りません。再試行すると重複する可能性があります。",
+  "attachResend": "とにかく送信する",
+  "attachDiscard": "破棄",
+  "attachRecoveryFailed": "添付ファイルの送信レコードを読み取ることができませんでした。送信が一時停止されています。",
+  "attachRecoveryRetry": "読み込みを再試行",
+  "attachPickFailed": "ファイルピッカーを開けませんでした",
+  "attachUploadsPending": "添付ファイルはまだアップロード中です - 完了したら送信できます",
+  "attachUnavailable": "このモードでは添付ファイルはサポートされていません",
+  "attachDeferredUnavailable": "現在、添付ファイルを追加できません。会話が可能なときに再試行してください。",
+  "attachRetryAdd": "添付ファイルの追加を再試行してください",
+  "attachPreviewTitle": "プレビュー",
+  "attachPreviewLoading": "プレビューを読み込み中…",
+  "attachPreviewUnsupported": "この形式はまだプレビューできません。ダウンロードしてご覧ください。",
+  "attachPreviewClose": "閉じる",
+  "attachViewerMeta": "{index} / {total} • {date} {time}",
+  "@attachViewerMeta": {
+    "description": "attachViewerMeta",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "date": {
+        "type": "DateTime",
+        "format": "MMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "Hm"
+      }
+    }
+  },
+  "attachViewerPrev": "前へ",
+  "attachViewerNext": "次へ",
+  "attachViewerZoomIn": "拡大",
+  "attachViewerZoomFit": "ウィンドウに合わせる",
+  "attachViewerPause": "一時停止",
+  "attachVolume": "音量",
+  "attachMute": "ミュート",
+  "attachUnmute": "ミュート解除",
+  "attachSeekBar": "再生位置",
+  "attachViewerUnavailable": "このファイルは取り消されたか利用できません",
+  "attachPlayStart": "再生",
+  "attachPlayStop": "再生を停止する",
+  "attachPlayFailed": "再生に失敗しました",
+  "attachOverwriteTitle": "同名のファイルがすでに存在します",
+  "attachOverwriteBody": "{path} はすでに存在します。上書きしますか?",
+  "@attachOverwriteBody": {
+    "description": "Message actions: attachOverwriteBody",
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "attachOverwriteConfirm": "上書き",
+  "attachOverwriteCancel": "キャンセル",
+  "groupFailureUncertain": "結果は確認できませんが、反映されている可能性があります。再試行する前に再読み込みして確認してください。",
+  "groupFailureNetwork": "ネットワークが不安定です。後でもう一度試してください。",
+  "groupFailureSignedOut": "セッションの有効期限が切れました。再度サインインしてください。",
+  "groupFailureRejected": "サーバーがアクションを拒否したため、権限またはメンバーシップが変更された可能性があります。",
+  "groupFailureRejectedPermission": "このアカウントではそれができません。自分がグループ所有者または管理者であることを確認してから、再試行してください。",
+  "groupFailureRejectedNotFound": "グループまたはメンバーは存在しません。削除された可能性があります。再読み込みして再試行してください。",
+  "groupFailureRejectedInvalidInput": "送信されたコンテンツは要件を満たしていません。確認してもう一度お試しください。",
+  "groupFailureRejectedStateChanged": "現在の状態が変化しました。再読み込みして再試行してください。",
+  "groupFailureBlockedLocally": "あなたの役割では許可されていないため、リクエストは送信されませんでした。グループの詳細を再読み込みして、再試行してください。",
+  "groupFailureServer": "サービスは一時的にご利用いただけません。後でもう一度試してください。",
+  "groupFailureRateLimited": "操作が速すぎます。後でもう一度試してください。",
+  "groupFailureUnexpected": "何か問題が発生しました。もう一度試してください。",
+  "groupPanelTitle": "グループ情報",
+  "groupLoading": "グループ情報を読み込んでいます…",
+  "groupLoadFailed": "グループ情報を読み込めませんでした",
+  "groupRetry": "再試行",
+  "groupCancel": "キャンセル",
+  "groupConfirm": "了解",
+  "groupSave": "保存",
+  "groupClose": "閉じる",
+  "groupMembersTitle": "メンバー {count}人",
+  "@groupMembersTitle": {
+    "description": "groupMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupMembersSkipped": "{count} メンバーは読み取れなかったため、スキップされました。",
+  "@groupMembersSkipped": {
+    "description": "groupMembersSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupRoleOwner": "所有者",
+  "groupRoleAdmin": "管理者",
+  "groupSelfMarker": "（あなた）",
+  "groupAddMembers": "メンバーを追加",
+  "groupAddMembersTitle": "メンバーを追加",
+  "groupAddMembersSelectedContacts": "選択した連絡先：{count}人",
+  "@groupAddMembersSelectedContacts": {
+    "description": "Selected contacts in the add-members dialog",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupAddMembersSubmit": "追加",
+  "groupAddMembersNoCandidates": "追加できる友達はいません。全員すでにグループに参加しています",
+  "groupMemberActions": "メンバーのアクション",
+  "groupActionRemove": "グループから削除",
+  "groupActionBan": "禁止して削除",
+  "groupBanTitle": "{name}を禁止しますか？",
+  "groupBanBody": "このメンバーを削除し、禁止が解除されるまでこのグループに再参加できないようにします。",
+  "groupBannedToast": "{name} を禁止しました",
+  "groupActionMute": "ミュート",
+  "groupActionUnmute": "ミュートを解除する",
+  "groupActionAppoint": "管理者にする",
+  "groupActionDemote": "管理者から外す",
+  "groupActionTransfer": "所有者にする",
+  "groupMemberMuted": "ミュート",
+  "groupMemberMutedUntil": "{time}までミュート",
+  "@groupMemberMutedUntil": {
+    "description": "groupMemberMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMemberMutedForever": "永久にミュートされています",
+  "groupRemoveTitle": "{name} を削除しますか?",
+  "@groupRemoveTitle": {
+    "description": "groupRemoveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRemoveBody": "削除されたメンバーは管理者が再追加したり再参加したりできます。再参加を防ぐには「禁止」を使用してください。",
+  "groupAppointTitle": "{name} を管理者にしますか?",
+  "@groupAppointTitle": {
+    "description": "groupAppointTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAppointBody": "管理者は、メンバーの追加または削除、メンバーのミュート、グループ名とお知らせの編集を行うことができます。",
+  "groupDemoteTitle": "{name} を管理者から削除しますか?",
+  "@groupDemoteTitle": {
+    "description": "groupDemoteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupDemoteBody": "正規メンバーに戻ります。",
+  "groupTransferTitle": "{name} を所有者にしますか?",
+  "@groupTransferTitle": {
+    "description": "groupTransferTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupTransferBody": "その後、あなたは所有者ではなくなり、新しい所有者のみがこれを元に戻すことができます。",
+  "groupMuteTitle": "{name}をミュートしますか？",
+  "@groupMuteTitle": {
+    "description": "groupMuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupMuteDuration": "ミュート期間",
+  "groupMuteHours1": "1時間",
+  "groupMuteHours24": "1日",
+  "groupMuteHours168": "7日間",
+  "groupMuteForever": "無期限",
+  "groupMuteReason": "理由（任意）",
+  "groupMuteSubmit": "ミュート",
+  "groupUnmuteTitle": "{name} のミュートを解除しますか?",
+  "@groupUnmuteTitle": {
+    "description": "groupUnmuteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupRename": "グループ名の変更",
+  "groupNameLabel": "新しいグループ名を入力",
+  "groupNameInvalid": "グループ名を空にすることはできず、{max} 文字を超えることはできません",
+  "@groupNameInvalid": {
+    "description": "groupNameInvalid",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupAnnouncementTitle": "お知らせ",
+  "groupAnnouncementEmpty": "まだお知らせはありません",
+  "groupAnnouncementEdit": "お知らせを編集する",
+  "groupAnnouncementPublish": "お知らせを公開",
+  "groupAnnouncementClear": "お知らせを削除",
+  "groupAnnouncementHint": "お知らせを入力",
+  "groupAnnouncementBlank": "お知らせを空にすることはできません",
+  "groupAnnouncementLoadFailed": "お知らせを読み込めませんでした",
+  "groupAnnouncementUpdatedAt": "{time}に更新",
+  "@groupAnnouncementUpdatedAt": {
+    "description": "groupAnnouncementUpdatedAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupAnnouncementClearTitle": "お知らせを削除しますか？",
+  "groupAnnouncementClearBody": "今後このお知らせを見るメンバーは誰もいません。",
+  "groupAvatarChange": "グループ画像を変更",
+  "groupAvatarChanged": "グループ画像を更新しました",
+  "groupAvatarPickerFailed": "ファイルピッカーを開けませんでした",
+  "groupAvatarBusy": "写真のアップロードが進行中です。お待ちください",
+  "groupGlobalMuteLabel": "メンバー全員をミュートする",
+  "groupGlobalMuteHint": "オンの場合、所有者と管理者のみが投稿できます。",
+  "groupSelfMuted": "ミュートされているため、現在投稿できません。",
+  "groupSelfMutedUntil": "{time} までミュートされています。",
+  "@groupSelfMutedUntil": {
+    "description": "groupSelfMutedUntil",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupLeave": "グループを離れる",
+  "groupLeaveTitle": "このグループを退出しますか？",
+  "groupLeaveBody": "このグループのメッセージは今後受信できません。",
+  "groupOwnerMustTransfer": "デスクトップ版の制限: 所有者は退出前に所有権を譲渡する必要があります。",
+  "groupDissolve": "グループを解散する",
+  "groupDissolveTitle": "このグループを解散しますか?",
+  "groupDissolveBody": "すべてのメンバーが削除され、これを元に戻すことはできません。",
+  "groupExitLeft": "あなたはグループを離れました",
+  "groupExitDissolved": "グループが解散しました",
+  "groupExitRemoved": "あなたはもうこのグループにはいません",
+  "groupCreateTitle": "新しいグループ",
+  "groupCreateName": "グループ名",
+  "groupCreateNameHint": "グループに名前を付けます",
+  "groupCreateSearch": "友達を検索",
+  "groupCreateSelected": "{count}が選択されました",
+  "@groupCreateSelected": {
+    "description": "groupCreateSelected",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateSubmit": "作成",
+  "groupCreateNoFriends": "まだ友達がいません - グループを作成する前に友達を追加してください",
+  "groupCreateNoMatch": "一致する友達がいません",
+  "groupMemberSearchHint": "メンバーを検索",
+  "groupMemberNoMatch": "一致するメンバーがいません",
+  "groupCreateFriendsFailed": "友達を読み込めませんでした",
+  "groupCreateFriendsSkipped": "{count} の友人は読み取れず、スキップされました。",
+  "@groupCreateFriendsSkipped": {
+    "description": "groupCreateFriendsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidName": "グループ名を空にすることはできず、{max} 文字を超えることはできません",
+  "@groupCreateInvalidName": {
+    "description": "groupCreateInvalidName",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupCreateInvalidMembers": "少なくとも 1 人の友達を選択してください",
+  "groupCreateUncertain": "作成されたことは確認できませんが、グループはすでに存在している可能性があります。再試行するかどうかを決定する前に、会話リストを確認してください。",
+  "groupdirTitle": "グループ",
+  "groupdirTabMine": "自分のグループ",
+  "groupdirTabInvites": "グループへの招待",
+  "groupdirTabJoin": "グループに参加",
+  "groupdirNote": "参加中のグループがお気に入り順に表示されます。",
+  "groupdirSearchHint": "グループ名を検索",
+  "groupdirMembersCount": "{count}人のメンバー",
+  "@groupdirMembersCount": {
+    "description": "groupdirMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirEmpty": "まだグループに参加していません",
+  "groupdirNoMatch": "一致するグループがありません",
+  "groupdirSkipped": "{count} グループには無効なデータが含まれていたため、表示できませんでした。",
+  "@groupdirSkipped": {
+    "description": "groupdirSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirFavorite": "お気に入り",
+  "groupdirUnfavorite": "お気に入りから削除",
+  "groupdirLoadFailed": "グループリストを読み込めませんでした",
+  "groupdirRetry": "再試行",
+  "groupdirInvitesEmpty": "グループ招待はありません",
+  "groupdirInviteFrom": "{name} さんがあなたを招待しました",
+  "@groupdirInviteFrom": {
+    "description": "groupdirInviteFrom",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteExpires": "有効期限: {time}",
+  "@groupdirInviteExpires": {
+    "description": "groupdirInviteExpires",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirInviteAccept": "受け入れる",
+  "groupdirInviteDecline": "拒否",
+  "groupdirInviteAccepted": "承認されました",
+  "groupdirInviteDeclined": "拒否されました",
+  "groupdirInviteExpired": "期限切れ",
+  "groupdirInvitesLoadFailed": "グループ招待を読み込めませんでした",
+  "groupdirInvitesSkipped": "{count} グループの招待には無効なデータが含まれていたため、表示できませんでした。",
+  "@groupdirInvitesSkipped": {
+    "description": "groupdirInvitesSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirJoinIdLabel": "グループID",
+  "groupdirJoinIdHint": "参加したいグループのIDを貼り付けてください",
+  "groupdirJoinLookup": "検索",
+  "groupdirJoinInvalidId": "それは有効なグループ ID ではありません",
+  "groupdirJoinNoApproval": "このグループには承認は必要ありません。すぐに参加できます。",
+  "groupdirJoinNeedApproval": "参加するには、所有者または管理者がリクエストを承認する必要があります。",
+  "groupdirJoinMessageLabel": "リクエストメッセージ（オプション）",
+  "groupdirJoinApply": "申請を送信",
+  "groupdirJoinWaiting": "リクエストが送信されました。所有者または管理者が承認するまで待ちます。",
+  "groupdirJoinRejected": "最後のリクエストは拒否されました。再度お申込みいただくことも可能です。",
+  "groupdirJoinApproved": "あなたのリクエストは承認されました。 「グループに参加」をタップして実際に参加します。",
+  "groupdirJoinReviewNote": "審査メモ: {note}",
+  "@groupdirJoinReviewNote": {
+    "description": "groupdirJoinReviewNote",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "groupdirJoinNow": "グループに参加",
+  "groupdirJoinMember": "あなたはすでにこのグループに属しています。",
+  "groupdirJoinDone": "グループに参加しました",
+  "groupdirJoinOpen": "オープンな会話",
+  "groupdirJoinRefresh": "ステータスを更新",
+  "groupdirJoinMessageTooLong": "メッセージは {max} 文字を超えることはできません",
+  "@groupdirJoinMessageTooLong": {
+    "description": "groupdirJoinMessageTooLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "groupdirInviteTitle": "メンバーを招待",
+  "groupdirInviteHint": "招待を承諾した場合にのみグループに参加します。招待は 7 日間有効です。",
+  "groupdirInviteMessage": "招待メッセージ（任意）",
+  "groupdirInviteSubmit": "招待を送信",
+  "groupdirInviteNone": "招待できる友達がいない",
+  "groupdirInviteSent": "{count}件の招待を送信しました",
+  "@groupdirInviteSent": {
+    "description": "groupdirInviteSent",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupdirInviteNoSelection": "少なくとも 1 人の友達を選択してください",
+  "groupdirInviteClose": "完了",
+  "groupreqManageTitle": "グループ管理",
+  "groupreqManageOpen": "グループルールと参加設定",
+  "groupreqTabRequests": "参加申請",
+  "groupreqTabRules": "ルール",
+  "groupreqTabLogs": "アクティビティログ",
+  "groupreqTabAccess": "参加ルール",
+  "groupreqRequestsEmpty": "参加リクエストはありません",
+  "groupreqUnknownUser": "ユーザー {id}",
+  "@groupreqUnknownUser": {
+    "description": "groupreqUnknownUser",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqApprove": "承認する",
+  "groupreqReject": "拒否",
+  "groupreqStatusPending": "保留中",
+  "groupreqStatusApproved": "承認された",
+  "groupreqStatusRejected": "拒否されました",
+  "groupreqApprovedHint": "承認されたら、申請者自身が「グループに参加」をタップして実際に参加する必要があります。",
+  "groupreqMessage": "メッセージ: {text}",
+  "@groupreqMessage": {
+    "description": "groupreqMessage",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewNote": "審査メモ（任意）",
+  "groupreqReviewApproveTitle": "{name} のリクエストを承認しますか?",
+  "@groupreqReviewApproveTitle": {
+    "description": "groupreqReviewApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqReviewRejectTitle": "{name} のリクエストを拒否しますか?",
+  "@groupreqReviewRejectTitle": {
+    "description": "groupreqReviewRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLoadFailed": "参加リクエストを読み込めませんでした",
+  "groupreqSkipped": "{count} リクエストには無効なデータが含まれていたため、表示できませんでした。",
+  "@groupreqSkipped": {
+    "description": "groupreqSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqPendingCount": "{count} 保留中",
+  "@groupreqPendingCount": {
+    "description": "groupreqPendingCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogsEmpty": "アクティビティログはありません",
+  "groupreqLogsMore": "さらに読み込む",
+  "groupreqLogsLoading": "読み込み中…",
+  "groupreqLogsLoadFailed": "アクティビティ ログを読み込めませんでした",
+  "groupreqLogsSkipped": "{count} ログ エントリには無効なデータが含まれていたため、表示できませんでした。",
+  "@groupreqLogsSkipped": {
+    "description": "groupreqLogsSkipped",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqLogOperator": "{name}・{time}",
+  "@groupreqLogOperator": {
+    "description": "groupreqLogOperator",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogTarget": "ターゲット: {name}",
+  "@groupreqLogTarget": {
+    "description": "groupreqLogTarget",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqLogRule": "ルール: {title}",
+  "@groupreqLogRule": {
+    "description": "groupreqLogRule",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqOpUpdateSettings": "グループ設定を更新しました",
+  "groupreqOpCreateRule": "ルールを作成しました",
+  "groupreqOpUpdateRule": "ルールを更新しました",
+  "groupreqOpDeleteRule": "ルールを削除しました",
+  "groupreqOpReviewJoin": "参加リクエストを確認しました",
+  "groupreqOpCreateInvites": "グループ招待を送信しました",
+  "groupreqOpRespondInvite": "グループの招待に応答しました",
+  "groupreqOpAddMembers": "メンバーを追加しました",
+  "groupreqOpRemoveMember": "メンバーを削除しました",
+  "groupreqOpAppointAdmin": "管理者を任命しました",
+  "groupreqOpRemoveAdmin": "管理者を削除しました",
+  "groupreqOpMuteUser": "メンバーをミュートしました",
+  "groupreqOpUnmuteUser": "メンバーのミュートを解除した",
+  "groupreqOpEnableMuteAll": "全員ミュートを有効にしました",
+  "groupreqOpDisableMuteAll": "全員ミュートを無効にしました",
+  "groupreqOpTransferOwner": "所有権の譲渡",
+  "groupreqOpDissolve": "グループを解散した",
+  "groupreqOpUnknown": "その他のアクション ( {type} )",
+  "@groupreqOpUnknown": {
+    "description": "groupreqOpUnknown",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "groupreqAccessJoinApproval": "参加するには承認が必要です",
+  "groupreqAccessJoinApprovalHint": "オンの場合、ユーザーは参加する前に申請して承認される必要があります。",
+  "groupreqAccessMemberInvite": "メンバーが他の人を招待できるようにする",
+  "groupreqAccessMemberInviteHint": "オフの場合、所有者と管理者のみが招待できます。",
+  "groupreqAccessMemberPin": "メンバーがメッセージをピン留めできるようにする",
+  "groupreqAccessMemberPinHint": "オフの場合、所有者と管理者のみがメッセージをピン留め・解除できます。",
+  "groupreqAccessLoadFailed": "参加設定を読み込めませんでした",
+  "groupruleEmpty": "グループルールはまだありません",
+  "groupruleEmptyMember": "オーナーはまだグループルールを設定していません",
+  "groupruleAdd": "ルールの追加",
+  "groupruleNew": "新しいルール",
+  "groupruleEditTitle": "ルールの編集",
+  "groupruleTitleLabel": "タイトル",
+  "groupruleContentLabel": "コンテンツ",
+  "groupruleTitleEmpty": "タイトルを入力してください",
+  "groupruleContentEmpty": "内容を入力してください",
+  "groupruleEdit": "編集",
+  "groupruleDelete": "消去",
+  "groupruleDeleteTitle": "ルール「{title}」を削除しますか？",
+  "@groupruleDeleteTitle": {
+    "description": "groupruleDeleteTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "groupruleDeleteBody": "一度削除すると復元することはできません。",
+  "groupruleMoveUp": "上に移動",
+  "groupruleMoveDown": "下に移動",
+  "groupruleDisable": "無効にする",
+  "groupruleEnable": "有効にする",
+  "groupruleInactive": "無効 — メンバーは表示できません",
+  "groupruleLoadFailed": "グループルールを読み込めませんでした",
+  "notifHiddenBody": "新しいメッセージがあります",
+  "notifImageBody": "[画像]",
+  "notifFileBody": "[ファイル]",
+  "notifVoiceBody": "[音声]",
+  "notifFallbackTitle": "新しいメッセージ",
+  "notifMissedMessagesBody": "新着メッセージ {count} 件",
+  "@notifMissedMessagesBody": {
+    "description": "System notification body after reconnecting: number of messages missed in one chat while offline; the title is the chat name.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMissedRoomsBody": "{count} 件のチャットに新着メッセージ",
+  "@notifMissedRoomsBody": {
+    "description": "System notification body after reconnecting when several chats received messages while offline; count is the number of chats (always more than 3).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupInvitationNotifyTitle": "グループへの招待",
+  "groupInvitationNotifyBody": "{inviter} さんがあなたをグループ「{group}」に招待しました",
+  "@groupInvitationNotifyBody": {
+    "description": "System notification body when someone invites you to a group; shows the inviter and group names.",
+    "placeholders": {
+      "inviter": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "groupInvitationNotifyBodyAnonymous": "グループ「{group}」に招待されました",
+  "@groupInvitationNotifyBodyAnonymous": {
+    "description": "System notification body for a group invitation when the inviter name is unknown.",
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSettingTitle": "デスクトップ通知",
+  "notifPreviewSetting": "通知にメッセージの内容を表示する",
+  "notifPreviewHint": "オフにすると、通知には新しいメッセージが到着したことが通知されるだけで、内容は表示されません。",
+  "trayShow": "ウィンドウを表示",
+  "trayQuit": "終了",
+  "trayUnreadTooltip": "Chatly · 未読 {count} 件",
+  "@trayUnreadTooltip": {
+    "description": "Tray icon hover text while there are unread messages; count is the badge label such as 5 or 99+.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "traySetting": "ウィンドウを閉じてもトレイで実行",
+  "trayHint": "オンの場合、ウィンドウを閉じてもトレイに表示されるだけです。トレイ アイコンから復元または終了します。",
+  "voiceStart": "音声メッセージを録音する",
+  "voiceStop": "完了して送信",
+  "voiceCancel": "録音をキャンセルする",
+  "voiceRetry": "再録音",
+  "voiceRecording": "録音中",
+  "voiceIssuePermissionDenied": "マイクの許可がありません。システム設定でこのアプリがマイクを使用することを許可してから、もう一度お試しください。",
+  "voiceIssueStartFailed": "録音を開始できませんでした。マイクを確認して、もう一度試してください。",
+  "voiceIssueTooShort": "録音は短すぎたので破棄されました。",
+  "voiceIssueInterrupted": "録音は中断され、破棄されました。",
+  "voiceIssueDeviceLost": "録音デバイスが切断されたため、録音は破棄されました。",
+  "voiceIssueFinishFailed": "録音を保存できませんでした。もう一度録音してください。",
+  "msgfavAdd": "お気に入りに追加",
+  "msgfavRemove": "お気に入りから削除",
+  "msgpinAdd": "ピン",
+  "msgpinRemove": "固定を解除する",
+  "msgpinForbidden": "権限がありません。メッセージのピン留め・解除は所有者と管理者のみ可能です",
+  "msgpinBarLabel": "固定メッセージ",
+  "msgpinBarMore": "合計{count}件",
+  "msgpinListTitle": "固定メッセージ",
+  "msgpinListHint": "ピン留めされたメッセージをクリックすると、チャット履歴の元のメッセージに移動します。",
+  "msgpinJumpUnavailable": "このメッセージは取り消されたか、表示できなくなりました。",
+  "msgpinJumpFailed": "現在このメッセージを表示できません。しばらくしてから再度お試しください。",
+  "msgpinOpenList": "すべてのピン留めを表示",
+  "msgpinMarker": "ピン留め",
+  "msgpinNonText": "[非テキストメッセージ]",
+  "msgreactAction": "反応する",
+  "msgreactTitle": "反応を選択してください",
+  "msgreactChip": "{emoji}に{count}人がリアクション",
+  "msgreactChipMine": "{emoji}に{count}人がリアクション（あなたを含む）",
+  "msgsearchTooltip": "チャット履歴を検索する",
+  "msgsearchTitle": "チャット履歴を検索する",
+  "@msgpinBarMore": {
+    "description": "msgpinBarMore",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChip": {
+    "description": "msgreactChip",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgreactChipMine": {
+    "description": "msgreactChipMine",
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreate": "投票の作成",
+  "pollQuestion": "質問",
+  "pollOption": "オプション {number}",
+  "pollAddOption": "オプションを追加",
+  "pollRemoveOption": "オプションを削除",
+  "pollModeSingle": "単一選択",
+  "pollModeMultiple": "複数選択",
+  "pollModeSingleHint": "参加者は1つだけ選択できます。",
+  "pollModeMultipleHint": "参加者は複数選択できます。",
+  "pollCancel": "キャンセル",
+  "pollSubmit": "投票する",
+  "pollSubmitting": "送信中…",
+  "pollRevoke": "投票を削除する",
+  "pollClose": "投票を終了する",
+  "pollClosed": "終了しました",
+  "pollRetry": "再試行",
+  "pollLoadFailed": "投票を読み込めません",
+  "pollActionFailed": "アクションが失敗しました。再試行してください。",
+  "pollCreateFailed": "投票を作成できません。再試行してください。",
+  "pollInvalid": "質問と少なくとも 2 つの有効な選択肢を入力してください",
+  "@pollOption": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "pollCreateUncertain": "作成は確認されていません。再試行する前に、このウィンドウを閉じて会話を確認してください。",
+  "attachDropVirtualUnsupported": "このソースの仮想ファイルはまだ直接ドロップできません。ファイルをローカルに保存し、ドラッグするか選択します。",
+  "voiceIssueNoInputDevice": "マイクは使用できません。接続してシステムの録音許可を確認してから、もう一度試してください。",
+  "chatMenuTitle": "会話メニュー",
+  "chatMenuPin": "会話を固定",
+  "chatMenuUnpin": "会話の固定を解除",
+  "chatMenuArchive": "会話をアーカイブ",
+  "chatMenuArchiveTitle": "会話をアーカイブしますか？",
+  "chatMenuArchiveBody": "会話は一覧から削除されます。グループとメッセージ履歴はそのまま残り、新しいメッセージを受信すると再び表示されます。",
+  "navMore": "その他",
+  "navSettings": "設定",
+  "authPasswordLoginTab": "パスワードでログイン",
+  "authLoginButton": "ログイン",
+  "contactsDetailMore": "その他の操作",
+  "contactsRequestGreeting": "あいさつ：",
+  "netDiagTitle": "ネットワーク診断",
+  "netDiagLink": "ネットワーク診断を表示",
+  "netDiagCopy": "診断情報をコピー",
+  "netDiagIntro": "接続できない状態が続く場合は、以下の情報をコピーしてサポートへ送ってください。アカウント、パスワード、チャット内容は含まれません。",
+  "netStatusConnecting": "接続中…",
+  "netStatusUnreachable": "サーバーに接続できません。再試行しています",
+  "netStatusProxied": "プロキシ {proxy} 経由で接続中",
+  "@netStatusProxied": {
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netProxyTitle": "プロキシ設定",
+  "netProxyAuto": "自動",
+  "netProxyDirect": "直接接続",
+  "netProxyManual": "手動プロキシ",
+  "netProxyHint": "ホスト:ポート（例 127.0.0.1:7890）",
+  "netProxyInvalid": "正しい「ホスト:ポート」を入力してください",
+  "netProxySave": "保存してテスト",
+  "netProxyNote": "自動：まず直接接続し、失敗した場合のみシステムのプロキシを使います。対応は HTTP プロキシのみで、PAC スクリプトと SOCKS には未対応です。",
+  "contactsRefresh": "更新",
+  "contactsRefreshing": "更新中",
+  "updateAvailableTitle": "新しいバージョン {version} があります",
+  "@updateAvailableTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloading": "アップデートをダウンロード中 {percent}",
+  "@updateDownloading": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloadingIndeterminate": "アップデートをダウンロード中…",
+  "updateReadyTitle": "バージョン {version} の準備ができました",
+  "@updateReadyTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateReadyHint": "アプリを再起動すると更新が完了します。",
+  "updateRestartNow": "再起動して更新",
+  "updateInstallIncompleteHint": "前回の自動更新が完了していません。インストーラーで更新を完了してください。",
+  "updateInstallManually": "インストーラーを開く",
+  "updateOpenPackage": "インストーラーを開く",
+  "updateDownloadNow": "今すぐダウンロード",
+  "updateLater": "あとで",
+  "updateInstalling": "インストール中です。まもなく再起動します…",
+  "updateMandatoryTitle": "続行するにはアップデートが必要です",
+  "updateRetry": "再試行",
+  "updateFailNetwork": "アップデートサーバーに接続できません。ネットワークを確認して再試行してください。",
+  "updateFailNoPackage": "このバージョンにはインストーラーが設定されていません。管理者に連絡してください。",
+  "updateFailMissingChecksum": "このバージョンには整合性チェックサムがないため、自動インストールを拒否しました。管理者に連絡してください。",
+  "updateFailIntegrity": "インストーラーの検証に失敗しました（サイズまたはチェックサム不一致）。破棄しました。再試行してください。",
+  "updateFailStorage": "ローカルディスクに書き込めません。空き容量と権限を確認してください。",
+  "updateFailUnsupported": "このシステムではこのバージョンの自動インストールに対応していません。管理者に連絡してください。",
+  "updateFailInstall": "インストールを開始できませんでした。再試行してください。",
+  "updateAutoDownloadLabel": "アップデートを自動でダウンロード",
+  "updateAutoDownloadHint": "新しいバージョンをバックグラウンドでダウンロードし、準備ができたら再起動をお知らせします。",
+  "groupreqAccessMemberPoll": "メンバーによる投票の作成を許可",
+  "groupreqAccessMemberPollHint": "オフの場合、投票を作成できるのは所有者と管理者のみです。",
+  "groupreqAccessMemberContactAdmins": "メンバーが管理者に直接連絡できる",
+  "groupreqAccessMemberContactAdminsHint": "オンにすると、メンバーは所有者または管理者のアバターをタップしてダイレクトメッセージを送れます",
+  "groupMemberViewProfile": "プロフィールを表示",
+  "groupMemberProfileRestricted": "このメンバーのプロフィールを表示する権限がありません",
+  "pollCreateForbidden": "権限がありません。投票の作成は所有者と管理者のみ可能です",
+  "groupreqTabInviteApprovals": "招待の承認",
+  "groupreqTabInviteApprovalsBadge": "招待の承認（{count}）",
+  "@groupreqTabInviteApprovalsBadge": {
+    "description": "groupreqTabInviteApprovalsBadge",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "groupreqAccessInviteApproval": "招待には管理者の承認が必要",
+  "groupreqAccessInviteApprovalHint": "オンにすると、一般メンバーの招待はグループオーナーまたは管理者が承認するまで、招待された人に届きません。",
+  "invapFilterAll": "すべて",
+  "invapEmpty": "承認待ちの招待はありません",
+  "invapLoadFailed": "招待の承認を読み込めませんでした",
+  "invapInviter": "招待した人：{name}",
+  "@invapInviter": {
+    "description": "invapInviter",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReason": "却下理由：{text}",
+  "@invapRejectReason": {
+    "description": "invapRejectReason",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "invapApprovedHint": "承認しました。招待された人が招待を確認すると参加します。",
+  "invapApproveTitle": "{name} さんの招待を承認しますか？",
+  "@invapApproveTitle": {
+    "description": "invapApproveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectTitle": "{name} さんの招待を却下しますか？",
+  "@invapRejectTitle": {
+    "description": "invapRejectTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "invapRejectReasonLabel": "却下理由（任意、200 文字まで）",
+  "groupdirInvitePendingApproval": "招待を送信しました。オーナー/管理者の承認待ちです。",
+  "groupdirInviteSkipSelf": "自分自身を招待することはできません",
+  "groupdirInviteSkipUserNotFound": "ユーザーが見つかりません",
+  "groupdirInviteSkipAlreadyMember": "すでにグループのメンバーです",
+  "groupdirInviteSkipAlreadyPending": "すでに承認待ちの招待があります",
+  "groupdirInviteSkipAlreadyInvited": "すでに確認待ちの招待があります",
+  "groupdirInviteSkipUnknown": "招待できなかったユーザーがいます",
+  "msgactAdminRecall": "このメッセージを取り消す",
+  "msgactAdminRecallBody": "取り消すと、チャットの全員に「管理者がメッセージを取り消しました」と表示され、元に戻せません。",
+  "msgactAdminRecallForbidden": "権限がありません：オーナーは全メンバーのメッセージを取り消せます。管理者はオーナーのメッセージを取り消せません",
+  "convRecalledByAdmin": "管理者がメッセージを取り消しました",
+  "convRecalledTag": "取り消し済み",
+  "convRecalledByPeer": "相手が取り消しました",
+  "convRecalledBySelf": "あなたが取り消しました",
+  "convRecalledByAdminMeta": "管理者が取り消しました",
+  "groupMemberLimitFull": "グループのメンバー数が上限に達しています。",
+  "groupMemberLimitRemaining": "追加できる人数が上限を超えています。残り枠は {count} 人分です。",
+  "@groupMemberLimitRemaining": {
+    "description": "Group member limit: remaining spots",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "convFriendEstablished": "{name}さんと友達になりました。チャットを始めましょう！",
+  "@convFriendEstablished": {
+    "description": "Localized form of the fixed server system message sent when a friend request is accepted.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementUpdated": "{name} がグループのお知らせを更新しました",
+  "@convGroupAnnouncementUpdated": {
+    "description": "Localized form of the fixed server system message sent when a group admin publishes or edits the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementDeleted": "{name} がグループのお知らせを削除しました",
+  "@convGroupAnnouncementDeleted": {
+    "description": "Localized form of the fixed server system message sent when a group admin removes the announcement.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "convGroupAnnouncementView": "表示",
+  "@convGroupAnnouncementView": {
+    "description": "Link after the announcement-updated system message that opens the group announcement."
+  },
+  "convPoll": "投票",
+  "chatPrivateFallback": "個人チャット",
+  "chatFavoriteTitle": "お気に入り",
+  "semanticsListSeparator": "、",
+  "semanticsSentenceSeparator": "。",
+  "groupNamesSeparator": "、",
+  "outgoingPreparing": "準備中…",
+  "@outgoingPreparing": {
+    "description": "Upload bubble: preparing before transfer."
+  },
+  "outgoingQueued": "アップロード待ち",
+  "@outgoingQueued": {
+    "description": "Upload bubble: waiting for a free upload slot."
+  },
+  "outgoingFinishing": "仕上げ中…",
+  "@outgoingFinishing": {
+    "description": "Upload bubble: bytes are sent, finalizing on the server."
+  },
+  "outgoingWaiting": "送信待ち…",
+  "@outgoingWaiting": {
+    "description": "Upload bubble: uploaded, waiting for earlier items to be sent first."
+  },
+  "outgoingPosting": "送信中…",
+  "@outgoingPosting": {
+    "description": "Upload bubble: the message is being sent."
+  },
+  "outgoingEta": "残り約 {time}",
+  "@outgoingEta": {
+    "description": "Upload bubble: estimated remaining time, e.g. \"0:42\".",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingFailed": "送信に失敗しました",
+  "@outgoingFailed": {
+    "description": "Upload bubble: title when the upload or send failed."
+  },
+  "outgoingRetry": "再試行",
+  "@outgoingRetry": {
+    "description": "Upload bubble: retry button."
+  },
+  "outgoingDelete": "削除",
+  "@outgoingDelete": {
+    "description": "Upload bubble: delete a failed item."
+  },
+  "outgoingCancel": "アップロードを取り消す",
+  "@outgoingCancel": {
+    "description": "Upload bubble: cancel button tooltip."
+  },
+  "outgoingUncertain": "すでに送信された可能性があります。再送する前に会話を確認してください。",
+  "@outgoingUncertain": {
+    "description": "Upload bubble: the send may have succeeded; do not retry blindly."
+  },
+  "outgoingPostFailed": "メッセージを送信できませんでした：{reason}",
+  "@outgoingPostFailed": {
+    "description": "Upload bubble: the file uploaded but the message could not be sent.",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "outgoingSendOriginal": "元の画像で送信",
+  "@outgoingSendOriginal": {
+    "description": "Attachment tray: send images without compression."
+  },
+  "outgoingSendOriginalHint": "既定では長辺 1600 px に縮小して送信を速くします",
+  "@outgoingSendOriginalHint": {
+    "description": "Attachment tray: explains default image compression."
+  },
+  "mediaFailureTooLargeLimit": "ファイルがサイズ上限（{limit}）を超えています",
+  "@mediaFailureTooLargeLimit": {
+    "description": "Pre-check: a single file is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTotalTooLargeLimit": "添付ファイルの合計サイズが上限（{limit}）を超えています",
+  "@mediaFailureTotalTooLargeLimit": {
+    "description": "Pre-check: total attachment size is over the limit; shows the limit.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaFailureTooManyLimit": "1 件のメッセージに添付できるのは最大 {limit} 個です",
+  "@mediaFailureTooManyLimit": {
+    "description": "Pre-check: too many attachments; shows the maximum count.",
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonCannotEdit": "This message cannot be edited right now.",
+  "reasonEmptyMessage": "The message cannot be empty.",
+  "reasonWaitPreviousAction": "Please wait for the previous action to finish.",
+  "reasonCannotRecall": "This message cannot be recalled right now.",
+  "reasonCannotForward": "This message cannot be forwarded right now.",
+  "reasonCannotFavorite": "This message cannot be favorited right now.",
+  "reasonCannotClearHistory": "The chat history cannot be cleared right now.",
+  "reasonCannotPin": "This message cannot be pinned right now.",
+  "reasonCannotReact": "You cannot react to this message right now.",
+  "reasonCannotSendAttachment": "Attachments cannot be sent right now.",
+  "reasonWaitPreviousSend": "Please wait for the previous message to finish sending.",
+  "reasonAttachTranslationMismatch": "The attachments do not match the prepared translation; nothing was sent.",
+  "reasonSendIntentCancelled": "The send was cancelled.",
+  "reasonQuoteMismatch": "The quoted message does not match the frozen send.",
+  "reasonSessionChangedOrCancelled": "The account session changed or the send was cancelled.",
+  "reasonTranslationSaveFailed": "Could not save the send translation; the attachments were not sent.",
+  "reasonConversationClosed": "The conversation is closed.",
+  "reasonTranslationPrepareFailed": "Could not prepare the send translation. Please try again.",
+  "netRptTitle": "Chatly network diagnostics",
+  "netRptTime": "Time (UTC): {value}",
+  "@netRptTime": {
+    "description": "netRptTime",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptEnvironment": "Environment: {value}",
+  "@netRptEnvironment": {
+    "description": "netRptEnvironment",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptApiHost": "API host: {value}",
+  "@netRptApiHost": {
+    "description": "netRptApiHost",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOs": "System: {value}",
+  "@netRptOs": {
+    "description": "netRptOs",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptOsLocale": "System language: {value}",
+  "@netRptOsLocale": {
+    "description": "netRptOsLocale",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptProxyEnv": "Proxy environment variables: {value}",
+  "@netRptProxyEnv": {
+    "description": "netRptProxyEnv",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptRecent": "Recent requests (newest first, up to {count}):",
+  "@netRptRecent": {
+    "description": "netRptRecent",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "netRptNoRecords": "(no records yet)",
+  "netRptFailed": "Failed: {cause}",
+  "@netRptFailed": {
+    "description": "netRptFailed",
+    "placeholders": {
+      "cause": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptNotSet": "not set",
+  "netRptSet": "set: {names}",
+  "@netRptSet": {
+    "description": "netRptSet",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "netRptUnknown": "unknown",
+  "netRptListSeparator": "; ",
+  "netCauseTimeout": "Connection timed out",
+  "netCauseDns": "DNS resolution failed",
+  "netCauseConnectionRefused": "Connection refused",
+  "netCauseConnectionReset": "Connection reset",
+  "netCauseUnreachable": "Network unreachable",
+  "netCauseTlsCertificate": "TLS certificate validation failed",
+  "netCauseTlsHandshake": "TLS handshake failed",
+  "netCauseProxy": "Proxy error",
+  "netCauseUnknown": "Unknown network error",
+  "netRouteDirect": "Direct",
+  "netRouteProxy": "Proxy {proxy}",
+  "@netRouteProxy": {
+    "description": "netRouteProxy",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteInvalidProxy": "(invalid proxy)",
+  "netRouteModeAuto": "Automatic",
+  "netRouteModeDirect": "Force direct",
+  "netRouteModeManual": "Manual proxy {proxy}",
+  "@netRouteModeManual": {
+    "description": "netRouteModeManual",
+    "placeholders": {
+      "proxy": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteManualUnset": "(not set)",
+  "netRouteLine": "Route: {route} (mode: {mode})",
+  "@netRouteLine": {
+    "description": "netRouteLine",
+    "placeholders": {
+      "route": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteSystemProxyLine": "System proxy: {value}",
+  "@netRouteSystemProxyLine": {
+    "description": "netRouteSystemProxyLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netRouteProbeNone": "Route probe: not run yet",
+  "netRouteProbeLine": "Route probe: {value}",
+  "@netRouteProbeLine": {
+    "description": "netRouteProbeLine",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "netProbeOk": "{label}: available (HTTP {status}, {ms} ms)",
+  "@netProbeOk": {
+    "description": "netProbeOk",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "status": {
+        "type": "int"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netProbeFail": "{label}: unavailable ({cause}, {ms} ms)",
+  "@netProbeFail": {
+    "description": "netProbeFail",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "cause": {
+        "type": "String"
+      },
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "netSysProxyEnabled": "{source} proxy enabled {summary}{extra}",
+  "@netSysProxyEnabled": {
+    "description": "netSysProxyEnabled",
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "summary": {
+        "type": "String"
+      },
+      "extra": {
+        "type": "String"
+      }
+    }
+  },
+  "netSysProxyPacExtra": ", plus a PAC script (not supported)",
+  "netSysProxyNoUsable": "(no usable HTTP proxy; SOCKS and authenticated proxies are not supported)",
+  "netSysProxyPacOnly": "Only a PAC script is configured (not supported; the app will connect directly or use the manual proxy)",
+  "netSysProxyNone": "Not configured",
+  "reportPickerOpenFailed": "Could not open the file picker.",
+  "desktopStartupDetail": "Technical details: {detail}",
+  "@desktopStartupDetail": {
+    "description": "desktopStartupDetail",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "msgReadsTitle": "既読の詳細",
+  "msgReadsReadTab": "既読 {count}",
+  "@msgReadsReadTab": {
+    "description": "msgReadsReadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsUnreadTab": "未読 {count}",
+  "@msgReadsUnreadTab": {
+    "description": "msgReadsUnreadTab",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "msgReadsEmptyRead": "まだ既読のメンバーはいません",
+  "msgReadsEmptyUnread": "全員が既読です",
+  "msgReadsLoadFailed": "既読リストを読み込めませんでした",
+  "msgReadsRetry": "再試行",
+  "msgReadsUnavailable": "表示できません",
+  "presenceOnline": "オンライン",
+  "presenceLongAgo": "しばらくオンラインではありません",
+  "presenceJustNow": "たった今オンライン",
+  "presenceMinutesAgo": "{count}分前にオンライン",
+  "@presenceMinutesAgo": {
+    "description": "presenceMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceHoursAgo": "{count}時間前にオンライン",
+  "@presenceHoursAgo": {
+    "description": "presenceHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "presenceYesterdayAt": "昨日 {time} にオンライン",
+  "@presenceYesterdayAt": {
+    "description": "presenceYesterdayAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "presenceDateAt": "{date} にオンライン",
+  "@presenceDateAt": {
+    "description": "presenceDateAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "peerHistoryCleared": "相手がチャット履歴を消去しました",
+  "@peerHistoryCleared": {
+    "description": "peerHistoryCleared"
+  },
+  "peerRemovedYou": "相手があなたを削除しました",
+  "@peerRemovedYou": {
+    "description": "peerRemovedYou"
+  },
+  "peerRemovedEvent": "相手があなたを友だちから削除しました",
+  "@peerRemovedEvent": {
+    "description": "peerRemovedEvent"
+  },
+  "v4AccentTelegram": "スカイブルー",
+  "@v4AccentTelegram": {
+    "description": "v4 主色名：天空蓝 telegram"
+  },
+  "v4AccentChatly": "ラグーン",
+  "@v4AccentChatly": {
+    "description": "v4 主色名：湖水青 chatly"
+  },
+  "v4AccentViolet": "バイオレット",
+  "@v4AccentViolet": {
+    "description": "v4 主色名：紫罗兰 violet"
+  },
+  "v4AccentPink": "サクラピンク",
+  "@v4AccentPink": {
+    "description": "v4 主色名：樱粉 pink"
+  },
+  "v4AccentOrange": "オレンジ",
+  "@v4AccentOrange": {
+    "description": "v4 主色名：暖橙 orange"
+  },
+  "v4AccentGreen": "エメラルド",
+  "@v4AccentGreen": {
+    "description": "v4 主色名：翠绿 green"
+  },
+  "v4AccentIndigo": "インディゴ",
+  "@v4AccentIndigo": {
+    "description": "v4 主色名：靛蓝 indigo"
+  },
+  "v4AccentRose": "クリムゾン",
+  "@v4AccentRose": {
+    "description": "v4 主色名：胭红 rose"
+  },
+  "v4AccentGraphite": "グラファイト",
+  "@v4AccentGraphite": {
+    "description": "v4 主色名：石墨 graphite"
+  },
+  "v4FontScaleSmall": "小",
+  "@v4FontScaleSmall": {
+    "description": "v4 字号档位：小"
+  },
+  "v4FontScaleStandard": "標準",
+  "@v4FontScaleStandard": {
+    "description": "v4 字号档位：标准（默认）"
+  },
+  "v4FontScaleLarge": "大",
+  "@v4FontScaleLarge": {
+    "description": "v4 字号档位：大"
+  },
+  "v4FontScaleExtraLarge": "特大",
+  "@v4FontScaleExtraLarge": {
+    "description": "v4 字号档位：特大"
+  },
+  "v4FolderPrivate": "個別",
+  "@v4FolderPrivate": {
+    "description": "v4 外壳左侧分组栏：私聊分组"
+  },
+  "v4FolderGroups": "グループ",
+  "@v4FolderGroups": {
+    "description": "v4 外壳左侧分组栏：群组分组"
+  },
+  "v4FolderCustomers": "顧客",
+  "@v4FolderCustomers": {
+    "description": "v4 外壳左侧分组栏：客户分组（设了好友备注的私聊）"
+  },
+  "v4FolderArchive": "アーカイブ",
+  "@v4FolderArchive": {
+    "description": "v4 外壳左侧分组栏：归档分组"
+  },
+  "v4FolderEmptyTitle": "このフォルダにはまだチャットがありません",
+  "@v4FolderEmptyTitle": {
+    "description": "v4 分组里没有会话时的空态标题"
+  },
+  "v4FolderEmptyDescription": "条件に合うチャットは自動的にここに表示されます",
+  "@v4FolderEmptyDescription": {
+    "description": "v4 分组空态说明"
+  },
+  "v4ArchiveEmptyTitle": "アーカイブしたチャットはありません",
+  "@v4ArchiveEmptyTitle": {
+    "description": "v4 归档分组空态标题"
+  },
+  "v4ShellMenu": "メニュー",
+  "@v4ShellMenu": {
+    "description": "v4 外壳左上角菜单按钮的名称（打开侧边菜单）"
+  },
+  "v4MenuNightMode": "夜間モード",
+  "@v4MenuNightMode": {
+    "description": "v4 侧边菜单：夜间模式开关"
+  },
+  "v4MenuVersion": "バージョン {version}",
+  "@v4MenuVersion": {
+    "description": "v4 侧边菜单页脚：当前版本号",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MenuAbout": "このアプリについて",
+  "@v4MenuAbout": {
+    "description": "v4 侧边菜单页脚：打开「关于」"
+  },
+  "v4AppearanceTheme": "テーマ",
+  "@v4AppearanceTheme": {
+    "description": "v4 外观弹窗：主题（浅色/深色/跟随系统）小标题"
+  },
+  "v4AppearanceAccent": "アクセントカラー",
+  "@v4AppearanceAccent": {
+    "description": "v4 外观弹窗：主色小标题"
+  },
+  "v4AppearanceFontSize": "文字サイズ",
+  "@v4AppearanceFontSize": {
+    "description": "v4 外观弹窗：字号小标题"
+  },
+  "v4MenuProfile": "プロフィール",
+  "@v4MenuProfile": {
+    "description": "v4 侧边菜单：我的资料（打开设置里的个人资料）"
+  },
+  "v4MenuNewGroup": "新しいグループ",
+  "@v4MenuNewGroup": {
+    "description": "v4 侧边菜单：新建群组（打开发起群聊弹窗）"
+  },
+  "v4ChatMarkUnread": "未読にする",
+  "@v4ChatMarkUnread": {
+    "description": "v4 会话行右键菜单：标为未读"
+  },
+  "v4ChatMarkRead": "既読にする",
+  "@v4ChatMarkRead": {
+    "description": "v4 会话行右键菜单：标为已读"
+  },
+  "v4ChatReadAll": "すべて既読にする",
+  "@v4ChatReadAll": {
+    "description": "v4 会话列新建菜单：全部已读"
+  },
+  "v4ChatCompose": "新規作成",
+  "@v4ChatCompose": {
+    "description": "v4 会话列顶部铅笔按钮的提示"
+  },
+  "v4ChatUnreadDivider": "未読メッセージ",
+  "@v4ChatUnreadDivider": {
+    "description": "v4 聊天区未读分隔线"
+  },
+  "v4ChatUpdateApp": "Chatly を更新",
+  "@v4ChatUpdateApp": {
+    "description": "v4 会话列底部的更新按钮（安装包已就绪）"
+  },
+  "v4ChatSavedSubtitle": "自分だけに表示",
+  "@v4ChatSavedSubtitle": {
+    "description": "v4 聊天区顶栏：收藏夹的副标题"
+  },
+  "v4ChatForwardedFrom": "{name} から転送",
+  "@v4ChatForwardedFrom": {
+    "description": "v4 气泡顶部的转发来源",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatTranslationLabel": "翻訳",
+  "@v4ChatTranslationLabel": {
+    "description": "v4 气泡译文块的小标签"
+  },
+  "v4ChatMembers": "メンバー {count} 人",
+  "@v4ChatMembers": {
+    "description": "v4 聊天区顶栏：群聊副标题（成员数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4MsgViewImage": "画像を表示",
+  "@v4MsgViewImage": {
+    "description": "v4 消息菜单：查看图片"
+  },
+  "v4MsgNoReaders": "まだ誰も既読していません",
+  "@v4MsgNoReaders": {
+    "description": "v4 消息菜单：群聊本人消息暂无人已读"
+  },
+  "v4MsgReadTime": "既読時刻",
+  "@v4MsgReadTime": {
+    "description": "v4 消息菜单与右侧面板：私聊已读时间"
+  },
+  "v4MsgDelete": "削除",
+  "@v4MsgDelete": {
+    "description": "v4 消息菜单：删除发送失败的消息（仅本机）"
+  },
+  "v4MsgCtrlClick": "Ctrl+クリック",
+  "@v4MsgCtrlClick": {
+    "description": "v4 消息菜单：选择项的快捷键提示"
+  },
+  "v4SelectTitle": "メッセージを選択",
+  "@v4SelectTitle": {
+    "description": "v4 多选顶栏：尚未选择"
+  },
+  "v4SelectCount": "{count} 件選択中",
+  "@v4SelectCount": {
+    "description": "v4 多选顶栏：已选条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdTitle": "転送先…",
+  "@v4FwdTitle": {
+    "description": "v4 转发弹窗标题"
+  },
+  "v4FwdSearch": "チャットを検索",
+  "@v4FwdSearch": {
+    "description": "v4 转发弹窗：搜索框占位"
+  },
+  "v4FwdNoMatch": "チャットが見つかりません",
+  "@v4FwdNoMatch": {
+    "description": "v4 转发弹窗：无匹配"
+  },
+  "v4FwdNoMatchHint": "別の名前やメモで試してください",
+  "@v4FwdNoMatchHint": {
+    "description": "v4 转发弹窗：无匹配说明"
+  },
+  "v4FwdOne": "メッセージを転送",
+  "@v4FwdOne": {
+    "description": "v4 转发弹窗底部：转发一条"
+  },
+  "v4FwdMany": "{count} 件のメッセージを転送",
+  "@v4FwdMany": {
+    "description": "v4 转发弹窗底部：转发多条",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdNote": "コメントを追加（任意）",
+  "@v4FwdNote": {
+    "description": "v4 转发弹窗：附言输入框占位"
+  },
+  "v4FwdSend": "送信",
+  "@v4FwdSend": {
+    "description": "v4 转发弹窗：发送"
+  },
+  "v4FwdSendCount": "送信 ({count})",
+  "@v4FwdSendCount": {
+    "description": "v4 转发弹窗：发送给多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdDoneMany": "{count} 件のチャットに転送しました",
+  "@v4FwdDoneMany": {
+    "description": "v4 转发完成：多个会话",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FwdRemove": "削除",
+  "@v4FwdRemove": {
+    "description": "v4 转发弹窗：已选会话标签的移除提示"
+  },
+  "v4PinnedIndex": "固定メッセージ #{index}",
+  "@v4PinnedIndex": {
+    "description": "v4 置顶条：多条置顶时的序号",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsCountTitle": "固定メッセージ · {count}",
+  "@v4PinsCountTitle": {
+    "description": "v4 置顶列表侧栏标题（带条数）",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4PinsEmpty": "固定メッセージはありません",
+  "@v4PinsEmpty": {
+    "description": "v4 置顶列表侧栏：空态标题"
+  },
+  "v4PinsEmptyHint": "メッセージを右クリックして「固定」を選ぶと、チャットの上部に表示されます",
+  "@v4PinsEmptyHint": {
+    "description": "v4 置顶列表侧栏：空态说明"
+  },
+  "v4PinsUnpinAll": "すべての固定を解除",
+  "@v4PinsUnpinAll": {
+    "description": "v4 置顶列表侧栏：取消全部置顶"
+  },
+  "v4SearchTitle": "メッセージを検索",
+  "@v4SearchTitle": {
+    "description": "v4 会话内搜索侧栏标题"
+  },
+  "v4SearchHint": "このチャット内を検索",
+  "@v4SearchHint": {
+    "description": "v4 会话内搜索：输入框占位"
+  },
+  "v4SearchPrompt": "このチャットを検索",
+  "@v4SearchPrompt": {
+    "description": "v4 会话内搜索：未输入时的标题"
+  },
+  "v4SearchPromptBody": "キーワードを入力して {name} とのメッセージを探す",
+  "@v4SearchPromptBody": {
+    "description": "v4 会话内搜索：未输入时的说明",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchNoResult": "一致するメッセージはありません",
+  "@v4SearchNoResult": {
+    "description": "v4 会话内搜索：无结果标题"
+  },
+  "v4SearchNoResultBody": "「{query}」を含むメッセージはありません。別のキーワードで試してください",
+  "@v4SearchNoResultBody": {
+    "description": "v4 会话内搜索：无结果说明",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SearchCount": "{count} 件の結果",
+  "@v4SearchCount": {
+    "description": "v4 会话内搜索：结果条数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ReadsTitle": "既読の詳細",
+  "@v4ReadsTitle": {
+    "description": "v4 已读详情侧栏标题（群聊）"
+  },
+  "v4ReadsSentAt": "{time} 送信",
+  "@v4ReadsSentAt": {
+    "description": "v4 已读详情：消息发送时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsReadAt": "{time} 既読",
+  "@v4ReadsReadAt": {
+    "description": "v4 已读详情：成员已读时间",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ReadsRead": "既読",
+  "@v4ReadsRead": {
+    "description": "v4 已读时间（私聊）：分段标题已读"
+  },
+  "v4ReadsUnread": "未読",
+  "@v4ReadsUnread": {
+    "description": "v4 已读详情：未读"
+  },
+  "v4ReadsDelivered": "配信済み、まだ未読です",
+  "@v4ReadsDelivered": {
+    "description": "v4 已读时间（私聊）：已送达未读"
+  },
+  "v4ViewerZoomOut": "縮小",
+  "@v4ViewerZoomOut": {
+    "description": "v4 媒体查看器：缩小"
+  },
+  "v4ViewerLocate": "メッセージへ移動",
+  "@v4ViewerLocate": {
+    "description": "v4 媒体查看器与置顶列表：定位到消息"
+  },
+  "v4PanelClose": "閉じる",
+  "@v4PanelClose": {
+    "description": "v4 右侧面板与弹窗：关闭"
+  },
+  "v4AppearanceChat": "チャット",
+  "@v4AppearanceChat": {
+    "description": "v4AppearanceChat"
+  },
+  "v4AppearanceBigEmoji": "大きな絵文字のアニメーション",
+  "@v4AppearanceBigEmoji": {
+    "description": "v4AppearanceBigEmoji"
+  },
+  "v4AppearanceBigEmojiHint": "絵文字1〜3個だけのメッセージを大きく表示しアニメーションします",
+  "@v4AppearanceBigEmojiHint": {
+    "description": "v4AppearanceBigEmojiHint"
+  },
+  "v4AppearanceLinkPreview": "リンクのプレビューを表示",
+  "@v4AppearanceLinkPreview": {
+    "description": "v4AppearanceLinkPreview"
+  },
+  "v4AppearanceLinkPreviewHint": "リンクの下にページのタイトルとサムネイルを表示します（入力中も）",
+  "@v4AppearanceLinkPreviewHint": {
+    "description": "v4AppearanceLinkPreviewHint"
+  },
+  "v4EmojiCategorySmileys": "顔と感情",
+  "@v4EmojiCategorySmileys": {
+    "description": "v4EmojiCategorySmileys"
+  },
+  "v4EmojiCategoryPeople": "ジェスチャーと人",
+  "@v4EmojiCategoryPeople": {
+    "description": "v4EmojiCategoryPeople"
+  },
+  "v4EmojiCategorySymbols": "記号と物",
+  "@v4EmojiCategorySymbols": {
+    "description": "v4EmojiCategorySymbols"
+  },
+  "v4EmojiRecent": "最近使用",
+  "@v4EmojiRecent": {
+    "description": "v4EmojiRecent"
+  },
+  "v4EmojiAndStickers": "絵文字とステッカー",
+  "@v4EmojiAndStickers": {
+    "description": "v4EmojiAndStickers"
+  },
+  "v4StickerTab": "ステッカー",
+  "@v4StickerTab": {
+    "description": "v4StickerTab"
+  },
+  "v4StickerLoadFailed": "ステッカーを読み込めませんでした",
+  "@v4StickerLoadFailed": {
+    "description": "v4StickerLoadFailed"
+  },
+  "v4StickerEmpty": "まだステッカーが追加されていません",
+  "@v4StickerEmpty": {
+    "description": "v4StickerEmpty"
+  },
+  "v4StickerSend": "ステッカーを送信",
+  "@v4StickerSend": {
+    "description": "v4StickerSend"
+  },
+  "v4StickerTapToSend": "クリックで送信",
+  "@v4StickerTapToSend": {
+    "description": "v4StickerTapToSend"
+  },
+  "v4StickerSendFailed": "ステッカーを送信できませんでした。もう一度お試しください",
+  "@v4StickerSendFailed": {
+    "description": "v4StickerSendFailed"
+  },
+  "v4StickerOriginChatOnly": "元のチャットでのみ送信できます",
+  "@v4StickerOriginChatOnly": {
+    "description": "Desktop: tooltip / toast on a greyed-out sticker that belongs to another chat (its file key is bound to that chat)."
+  },
+  "v4MacMenuAbout": "{app}について",
+  "@v4MacMenuAbout": {
+    "description": "Desktop macOS standard app menu item (About); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuSettings": "設定…",
+  "@v4MacMenuSettings": {
+    "description": "Desktop macOS standard app menu item (Settings); use the system's own menu wording."
+  },
+  "v4MacMenuHide": "{app}を非表示",
+  "@v4MacMenuHide": {
+    "description": "Desktop macOS standard app menu item (Hide); use the system's own menu wording.",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4MacMenuHideOthers": "ほかを非表示",
+  "@v4MacMenuHideOthers": {
+    "description": "Desktop macOS standard app menu item (HideOthers); use the system's own menu wording."
+  },
+  "v4MacMenuShowAll": "すべてを表示",
+  "@v4MacMenuShowAll": {
+    "description": "Desktop macOS standard app menu item (ShowAll); use the system's own menu wording."
+  },
+  "v4MacMenuEdit": "編集",
+  "@v4MacMenuEdit": {
+    "description": "Desktop macOS standard app menu item (Edit); use the system's own menu wording."
+  },
+  "v4MacMenuUndo": "取り消す",
+  "@v4MacMenuUndo": {
+    "description": "Desktop macOS standard app menu item (Undo); use the system's own menu wording."
+  },
+  "v4MacMenuRedo": "やり直す",
+  "@v4MacMenuRedo": {
+    "description": "Desktop macOS standard app menu item (Redo); use the system's own menu wording."
+  },
+  "v4MacMenuCut": "カット",
+  "@v4MacMenuCut": {
+    "description": "Desktop macOS standard app menu item (Cut); use the system's own menu wording."
+  },
+  "v4MacMenuCopy": "コピー",
+  "@v4MacMenuCopy": {
+    "description": "Desktop macOS standard app menu item (Copy); use the system's own menu wording."
+  },
+  "v4MacMenuPaste": "ペースト",
+  "@v4MacMenuPaste": {
+    "description": "Desktop macOS standard app menu item (Paste); use the system's own menu wording."
+  },
+  "v4MacMenuSelectAll": "すべてを選択",
+  "@v4MacMenuSelectAll": {
+    "description": "Desktop macOS standard app menu item (SelectAll); use the system's own menu wording."
+  },
+  "v4MacMenuWindow": "ウインドウ",
+  "@v4MacMenuWindow": {
+    "description": "Desktop macOS standard app menu item (Window); use the system's own menu wording."
+  },
+  "v4MacMenuMinimize": "しまう",
+  "@v4MacMenuMinimize": {
+    "description": "Desktop macOS standard app menu item (Minimize); use the system's own menu wording."
+  },
+  "v4MacMenuZoom": "拡大/縮小",
+  "@v4MacMenuZoom": {
+    "description": "Desktop macOS standard app menu item (Zoom); use the system's own menu wording."
+  },
+  "v4MacMenuClose": "ウインドウを閉じる",
+  "@v4MacMenuClose": {
+    "description": "Desktop macOS standard app menu item (Close); use the system's own menu wording."
+  },
+  "v4SetMenuBarIcon": "メニューバーにアイコンを表示",
+  "@v4SetMenuBarIcon": {
+    "description": "Desktop macOS: notification settings switch that shows or hides the app icon in the menu bar (status item with unread dot and a small menu)."
+  },
+  "v4SetEmojiAnim": "大きな絵文字のアニメーション",
+  "@v4SetEmojiAnim": {
+    "description": "Desktop settings, chat page: switch for playing large animated emoji; off shows still images."
+  },
+  "v4SetEmojiAnimHint": "オフにすると大きな絵文字は静止画で表示され、待機中の CPU 使用を抑えられます。この端末のみに適用されます。",
+  "@v4SetEmojiAnimHint": {
+    "description": "Desktop settings, chat page: hint under the large emoji animation switch."
+  },
+  "v4GsearchViewAll": "すべての検索結果を表示",
+  "@v4GsearchViewAll": {
+    "description": "Desktop chat list: button under the list while the search box has text; opens the global search (chats, contacts, messages)."
+  },
+  "v4AttachPhotoOrVideo": "写真または動画",
+  "@v4AttachPhotoOrVideo": {
+    "description": "v4AttachPhotoOrVideo"
+  },
+  "v4AttachFile": "ファイル",
+  "@v4AttachFile": {
+    "description": "v4AttachFile"
+  },
+  "v4AttachDropHint": "ファイルをチャットに直接ドラッグすることもできます",
+  "@v4AttachDropHint": {
+    "description": "v4AttachDropHint"
+  },
+  "v4LinkPreviewLoading": "リンクのプレビューを取得中…",
+  "@v4LinkPreviewLoading": {
+    "description": "v4LinkPreviewLoading"
+  },
+  "v4LinkPreviewLabel": "リンクのプレビュー",
+  "@v4LinkPreviewLabel": {
+    "description": "v4LinkPreviewLabel"
+  },
+  "v4LinkPreviewRemove": "プレビューを表示しない",
+  "@v4LinkPreviewRemove": {
+    "description": "v4LinkPreviewRemove"
+  },
+  "v4VoiceHint": "Esc でキャンセル · Enter で送信",
+  "@v4VoiceHint": {
+    "description": "v4VoiceHint"
+  },
+  "presenceRecently": "最近オンライン",
+  "@presenceRecently": {
+    "description": "v4 联系人（T028）：presenceRecently"
+  },
+  "presenceWithinWeek": "1週間以内にオンライン",
+  "@presenceWithinWeek": {
+    "description": "v4 联系人（T028）：presenceWithinWeek"
+  },
+  "presenceWithinMonth": "1か月以内にオンライン",
+  "@presenceWithinMonth": {
+    "description": "v4 联系人（T028）：presenceWithinMonth"
+  },
+  "v4ContactsAccept": "承認",
+  "@v4ContactsAccept": {
+    "description": "v4 联系人（T028）：v4ContactsAccept"
+  },
+  "v4ContactsAddFriend": "友だちを追加",
+  "@v4ContactsAddFriend": {
+    "description": "v4 联系人（T028）：v4ContactsAddFriend"
+  },
+  "v4ContactsBack": "戻る",
+  "@v4ContactsBack": {
+    "description": "v4 联系人（T028）：v4ContactsBack"
+  },
+  "v4ContactsBio": "自己紹介",
+  "@v4ContactsBio": {
+    "description": "v4 联系人（T028）：v4ContactsBio"
+  },
+  "v4ContactsBlock": "ブロック",
+  "@v4ContactsBlock": {
+    "description": "v4 联系人（T028）：v4ContactsBlock"
+  },
+  "v4ContactsBlockBody": "相手はあなたを友だちに追加したり、新しい個人チャットを始めたりできなくなります。連絡先 → ブロック中 で解除できます。",
+  "@v4ContactsBlockBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockBody"
+  },
+  "v4ContactsBlockTitle": "{name} をブロックしますか？",
+  "@v4ContactsBlockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsBlockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlocked": "ブロック中",
+  "@v4ContactsBlocked": {
+    "description": "v4 联系人（T028）：v4ContactsBlocked"
+  },
+  "v4ContactsBlockedAt": "{date} にブロック",
+  "@v4ContactsBlockedAt": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedAt",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsBlockedEmpty": "ブロック中のユーザーはいません",
+  "@v4ContactsBlockedEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmpty"
+  },
+  "v4ContactsBlockedEmptyBody": "ブロックしたユーザーはここに表示されます。プロフィールからブロックできます。",
+  "@v4ContactsBlockedEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedEmptyBody"
+  },
+  "v4ContactsBlockedHint": "ブロックしたユーザーはあなたを友だちに追加したり個人チャットを始めたりできません。転送やグループ経由でメッセージが届くことはあります。",
+  "@v4ContactsBlockedHint": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedHint"
+  },
+  "v4ContactsBlockedSection": "ブロック中 · {count}",
+  "@v4ContactsBlockedSection": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsBlockedTag": "ブロック中",
+  "@v4ContactsBlockedTag": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedTag"
+  },
+  "v4ContactsBlockedToast": "{name} をブロックしました",
+  "@v4ContactsBlockedToast": {
+    "description": "v4 联系人（T028）：v4ContactsBlockedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsByPhone": "電話番号",
+  "@v4ContactsByPhone": {
+    "description": "v4 联系人（T028）：v4ContactsByPhone"
+  },
+  "v4ContactsByUsername": "ユーザー名",
+  "@v4ContactsByUsername": {
+    "description": "v4 联系人（T028）：v4ContactsByUsername"
+  },
+  "v4ContactsCannotAdd": "追加できません",
+  "@v4ContactsCannotAdd": {
+    "description": "v4 联系人（T028）：v4ContactsCannotAdd"
+  },
+  "v4ContactsCopied": "コピーしました",
+  "@v4ContactsCopied": {
+    "description": "v4 联系人（T028）：v4ContactsCopied"
+  },
+  "v4ContactsDeleteBody": "連絡先から削除され、再び友だちになるには新しい申請が必要です。相手に通知は届きません。",
+  "@v4ContactsDeleteBody": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteBody"
+  },
+  "v4ContactsDeleteTitle": "{name} を友だちから削除しますか？",
+  "@v4ContactsDeleteTitle": {
+    "description": "v4 联系人（T028）：v4ContactsDeleteTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsDeleted": "{name} を友だちから削除しました",
+  "@v4ContactsDeleted": {
+    "description": "v4 联系人（T028）：v4ContactsDeleted",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsEmptyBody": "電話番号またはユーザー名で友だちを追加すると、ここに表示されます。",
+  "@v4ContactsEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsEmptyBody"
+  },
+  "v4ContactsInBlacklist": "ブロック中",
+  "@v4ContactsInBlacklist": {
+    "description": "v4 联系人（T028）：v4ContactsInBlacklist"
+  },
+  "v4ContactsIncomingCount": "受信 · {count}",
+  "@v4ContactsIncomingCount": {
+    "description": "v4 联系人（T028）：v4ContactsIncomingCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsNewChat": "新しいチャット",
+  "@v4ContactsNewChat": {
+    "description": "v4 联系人（T028）：v4ContactsNewChat"
+  },
+  "v4ContactsNewChatEmpty": "連絡先が見つかりません",
+  "@v4ContactsNewChatEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmpty"
+  },
+  "v4ContactsNewChatEmptyBody": "「友だちを追加」から電話番号またはユーザー名で検索できます。",
+  "@v4ContactsNewChatEmptyBody": {
+    "description": "v4 联系人（T028）：v4ContactsNewChatEmptyBody"
+  },
+  "v4ContactsNoMatch": "一致する連絡先はありません",
+  "@v4ContactsNoMatch": {
+    "description": "v4 联系人（T028）：v4ContactsNoMatch"
+  },
+  "v4ContactsNotFound": "ユーザーが見つかりません",
+  "@v4ContactsNotFound": {
+    "description": "v4 联系人（T028）：v4ContactsNotFound"
+  },
+  "v4ContactsNotFoundBody": "電話番号またはユーザー名を確認してください。相手が「電話番号で検索を許可」をオフにしている可能性もあります。",
+  "@v4ContactsNotFoundBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFoundBody"
+  },
+  "v4ContactsNotFriendBody": "友だちになるとメッセージをやり取りできます。",
+  "@v4ContactsNotFriendBody": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendBody"
+  },
+  "v4ContactsNotFriendTitle": "まだ友だちではありません",
+  "@v4ContactsNotFriendTitle": {
+    "description": "v4 联系人（T028）：v4ContactsNotFriendTitle"
+  },
+  "v4ContactsPhoneFreePlaceholder": "国番号を含む電話番号",
+  "@v4ContactsPhoneFreePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneFreePlaceholder"
+  },
+  "v4ContactsPhoneHint": "国番号 +{code}、市内番号 {count} 桁",
+  "@v4ContactsPhoneHint": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneIncomplete": "{count} 桁の市内番号を入力してください",
+  "@v4ContactsPhoneIncomplete": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneIncomplete",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneInvalid": "数字で電話番号を入力してください",
+  "@v4ContactsPhoneInvalid": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneInvalid"
+  },
+  "v4ContactsPhoneLabel": "電話番号",
+  "@v4ContactsPhoneLabel": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneLabel"
+  },
+  "v4ContactsPhonePlaceholder": "{count} 桁の市内番号",
+  "@v4ContactsPhonePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsPhonePlaceholder",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsPhoneRow": "電話番号",
+  "@v4ContactsPhoneRow": {
+    "description": "v4 联系人（T028）：v4ContactsPhoneRow"
+  },
+  "v4ContactsPrivacyRejected": "このユーザーのプライバシー設定により友だち申請はできません",
+  "@v4ContactsPrivacyRejected": {
+    "description": "v4 联系人（T028）：v4ContactsPrivacyRejected"
+  },
+  "v4ContactsProfileTitle": "ユーザー情報",
+  "@v4ContactsProfileTitle": {
+    "description": "v4 联系人（T028）：v4ContactsProfileTitle"
+  },
+  "v4ContactsRemarkCleared": "表示名を削除しました",
+  "@v4ContactsRemarkCleared": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkCleared"
+  },
+  "v4ContactsRemarkInput": "表示名を入力",
+  "@v4ContactsRemarkInput": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkInput"
+  },
+  "v4ContactsRemarkLabel": "表示名 · 自分だけに表示",
+  "@v4ContactsRemarkLabel": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkLabel"
+  },
+  "v4ContactsRemarkNote": "自分だけに表示、最大 {count} 文字",
+  "@v4ContactsRemarkNote": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkNote",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsRemarkPlaceholder": "表示名を追加",
+  "@v4ContactsRemarkPlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkPlaceholder"
+  },
+  "v4ContactsRemarkSaved": "表示名を保存しました",
+  "@v4ContactsRemarkSaved": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkSaved"
+  },
+  "v4ContactsRemarkShort": "表示名",
+  "@v4ContactsRemarkShort": {
+    "description": "v4 联系人（T028）：v4ContactsRemarkShort"
+  },
+  "v4ContactsReport": "通報",
+  "@v4ContactsReport": {
+    "description": "v4 联系人（T028）：v4ContactsReport"
+  },
+  "v4ContactsRequests": "友だち申請",
+  "@v4ContactsRequests": {
+    "description": "v4 联系人（T028）：v4ContactsRequests"
+  },
+  "v4ContactsRequestsEmpty": "友だち申請はありません",
+  "@v4ContactsRequestsEmpty": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmpty"
+  },
+  "v4ContactsRequestsEmptyIn": "受け取った友だち申請はここに表示されます。",
+  "@v4ContactsRequestsEmptyIn": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyIn"
+  },
+  "v4ContactsRequestsEmptyOut": "送信した友だち申請はここに表示されます。",
+  "@v4ContactsRequestsEmptyOut": {
+    "description": "v4 联系人（T028）：v4ContactsRequestsEmptyOut"
+  },
+  "v4ContactsSearchContacts": "連絡先を検索",
+  "@v4ContactsSearchContacts": {
+    "description": "v4 联系人（T028）：v4ContactsSearchContacts"
+  },
+  "v4ContactsSearchHint": "表示名・名前・ユーザー名・電話番号で検索",
+  "@v4ContactsSearchHint": {
+    "description": "v4 联系人（T028）：v4ContactsSearchHint"
+  },
+  "v4ContactsSearchSection": "検索結果 · {count}",
+  "@v4ContactsSearchSection": {
+    "description": "v4 联系人（T028）：v4ContactsSearchSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSection": "連絡先 · {count}",
+  "@v4ContactsSection": {
+    "description": "v4 联系人（T028）：v4ContactsSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4ContactsSelf": "あなた自身です · プロフィールを編集",
+  "@v4ContactsSelf": {
+    "description": "v4 联系人（T028）：v4ContactsSelf"
+  },
+  "v4ContactsSentWaiting": "申請済み · 承認待ち",
+  "@v4ContactsSentWaiting": {
+    "description": "v4 联系人（T028）：v4ContactsSentWaiting"
+  },
+  "v4ContactsStatusAdded": "追加済み",
+  "@v4ContactsStatusAdded": {
+    "description": "v4 联系人（T028）：v4ContactsStatusAdded"
+  },
+  "v4ContactsStatusPassed": "承認済み",
+  "@v4ContactsStatusPassed": {
+    "description": "v4 联系人（T028）：v4ContactsStatusPassed"
+  },
+  "v4ContactsTagIncoming": "あなたを友だちに追加したいようです",
+  "@v4ContactsTagIncoming": {
+    "description": "v4 联系人（T028）：v4ContactsTagIncoming"
+  },
+  "v4ContactsUnblock": "ブロックを解除",
+  "@v4ContactsUnblock": {
+    "description": "v4 联系人（T028）：v4ContactsUnblock"
+  },
+  "v4ContactsUnblockBody": "相手は再びあなたを友だちに追加したり、個人チャットを始めたりできます。",
+  "@v4ContactsUnblockBody": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockBody"
+  },
+  "v4ContactsUnblockShort": "解除",
+  "@v4ContactsUnblockShort": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockShort"
+  },
+  "v4ContactsUnblockTitle": "{name} のブロックを解除しますか？",
+  "@v4ContactsUnblockTitle": {
+    "description": "v4 联系人（T028）：v4ContactsUnblockTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUnblocked": "{name} のブロックを解除しました",
+  "@v4ContactsUnblocked": {
+    "description": "v4 联系人（T028）：v4ContactsUnblocked",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ContactsUsernameCopy": "ユーザー名 · クリックでコピー",
+  "@v4ContactsUsernameCopy": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameCopy"
+  },
+  "v4ContactsUsernameLabel": "ユーザー名",
+  "@v4ContactsUsernameLabel": {
+    "description": "v4 联系人（T028）：v4ContactsUsernameLabel"
+  },
+  "v4ContactsUsernamePlaceholder": "ユーザー名を入力",
+  "@v4ContactsUsernamePlaceholder": {
+    "description": "v4 联系人（T028）：v4ContactsUsernamePlaceholder"
+  },
+  "v4GroupMutedTag": "ミュート中",
+  "@v4GroupMutedTag": {
+    "description": "v4 群组（T029）：v4GroupMutedTag"
+  },
+  "v4GrpAddSubmit": "追加（{count}）",
+  "@v4GrpAddSubmit": {
+    "description": "v4 群组（T029）：v4GrpAddSubmit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdded": "{count} 人のメンバーを追加しました",
+  "@v4GrpAdded": {
+    "description": "v4 群组（T029）：v4GrpAdded",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpAdminOnly": "オーナーと管理者のみ利用できます",
+  "@v4GrpAdminOnly": {
+    "description": "v4 群组（T029）：v4GrpAdminOnly"
+  },
+  "v4GrpAdminOnlyBody": "このグループでは一般メンバーのため、管理操作はできません。",
+  "@v4GrpAdminOnlyBody": {
+    "description": "v4 群组（T029）：v4GrpAdminOnlyBody"
+  },
+  "v4GrpAnnEdit": "お知らせを編集",
+  "@v4GrpAnnEdit": {
+    "description": "v4 群组（T029）：v4GrpAnnEdit"
+  },
+  "v4GrpAnnEmptyAdmin": "公開すると、メンバーはチャットの上部で確認できます。",
+  "@v4GrpAnnEmptyAdmin": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyAdmin"
+  },
+  "v4GrpAnnEmptyMember": "管理者はまだお知らせを公開していません。",
+  "@v4GrpAnnEmptyMember": {
+    "description": "v4 群组（T029）：v4GrpAnnEmptyMember"
+  },
+  "v4GrpAnnNew": "お知らせを公開",
+  "@v4GrpAnnNew": {
+    "description": "v4 群组（T029）：v4GrpAnnNew"
+  },
+  "v4GrpAnnPublishBtn": "公開",
+  "@v4GrpAnnPublishBtn": {
+    "description": "v4 群组（T029）：v4GrpAnnPublishBtn"
+  },
+  "v4GrpAnnPublished": "公開中",
+  "@v4GrpAnnPublished": {
+    "description": "v4 群组（T029）：v4GrpAnnPublished"
+  },
+  "v4GrpAnnUnset": "未設定",
+  "@v4GrpAnnUnset": {
+    "description": "v4 群组（T029）：v4GrpAnnUnset"
+  },
+  "v4GrpAnnouncementPublish": "グループのお知らせを公開",
+  "@v4GrpAnnouncementPublish": {
+    "description": "v4 群组（T029）：v4GrpAnnouncementPublish"
+  },
+  "v4GrpApplied": "申請しました。管理者の承認を待っています。",
+  "@v4GrpApplied": {
+    "description": "v4 群组（T029）：v4GrpApplied"
+  },
+  "v4GrpApplyBtn": "参加を申請",
+  "@v4GrpApplyBtn": {
+    "description": "v4 群组（T029）：v4GrpApplyBtn"
+  },
+  "v4GrpApproveAll": "すべて承認",
+  "@v4GrpApproveAll": {
+    "description": "v4 群组（T029）：v4GrpApproveAll"
+  },
+  "v4GrpApproveAllTitle": "{count} 件の申請をすべて承認しますか？",
+  "@v4GrpApproveAllTitle": {
+    "description": "v4 群组（T029）：v4GrpApproveAllTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpApproveToggle": "参加に承認が必要",
+  "@v4GrpApproveToggle": {
+    "description": "v4 群组（T029）：v4GrpApproveToggle"
+  },
+  "v4GrpApproveToggleHint": "招待リンクから参加する人は管理者の承認が必要です",
+  "@v4GrpApproveToggleHint": {
+    "description": "v4 群组（T029）：v4GrpApproveToggleHint"
+  },
+  "v4GrpApprovedAll": "{count} 件の申請を承認しました",
+  "@v4GrpApprovedAll": {
+    "description": "v4 群组（T029）：v4GrpApprovedAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpBackToInfo": "グループ情報に戻る",
+  "@v4GrpBackToInfo": {
+    "description": "v4 群组（T029）：v4GrpBackToInfo"
+  },
+  "v4GrpCannotJoin": "参加できません",
+  "@v4GrpCannotJoin": {
+    "description": "v4 群组（T029）：v4GrpCannotJoin"
+  },
+  "v4GrpCopyLink": "リンクをコピー",
+  "@v4GrpCopyLink": {
+    "description": "v4 群组（T029）：v4GrpCopyLink"
+  },
+  "v4GrpCreateAnother": "この設定でもう 1 つリンクを作成",
+  "@v4GrpCreateAnother": {
+    "description": "v4 群组（T029）：v4GrpCreateAnother"
+  },
+  "v4GrpCreateLink": "招待リンクを作成",
+  "@v4GrpCreateLink": {
+    "description": "v4 群组（T029）：v4GrpCreateLink"
+  },
+  "v4GrpCreated": "グループを作成しました",
+  "@v4GrpCreated": {
+    "description": "v4 群组（T029）：v4GrpCreated"
+  },
+  "v4GrpCreatedPartial": "グループを作成しましたが、一部の設定は保存できませんでした。グループ管理で変更できます。",
+  "@v4GrpCreatedPartial": {
+    "description": "v4 群组（T029）：v4GrpCreatedPartial"
+  },
+  "v4GrpDateMonthDay": "{month}月{day}日",
+  "@v4GrpDateMonthDay": {
+    "description": "v4 群组（T029）：v4GrpDateMonthDay",
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpDeleteBody": "削除するとこのリンクは使えなくなります。",
+  "@v4GrpDeleteBody": {
+    "description": "v4 群组（T029）：v4GrpDeleteBody"
+  },
+  "v4GrpDeleteLink": "リンクを削除",
+  "@v4GrpDeleteLink": {
+    "description": "v4 群组（T029）：v4GrpDeleteLink"
+  },
+  "v4GrpDeleteTitle": "この招待リンクを削除しますか？",
+  "@v4GrpDeleteTitle": {
+    "description": "v4 群组（T029）：v4GrpDeleteTitle"
+  },
+  "v4GrpDeleted": "リンクを削除しました",
+  "@v4GrpDeleted": {
+    "description": "v4 群组（T029）：v4GrpDeleted"
+  },
+  "v4GrpDescEmpty": "グループの説明はありません",
+  "@v4GrpDescEmpty": {
+    "description": "v4 群组（T029）：v4GrpDescEmpty"
+  },
+  "v4GrpDescField": "グループの説明",
+  "@v4GrpDescField": {
+    "description": "v4 群组（T029）：v4GrpDescField"
+  },
+  "v4GrpDescLabel": "説明",
+  "@v4GrpDescLabel": {
+    "description": "v4 群组（T029）：v4GrpDescLabel"
+  },
+  "v4GrpDescOptional": "グループの説明（任意）",
+  "@v4GrpDescOptional": {
+    "description": "v4 群组（T029）：v4GrpDescOptional"
+  },
+  "v4GrpDescPlaceholder": "このグループについて紹介しましょう",
+  "@v4GrpDescPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpDescPlaceholder"
+  },
+  "v4GrpDissolve": "グループを解散",
+  "@v4GrpDissolve": {
+    "description": "v4 群组（T029）：v4GrpDissolve"
+  },
+  "v4GrpDissolveBody": "全メンバーが退出し、チャット履歴は復元できません。",
+  "@v4GrpDissolveBody": {
+    "description": "v4 群组（T029）：v4GrpDissolveBody"
+  },
+  "v4GrpDissolveTitle": "{name} を解散しますか？",
+  "@v4GrpDissolveTitle": {
+    "description": "v4 群组（T029）：v4GrpDissolveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpDone": "完了しました",
+  "@v4GrpDone": {
+    "description": "v4 群组（T029）：v4GrpDone"
+  },
+  "v4GrpEdit": "グループ情報を編集",
+  "@v4GrpEdit": {
+    "description": "v4 群组（T029）：v4GrpEdit"
+  },
+  "v4GrpEditHint": "名前を変更すると、システムメッセージで全員に通知されます。",
+  "@v4GrpEditHint": {
+    "description": "v4 群组（T029）：v4GrpEditHint"
+  },
+  "v4GrpErrAlreadyMember": "すでにこのグループのメンバーです",
+  "@v4GrpErrAlreadyMember": {
+    "description": "v4 群组（T029）：v4GrpErrAlreadyMember"
+  },
+  "v4GrpErrBanned": "このグループから参加を禁止されているため参加できません",
+  "@v4GrpErrBanned": {
+    "description": "v4 群组（T029）：v4GrpErrBanned"
+  },
+  "v4GrpErrDissolved": "このグループは解散されました",
+  "@v4GrpErrDissolved": {
+    "description": "v4 群组（T029）：v4GrpErrDissolved"
+  },
+  "v4GrpErrExpired": "招待リンクの有効期限が切れています",
+  "@v4GrpErrExpired": {
+    "description": "v4 群组（T029）：v4GrpErrExpired"
+  },
+  "v4GrpErrExpiryRange": "有効期限は 60 秒から 365 日の間で指定してください",
+  "@v4GrpErrExpiryRange": {
+    "description": "v4 群组（T029）：v4GrpErrExpiryRange"
+  },
+  "v4GrpErrForbidden": "招待リンクを管理できるのはオーナーと管理者のみです",
+  "@v4GrpErrForbidden": {
+    "description": "v4 群组（T029）：v4GrpErrForbidden"
+  },
+  "v4GrpErrFull": "招待リンクの利用上限に達しました",
+  "@v4GrpErrFull": {
+    "description": "v4 群组（T029）：v4GrpErrFull"
+  },
+  "v4GrpErrInvalid": "招待リンクの設定が正しくありません",
+  "@v4GrpErrInvalid": {
+    "description": "v4 群组（T029）：v4GrpErrInvalid"
+  },
+  "v4GrpErrLimitNumber": "1〜100000 の数字を入力してください",
+  "@v4GrpErrLimitNumber": {
+    "description": "v4 群组（T029）：v4GrpErrLimitNumber"
+  },
+  "v4GrpErrLimitRange": "人数上限は 1〜100000 で指定してください",
+  "@v4GrpErrLimitRange": {
+    "description": "v4 群组（T029）：v4GrpErrLimitRange"
+  },
+  "v4GrpErrNotFound": "招待リンクが存在しません",
+  "@v4GrpErrNotFound": {
+    "description": "v4 群组（T029）：v4GrpErrNotFound"
+  },
+  "v4GrpErrRevoked": "招待リンクは無効です。管理者に新しいリンクを依頼してください",
+  "@v4GrpErrRevoked": {
+    "description": "v4 群组（T029）：v4GrpErrRevoked"
+  },
+  "v4GrpExpDay": "1 日",
+  "@v4GrpExpDay": {
+    "description": "v4 群组（T029）：v4GrpExpDay"
+  },
+  "v4GrpExpForever": "無期限",
+  "@v4GrpExpForever": {
+    "description": "v4 群组（T029）：v4GrpExpForever"
+  },
+  "v4GrpExpHour": "1 時間",
+  "@v4GrpExpHour": {
+    "description": "v4 群组（T029）：v4GrpExpHour"
+  },
+  "v4GrpExpMonth": "30 日",
+  "@v4GrpExpMonth": {
+    "description": "v4 群组（T029）：v4GrpExpMonth"
+  },
+  "v4GrpExpWeek": "7 日",
+  "@v4GrpExpWeek": {
+    "description": "v4 群组（T029）：v4GrpExpWeek"
+  },
+  "v4GrpExpiry": "有効期限",
+  "@v4GrpExpiry": {
+    "description": "v4 群组（T029）：v4GrpExpiry"
+  },
+  "v4GrpFilterAdmins": "管理者",
+  "@v4GrpFilterAdmins": {
+    "description": "v4 群组（T029）：v4GrpFilterAdmins"
+  },
+  "v4GrpFilterAll": "すべて",
+  "@v4GrpFilterAll": {
+    "description": "v4 群组（T029）：v4GrpFilterAll"
+  },
+  "v4GrpFilterMuted": "ミュート中",
+  "@v4GrpFilterMuted": {
+    "description": "v4 群组（T029）：v4GrpFilterMuted"
+  },
+  "v4GrpGoDissolve": "解散する",
+  "@v4GrpGoDissolve": {
+    "description": "v4 群组（T029）：v4GrpGoDissolve"
+  },
+  "v4GrpGotIt": "OK",
+  "@v4GrpGotIt": {
+    "description": "v4 群组（T029）：v4GrpGotIt"
+  },
+  "v4GrpHours": "{hours} 時間",
+  "@v4GrpHours": {
+    "description": "v4 群组（T029）：v4GrpHours",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpInfoTitle": "グループ情報",
+  "@v4GrpInfoTitle": {
+    "description": "v4 群组（T029）：v4GrpInfoTitle"
+  },
+  "v4GrpInviteByLink": "リンクで招待",
+  "@v4GrpInviteByLink": {
+    "description": "v4 群组（T029）：v4GrpInviteByLink"
+  },
+  "v4GrpInviteLinks": "招待リンク",
+  "@v4GrpInviteLinks": {
+    "description": "v4 群组（T029）：v4GrpInviteLinks"
+  },
+  "v4GrpInviteRowLabel": "招待リンク · クリックでコピー",
+  "@v4GrpInviteRowLabel": {
+    "description": "v4 群组（T029）：v4GrpInviteRowLabel"
+  },
+  "v4GrpJoinApprovalHint": "オフにするとリンクから直接参加できます",
+  "@v4GrpJoinApprovalHint": {
+    "description": "v4 群组（T029）：v4GrpJoinApprovalHint"
+  },
+  "v4GrpJoinApproved": "申請が承認されました。参加できます。",
+  "@v4GrpJoinApproved": {
+    "description": "v4 群组（T029）：v4GrpJoinApproved"
+  },
+  "v4GrpJoinBannedBody": "参加禁止中は招待リンクから参加できません。不明な点は管理者にお問い合わせください。",
+  "@v4GrpJoinBannedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedBody"
+  },
+  "v4GrpJoinBannedTitle": "このグループへの参加は禁止されています",
+  "@v4GrpJoinBannedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinBannedTitle"
+  },
+  "v4GrpJoinBtn": "グループに参加",
+  "@v4GrpJoinBtn": {
+    "description": "v4 群组（T029）：v4GrpJoinBtn"
+  },
+  "v4GrpJoinById": "グループ ID で参加",
+  "@v4GrpJoinById": {
+    "description": "v4 群组（T029）：v4GrpJoinById"
+  },
+  "v4GrpJoinByLink": "リンクで参加",
+  "@v4GrpJoinByLink": {
+    "description": "v4 群组（T029）：v4GrpJoinByLink"
+  },
+  "v4GrpJoinCode": "招待コード {code}",
+  "@v4GrpJoinCode": {
+    "description": "v4 群组（T029）：v4GrpJoinCode",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpJoinDissolvedBody": "オーナーがこのグループを解散したため参加できません。",
+  "@v4GrpJoinDissolvedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinDissolvedBody"
+  },
+  "v4GrpJoinExpiredBody": "グループのメンバーに新しい招待リンクを依頼してください。",
+  "@v4GrpJoinExpiredBody": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredBody"
+  },
+  "v4GrpJoinExpiredTitle": "招待リンクの有効期限が切れています",
+  "@v4GrpJoinExpiredTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinExpiredTitle"
+  },
+  "v4GrpJoinFailedTitle": "グループ情報を取得できません",
+  "@v4GrpJoinFailedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinFailedTitle"
+  },
+  "v4GrpJoinLinkInvalid": "有効な招待リンクではありません",
+  "@v4GrpJoinLinkInvalid": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkInvalid"
+  },
+  "v4GrpJoinLinkLabel": "招待リンク",
+  "@v4GrpJoinLinkLabel": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkLabel"
+  },
+  "v4GrpJoinLinkPlaceholder": "www.imchatly.com/g/… のリンクかコードを貼り付け",
+  "@v4GrpJoinLinkPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpJoinLinkPlaceholder"
+  },
+  "v4GrpJoinLoading": "グループ情報を取得中…",
+  "@v4GrpJoinLoading": {
+    "description": "v4 群组（T029）：v4GrpJoinLoading"
+  },
+  "v4GrpJoinLookup": "グループを表示",
+  "@v4GrpJoinLookup": {
+    "description": "v4 群组（T029）：v4GrpJoinLookup"
+  },
+  "v4GrpJoinMember": "このグループに参加済みです",
+  "@v4GrpJoinMember": {
+    "description": "v4 群组（T029）：v4GrpJoinMember"
+  },
+  "v4GrpJoinNotFoundBody": "リンクが完全か確認してください。",
+  "@v4GrpJoinNotFoundBody": {
+    "description": "v4 群组（T029）：v4GrpJoinNotFoundBody"
+  },
+  "v4GrpJoinOk": "承認不要です。すぐに参加できます。",
+  "@v4GrpJoinOk": {
+    "description": "v4 群组（T029）：v4GrpJoinOk"
+  },
+  "v4GrpJoinPending": "申請済みです。管理者の承認を待っています。",
+  "@v4GrpJoinPending": {
+    "description": "v4 群组（T029）：v4GrpJoinPending"
+  },
+  "v4GrpJoinReview": "このグループへの参加には管理者の承認が必要です",
+  "@v4GrpJoinReview": {
+    "description": "v4 群组（T029）：v4GrpJoinReview"
+  },
+  "v4GrpJoinRevokedBody": "管理者がこのリンクをリセットまたは削除しました。メンバーに新しいリンクを依頼してください。",
+  "@v4GrpJoinRevokedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedBody"
+  },
+  "v4GrpJoinRevokedTitle": "招待リンクは無効になりました",
+  "@v4GrpJoinRevokedTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinRevokedTitle"
+  },
+  "v4GrpJoinTitle": "グループに参加",
+  "@v4GrpJoinTitle": {
+    "description": "v4 群组（T029）：v4GrpJoinTitle"
+  },
+  "v4GrpJoinUnsupportedBody": "このサーバーは招待リンクに未対応です。グループ ID で参加できます。",
+  "@v4GrpJoinUnsupportedBody": {
+    "description": "v4 群组（T029）：v4GrpJoinUnsupportedBody"
+  },
+  "v4GrpJoined": "グループに参加しました",
+  "@v4GrpJoined": {
+    "description": "v4 群组（T029）：v4GrpJoined"
+  },
+  "v4GrpLeave": "グループを退出",
+  "@v4GrpLeave": {
+    "description": "v4 群组（T029）：v4GrpLeave"
+  },
+  "v4GrpLeaveBody": "退出するとこのグループのメッセージは届かなくなり、戻るには再参加が必要です。",
+  "@v4GrpLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpLeaveBody"
+  },
+  "v4GrpLeaveTitle": "{name} を退出しますか？",
+  "@v4GrpLeaveTitle": {
+    "description": "v4 群组（T029）：v4GrpLeaveTitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLimit": "人数上限",
+  "@v4GrpLimit": {
+    "description": "v4 群组（T029）：v4GrpLimit"
+  },
+  "v4GrpLimitCustom": "カスタム",
+  "@v4GrpLimitCustom": {
+    "description": "v4 群组（T029）：v4GrpLimitCustom"
+  },
+  "v4GrpLimitNone": "無制限",
+  "@v4GrpLimitNone": {
+    "description": "v4 群组（T029）：v4GrpLimitNone"
+  },
+  "v4GrpLimitPlaceholder": "人数（1〜100000）",
+  "@v4GrpLimitPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpLimitPlaceholder"
+  },
+  "v4GrpLinkActive": "有効",
+  "@v4GrpLinkActive": {
+    "description": "v4 群组（T029）：v4GrpLinkActive"
+  },
+  "v4GrpLinkCopied": "リンクをコピーしました",
+  "@v4GrpLinkCopied": {
+    "description": "v4 群组（T029）：v4GrpLinkCopied"
+  },
+  "v4GrpLinkCreated": "招待リンクを作成しました",
+  "@v4GrpLinkCreated": {
+    "description": "v4 群组（T029）：v4GrpLinkCreated"
+  },
+  "v4GrpLinkDissolved": "グループ解散済み",
+  "@v4GrpLinkDissolved": {
+    "description": "v4 群组（T029）：v4GrpLinkDissolved"
+  },
+  "v4GrpLinkExpired": "期限切れ",
+  "@v4GrpLinkExpired": {
+    "description": "v4 群组（T029）：v4GrpLinkExpired"
+  },
+  "v4GrpLinkExpiresAt": "{time} に期限切れ",
+  "@v4GrpLinkExpiresAt": {
+    "description": "v4 群组（T029）：v4GrpLinkExpiresAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpLinkForever": "無期限",
+  "@v4GrpLinkForever": {
+    "description": "v4 群组（T029）：v4GrpLinkForever"
+  },
+  "v4GrpLinkFull": "上限に到達",
+  "@v4GrpLinkFull": {
+    "description": "v4 群组（T029）：v4GrpLinkFull"
+  },
+  "v4GrpLinkLimit": "1 つのグループで有効な招待リンクは最大 {max} 個です",
+  "@v4GrpLinkLimit": {
+    "description": "v4 群组（T029）：v4GrpLinkLimit",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkNeedsReview": "承認制",
+  "@v4GrpLinkNeedsReview": {
+    "description": "v4 群组（T029）：v4GrpLinkNeedsReview"
+  },
+  "v4GrpLinkRevoked": "無効",
+  "@v4GrpLinkRevoked": {
+    "description": "v4 群组（T029）：v4GrpLinkRevoked"
+  },
+  "v4GrpLinkSettings": "リンク設定",
+  "@v4GrpLinkSettings": {
+    "description": "v4 群组（T029）：v4GrpLinkSettings"
+  },
+  "v4GrpLinkUses": "{used}/{max} 人が参加",
+  "@v4GrpLinkUses": {
+    "description": "v4 群组（T029）：v4GrpLinkUses",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinkUsesUnlimited": "{used} 人が参加 · 無制限",
+  "@v4GrpLinkUsesUnlimited": {
+    "description": "v4 群组（T029）：v4GrpLinkUsesUnlimited",
+    "placeholders": {
+      "used": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpLinksLoadFailed": "招待リンクを読み込めませんでした",
+  "@v4GrpLinksLoadFailed": {
+    "description": "v4 群组（T029）：v4GrpLinksLoadFailed"
+  },
+  "v4GrpLinksUnsupported": "このサーバーは招待リンクに対応していません",
+  "@v4GrpLinksUnsupported": {
+    "description": "v4 群组（T029）：v4GrpLinksUnsupported"
+  },
+  "v4GrpManage": "グループを管理",
+  "@v4GrpManage": {
+    "description": "v4 群组（T029）：v4GrpManage"
+  },
+  "v4GrpManageHint": "メンバー、管理者、参加申請、権限",
+  "@v4GrpManageHint": {
+    "description": "v4 群组（T029）：v4GrpManageHint"
+  },
+  "v4GrpManageMeta": "メンバー {count} 人 · あなた：{role}",
+  "@v4GrpManageMeta": {
+    "description": "v4 群组（T029）：v4GrpManageMeta",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMemberSearch": "表示名、ニックネーム、@ユーザー名で検索",
+  "@v4GrpMemberSearch": {
+    "description": "v4 群组（T029）：v4GrpMemberSearch"
+  },
+  "v4GrpMembersCount": "メンバー {count} 人",
+  "@v4GrpMembersCount": {
+    "description": "v4 群组（T029）：v4GrpMembersCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersHint": "メンバーを右クリックするか ⋯ から管理者設定・ミュート・削除ができます。",
+  "@v4GrpMembersHint": {
+    "description": "v4 群组（T029）：v4GrpMembersHint"
+  },
+  "v4GrpMembersRow": "メンバー",
+  "@v4GrpMembersRow": {
+    "description": "v4 群组（T029）：v4GrpMembersRow"
+  },
+  "v4GrpMembersSec": "メンバー · {count}",
+  "@v4GrpMembersSec": {
+    "description": "v4 群组（T029）：v4GrpMembersSec",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMembersTitle": "メンバー · {count}",
+  "@v4GrpMembersTitle": {
+    "description": "v4 群组（T029）：v4GrpMembersTitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpMuteFor": "{duration} ミュート",
+  "@v4GrpMuteFor": {
+    "description": "v4 群组（T029）：v4GrpMuteFor",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMutedEmpty": "ミュート中のメンバーはいません",
+  "@v4GrpMutedEmpty": {
+    "description": "v4 群组（T029）：v4GrpMutedEmpty"
+  },
+  "v4GrpMutedToast": "{name} をミュートしました",
+  "@v4GrpMutedToast": {
+    "description": "v4 群组（T029）：v4GrpMutedToast",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpMyGroups": "マイグループ",
+  "@v4GrpMyGroups": {
+    "description": "v4 群组（T029）：v4GrpMyGroups"
+  },
+  "v4GrpMyGroupsCount": "グループ · {count}",
+  "@v4GrpMyGroupsCount": {
+    "description": "v4 群组（T029）：v4GrpMyGroupsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpNameAndDesc": "名前と説明",
+  "@v4GrpNameAndDesc": {
+    "description": "v4 群组（T029）：v4GrpNameAndDesc"
+  },
+  "v4GrpNameField": "グループ名",
+  "@v4GrpNameField": {
+    "description": "v4 群组（T029）：v4GrpNameField"
+  },
+  "v4GrpNamePlaceholder": "グループ名を入力",
+  "@v4GrpNamePlaceholder": {
+    "description": "v4 群组（T029）：v4GrpNamePlaceholder"
+  },
+  "v4GrpNext": "次へ",
+  "@v4GrpNext": {
+    "description": "v4 群组（T029）：v4GrpNext"
+  },
+  "v4GrpNoLink": "有効なリンクはありません",
+  "@v4GrpNoLink": {
+    "description": "v4 群组（T029）：v4GrpNoLink"
+  },
+  "v4GrpNoLinkBody": "招待リンクを作成して、招待したい人に共有しましょう。",
+  "@v4GrpNoLinkBody": {
+    "description": "v4 群组（T029）：v4GrpNoLinkBody"
+  },
+  "v4GrpNone": "なし",
+  "@v4GrpNone": {
+    "description": "v4 群组（T029）：v4GrpNone"
+  },
+  "v4GrpNotify": "通知",
+  "@v4GrpNotify": {
+    "description": "v4 群组（T029）：v4GrpNotify"
+  },
+  "v4GrpNotifyMuted": "ミュート中",
+  "@v4GrpNotifyMuted": {
+    "description": "v4 群组（T029）：v4GrpNotifyMuted"
+  },
+  "v4GrpNotifyOn": "オン",
+  "@v4GrpNotifyOn": {
+    "description": "v4 群组（T029）：v4GrpNotifyOn"
+  },
+  "v4GrpOpenChat": "グループチャットを開く",
+  "@v4GrpOpenChat": {
+    "description": "v4 群组（T029）：v4GrpOpenChat"
+  },
+  "v4GrpOtherLinks": "その他の招待リンク",
+  "@v4GrpOtherLinks": {
+    "description": "v4 群组（T029）：v4GrpOtherLinks"
+  },
+  "v4GrpOwnerLeaveBody": "あなたはオーナーです。退出する前にオーナーを譲渡するか、グループを解散してください。",
+  "@v4GrpOwnerLeaveBody": {
+    "description": "v4 群组（T029）：v4GrpOwnerLeaveBody"
+  },
+  "v4GrpPickPlaceholder": "グループに追加する連絡先を選択",
+  "@v4GrpPickPlaceholder": {
+    "description": "v4 群组（T029）：v4GrpPickPlaceholder"
+  },
+  "v4GrpPicked": "{count} / {max} 人選択",
+  "@v4GrpPicked": {
+    "description": "v4 群组（T029）：v4GrpPicked",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpPrev": "戻る",
+  "@v4GrpPrev": {
+    "description": "v4 群组（T029）：v4GrpPrev"
+  },
+  "v4GrpQr": "QR コード",
+  "@v4GrpQr": {
+    "description": "v4 群组（T029）：v4GrpQr"
+  },
+  "v4GrpRefreshStatus": "状態を更新",
+  "@v4GrpRefreshStatus": {
+    "description": "v4 群组（T029）：v4GrpRefreshStatus"
+  },
+  "v4GrpReport": "グループを報告",
+  "@v4GrpReport": {
+    "description": "v4 群组（T029）：v4GrpReport"
+  },
+  "v4GrpRequestsEmptyBody": "招待リンクからの参加申請がここに表示されます。",
+  "@v4GrpRequestsEmptyBody": {
+    "description": "v4 群组（T029）：v4GrpRequestsEmptyBody"
+  },
+  "v4GrpRequireReview": "リンクからの参加に管理者の承認が必要",
+  "@v4GrpRequireReview": {
+    "description": "v4 群组（T029）：v4GrpRequireReview"
+  },
+  "v4GrpResetBody": "古いリンクはすぐに無効になり、新しいリンクは同じ設定を引き継ぎます。",
+  "@v4GrpResetBody": {
+    "description": "v4 群组（T029）：v4GrpResetBody"
+  },
+  "v4GrpResetDone": "新しいリンクを作成しました",
+  "@v4GrpResetDone": {
+    "description": "v4 群组（T029）：v4GrpResetDone"
+  },
+  "v4GrpResetLink": "リンクをリセット",
+  "@v4GrpResetLink": {
+    "description": "v4 群组（T029）：v4GrpResetLink"
+  },
+  "v4GrpResetTitle": "招待リンクをリセットしますか？",
+  "@v4GrpResetTitle": {
+    "description": "v4 群组（T029）：v4GrpResetTitle"
+  },
+  "v4GrpReviewForced": "このグループは参加承認制のため、リンクからの参加はすべて承認が必要です。",
+  "@v4GrpReviewForced": {
+    "description": "v4 群组（T029）：v4GrpReviewForced"
+  },
+  "v4GrpRoleMember": "メンバー",
+  "@v4GrpRoleMember": {
+    "description": "v4 群组（T029）：v4GrpRoleMember"
+  },
+  "v4GrpRulesRow": "グループのルール",
+  "@v4GrpRulesRow": {
+    "description": "v4 群组（T029）：v4GrpRulesRow"
+  },
+  "v4GrpSave": "保存",
+  "@v4GrpSave": {
+    "description": "v4 群组（T029）：v4GrpSave"
+  },
+  "v4GrpSaved": "保存しました",
+  "@v4GrpSaved": {
+    "description": "v4 群组（T029）：v4GrpSaved"
+  },
+  "v4GrpSearchContacts": "連絡先を検索",
+  "@v4GrpSearchContacts": {
+    "description": "v4 群组（T029）：v4GrpSearchContacts"
+  },
+  "v4GrpSecContacts": "連絡先",
+  "@v4GrpSecContacts": {
+    "description": "v4 群组（T029）：v4GrpSecContacts"
+  },
+  "v4GrpSecMembers": "メンバー",
+  "@v4GrpSecMembers": {
+    "description": "v4 群组（T029）：v4GrpSecMembers"
+  },
+  "v4GrpSecMembersN": "メンバー · {count}",
+  "@v4GrpSecMembersN": {
+    "description": "v4 群组（T029）：v4GrpSecMembersN",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSecPermissions": "権限",
+  "@v4GrpSecPermissions": {
+    "description": "v4 群组（T029）：v4GrpSecPermissions"
+  },
+  "v4GrpSecProfile": "グループ情報",
+  "@v4GrpSecProfile": {
+    "description": "v4 群组（T029）：v4GrpSecProfile"
+  },
+  "v4GrpSecStaff": "オーナーと管理者 · {count}",
+  "@v4GrpSecStaff": {
+    "description": "v4 群组（T029）：v4GrpSecStaff",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpSendMessage": "メッセージを送る",
+  "@v4GrpSendMessage": {
+    "description": "v4 群组（T029）：v4GrpSendMessage"
+  },
+  "v4GrpSetAvatar": "グループ画像を設定",
+  "@v4GrpSetAvatar": {
+    "description": "v4 群组（T029）：v4GrpSetAvatar"
+  },
+  "v4GrpSettingsNewOnly": "この設定は新しいリンクにのみ適用され、既存のリンクは変わりません。",
+  "@v4GrpSettingsNewOnly": {
+    "description": "v4 群组（T029）：v4GrpSettingsNewOnly"
+  },
+  "v4GrpTransferHint": "新しいオーナーを選んでください。譲渡後、あなたは一般メンバーになります。",
+  "@v4GrpTransferHint": {
+    "description": "v4 群组（T029）：v4GrpTransferHint"
+  },
+  "v4GrpViewAll": "メンバー {count} 人をすべて表示",
+  "@v4GrpViewAll": {
+    "description": "v4 群组（T029）：v4GrpViewAll",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpYou": "あなた",
+  "@v4GrpYou": {
+    "description": "v4 群组（T029）：v4GrpYou"
+  },
+  "v4GrpYouAre": "あなたは{role}です",
+  "@v4GrpYouAre": {
+    "description": "v4 群组（T029）：v4GrpYouAre",
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SetNotifications": "通知とサウンド",
+  "@v4SetNotifications": {
+    "description": "v4SetNotifications"
+  },
+  "v4SetPrivacy": "プライバシーとセキュリティ",
+  "@v4SetPrivacy": {
+    "description": "v4SetPrivacy"
+  },
+  "v4SetData": "データとストレージ",
+  "@v4SetData": {
+    "description": "v4SetData"
+  },
+  "v4SetAppearance": "外観",
+  "@v4SetAppearance": {
+    "description": "v4SetAppearance"
+  },
+  "v4SetFolders": "チャットフォルダ",
+  "@v4SetFolders": {
+    "description": "v4SetFolders"
+  },
+  "v4SetAbout": "Chatly について",
+  "@v4SetAbout": {
+    "description": "v4SetAbout"
+  },
+  "v4SetSaveFailed": "保存できませんでした。変更を元に戻しました。",
+  "@v4SetSaveFailed": {
+    "description": "v4SetSaveFailed"
+  },
+  "v4SetServerUnsupported": "このサーバーはまだこの設定に対応していません。",
+  "@v4SetServerUnsupported": {
+    "description": "v4SetServerUnsupported"
+  },
+  "v4PrivEveryone": "全員",
+  "@v4PrivEveryone": {
+    "description": "v4PrivEveryone"
+  },
+  "v4PrivContacts": "連絡先",
+  "@v4PrivContacts": {
+    "description": "v4PrivContacts"
+  },
+  "v4PrivNobody": "なし",
+  "@v4PrivNobody": {
+    "description": "v4PrivNobody"
+  },
+  "v4PrivFriendsOfFriends": "友達の友達",
+  "@v4PrivFriendsOfFriends": {
+    "description": "v4PrivFriendsOfFriends"
+  },
+  "v4PrivPhone": "電話番号",
+  "@v4PrivPhone": {
+    "description": "v4PrivPhone"
+  },
+  "v4PrivLastSeen": "最終ログイン",
+  "@v4PrivLastSeen": {
+    "description": "v4PrivLastSeen"
+  },
+  "v4PrivFriendRequests": "友達追加できる人",
+  "@v4PrivFriendRequests": {
+    "description": "v4PrivFriendRequests"
+  },
+  "v4PrivFindByPhone": "電話番号で検索を許可",
+  "@v4PrivFindByPhone": {
+    "description": "v4PrivFindByPhone"
+  },
+  "v4PrivPhoneTitle": "電話番号を見られる人",
+  "@v4PrivPhoneTitle": {
+    "description": "v4PrivPhoneTitle"
+  },
+  "v4PrivLastSeenTitle": "最終ログインを見られる人",
+  "@v4PrivLastSeenTitle": {
+    "description": "v4PrivLastSeenTitle"
+  },
+  "v4PrivFriendRequestsTitle": "友達リクエストを送れる人",
+  "@v4PrivFriendRequestsTitle": {
+    "description": "v4PrivFriendRequestsTitle"
+  },
+  "v4PrivLastSeenFooter": "最終ログインを見られない人には「最近」「1 週間以内」などのおおよその表示になります。",
+  "@v4PrivLastSeenFooter": {
+    "description": "v4PrivLastSeenFooter"
+  },
+  "v4PrivMessages": "メッセージ",
+  "@v4PrivMessages": {
+    "description": "v4PrivMessages"
+  },
+  "v4PrivReadReceipts": "既読通知",
+  "@v4PrivReadReceipts": {
+    "description": "v4PrivReadReceipts"
+  },
+  "v4PrivReadReceiptsHint": "オフにすると、相手にあなたの既読が表示されず、あなたにも相手の既読が表示されません。",
+  "@v4PrivReadReceiptsHint": {
+    "description": "v4PrivReadReceiptsHint"
+  },
+  "v4PrivSecurity": "セキュリティ",
+  "@v4PrivSecurity": {
+    "description": "v4PrivSecurity"
+  },
+  "v4PrivBlockedFooter": "ブロックしたユーザーはメッセージや友達リクエストを送れません。",
+  "@v4PrivBlockedFooter": {
+    "description": "v4PrivBlockedFooter"
+  },
+  "v4NotifPrivate": "個人チャット",
+  "@v4NotifPrivate": {
+    "description": "v4NotifPrivate"
+  },
+  "v4NotifPrivateToggle": "個人チャットの通知",
+  "@v4NotifPrivateToggle": {
+    "description": "v4NotifPrivateToggle"
+  },
+  "v4NotifPreview": "メッセージのプレビューを表示",
+  "@v4NotifPreview": {
+    "description": "v4NotifPreview"
+  },
+  "v4NotifPreviewHint": "プッシュ通知にメッセージ本文を表示します",
+  "@v4NotifPreviewHint": {
+    "description": "v4NotifPreviewHint"
+  },
+  "v4NotifGroup": "グループ",
+  "@v4NotifGroup": {
+    "description": "v4NotifGroup"
+  },
+  "v4NotifGroupToggle": "グループの通知",
+  "@v4NotifGroupToggle": {
+    "description": "v4NotifGroupToggle"
+  },
+  "v4NotifDevice": "この端末",
+  "@v4NotifDevice": {
+    "description": "v4NotifDevice"
+  },
+  "v4NotifDeviceFooter": "これらの設定はこの端末にのみ適用されます。",
+  "@v4NotifDeviceFooter": {
+    "description": "v4NotifDeviceFooter"
+  },
+  "v4NotifReset": "通知設定をすべてリセット",
+  "@v4NotifReset": {
+    "description": "v4NotifReset"
+  },
+  "v4NotifResetFooter": "通知を既定に戻し、ミュートを含む各チャットの通知設定を消去します。",
+  "@v4NotifResetFooter": {
+    "description": "v4NotifResetFooter"
+  },
+  "v4NotifResetTitle": "通知設定をリセットしますか？",
+  "@v4NotifResetTitle": {
+    "description": "v4NotifResetTitle"
+  },
+  "v4NotifResetConfirm": "リセット",
+  "@v4NotifResetConfirm": {
+    "description": "v4NotifResetConfirm"
+  },
+  "v4NotifResetDone": "通知設定をリセットしました",
+  "@v4NotifResetDone": {
+    "description": "v4NotifResetDone"
+  },
+  "v4ApAccentFooter": "ダークテーマではコントラストを保つためにメインカラーが自動で明るくなります。",
+  "@v4ApAccentFooter": {
+    "description": "v4ApAccentFooter"
+  },
+  "v4ApFont": "チャットの文字サイズ",
+  "@v4ApFont": {
+    "description": "v4ApFont"
+  },
+  "v4ApPreviewIn": "こんにちは、注文は発送されましたか？📦",
+  "@v4ApPreviewIn": {
+    "description": "v4ApPreviewIn"
+  },
+  "v4ApPreviewOut": "はい、追跡番号は MX7781203 です 🙌",
+  "@v4ApPreviewOut": {
+    "description": "v4ApPreviewOut"
+  },
+  "v4ApWallpaper": "チャットの背景",
+  "@v4ApWallpaper": {
+    "description": "v4ApWallpaper"
+  },
+  "v4ApLinkSend": "リンクのプレビューを送信",
+  "@v4ApLinkSend": {
+    "description": "v4ApLinkSend"
+  },
+  "v4ApLinkSendHint": "リンクを送るときにプレビューカードを付けます",
+  "@v4ApLinkSendHint": {
+    "description": "v4ApLinkSendHint"
+  },
+  "v4ApLinkFooter": "「表示」はこの端末のみ、「送信」はすべての端末のアカウントに適用されます。",
+  "@v4ApLinkFooter": {
+    "description": "v4ApLinkFooter"
+  },
+  "v4WallClassic": "クラシック",
+  "@v4WallClassic": {
+    "description": "v4WallClassic"
+  },
+  "v4WallSky": "空",
+  "@v4WallSky": {
+    "description": "v4WallSky"
+  },
+  "v4WallMint": "ミント",
+  "@v4WallMint": {
+    "description": "v4WallMint"
+  },
+  "v4WallPeach": "ピーチ",
+  "@v4WallPeach": {
+    "description": "v4WallPeach"
+  },
+  "v4WallViolet": "夕暮れ",
+  "@v4WallViolet": {
+    "description": "v4WallViolet"
+  },
+  "v4WallPlain": "無地",
+  "@v4WallPlain": {
+    "description": "v4WallPlain"
+  },
+  "v4DataCacheFooter": "消去した画像・動画・ファイルは必要なときに再ダウンロードされます。チャット履歴には影響しません。",
+  "@v4DataCacheFooter": {
+    "description": "v4DataCacheFooter"
+  },
+  "v4FoldersHero": "フォルダを作って個人チャット・グループ・顧客を分けて管理できます。左側のフォルダバーに表示され、クリックで切り替えます。",
+  "@v4FoldersHero": {
+    "description": "v4FoldersHero"
+  },
+  "v4FoldersBuiltin": "デフォルト",
+  "@v4FoldersBuiltin": {
+    "description": "v4FoldersBuiltin"
+  },
+  "v4FoldersDefaultTag": "既定",
+  "@v4FoldersDefaultTag": {
+    "description": "v4FoldersDefaultTag"
+  },
+  "v4FoldersMine": "マイフォルダ · {count}/{max}",
+  "@v4FoldersMine": {
+    "description": "v4FoldersMine",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FoldersNew": "新しいフォルダ",
+  "@v4FoldersNew": {
+    "description": "v4FoldersNew"
+  },
+  "v4FolderLimitReached": "フォルダは最大 {max} 個まで作成できます。",
+  "@v4FolderLimitReached": {
+    "description": "v4FolderLimitReached",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderNewTitle": "新しいフォルダ",
+  "@v4FolderNewTitle": {
+    "description": "v4FolderNewTitle"
+  },
+  "v4FolderEditTitle": "フォルダを編集",
+  "@v4FolderEditTitle": {
+    "description": "v4FolderEditTitle"
+  },
+  "v4FolderName": "フォルダ名",
+  "@v4FolderName": {
+    "description": "v4FolderName"
+  },
+  "v4FolderNamePlaceholder": "例：仕事、顧客",
+  "@v4FolderNamePlaceholder": {
+    "description": "v4FolderNamePlaceholder"
+  },
+  "v4FolderIcon": "アイコン（任意）",
+  "@v4FolderIcon": {
+    "description": "v4FolderIcon"
+  },
+  "v4FolderIconPlaceholder": "絵文字（例：💼）",
+  "@v4FolderIconPlaceholder": {
+    "description": "v4FolderIconPlaceholder"
+  },
+  "v4FolderTypes": "含めるチャットの種類",
+  "@v4FolderTypes": {
+    "description": "v4FolderTypes"
+  },
+  "v4FolderTypePrivate": "個人チャット",
+  "@v4FolderTypePrivate": {
+    "description": "v4FolderTypePrivate"
+  },
+  "v4FolderTypeGroups": "グループ",
+  "@v4FolderTypeGroups": {
+    "description": "v4FolderTypeGroups"
+  },
+  "v4FolderTypeUnread": "未読",
+  "@v4FolderTypeUnread": {
+    "description": "v4FolderTypeUnread"
+  },
+  "v4FolderTypeCustomers": "顧客（メモあり）",
+  "@v4FolderTypeCustomers": {
+    "description": "v4FolderTypeCustomers"
+  },
+  "v4FolderTypeMuted": "ミュート中",
+  "@v4FolderTypeMuted": {
+    "description": "v4FolderTypeMuted"
+  },
+  "v4FolderNoInclusion": "種類もチャットも選ばない場合、除外分を除くすべてのチャットが表示されます。",
+  "@v4FolderNoInclusion": {
+    "description": "v4FolderNoInclusion"
+  },
+  "v4FolderIncludedChats": "指定チャット",
+  "@v4FolderIncludedChats": {
+    "description": "v4FolderIncludedChats"
+  },
+  "v4FolderIncludedFooter": "指定したチャットは種類に関係なく常にこのフォルダに表示されます。",
+  "@v4FolderIncludedFooter": {
+    "description": "v4FolderIncludedFooter"
+  },
+  "v4FolderAddChats": "チャットを追加",
+  "@v4FolderAddChats": {
+    "description": "v4FolderAddChats"
+  },
+  "v4FolderExclude": "除外",
+  "@v4FolderExclude": {
+    "description": "v4FolderExclude"
+  },
+  "v4FolderExcludeMuted": "ミュート中",
+  "@v4FolderExcludeMuted": {
+    "description": "v4FolderExcludeMuted"
+  },
+  "v4FolderExcludeRead": "既読",
+  "@v4FolderExcludeRead": {
+    "description": "v4FolderExcludeRead"
+  },
+  "v4FolderExcludeArchived": "アーカイブ済み",
+  "@v4FolderExcludeArchived": {
+    "description": "v4FolderExcludeArchived"
+  },
+  "v4FolderExcludedChats": "除外するチャット",
+  "@v4FolderExcludedChats": {
+    "description": "v4FolderExcludedChats"
+  },
+  "v4FolderAddExcluded": "チャットを除外",
+  "@v4FolderAddExcluded": {
+    "description": "v4FolderAddExcluded"
+  },
+  "v4FolderDelete": "フォルダを削除",
+  "@v4FolderDelete": {
+    "description": "v4FolderDelete"
+  },
+  "v4FolderDeleteTitle": "このフォルダを削除しますか？",
+  "@v4FolderDeleteTitle": {
+    "description": "v4FolderDeleteTitle"
+  },
+  "v4FolderDeleteMessage": "チャットは残り、フォルダだけがすべての端末から削除されます。",
+  "@v4FolderDeleteMessage": {
+    "description": "v4FolderDeleteMessage"
+  },
+  "v4FolderErrorNameEmpty": "フォルダ名を入力してください",
+  "@v4FolderErrorNameEmpty": {
+    "description": "v4FolderErrorNameEmpty"
+  },
+  "v4FolderErrorNameLong": "名前は {max} 文字以内にしてください",
+  "@v4FolderErrorNameLong": {
+    "description": "v4FolderErrorNameLong",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorEmojiLong": "アイコンが長すぎます",
+  "@v4FolderErrorEmojiLong": {
+    "description": "v4FolderErrorEmojiLong"
+  },
+  "v4FolderErrorRooms": "チャットは最大 {max} 件まで選べます",
+  "@v4FolderErrorRooms": {
+    "description": "v4FolderErrorRooms",
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderErrorGone": "このフォルダは別の端末で削除されました",
+  "@v4FolderErrorGone": {
+    "description": "v4FolderErrorGone"
+  },
+  "v4FolderSummaryChats": "{count} 件のチャット",
+  "@v4FolderSummaryChats": {
+    "description": "v4FolderSummaryChats",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4FolderSummaryExclude": "除外：{items}",
+  "@v4FolderSummaryExclude": {
+    "description": "v4FolderSummaryExclude",
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "v4FolderSummaryNone": "条件なし",
+  "@v4FolderSummaryNone": {
+    "description": "v4FolderSummaryNone"
+  },
+  "v4FolderPickerEmpty": "チャットはまだありません",
+  "@v4FolderPickerEmpty": {
+    "description": "v4FolderPickerEmpty"
+  },
+  "v4FolderPickerSelected": "{count} 件選択中",
+  "@v4FolderPickerSelected": {
+    "description": "v4FolderPickerSelected",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4LangInterface": "表示言語",
+  "@v4LangInterface": {
+    "description": "v4LangInterface"
+  },
+  "v4LangFooter": "表示言語はこの端末にのみ適用され、翻訳の言語とは別です。",
+  "@v4LangFooter": {
+    "description": "v4LangFooter"
+  },
+  "v4MinePhone": "電話番号",
+  "@v4MinePhone": {
+    "description": "v4MinePhone"
+  },
+  "v4MineUsername": "ユーザー名",
+  "@v4MineUsername": {
+    "description": "v4MineUsername"
+  },
+  "v4SetAccount": "アカウント",
+  "@v4SetAccount": {
+    "description": "v4SetAccount"
+  },
+  "v4SetChat": "チャット設定",
+  "@v4SetChat": {
+    "description": "v4SetChat"
+  },
+  "v4SetMyQr": "マイQRコード",
+  "@v4SetMyQr": {
+    "description": "v4SetMyQr"
+  },
+  "v4SetQrHint": "Chatly でスキャンして友だちに追加",
+  "@v4SetQrHint": {
+    "description": "v4SetQrHint"
+  },
+  "v4SetLogoutTitle": "ログアウトしますか？",
+  "@v4SetLogoutTitle": {
+    "description": "v4SetLogoutTitle"
+  },
+  "v4SetLogoutBody": "この端末からログアウトします。チャットはサーバーに残ります。",
+  "@v4SetLogoutBody": {
+    "description": "v4SetLogoutBody"
+  },
+  "v4SetShortcuts": "キーボードショートカット",
+  "@v4SetShortcuts": {
+    "description": "v4SetShortcuts"
+  },
+  "v4SetShortcutSearch": "メッセージを検索",
+  "@v4SetShortcutSearch": {
+    "description": "v4SetShortcutSearch"
+  },
+  "v4SetShortcutClose": "ダイアログやサイドパネルを閉じる",
+  "@v4SetShortcutClose": {
+    "description": "v4SetShortcutClose"
+  },
+  "v4SetSend": "メッセージの送信",
+  "@v4SetSend": {
+    "description": "v4SetSend"
+  },
+  "v4SetPhoneHint": "電話番号は変更できません。変更するには管理者にお問い合わせください。",
+  "@v4SetPhoneHint": {
+    "description": "v4SetPhoneHint"
+  },
+  "v4SetCopyHint": "クリックしてコピー",
+  "@v4SetCopyHint": {
+    "description": "v4SetCopyHint"
+  },
+  "v4SetCacheClear": "メディアキャッシュを消去",
+  "@v4SetCacheClear": {
+    "description": "v4SetCacheClear"
+  },
+  "v4SetCacheCleared": "メディアキャッシュを消去しました",
+  "@v4SetCacheCleared": {
+    "description": "v4SetCacheCleared"
+  },
+  "v4SetCacheFailed": "キャッシュを消去できませんでした。後でもう一度お試しください。",
+  "@v4SetCacheFailed": {
+    "description": "v4SetCacheFailed"
+  },
+  "v4SetStorage": "ストレージ",
+  "@v4SetStorage": {
+    "description": "v4SetStorage"
+  },
+  "v4SetDownloads": "ダウンロード",
+  "@v4SetDownloads": {
+    "description": "v4SetDownloads"
+  },
+  "v4SetLoadFailed": "設定を読み込めませんでした",
+  "@v4SetLoadFailed": {
+    "description": "v4SetLoadFailed"
+  },
+  "v4SetLocalOnly": "これらの設定はこの端末にのみ保存されます。",
+  "@v4SetLocalOnly": {
+    "description": "v4SetLocalOnly"
+  },
+  "v4FolderSaveFailed": "保存できませんでした。後でもう一度お試しください。",
+  "@v4FolderSaveFailed": {
+    "description": "v4FolderSaveFailed"
+  },
+  "v4FoldersDragFooter": "左のハンドルをドラッグして並べ替えます。デフォルトのフォルダは先頭に固定されます。変更は他の端末にも同期されます。",
+  "@v4FoldersDragFooter": {
+    "description": "v4FoldersDragFooter"
+  },
+  "v4FolderMoveUp": "上へ移動",
+  "@v4FolderMoveUp": {
+    "description": "v4FolderMoveUp"
+  },
+  "v4FolderMoveDown": "下へ移動",
+  "@v4FolderMoveDown": {
+    "description": "v4FolderMoveDown"
+  },
+  "v4FolderMatching": "この条件に一致するチャットは {count} 件です。",
+  "@v4FolderMatching": {
+    "description": "v4FolderMatching",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysUpdateForcedTitle": "{app} を更新してください",
+  "@v4SysUpdateForcedTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedTitle",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedBody": "バージョン {current} はサポートを終了しました。引き続き使用するには {latest} に更新してください。チャット履歴は失われません。",
+  "@v4SysUpdateForcedBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedBody",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateForcedUnknown": "このバージョンはサポートを終了しました。引き続き使用するには更新してください。チャット履歴は失われません。",
+  "@v4SysUpdateForcedUnknown": {
+    "description": "v4 系统页（T031）：v4SysUpdateForcedUnknown"
+  },
+  "v4SysUpdateNoInfoTitle": "新しいバージョンを取得できません",
+  "@v4SysUpdateNoInfoTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoTitle"
+  },
+  "v4SysUpdateNoInfoBody": "インストールできるバージョンが見つかりません。ネットワークを確認して再試行するか、管理者に連絡してください。",
+  "@v4SysUpdateNoInfoBody": {
+    "description": "v4 系统页（T031）：v4SysUpdateNoInfoBody"
+  },
+  "v4SysUpdateRecheck": "再確認",
+  "@v4SysUpdateRecheck": {
+    "description": "v4 系统页（T031）：v4SysUpdateRecheck"
+  },
+  "v4SysUpdateChecking": "確認中…",
+  "@v4SysUpdateChecking": {
+    "description": "v4 系统页（T031）：v4SysUpdateChecking"
+  },
+  "v4SysUpdateNotesTitle": "{version} の更新内容",
+  "@v4SysUpdateNotesTitle": {
+    "description": "v4 系统页（T031）：v4SysUpdateNotesTitle",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateProgress": "ダウンロード中 {percent} · {received} / {total}",
+  "@v4SysUpdateProgress": {
+    "description": "v4 系统页（T031）：v4SysUpdateProgress",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysUpdateVerified": "ダウンロード完了・検証済み",
+  "@v4SysUpdateVerified": {
+    "description": "v4 系统页（T031）：v4SysUpdateVerified"
+  },
+  "v4SysUpdateQuit": "{app} を終了",
+  "@v4SysUpdateQuit": {
+    "description": "v4 系统页（T031）：v4SysUpdateQuit",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthPhoneTitle": "電話番号でログイン",
+  "@v4SysAuthPhoneTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneTitle"
+  },
+  "v4SysAuthPhoneLead": "電話番号とパスワードを入力してください",
+  "@v4SysAuthPhoneLead": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLead"
+  },
+  "v4SysAuthAccountTitle": "アカウントでログイン",
+  "@v4SysAuthAccountTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountTitle"
+  },
+  "v4SysAuthAccountLead": "アカウントとパスワードでログイン",
+  "@v4SysAuthAccountLead": {
+    "description": "v4 系统页（T031）：v4SysAuthAccountLead"
+  },
+  "v4SysAuthPhoneLocalHint": "ログイン名は {code} + {count} 桁の番号です",
+  "@v4SysAuthPhoneLocalHint": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneLocalHint",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneRemaining": "あと {count} 桁入力してください",
+  "@v4SysAuthPhoneRemaining": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneRemaining",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4SysAuthPhoneSavedAs": "ログイン名：{account}",
+  "@v4SysAuthPhoneSavedAs": {
+    "description": "v4 系统页（T031）：v4SysAuthPhoneSavedAs",
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysAuthForgot": "パスワードをお忘れですか？",
+  "@v4SysAuthForgot": {
+    "description": "v4 系统页（T031）：v4SysAuthForgot"
+  },
+  "v4SysAuthAgreePrefix": "次に同意します：",
+  "@v4SysAuthAgreePrefix": {
+    "description": "v4 系统页（T031）：v4SysAuthAgreePrefix"
+  },
+  "v4SysAuthTermsTitle": "利用規約への同意",
+  "@v4SysAuthTermsTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsTitle"
+  },
+  "v4SysAuthTermsBody": "続行する前に利用規約を読んで同意してください。",
+  "@v4SysAuthTermsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBody"
+  },
+  "v4SysAuthTermsBack": "戻って確認",
+  "@v4SysAuthTermsBack": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsBack"
+  },
+  "v4SysAuthTermsAgree": "同意して続ける",
+  "@v4SysAuthTermsAgree": {
+    "description": "v4 系统页（T031）：v4SysAuthTermsAgree"
+  },
+  "v4SysAuthWrongCredentials": "アカウントまたはパスワードが違います",
+  "@v4SysAuthWrongCredentials": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentials"
+  },
+  "v4SysAuthWrongCredentialsBody": "確認して再試行してください。パスワードを忘れた場合は管理者に連絡してください。",
+  "@v4SysAuthWrongCredentialsBody": {
+    "description": "v4 系统页（T031）：v4SysAuthWrongCredentialsBody"
+  },
+  "v4SysAuthNetworkTitle": "サーバーに接続できません",
+  "@v4SysAuthNetworkTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkTitle"
+  },
+  "v4SysAuthNetworkBody": "ネットワーク接続またはプロキシ設定を確認して再試行してください。",
+  "@v4SysAuthNetworkBody": {
+    "description": "v4 系统页（T031）：v4SysAuthNetworkBody"
+  },
+  "v4SysAuthUpgradeTitle": "このバージョンは古すぎます",
+  "@v4SysAuthUpgradeTitle": {
+    "description": "v4 系统页（T031）：v4SysAuthUpgradeTitle"
+  },
+  "v4SysResetTitle": "パスワードの再設定",
+  "@v4SysResetTitle": {
+    "description": "v4 系统页（T031）：v4SysResetTitle"
+  },
+  "v4SysResetLead": "アカウントを保護するため、パスワードはご自身では再設定できません。管理者にお問い合わせください。",
+  "@v4SysResetLead": {
+    "description": "v4 系统页（T031）：v4SysResetLead"
+  },
+  "v4SysResetStep1Title": "組織の管理者またはサポートに連絡",
+  "@v4SysResetStep1Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Title"
+  },
+  "v4SysResetStep1Body": "電話番号と問題を伝えてください",
+  "@v4SysResetStep1Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep1Body"
+  },
+  "v4SysResetStep2Title": "本人確認",
+  "@v4SysResetStep2Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Title"
+  },
+  "v4SysResetStep2Body": "管理者が電話番号、ニックネーム、最近の連絡先を確認します",
+  "@v4SysResetStep2Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep2Body"
+  },
+  "v4SysResetStep3Title": "新しいパスワードを設定",
+  "@v4SysResetStep3Title": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Title"
+  },
+  "v4SysResetStep3Body": "仮パスワードでログインし、設定 → パスワード変更 で新しいパスワードを設定します",
+  "@v4SysResetStep3Body": {
+    "description": "v4 系统页（T031）：v4SysResetStep3Body"
+  },
+  "v4SysResetNoticeTitle": "SMS による再設定はありません",
+  "@v4SysResetNoticeTitle": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeTitle"
+  },
+  "v4SysResetNoticeBody": "サポートを名乗る相手にパスワードや仮パスワードを教えないでください。",
+  "@v4SysResetNoticeBody": {
+    "description": "v4 系统页（T031）：v4SysResetNoticeBody"
+  },
+  "v4SysNetChecks": "チェック項目",
+  "@v4SysNetChecks": {
+    "description": "v4 系统页（T031）：v4SysNetChecks"
+  },
+  "v4SysNetReport": "診断情報",
+  "@v4SysNetReport": {
+    "description": "v4 系统页（T031）：v4SysNetReport"
+  },
+  "v4SysNetOkTitle": "ネットワークは正常です",
+  "@v4SysNetOkTitle": {
+    "description": "v4 系统页（T031）：v4SysNetOkTitle"
+  },
+  "v4SysNetOkBody": "サーバーに接続できます。",
+  "@v4SysNetOkBody": {
+    "description": "v4 系统页（T031）：v4SysNetOkBody"
+  },
+  "v4SysNetFailTitle": "サーバーに接続できません",
+  "@v4SysNetFailTitle": {
+    "description": "v4 系统页（T031）：v4SysNetFailTitle"
+  },
+  "v4SysNetFailBody": "ネットワーク接続またはプロキシ設定を確認し、再検出してください。",
+  "@v4SysNetFailBody": {
+    "description": "v4 系统页（T031）：v4SysNetFailBody"
+  },
+  "v4SysNetApi": "サーバー API",
+  "@v4SysNetApi": {
+    "description": "v4 系统页（T031）：v4SysNetApi"
+  },
+  "v4SysNetRealtime": "メッセージ接続",
+  "@v4SysNetRealtime": {
+    "description": "v4 系统页（T031）：v4SysNetRealtime"
+  },
+  "v4SysNetExit": "ネットワーク経路",
+  "@v4SysNetExit": {
+    "description": "v4 系统页（T031）：v4SysNetExit"
+  },
+  "v4SysNetNoRequest": "まだリクエストがありません",
+  "@v4SysNetNoRequest": {
+    "description": "v4 系统页（T031）：v4SysNetNoRequest"
+  },
+  "v4SysNetAfterLogin": "ログイン後に確認",
+  "@v4SysNetAfterLogin": {
+    "description": "v4 系统页（T031）：v4SysNetAfterLogin"
+  },
+  "v4SysNetConnected": "接続済み",
+  "@v4SysNetConnected": {
+    "description": "v4 系统页（T031）：v4SysNetConnected"
+  },
+  "v4SysNetDisconnected": "未接続",
+  "@v4SysNetDisconnected": {
+    "description": "v4 系统页（T031）：v4SysNetDisconnected"
+  },
+  "v4SysNetDetect": "再検出",
+  "@v4SysNetDetect": {
+    "description": "v4 系统页（T031）：v4SysNetDetect"
+  },
+  "v4SysNetDetecting": "検出中…",
+  "@v4SysNetDetecting": {
+    "description": "v4 系统页（T031）：v4SysNetDetecting"
+  },
+  "v4SysBootFooter": "{app} Desktop {version}",
+  "@v4SysBootFooter": {
+    "description": "v4 系统页（T031）：v4SysBootFooter",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermTitle": "システム通知",
+  "@v4SysPermTitle": {
+    "description": "v4 系统页（T031）：v4SysPermTitle"
+  },
+  "v4SysPermHeadline": "メッセージ通知をオンにする",
+  "@v4SysPermHeadline": {
+    "description": "v4 系统页（T031）：v4SysPermHeadline"
+  },
+  "v4SysPermBody": "新着メッセージのデスクトップ通知はシステムが表示します。システム設定で {app} の通知がオフの場合は表示されません。",
+  "@v4SysPermBody": {
+    "description": "v4 系统页（T031）：v4SysPermBody",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermSample": "こんにちは、注文はもう発送されましたか？📦",
+  "@v4SysPermSample": {
+    "description": "v4 系统页（T031）：v4SysPermSample"
+  },
+  "v4SysPermStepsTitle": "オンにする方法",
+  "@v4SysPermStepsTitle": {
+    "description": "v4 系统页（T031）：v4SysPermStepsTitle"
+  },
+  "v4SysPermMacStep1": "下の「通知設定を開く」をクリック（システム設定 → 通知）",
+  "@v4SysPermMacStep1": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep1"
+  },
+  "v4SysPermMacStep2": "アプリ一覧で {app} を探す",
+  "@v4SysPermMacStep2": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermMacStep3": "「通知を許可」をオンにして、バナーまたは通知パネルを選択",
+  "@v4SysPermMacStep3": {
+    "description": "v4 系统页（T031）：v4SysPermMacStep3"
+  },
+  "v4SysPermWinStep1": "下の「通知設定を開く」をクリック（設定 → システム → 通知）",
+  "@v4SysPermWinStep1": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep1"
+  },
+  "v4SysPermWinStep2": "通知がオンになっていることを確認し、一覧で {app} を探す",
+  "@v4SysPermWinStep2": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep2",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SysPermWinStep3": "スイッチをオンにし、必要なら応答不可をオフにする",
+  "@v4SysPermWinStep3": {
+    "description": "v4 系统页（T031）：v4SysPermWinStep3"
+  },
+  "v4SysPermFooter": "通知はアプリ起動中のみ届きます。通知内容とサウンドは「通知とサウンド」で設定できます。",
+  "@v4SysPermFooter": {
+    "description": "v4 系统页（T031）：v4SysPermFooter"
+  },
+  "v4SysPermOpenSettings": "通知設定を開く",
+  "@v4SysPermOpenSettings": {
+    "description": "v4 系统页（T031）：v4SysPermOpenSettings"
+  },
+  "v4SysPermLater": "後で",
+  "@v4SysPermLater": {
+    "description": "v4 系统页（T031）：v4SysPermLater"
+  },
+  "v4SysPermOpenFailed": "システム設定を開けませんでした。手動で開いてください。",
+  "@v4SysPermOpenFailed": {
+    "description": "v4 系统页（T031）：v4SysPermOpenFailed"
+  },
+  "v4SysPermEntry": "システム通知の許可",
+  "@v4SysPermEntry": {
+    "description": "v4 系统页（T031）：v4SysPermEntry"
+  },
+  "v4SysPermEntryHint": "通知が届かない場合はこちら",
+  "@v4SysPermEntryHint": {
+    "description": "v4 系统页（T031）：v4SysPermEntryHint"
+  },
+  "v4AcctProfileInfo": "アカウント情報",
+  "@v4AcctProfileInfo": {
+    "description": "v4AcctProfileInfo"
+  },
+  "v4AcctBioHint": "友だちがあなたのプロフィールで確認できます",
+  "@v4AcctBioHint": {
+    "description": "v4AcctBioHint"
+  },
+  "v4AcctPasswordHint": "6 文字以上。英字と数字の組み合わせを推奨します",
+  "@v4AcctPasswordHint": {
+    "description": "v4AcctPasswordHint"
+  },
+  "v4AcctDevicesCurrent": "このデバイス",
+  "@v4AcctDevicesCurrent": {
+    "description": "v4AcctDevicesCurrent"
+  },
+  "v4AcctDevicesOthers": "その他のデバイス · {count}",
+  "@v4AcctDevicesOthers": {
+    "description": "v4AcctDevicesOthers",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AcctDevicesNoOthers": "ほかにサインイン中のデバイスはありません",
+  "@v4AcctDevicesNoOthers": {
+    "description": "v4AcctDevicesNoOthers"
+  },
+  "v4AcctDevicesNoOthersHint": "ほかの端末でサインインするとここに表示されます。",
+  "@v4AcctDevicesNoOthersHint": {
+    "description": "v4AcctDevicesNoOthersHint"
+  },
+  "v4AcctHistoryHint": "心当たりのないサインインがあれば、すぐにパスワードを変更し、そのデバイスを取り消してください。",
+  "@v4AcctHistoryHint": {
+    "description": "v4AcctHistoryHint"
+  },
+  "v4AcctDeactivateHero": "アカウントの削除は元に戻せません",
+  "@v4AcctDeactivateHero": {
+    "description": "v4AcctDeactivateHero"
+  },
+  "v4AcctFeedbackPlaceholder": "体験やご提案を詳しくお書きください",
+  "@v4AcctFeedbackPlaceholder": {
+    "description": "v4AcctFeedbackPlaceholder"
+  },
+  "v4AcctFeedbackDone": "フィードバックを送信しました",
+  "@v4AcctFeedbackDone": {
+    "description": "v4AcctFeedbackDone"
+  },
+  "v4AcctFeedbackAgain": "続けて送信",
+  "@v4AcctFeedbackAgain": {
+    "description": "v4AcctFeedbackAgain"
+  },
+  "v4AcctAboutCheckFailed": "アップデートを確認できませんでした",
+  "@v4AcctAboutCheckFailed": {
+    "description": "v4AcctAboutCheckFailed"
+  },
+  "v4GrpXRulesEmptyAdmin": "グループのルールを追加して、メンバーに約束事を伝えましょう。",
+  "@v4GrpXRulesEmptyAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXRulesEmptyAdmin"
+  },
+  "v4GrpXRuleEditSection": "ルール {index} を編集",
+  "@v4GrpXRuleEditSection": {
+    "description": "v4 群子页（T031）：v4GrpXRuleEditSection",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXRuleAddBtn": "追加",
+  "@v4GrpXRuleAddBtn": {
+    "description": "v4 群子页（T031）：v4GrpXRuleAddBtn"
+  },
+  "v4GrpXLogsHint": "オーナーと管理者による管理操作の記録です。オーナーと管理者のみ表示できます。",
+  "@v4GrpXLogsHint": {
+    "description": "v4 群子页（T031）：v4GrpXLogsHint"
+  },
+  "v4GrpXLogsMember": "メンバー",
+  "@v4GrpXLogsMember": {
+    "description": "v4 群子页（T031）：v4GrpXLogsMember"
+  },
+  "v4GrpXLogsAdmin": "管理",
+  "@v4GrpXLogsAdmin": {
+    "description": "v4 群子页（T031）：v4GrpXLogsAdmin"
+  },
+  "v4GrpXLogsSettings": "設定",
+  "@v4GrpXLogsSettings": {
+    "description": "v4 群子页（T031）：v4GrpXLogsSettings"
+  },
+  "v4GrpXLogsEmptyBody": "管理者の操作がここに記録されます。",
+  "@v4GrpXLogsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXLogsEmptyBody"
+  },
+  "v4GrpXLogsNoMatch": "このカテゴリには記録がありません",
+  "@v4GrpXLogsNoMatch": {
+    "description": "v4 群子页（T031）：v4GrpXLogsNoMatch"
+  },
+  "v4GrpXLogsUndated": "日付不明",
+  "@v4GrpXLogsUndated": {
+    "description": "v4 群子页（T031）：v4GrpXLogsUndated"
+  },
+  "v4GrpXApprovalsHint": "「招待には管理者の承認が必要」をオンにすると、メンバーが送った招待はオーナーまたは管理者の承認が必要になります。",
+  "@v4GrpXApprovalsHint": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsHint"
+  },
+  "v4GrpXApprovalsEmptyBody": "メンバーが友だちを招待するとここに表示されます。",
+  "@v4GrpXApprovalsEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXApprovalsEmptyBody"
+  },
+  "v4GrpXInvitedBy": "{name} さんが招待",
+  "@v4GrpXInvitedBy": {
+    "description": "v4 群子页（T031）：v4GrpXInvitedBy",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4GrpXRejectConfirm": "拒否する",
+  "@v4GrpXRejectConfirm": {
+    "description": "v4 群子页（T031）：v4GrpXRejectConfirm"
+  },
+  "v4GrpXInvEmptyBody": "グループへの招待がここに表示されます。",
+  "@v4GrpXInvEmptyBody": {
+    "description": "v4 群子页（T031）：v4GrpXInvEmptyBody"
+  },
+  "v4GrpXInvPendingSection": "未対応 · {count}",
+  "@v4GrpXInvPendingSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvPendingSection",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4GrpXInvDoneSection": "対応済み",
+  "@v4GrpXInvDoneSection": {
+    "description": "v4 群子页（T031）：v4GrpXInvDoneSection"
+  },
+  "v4GrpXInvDetailTitle": "招待の詳細",
+  "@v4GrpXInvDetailTitle": {
+    "description": "v4 群子页（T031）：v4GrpXInvDetailTitle"
+  },
+  "v4GrpXInvStatus": "ステータス",
+  "@v4GrpXInvStatus": {
+    "description": "v4 群子页（T031）：v4GrpXInvStatus"
+  },
+  "v4GrpXInvInviter": "招待者",
+  "@v4GrpXInvInviter": {
+    "description": "v4 群子页（T031）：v4GrpXInvInviter"
+  },
+  "v4GrpXInvInvitedAt": "招待日時",
+  "@v4GrpXInvInvitedAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvInvitedAt"
+  },
+  "v4GrpXInvExpiresAt": "有効期限",
+  "@v4GrpXInvExpiresAt": {
+    "description": "v4 群子页（T031）：v4GrpXInvExpiresAt"
+  },
+  "v4GrpXInvMessage": "メッセージ",
+  "@v4GrpXInvMessage": {
+    "description": "v4 群子页（T031）：v4GrpXInvMessage"
+  },
+  "v4ReportIntro": "理由を選択してください。通報内容は厳重に秘密として扱われます。",
+  "@v4ReportIntro": {
+    "description": "v4 举报（T031）：v4ReportIntro"
+  },
+  "v4ReportDone": "完了",
+  "@v4ReportDone": {
+    "description": "v4 举报（T031）：v4ReportDone"
+  },
+  "v4PollQuestionPlaceholder": "質問を入力",
+  "v4PollOptionsLabel": "選択肢",
+  "v4PollModeLabel": "投票方式",
+  "v4StickerNotFound": "このスタンプは存在しないか、使用できません",
+  "v4StickerFetchFailed": "スタンプ画像を取得できませんでした。ネットワークを確認してもう一度お試しください",
+  "v4StickerFormatUnsupported": "このスタンプの形式には対応していません",
+  "v4StickerEmptyHint": "下の「＋」でスタンプパックを追加できます",
+  "v4StkpackManage": "スタンプパックの管理",
+  "v4StkpackMine": "マイスタンプパック",
+  "v4StkpackStore": "スタンプショップ",
+  "v4StkpackSearch": "スタンプパックを検索",
+  "v4StkpackAdd": "追加",
+  "v4StkpackRemove": "削除",
+  "v4StkpackWorking": "処理中",
+  "v4StkpackCount": "{count} 個のスタンプ",
+  "@v4StkpackCount": {
+    "description": "v4 贴纸包：贴纸个数",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "v4StkpackMineEmpty": "スタンプパックがまだありません",
+  "v4StkpackMineEmptyHint": "スタンプショップで選んでみましょう",
+  "v4StkpackStoreEmpty": "追加できるスタンプパックがありません",
+  "v4StkpackNoMatch": "一致するスタンプパックが見つかりません",
+  "v4StkpackNoMatchHint": "別のキーワードをお試しください",
+  "v4StkpackLoading": "読み込み中…",
+  "v4StkpackLoadFailed": "読み込めませんでした。しばらくしてからお試しください",
+  "v4StkpackRetry": "再試行",
+  "v4StkpackAddFailed": "スタンプパックを追加できませんでした",
+  "v4StkpackRemoveFailed": "スタンプパックを削除できませんでした",
+  "chatMuteTitle": "通知をミュート",
+  "chatMute1h": "1時間ミュート",
+  "chatMute8h": "8時間ミュート",
+  "chatMute1d": "1日ミュート",
+  "chatMute7d": "7日間ミュート",
+  "chatMuteForever": "ずっとミュート",
+  "chatMutedUntil": "{time} までミュート",
+  "chatUnmuted": "ミュートを解除しました",
+  "v4MsgCopyText": "テキストをコピー",
+  "v4ChatDeleteTitle": "チャットを削除しますか？",
+  "v4ChatDeleteBody": "「{name}」とのすべてのメッセージがあなたのデバイスから削除され、チャットはリストから消えます。",
+  "@v4ChatDeleteBody": {
+    "description": "删除私聊确认正文",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4ChatDeleteForPeer": "{name} からも削除",
+  "@v4ChatDeleteForPeer": {
+    "description": "删除私聊时的“同时为对方删除”勾选项",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4AutoTranslateDetect": "自動検出",
+  "@v4AutoTranslateDetect": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateDetect"
+  },
+  "v4AutoTranslateFollowUi": "アプリの言語に合わせる",
+  "@v4AutoTranslateFollowUi": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFollowUi"
+  },
+  "v4AutoTranslateFooter": "アカウントに同期され、すべての端末に適用されます。チャットごとに個別に調整することもできます。",
+  "@v4AutoTranslateFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateFooter"
+  },
+  "v4AutoTranslateHero": "受信したメッセージはあなたの言語に翻訳され、原文と一緒に表示されます。送信するメッセージは相手の言語に翻訳できます。",
+  "@v4AutoTranslateHero": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateHero"
+  },
+  "v4AutoTranslateKeepOriginal": "翻訳を送信するときに原文を残す",
+  "@v4AutoTranslateKeepOriginal": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateKeepOriginal"
+  },
+  "v4AutoTranslateNote": "エンドツーエンド暗号化が有効なチャットでは翻訳を利用できません。翻訳は機械翻訳のため参考としてご利用いただき、重要な情報は原文をご確認ください。",
+  "@v4AutoTranslateNote": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateNote"
+  },
+  "v4AutoTranslateReceive": "受信メッセージを自動翻訳",
+  "@v4AutoTranslateReceive": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateReceive"
+  },
+  "v4AutoTranslateSkip": "翻訳しない言語",
+  "@v4AutoTranslateSkip": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkip"
+  },
+  "v4AutoTranslateSkipFooter": "これらの言語のメッセージは自動翻訳されません。",
+  "@v4AutoTranslateSkipFooter": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipFooter"
+  },
+  "v4AutoTranslateSkipNone": "なし",
+  "@v4AutoTranslateSkipNone": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateSkipNone"
+  },
+  "v4AutoTranslateTarget": "翻訳先",
+  "@v4AutoTranslateTarget": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTarget"
+  },
+  "v4AutoTranslateTitle": "自動翻訳",
+  "@v4AutoTranslateTitle": {
+    "description": "桌面端用户设置（022 T050）：v4AutoTranslateTitle"
+  },
+  "v4PrivacyAlwaysAllow": "常に許可",
+  "@v4PrivacyAlwaysAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyAlwaysAllow"
+  },
+  "v4PrivacyExceptionLimit": "各リストは最大 {count} 人です",
+  "@v4PrivacyExceptionLimit": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionLimit",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptions": "例外",
+  "@v4PrivacyExceptions": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptions"
+  },
+  "v4PrivacyExceptionsAdd": "連絡先を追加",
+  "@v4PrivacyExceptionsAdd": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsAdd"
+  },
+  "v4PrivacyExceptionsCount": "{count} 人",
+  "@v4PrivacyExceptionsCount": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsCount",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4PrivacyExceptionsDiscoveryTitle": "電話番号で検索 · 例外",
+  "@v4PrivacyExceptionsDiscoveryTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsDiscoveryTitle"
+  },
+  "v4PrivacyExceptionsEmpty": "まだ誰も追加されていません",
+  "@v4PrivacyExceptionsEmpty": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsEmpty"
+  },
+  "v4PrivacyExceptionsFooter": "例外リストは上の設定より優先されます。同じ人は 1 つのリストにのみ追加できます。",
+  "@v4PrivacyExceptionsFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsFooter"
+  },
+  "v4PrivacyExceptionsGroupTitle": "グループへの追加 · 例外",
+  "@v4PrivacyExceptionsGroupTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsGroupTitle"
+  },
+  "v4PrivacyExceptionsPhoneTitle": "電話番号 · 例外",
+  "@v4PrivacyExceptionsPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsPhoneTitle"
+  },
+  "v4PrivacyExceptionsRemove": "削除",
+  "@v4PrivacyExceptionsRemove": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyExceptionsRemove"
+  },
+  "v4PrivacyGroupInvite": "グループに追加できる人",
+  "@v4PrivacyGroupInvite": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInvite"
+  },
+  "v4PrivacyGroupInviteFooter": "直接追加できない人からは、代わりにグループへの招待が届きます。ブロックしたユーザーは招待できません。",
+  "@v4PrivacyGroupInviteFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyGroupInviteFooter"
+  },
+  "v4PrivacyNeverAllow": "許可しない",
+  "@v4PrivacyNeverAllow": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNeverAllow"
+  },
+  "v4PrivacyEveryone": "全員",
+  "@v4PrivacyEveryone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyEveryone"
+  },
+  "v4PrivacyContacts": "連絡先",
+  "@v4PrivacyContacts": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyContacts"
+  },
+  "v4PrivacyNobody": "なし",
+  "@v4PrivacyNobody": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyNobody"
+  },
+  "v4PrivacyPhone": "電話番号",
+  "@v4PrivacyPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhone"
+  },
+  "v4PrivacyLastSeen": "最終ログイン",
+  "@v4PrivacyLastSeen": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeen"
+  },
+  "v4PrivacyFriendRequests": "友だち追加できる人",
+  "@v4PrivacyFriendRequests": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequests"
+  },
+  "v4PrivacyFindByPhone": "電話番号で検索を許可",
+  "@v4PrivacyFindByPhone": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFindByPhone"
+  },
+  "v4PrivacyPhoneTitle": "電話番号を見られる人",
+  "@v4PrivacyPhoneTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyPhoneTitle"
+  },
+  "v4PrivacyLastSeenTitle": "最終ログインを見られる人",
+  "@v4PrivacyLastSeenTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenTitle"
+  },
+  "v4PrivacyFriendRequestsTitle": "友だちリクエストを送れる人",
+  "@v4PrivacyFriendRequestsTitle": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendRequestsTitle"
+  },
+  "v4PrivacyLastSeenFooter": "最終ログインを見られない人には「最近」「1 週間以内」などのおおよその表示になります。",
+  "@v4PrivacyLastSeenFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyLastSeenFooter"
+  },
+  "v4PrivacyMessages": "メッセージ",
+  "@v4PrivacyMessages": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyMessages"
+  },
+  "v4PrivacyReadReceiptsHint": "オフにすると、相手にあなたの既読が表示されず、あなたにも相手の既読が表示されません。",
+  "@v4PrivacyReadReceiptsHint": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyReadReceiptsHint"
+  },
+  "v4PrivacyBlockedFooter": "ブロックしたユーザーはメッセージや友だちリクエストを送れません。",
+  "@v4PrivacyBlockedFooter": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyBlockedFooter"
+  },
+  "v4NotificationsPrivate": "個人チャット",
+  "@v4NotificationsPrivate": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivate"
+  },
+  "v4NotificationsPrivateToggle": "個人チャットの通知",
+  "@v4NotificationsPrivateToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPrivateToggle"
+  },
+  "v4NotificationsPreview": "メッセージのプレビューを表示",
+  "@v4NotificationsPreview": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreview"
+  },
+  "v4NotificationsPreviewHint": "プッシュ通知にメッセージ本文を表示します",
+  "@v4NotificationsPreviewHint": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsPreviewHint"
+  },
+  "v4NotificationsGroup": "グループ",
+  "@v4NotificationsGroup": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroup"
+  },
+  "v4NotificationsGroupToggle": "グループの通知",
+  "@v4NotificationsGroupToggle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsGroupToggle"
+  },
+  "v4NotificationsReset": "通知設定をすべてリセット",
+  "@v4NotificationsReset": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsReset"
+  },
+  "v4NotificationsResetFooter": "通知を既定に戻し、ミュートを含む各チャットの通知設定を消去します。",
+  "@v4NotificationsResetFooter": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetFooter"
+  },
+  "v4NotificationsResetTitle": "通知設定をリセットしますか？",
+  "@v4NotificationsResetTitle": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetTitle"
+  },
+  "v4NotificationsResetConfirm": "リセット",
+  "@v4NotificationsResetConfirm": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetConfirm"
+  },
+  "v4NotificationsResetDone": "通知設定をリセットしました",
+  "@v4NotificationsResetDone": {
+    "description": "桌面端用户设置（022 T050）：v4NotificationsResetDone"
+  },
+  "v4AppearanceLinkSend": "リンクのプレビューを送信",
+  "@v4AppearanceLinkSend": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSend"
+  },
+  "v4AppearanceLinkSendHint": "リンクを送るときにプレビューカードを付けます",
+  "@v4AppearanceLinkSendHint": {
+    "description": "桌面端用户设置（022 T050）：v4AppearanceLinkSendHint"
+  },
+  "usPrivacySection": "プライバシー",
+  "@usPrivacySection": {
+    "description": "桌面端用户设置（022 T050）：usPrivacySection"
+  },
+  "usReadReceipts": "既読通知",
+  "@usReadReceipts": {
+    "description": "桌面端用户设置（022 T050）：usReadReceipts"
+  },
+  "usBlockedUsers": "ブロックしたユーザー",
+  "@usBlockedUsers": {
+    "description": "桌面端用户设置（022 T050）：usBlockedUsers"
+  },
+  "usSaveFailed": "保存できませんでした。変更は元に戻されました。",
+  "@usSaveFailed": {
+    "description": "桌面端用户设置（022 T050）：usSaveFailed"
+  },
+  "usPickDone": "完了",
+  "@usPickDone": {
+    "description": "桌面端用户设置（022 T050）：usPickDone"
+  },
+  "usPolicyTitle": "プライバシーポリシー",
+  "@usPolicyTitle": {
+    "description": "桌面端用户设置（022 T050）：usPolicyTitle"
+  },
+  "usPolicyUpdated": "更新日 {date}",
+  "@usPolicyUpdated": {
+    "description": "桌面端用户设置（022 T050）：usPolicyUpdated",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "usExcOtherList": "「{list}」に登録済み",
+  "@usExcOtherList": {
+    "description": "桌面端用户设置（022 T050）：usExcOtherList",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "usNotSupported": "このサーバーでは利用できません",
+  "@usNotSupported": {
+    "description": "桌面端用户设置（022 T050）：usNotSupported"
+  },
+  "v4PrivacyFriendsOfFriends": "友だちの友だち",
+  "@v4PrivacyFriendsOfFriends": {
+    "description": "桌面端用户设置（022 T050）：v4PrivacyFriendsOfFriends"
+  },
+  "v4DevicesHero": "お使いのアカウントは以下の端末でログインしています。心当たりのない端末があればログアウトし、パスワードを変更してください。",
+  "@v4DevicesHero": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesHero"
+  },
+  "v4DevicesOthersSection": "その他の端末 · {count}",
+  "@v4DevicesOthersSection": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersSection",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4DevicesNoOthers": "ほかにログインしている端末はありません",
+  "@v4DevicesNoOthers": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesNoOthers"
+  },
+  "v4DevicesOthersFooter": "端末をログアウトすると、そのセッションはすぐに無効になります。",
+  "@v4DevicesOthersFooter": {
+    "description": "桌面端用户设置（022 T050）：v4DevicesOthersFooter"
+  },
+  "v4HistoryFailedNote": "最近 {count} 回のログイン失敗があります。心当たりがない場合はパスワードを変更してください。",
+  "@v4HistoryFailedNote": {
+    "description": "桌面端用户设置（022 T050）：v4HistoryFailedNote",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackCategory": "フィードバックの種類",
+  "@v4FeedbackCategory": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategory"
+  },
+  "v4FeedbackCategoryExperience": "使い心地",
+  "@v4FeedbackCategoryExperience": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryExperience"
+  },
+  "v4FeedbackCategoryFeature": "機能の提案",
+  "@v4FeedbackCategoryFeature": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryFeature"
+  },
+  "v4FeedbackCategoryPerformance": "パフォーマンス",
+  "@v4FeedbackCategoryPerformance": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryPerformance"
+  },
+  "v4FeedbackCategoryOther": "その他",
+  "@v4FeedbackCategoryOther": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackCategoryOther"
+  },
+  "v4FeedbackScreenshots": "スクリーンショット（最大 {count} 枚）",
+  "@v4FeedbackScreenshots": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackScreenshots",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FeedbackAddScreenshot": "スクリーンショットを追加",
+  "@v4FeedbackAddScreenshot": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAddScreenshot"
+  },
+  "v4FeedbackAttachLog": "診断ログを添付",
+  "@v4FeedbackAttachLog": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLog"
+  },
+  "v4FeedbackAttachLogFooter": "ログは匿名化されています。ログイントークン、メッセージ内容、電話番号は含まれません。",
+  "@v4FeedbackAttachLogFooter": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackAttachLogFooter"
+  },
+  "v4FeedbackDeviceInfo": "アプリのバージョン、OS のバージョン、端末のモデルも送信されます。",
+  "@v4FeedbackDeviceInfo": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackDeviceInfo"
+  },
+  "v4FeedbackContentTooLong": "フィードバックは最大 {count} 文字です",
+  "@v4FeedbackContentTooLong": {
+    "description": "桌面端用户设置（022 T050）：v4FeedbackContentTooLong",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "mineDeactivateAgree": "影響を理解しました",
+  "@mineDeactivateAgree": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateAgree"
+  },
+  "mineDeactivateWarningTitle": "アカウントの削除は取り消せません",
+  "@mineDeactivateWarningTitle": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningTitle"
+  },
+  "mineDeactivateWarningBody": "プロフィール、友だち関係、サーバー上のアカウントデータが完全に削除されます。",
+  "@mineDeactivateWarningBody": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateWarningBody"
+  },
+  "mineDeactivateInputPrompt": "確認のため「{phrase}」と入力してください",
+  "@mineDeactivateInputPrompt": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateInputPrompt",
+    "placeholders": {
+      "phrase": {
+        "type": "String"
+      }
+    }
+  },
+  "mineDeactivateFailed": "削除に失敗しました。アカウントは変更されていません。",
+  "@mineDeactivateFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDeactivateFailed"
+  },
+  "usDeactivateSubmit": "アカウントを完全に削除",
+  "@usDeactivateSubmit": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateSubmit"
+  },
+  "usDeactivateConfirmTitle": "アカウントを完全に削除しますか？",
+  "@usDeactivateConfirmTitle": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmTitle"
+  },
+  "usDeactivateConfirmBody": "アカウント、友だち関係、サーバー上のデータが完全に削除されます。この操作は取り消せません。",
+  "@usDeactivateConfirmBody": {
+    "description": "桌面端用户设置（022 T050）：usDeactivateConfirmBody"
+  },
+  "mineHistoryAbnormal": "異常",
+  "@mineHistoryAbnormal": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryAbnormal"
+  },
+  "mineHistoryMethodPassword": "パスワード",
+  "@mineHistoryMethodPassword": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodPassword"
+  },
+  "mineHistoryMethodQr": "QRコード",
+  "@mineHistoryMethodQr": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodQr"
+  },
+  "mineHistoryMethodRefresh": "自動更新",
+  "@mineHistoryMethodRefresh": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodRefresh"
+  },
+  "mineHistoryMethodSms": "SMS認証コード",
+  "@mineHistoryMethodSms": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodSms"
+  },
+  "mineHistoryMethodUnknown": "不明な方法",
+  "@mineHistoryMethodUnknown": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodUnknown"
+  },
+  "mineHistoryMethodWebsocket": "セッション復元",
+  "@mineHistoryMethodWebsocket": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryMethodWebsocket"
+  },
+  "mineDevicesRevokeFailed": "取り消せません。しばらくしてからお試しください。",
+  "@mineDevicesRevokeFailed": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeFailed"
+  },
+  "mineDevicesRevokeBody": "この端末は再ログインが必要になります。",
+  "@mineDevicesRevokeBody": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokeBody"
+  },
+  "mineDevicesRevokedOk": "端末を取り消しました。そのログインセッションは無効です。",
+  "@mineDevicesRevokedOk": {
+    "description": "桌面端用户设置（022 T050）：mineDevicesRevokedOk"
+  },
+  "mineHistoryEmptyHint": "ログインすると、端末、IPアドレス、結果がここに表示されます。",
+  "@mineHistoryEmptyHint": {
+    "description": "桌面端用户设置（022 T050）：mineHistoryEmptyHint"
+  },
+  "mineProfileAvatarTooLarge": "アバターは5 MB以内にしてください",
+  "@mineProfileAvatarTooLarge": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarTooLarge"
+  },
+  "mineProfileAvatarEmpty": "アバターのファイルが空です",
+  "@mineProfileAvatarEmpty": {
+    "description": "桌面端用户设置（022 T050）：mineProfileAvatarEmpty"
+  },
+  "usRevokeOthers": "他のすべてのデバイスをログアウト",
+  "@usRevokeOthers": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthers"
+  },
+  "usRevokeOthersTitle": "他のすべてのデバイスをログアウトしますか？",
+  "@usRevokeOthersTitle": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersTitle"
+  },
+  "usRevokeOthersDone": "{count} 台のデバイスをログアウトしました",
+  "@usRevokeOthersDone": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersDone",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usRevokeOthersPartial": "{failed} 台のデバイスをログアウトできませんでした。一覧を更新しました。",
+  "@usRevokeOthersPartial": {
+    "description": "桌面端用户设置（022 T050）：usRevokeOthersPartial",
+    "placeholders": {
+      "failed": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "usHistoryFailureTag": "失敗",
+  "@usHistoryFailureTag": {
+    "description": "桌面端用户设置（022 T050）：usHistoryFailureTag"
+  },
+  "usPasswordChangedHint": "次回のログインから新しいパスワードを使用してください。",
+  "@usPasswordChangedHint": {
+    "description": "桌面端用户设置（022 T050）：usPasswordChangedHint"
+  },
+  "usPasswordWrongOld": "現在のパスワードが正しくありません",
+  "@usPasswordWrongOld": {
+    "description": "桌面端用户设置（022 T050）：usPasswordWrongOld"
+  },
+  "usFeedbackSubmitted": "フィードバックを送信しました",
+  "@usFeedbackSubmitted": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackSubmitted"
+  },
+  "usFeedbackFailed": "送信できませんでした。もう一度お試しください。",
+  "@usFeedbackFailed": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackFailed"
+  },
+  "usFeedbackContinue": "続けて送信",
+  "@usFeedbackContinue": {
+    "description": "桌面端用户设置（022 T050）：usFeedbackContinue"
+  },
+  "usAgreementTitle": "利用規約",
+  "@usAgreementTitle": {
+    "description": "桌面端用户设置（022 T050）：usAgreementTitle"
+  },
+  "usAccountRowHint": "パスワード、デバイス、ログイン履歴",
+  "@usAccountRowHint": {
+    "description": "桌面端用户设置（022 T050）：usAccountRowHint"
+  },
+  "v4QrSaveImage": "画像を保存",
+  "v4QrSaved": "QRコードを保存しました",
+  "v4QrSaveFailed": "画像を保存できませんでした",
+  "v4GrpQrHint": "スキャンしてグループに参加",
+  "v4PeerDeletedHistory": "相手がチャット履歴を削除しました",
+  "v4PeerAccountDeleted": "相手はアカウントを削除しました",
+  "v4PeerAccountDeletedSend": "相手はアカウントを削除したため、メッセージを送信できません",
+  "v4NameAccountDeleted": "{name}（退会済み）",
+  "@v4NameAccountDeleted": {
+    "description": "名字后加已注销标记",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "v4InfoTabLinks": "リンク",
+  "v4InfoTabVoice": "音声",
+  "v4InfoEmptyMedia": "メディアはまだありません",
+  "v4InfoEmptyFiles": "ファイルはまだありません",
+  "v4InfoEmptyLinks": "リンクはまだありません",
+  "v4InfoEmptyVoice": "音声メッセージはまだありません",
+  "v4InfoVoiceMessage": "音声メッセージ",
+  "v4AvatarCropTitle": "アイコンを調整",
+  "@v4AvatarCropTitle": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropTitle"
+  },
+  "v4AvatarCropHint": "ドラッグで移動、ホイールまたはボタンで拡大縮小",
+  "@v4AvatarCropHint": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropHint"
+  },
+  "v4AvatarCropUse": "この写真を使う",
+  "@v4AvatarCropUse": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropUse"
+  },
+  "v4AvatarCropZoomIn": "拡大",
+  "@v4AvatarCropZoomIn": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomIn"
+  },
+  "v4AvatarCropZoomOut": "縮小",
+  "@v4AvatarCropZoomOut": {
+    "description": "桌面端头像裁剪（022 T050）：v4AvatarCropZoomOut"
+  },
+  "v4SetAutoDownload": "自動ダウンロード",
+  "v4StorageUsed": "使用容量",
+  "v4StorageImages": "画像とサムネイル",
+  "v4StorageImagesSub": "アイコン、チャット画像、リンクプレビューのカバー",
+  "v4StorageDownloads": "ダウンロード",
+  "v4StorageDownloadsSub": "自動ダウンロードされた画像とファイル",
+  "v4StorageMedia": "音声と動画",
+  "v4StorageMediaSub": "自動ダウンロードされた音声メッセージと動画",
+  "v4StorageStickers": "スタンプ",
+  "v4StorageStickersSub": "キャッシュされたスタンプ画像",
+  "v4StorageOther": "その他",
+  "v4StorageOtherSub": "アップロード時の一時ファイル",
+  "v4StorageClear": "削除",
+  "v4StorageClearTitle": "キャッシュを削除",
+  "v4StorageClearBody": "「{name}」（{size}）を削除しますか？チャットは削除されず、必要なときに再ダウンロードされます。",
+  "@v4StorageClearBody": {
+    "description": "v4StorageClearBody",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageClearAll": "すべてのキャッシュを削除",
+  "v4StorageClearAllBody": "すべてのキャッシュ（{size}）を削除しますか？チャットや別の場所に保存したファイルには影響せず、必要なときに再ダウンロードされます。",
+  "@v4StorageClearAllBody": {
+    "description": "v4StorageClearAllBody",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFreed": "{size} を解放しました",
+  "@v4StorageFreed": {
+    "description": "v4StorageFreed",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "v4StorageFailed": "キャッシュを削除できませんでした。もう一度お試しください",
+  "v4StorageClearing": "削除中…",
+  "v4StorageLoadFailed": "キャッシュの使用量を取得できませんでした",
+  "v4StorageNote": "このパソコンのキャッシュだけを削除します。チャットや、保存・ダウンロードフォルダに保存したファイルは削除されません。",
+  "v4AutoDlHint": "新しいメッセージを受信すると、条件に合う添付ファイルをこのパソコンのキャッシュにダウンロードします。オフにすると、開いたときにダウンロードします。",
+  "v4AutoDlImage": "画像",
+  "v4AutoDlVoice": "音声",
+  "v4AutoDlVideo": "動画",
+  "v4AutoDlFile": "ファイル",
+  "v4AutoDlPrivate": "個人チャット",
+  "v4AutoDlGroup": "グループ",
+  "v4AutoDlMax": "サイズの上限",
+  "v4AutoDlMaxValue": "{mb} MB",
+  "@v4AutoDlMaxValue": {
+    "description": "v4AutoDlMaxValue",
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "v4AutoDlNoLimit": "制限なし",
+  "v4AutoDlMaxHint": "上限を超える添付ファイルは自動ダウンロードされませんが、手動でダウンロードできます。",
+  "groupreqAccessMemberAddFriends": "メンバー同士の友だち追加を許可",
+  "@groupreqAccessMemberAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriends"
+  },
+  "groupreqAccessMemberAddFriendsHint": "オフにすると、このグループ内でメンバー同士が友だち申請できなくなります",
+  "@groupreqAccessMemberAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessMemberAddFriendsHint"
+  },
+  "groupreqAccessRequireAdminAddFriends": "友だち申請に管理者の承認が必要",
+  "@groupreqAccessRequireAdminAddFriends": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriends"
+  },
+  "groupreqAccessRequireAdminAddFriendsHint": "このグループのメンバー間の友だち申請は、まず管理者が確認します",
+  "@groupreqAccessRequireAdminAddFriendsHint": {
+    "description": "桌面端（022 T050）：groupreqAccessRequireAdminAddFriendsHint"
+  },
+  "v4ContactsPasteCard": "カードのリンクを貼り付け",
+  "@v4ContactsPasteCard": {
+    "description": "添加好友页：从剪贴板粘贴名片链接按钮"
+  },
+  "v4ContactsPasteCardInvalid": "クリップボードに有効なカードのリンクがありません",
+  "@v4ContactsPasteCardInvalid": {
+    "description": "剪贴板里没有可用的名片链接"
+  },
+  "v4SubTitle": "サブスクリプションと引き換え",
+  "@v4SubTitle": {
+    "description": "订阅与兑换页标题与设置入口"
+  },
+  "v4SubCurrent": "マイサブスクリプション",
+  "@v4SubCurrent": {
+    "description": "我的订阅分节标题"
+  },
+  "v4SubEmpty": "有効なサブスクリプションはありません",
+  "@v4SubEmpty": {
+    "description": "没有有效订阅"
+  },
+  "v4SubEmptyHint": "コードを引き換えるとプランがここに表示されます。",
+  "@v4SubEmptyHint": {
+    "description": "没有订阅时的说明"
+  },
+  "v4SubPermanent": "無期限",
+  "@v4SubPermanent": {
+    "description": "长期有效的套餐"
+  },
+  "v4SubExpires": "期限：{date}",
+  "@v4SubExpires": {
+    "description": "套餐到期时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubRedeemSec": "コードを引き換える",
+  "@v4SubRedeemSec": {
+    "description": "兑换码分节标题"
+  },
+  "v4SubCodeHint": "コードを入力（4～32文字）",
+  "@v4SubCodeHint": {
+    "description": "兑换码输入框占位"
+  },
+  "v4SubRedeem": "引き換える",
+  "@v4SubRedeem": {
+    "description": "兑换按钮"
+  },
+  "v4SubOk": "引き換え完了：{plan}",
+  "@v4SubOk": {
+    "description": "兑换成功",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkUntil": "引き換え完了：{plan}（{date}まで）",
+  "@v4SubOkUntil": {
+    "description": "兑换成功并给出到期时间",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubOkPermanent": "引き換え完了：{plan}（無期限）",
+  "@v4SubOkPermanent": {
+    "description": "兑换成功且长期有效",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotFound": "このコードは存在しません。",
+  "@v4SubErrNotFound": {
+    "description": "兑换码不存在"
+  },
+  "v4SubErrNotStarted": "このコードはまだ有効ではありません（{date}開始）。",
+  "@v4SubErrNotStarted": {
+    "description": "兑换码未到开始时间",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "v4SubErrNotStartedNoDate": "このコードはまだ有効ではありません。",
+  "@v4SubErrNotStartedNoDate": {
+    "description": "兑换码未到开始时间（没有给出时间）"
+  },
+  "v4SubErrRedeemed": "このコードはすでに引き換え済みです。",
+  "@v4SubErrRedeemed": {
+    "description": "本账号已兑换过"
+  },
+  "v4SubErrPermanent": "このプランはすでに無期限で利用できます。",
+  "@v4SubErrPermanent": {
+    "description": "已长期拥有该套餐"
+  },
+  "v4SubErrPlan": "このプランは利用できません。",
+  "@v4SubErrPlan": {
+    "description": "套餐不可用"
+  },
+  "v4SubErrExpired": "このコードは有効期限切れです。",
+  "@v4SubErrExpired": {
+    "description": "兑换码已过期"
+  },
+  "v4SubErrExhausted": "このコードは使用上限に達しました。",
+  "@v4SubErrExhausted": {
+    "description": "兑换码次数已用完"
+  },
+  "v4SubErrVoided": "このコードは無効化されました。",
+  "@v4SubErrVoided": {
+    "description": "兑换码已作废"
+  },
+  "v4SubErrRate": "試行が多すぎます。{seconds}秒後にもう一度お試しください。",
+  "@v4SubErrRate": {
+    "description": "兑换太频繁",
+    "placeholders": {
+      "seconds": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4SubErrRateNoWait": "試行が多すぎます。しばらくしてからお試しください。",
+  "@v4SubErrRateNoWait": {
+    "description": "兑换太频繁（没有等待时间）"
+  },
+  "v4SubErrFormat": "コードの形式が正しくありません（英数字4～32文字）。",
+  "@v4SubErrFormat": {
+    "description": "兑换码格式不对"
+  },
+  "v4SubErrUnavailable": "このサーバーはまだ引き換えに対応していません。",
+  "@v4SubErrUnavailable": {
+    "description": "服务端还没有兑换功能"
+  },
+  "v4SubErrUncertain": "リクエストが完了しませんでした。「マイサブスクリプション」で反映を確認してください。",
+  "@v4SubErrUncertain": {
+    "description": "结果不确定"
+  },
+  "v4SubErrGeneric": "引き換えに失敗しました。しばらくしてからお試しください。",
+  "@v4SubErrGeneric": {
+    "description": "兑换失败的通用提示"
+  },
+  "v4ChatTypingStatus": "入力中…",
+  "@v4ChatTypingStatus": {
+    "description": "会话头部副标题：对方正在输入"
+  },
+  "v4ChatTypingNamed": "{names}が入力中…",
+  "@v4ChatTypingNamed": {
+    "description": "会话头部副标题与会话列表：群聊里有人正在输入（names 为最多 2 个名字，超出加 +N）",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "v4PrivacyTypingStatus": "入力中ステータス",
+  "@v4PrivacyTypingStatus": {
+    "description": "隐私设置：向对方显示“正在输入”的开关标题"
+  },
+  "v4PrivacyTypingStatusHint": "入力中であることを友だちに表示",
+  "@v4PrivacyTypingStatusHint": {
+    "description": "隐私设置：向对方显示“正在输入”的开关说明"
+  },
+  "v4GrpApproveAllResult": "{ok} 件を承認、{fail} 件が失敗",
+  "@v4GrpApproveAllResult": {
+    "description": "桌面端（022 T041）：全部同意结束后的汇总提示",
+    "placeholders": {
+      "ok": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "fail": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "v4FwdRecent": "最近のチャット",
+  "v4E2eeQuoteUnsupported": "E2EE メッセージの引用は今後のバージョンで対応予定です",
+  "v4AttachPhotosTitle": "写真と動画",
+  "v4AttachFilesTitle": "ファイルを送信",
+  "v4AttachSaveAs": "名前を付けて保存…",
+  "v4AttachDropImageSub": "写真・動画として圧縮して送信",
+  "v4AttachDropFileSub": "ファイルとして元の画質で送信",
+  "v4AttachMediaPackMissing": "再生には Windows Media Feature Pack が必要です。インストールしてからもう一度お試しください。",
+  "groupBansTitle": "禁止リスト",
+  "groupBansEntryHint": "禁止中のメンバーを確認し、禁止を解除します",
+  "groupBansHint": "禁止中のメンバーは、期限が切れるまでこのグループに再参加できません。禁止を解除すると、再び参加できます。",
+  "groupBansLoading": "禁止リストを読み込み中…",
+  "groupBansLoadFailed": "禁止リストを読み込めませんでした",
+  "groupBansLoadingMore": "さらに読み込み中…",
+  "groupBansMoreFailed": "さらに読み込めませんでした。クリックして再試行",
+  "groupBansEmpty": "禁止中のメンバーはいません",
+  "groupBansEmptyBody": "禁止されたメンバーはここに表示されます。",
+  "groupBansReason": "理由：{reason}",
+  "groupBansNoReason": "理由なし",
+  "groupBansBy": "{name} が {time} に禁止",
+  "groupBansAt": "{time} に禁止",
+  "groupBansPermanent": "無期限",
+  "groupBansUntil": "{time} まで",
+  "groupBansUnban": "禁止を解除",
+  "groupBansUnbanTitle": "{name}の禁止を解除しますか？",
+  "groupBansUnbanBody": "再び参加できるようになりますが、自動的にグループへ戻ることはありません。",
+  "groupBansUnbanToast": "{name}の禁止を解除しました",
+  "v4GrpAddReadded": "うち{count}人は以前削除済み",
+  "v4NewLoginWindow": "新しいログインウィンドウ",
+  "diagReqTitle": "診断ログ送信のリクエスト",
+  "diagReqBody": "サポートが調査のため直近 {days} 日分の匿名化診断ログの送信を求めています。メッセージ本文、パスワード、コード、トークン、電話番号、メールアドレスは含まれません。",
+  "diagReqReason": "理由：{reason}",
+  "diagReqConfirm": "送信する",
+  "diagReqDecline": "今はしない",
+  "diagReqUploading": "送信中…"
+}

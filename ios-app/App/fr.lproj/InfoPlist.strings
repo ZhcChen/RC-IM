@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "Sert à convertir les messages vocaux en texte. La reconnaissance se fait hors ligne, uniquement sur cet appareil, et rien n’est envoyé.";
+"NSMicrophoneUsageDescription" = "Sert à enregistrer et envoyer des messages vocaux.";
+"NSCameraUsageDescription" = "Sert à scanner des codes QR (ajouter des amis, rejoindre des groupes et confirmer la connexion) et à prendre des photos ou filmer des vidéos dans les discussions.";
+"NSPhotoLibraryAddUsageDescription" = "Sert à enregistrer dans votre photothèque les images et vidéos des discussions.";
+"NSPhotoLibraryUsageDescription" = "Sert à choisir des images et vidéos dans votre photothèque pour les envoyer à vos contacts.";

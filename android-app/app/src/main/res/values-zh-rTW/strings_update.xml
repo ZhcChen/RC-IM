@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">正在下載更新 %1$d%%</string>
+  <string name="update_banner_ready">新版本 %1$s 已就緒，可安裝</string>
+  <string name="update_banner_failed">更新失敗</string>
+  <string name="update_action_install">立即安裝</string>
+  <string name="update_action_update">更新</string>
+  <string name="update_action_later">稍後</string>
+  <string name="update_action_retry">重試</string>
+  <string name="update_installing">正在安裝…</string>
+  <string name="update_awaiting_permission">請在系統設定中允許本應用安裝應用，然後返回此處繼續。</string>
+  <string name="update_forced_title">需要更新</string>
+  <string name="update_forced_body">目前版本已不再支援，請更新後繼續使用。</string>
+  <string name="update_auto_download">自動下載更新</string>
+  <string name="update_auto_download_desc">發現新版本後自動下載</string>
+  <string name="update_release_notes">更新內容</string>
+  <string name="update_downloaded_verified">已下載並通過校驗</string>
+  <string name="update_failure_network">網路異常，請檢查網路後重試。</string>
+  <string name="update_failure_no_package">更新包不存在，請重試。</string>
+  <string name="update_failure_missing_checksum">該版本缺少完整性校驗資訊，請聯絡管理員。</string>
+  <string name="update_failure_size_mismatch">下載的檔案大小不一致，請重試。</string>
+  <string name="update_failure_checksum_mismatch">下載的檔案未通過完整性校驗，已刪除，請重試。</string>
+  <string name="update_failure_storage">無法儲存更新包，請檢查儲存空間。</string>
+  <string name="update_failure_install_permission">未允許本應用安裝應用，請在系統設定中開啟後重試。</string>
+  <string name="update_failure_install_failed">無法開啟系統安裝器，請重試。</string>
+  <string name="update_action_open_store">前往 Google Play 更新</string>
+  <string name="update_failure_store_unavailable">此裝置無法開啟 Google Play，請手動開啟 Google Play 更新 Chatly。</string>
+  <string name="update_distribution_google_play">Google Play 版</string>
+</resources>

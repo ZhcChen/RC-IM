@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 帳號與安全等設定子頁（011 T030）新增文案，鍵名字首 v4_acct_；譯文沿用 iOS L10nV4.strings 同義鍵。 -->
+<resources>
+    <string name="v4_acct_devices_hero">你的帳號已在以下裝置登入。發現陌生裝置請立即下線並修改密碼。</string>
+    <string name="v4_acct_devices_current_section">目前裝置</string>
+    <string name="v4_acct_devices_others_title">其他裝置</string>
+    <string name="v4_acct_devices_others_section">其他裝置 · %1$d</string>
+    <string name="v4_acct_devices_no_others">沒有其他裝置登入你的帳號</string>
+    <string name="v4_acct_devices_others_footer">下線後該裝置的登入會話立即失效。</string>
+    <string name="v4_acct_history_failed_note">最近有 %1$d 次失敗的登入嘗試。如果不是你本人操作，建議立即修改密碼。</string>
+    <string name="v4_acct_e2ee_pending_section">待批准 · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">已批准裝置</string>
+    <string name="v4_acct_e2ee_load_failed">載入加密裝置失敗</string>
+    <string name="v4_acct_about_title">關於 %1$s</string>
+    <string name="v4_acct_password_show">顯示密碼</string>
+    <string name="v4_acct_password_hide">隱藏密碼</string>
+</resources>

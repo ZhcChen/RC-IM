@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">Ouvrir avec une autre application</string>
+  <string name="video_pause">Mettre la vidéo en pause</string>
+  <string name="video_mute">Couper le son de la vidéo</string>
+  <string name="video_unmute">Réactiver le son de la vidéo</string>
+  <string name="video_seek">Progression de la lecture</string>
+  <string name="poll_kind_single">Sondage de groupe · Choix unique</string>
+  <string name="poll_kind_multiple">Sondage de groupe · Choix multiple</string>
+  <string name="poll_kind_closed">Sondage de groupe · Terminé</string>
+  <string name="poll_hint_single">Choisissez une option</string>
+  <string name="poll_hint_multiple">Choisissez une ou plusieurs options</string>
+  <string name="poll_total_votes">%1$d votes</string>
+  <string name="poll_my_choice">Votre choix : %1$s</string>
+  <string name="poll_closed_note">Ce sondage est terminé. Les votes ne peuvent plus être modifiés.</string>
+  <string name="poll_close_confirm_title">Terminer ce sondage ?</string>
+  <string name="poll_close_confirm_body">Les membres du groupe ne pourront plus envoyer ni modifier leur vote.</string>
+  <string name="poll_error_title">Impossible de charger le sondage</string>
+  <string name="poll_error_body">Échec de la connexion réseau. Veuillez réessayer plus tard.</string>
+  <string name="poll_create_note">2 à 12 options ; question de 500 caractères maximum. Disponible uniquement dans les groupes standard qui conservent les messages.</string>
+  <string name="poll_uncertain_title">Création du sondage non confirmée</string>
+  <string name="poll_uncertain_note">Aucun bouton Réessayer n’est proposé ici, afin d’éviter les doublons.</string>
+  <string name="poll_back_to_chat">Retour à la discussion pour vérifier</string>
+  <string name="poll_unavailable_short">Les sondages ne sont pas disponibles dans cette discussion</string>
+  <string name="sticker_count">%1$d stickers</string>
+  <string name="sticker_added_count">Ajouté · %1$d stickers</string>
+  <string name="voice_transcript_note">La transcription est fournie à titre indicatif. Vérifiez le message vocal d’origine.</string>
+</resources>

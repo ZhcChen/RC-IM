@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 账号与安全等设置子页（011 T030）新增文案，键名前缀 v4_acct_；译文沿用 iOS L10nV4.strings 同义键。 -->
+<resources>
+    <string name="v4_acct_devices_hero">Tu cuenta tiene la sesión iniciada en estos dispositivos. Si ves uno que no reconoces, cierra su sesión y cambia tu contraseña.</string>
+    <string name="v4_acct_devices_current_section">Este dispositivo</string>
+    <string name="v4_acct_devices_others_title">Otros dispositivos</string>
+    <string name="v4_acct_devices_others_section">Otros dispositivos · %1$d</string>
+    <string name="v4_acct_devices_no_others">Ningún otro dispositivo tiene la sesión iniciada en tu cuenta</string>
+    <string name="v4_acct_devices_others_footer">Al cerrar la sesión de un dispositivo, se invalida de inmediato.</string>
+    <string name="v4_acct_history_failed_note">%1$d intento(s) fallido(s) de inicio de sesión recientes. Si no fuiste tú, cambia tu contraseña.</string>
+    <string name="v4_acct_e2ee_pending_section">Pendientes de aprobación · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">Dispositivos aprobados</string>
+    <string name="v4_acct_e2ee_load_failed">No se pudieron cargar los dispositivos de cifrado</string>
+    <string name="v4_acct_about_title">Acerca de %1$s</string>
+    <string name="v4_acct_password_show">Mostrar contraseña</string>
+    <string name="v4_acct_password_hide">Ocultar contraseña</string>
+</resources>

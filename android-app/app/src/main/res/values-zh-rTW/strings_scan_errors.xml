@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_error_invalid_qr">這不是本應用的 QR 碼，請掃描使用者或登入 QR 碼。</string>
+  <string name="scan_error_no_permission">你沒有權限檢視該使用者。</string>
+  <string name="scan_error_user_not_found">該使用者不存在或已不可用。</string>
+  <string name="scan_error_network">網路異常，請檢查網路後重試。</string>
+  <string name="scan_error_load_failed">載入使用者資訊失敗，請稍後重試。</string>
+  <string name="scan_user_failed_title">無法開啟該使用者</string>
+</resources>

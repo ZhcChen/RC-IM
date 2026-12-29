@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">接続テスト</string>
+    <string name="v4_t052_netdiag_probe_hint">サーバーにヘルスチェックを 1 回送信し、このネットワークから接続できるか確認します。</string>
+    <string name="v4_t052_netdiag_probe_action">サーバー接続をテスト</string>
+    <string name="v4_t052_netdiag_probe_running">テスト中…</string>
+    <string name="v4_t052_netdiag_probe_ok">サーバーに接続できます · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">サーバーの応答 HTTP %1$d · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">サーバーに接続できません：%1$s</string>
+    <string name="v4_t052_attach_image_as_file">画像をファイルとして送信</string>
+    <string name="v4_t052_media_copy_image">画像をコピー</string>
+    <string name="v4_t052_media_image_copied">画像をコピーしました</string>
+    <string name="v4_t052_media_delete_title">このメッセージを削除しますか？</string>
+    <string name="v4_t052_media_delete_text">あなたのすべてのデバイスから削除されます。チャットの他のメンバーには影響しません。</string>
+    <string name="v4_t052_chat_empty_greet_text">メッセージを送るか、上のあいさつをタップして会話を始めましょう。</string>
+    <string name="v4_t052_banner_notify_title">通知がオフです</string>
+    <string name="v4_t052_banner_notify_text">オンにすると新しいメッセージをすぐに受け取れます。</string>
+    <string name="v4_t052_banner_close">閉じる</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="other">メンバー %1$d 人</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="other">全 %1$d 人のメンバーを表示</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="other">%1$d 件のメッセージを削除しました</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="other">%1$d 件のメッセージを取り消しました</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="other">%1$d 件のメッセージを削除しますか？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="other">%1$d 件のメッセージの送信を取り消しますか？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="other">%1$d 件のチャットを削除しますか？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="other">%1$d 件のチャットに転送しました</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="other">%1$d 件の連絡先</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="other">%1$d 件の固定メッセージ</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="other">%1$d 件のチャット</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="other">%1$d 件のメッセージを削除できませんでした</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="other">%1$d 件のメッセージを取り消せませんでした</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="other">%1$d 件のメッセージをお気に入りに追加しました</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="other">%1$d 件のメッセージをお気に入りに追加できませんでした</item>
+    </plurals>
+</resources>

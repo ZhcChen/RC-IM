@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T046（Android）：会话列表 / 会话页连接状态提示。键名前缀 v4_011m_conn_。 -->
+<resources>
+    <string name="v4_011m_conn_waiting">Waiting for network…</string>
+    <string name="v4_011m_conn_connecting">Connecting…</string>
+</resources>

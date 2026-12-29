@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">靜音通知</string>
+    <string name="v4_019p_mute_1h">靜音 1 小時</string>
+    <string name="v4_019p_mute_8h">靜音 8 小時</string>
+    <string name="v4_019p_mute_1d">靜音 1 天</string>
+    <string name="v4_019p_mute_7d">靜音 7 天</string>
+    <string name="v4_019p_mute_forever">永久靜音</string>
+    <string name="v4_019p_muted_until">靜音至 %1$s</string>
+    <string name="v4_019p_toast_muted">已靜音，將不再提醒新訊息</string>
+    <string name="v4_019p_toast_unmuted">已取消靜音</string>
+    <string name="v4_019p_mute_failed">通知設定更新失敗</string>
+    <string name="v4_019p_translate_title">自動翻譯</string>
+    <string name="v4_019p_translate_follow">跟隨帳號設定</string>
+    <string name="v4_019p_translate_on">開啟</string>
+    <string name="v4_019p_translate_off">關閉</string>
+    <string name="v4_019p_translate_peer_lang">對方語言</string>
+    <string name="v4_019p_lang_auto">自動識別</string>
+    <string name="v4_019p_lang_zh">中文</string>
+    <string name="v4_019p_lang_en">英語</string>
+    <string name="v4_019p_lang_es">西班牙語</string>
+    <string name="v4_019p_translate_saved">翻譯設定已儲存</string>
+    <string name="v4_019p_translate_failed">翻譯設定儲存失敗</string>
+    <string name="v4_019p_tab_media">媒體</string>
+    <string name="v4_019p_tab_files">檔案</string>
+    <string name="v4_019p_tab_links">連結</string>
+    <string name="v4_019p_tab_voice">語音</string>
+    <string name="v4_019p_empty_media">暫無媒體</string>
+    <string name="v4_019p_empty_files">暫無檔案</string>
+    <string name="v4_019p_empty_links">暫無連結</string>
+    <string name="v4_019p_empty_voice">暫無語音</string>
+    <string name="v4_019p_local_only_note">僅顯示本裝置已下載的內容</string>
+    <string name="v4_019p_load_more">載入更多</string>
+    <string name="v4_019p_voice_message">語音訊息</string>
+    <string name="v4_019p_open_failed">無法開啟該內容</string>
+    <string name="v4_019p_downloading">正在下載…</string>
+    <string name="v4_019p_bio_label">簡介</string>
+    <string name="v4_019p_bio_placeholder">介紹一下自己</string>
+    <string name="v4_019p_bio_remaining">還可輸入 %1$d 字</string>
+    <string name="v4_019p_bio_too_long">簡介最多 %1$d 個字</string>
+    <string name="v4_019p_qr_reset">重設 QR 碼</string>
+    <string name="v4_019p_qr_reset_title">重設 QR 碼？</string>
+    <string name="v4_019p_qr_reset_text">目前的 QR 碼和連結將立即失效，他人需掃描新的 QR 碼才能加你。</string>
+    <string name="v4_019p_qr_reset_confirm">重設</string>
+    <string name="v4_019p_qr_reset_done">QR 碼已重設</string>
+    <string name="v4_019p_qr_reset_failed">重設 QR 碼失敗</string>
+    <string name="v4_019p_qr_expired">QR 碼已失效</string>
+    <string name="v4_019p_qr_loading">正在載入 QR 碼…</string>
+    <string name="v4_019p_report_include_recent">附帶最近 20 則聊天記錄</string>
+    <string name="v4_019p_report_include_recent_note">便於審核人員了解上下文；勾選後截圖可選。</string>
+    <string name="v4_019p_report_no_common_chat">你與對方沒有共同對話，無法附帶聊天記錄，請至少新增一張截圖。</string>
+    <string name="v4_019p_report_context_forbidden">無法附帶該對話的聊天記錄。</string>
+    <string name="v4_019p_report_screenshots_optional">附帶聊天記錄時截圖可選</string>
+</resources>

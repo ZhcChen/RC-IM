@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">静音通知</string>
+    <string name="v4_019p_mute_1h">静音 1 小时</string>
+    <string name="v4_019p_mute_8h">静音 8 小时</string>
+    <string name="v4_019p_mute_1d">静音 1 天</string>
+    <string name="v4_019p_mute_7d">静音 7 天</string>
+    <string name="v4_019p_mute_forever">永久静音</string>
+    <string name="v4_019p_muted_until">静音至 %1$s</string>
+    <string name="v4_019p_toast_muted">已静音，将不再提醒新消息</string>
+    <string name="v4_019p_toast_unmuted">已取消静音</string>
+    <string name="v4_019p_mute_failed">通知设置更新失败</string>
+    <string name="v4_019p_translate_title">自动翻译</string>
+    <string name="v4_019p_translate_follow">跟随账号设置</string>
+    <string name="v4_019p_translate_on">开启</string>
+    <string name="v4_019p_translate_off">关闭</string>
+    <string name="v4_019p_translate_peer_lang">对方语言</string>
+    <string name="v4_019p_lang_auto">自动识别</string>
+    <string name="v4_019p_lang_zh">中文</string>
+    <string name="v4_019p_lang_en">英语</string>
+    <string name="v4_019p_lang_es">西班牙语</string>
+    <string name="v4_019p_translate_saved">翻译设置已保存</string>
+    <string name="v4_019p_translate_failed">翻译设置保存失败</string>
+    <string name="v4_019p_tab_media">媒体</string>
+    <string name="v4_019p_tab_files">文件</string>
+    <string name="v4_019p_tab_links">链接</string>
+    <string name="v4_019p_tab_voice">语音</string>
+    <string name="v4_019p_empty_media">暂无媒体</string>
+    <string name="v4_019p_empty_files">暂无文件</string>
+    <string name="v4_019p_empty_links">暂无链接</string>
+    <string name="v4_019p_empty_voice">暂无语音</string>
+    <string name="v4_019p_local_only_note">仅显示本设备已下载的内容</string>
+    <string name="v4_019p_load_more">加载更多</string>
+    <string name="v4_019p_voice_message">语音消息</string>
+    <string name="v4_019p_open_failed">无法打开该内容</string>
+    <string name="v4_019p_downloading">正在下载…</string>
+    <string name="v4_019p_bio_label">简介</string>
+    <string name="v4_019p_bio_placeholder">介绍一下自己</string>
+    <string name="v4_019p_bio_remaining">还可输入 %1$d 字</string>
+    <string name="v4_019p_bio_too_long">简介最多 %1$d 个字</string>
+    <string name="v4_019p_qr_reset">重置二维码</string>
+    <string name="v4_019p_qr_reset_title">重置二维码？</string>
+    <string name="v4_019p_qr_reset_text">当前二维码和链接将立即失效，他人需扫描新二维码才能添加你。</string>
+    <string name="v4_019p_qr_reset_confirm">重置</string>
+    <string name="v4_019p_qr_reset_done">二维码已重置</string>
+    <string name="v4_019p_qr_reset_failed">重置二维码失败</string>
+    <string name="v4_019p_qr_expired">二维码已失效</string>
+    <string name="v4_019p_qr_loading">正在加载二维码…</string>
+    <string name="v4_019p_report_include_recent">附带最近 20 条聊天记录</string>
+    <string name="v4_019p_report_include_recent_note">便于审核人员了解上下文；勾选后截图可选。</string>
+    <string name="v4_019p_report_no_common_chat">你与对方没有共同会话，无法附带聊天记录，请至少添加一张截图。</string>
+    <string name="v4_019p_report_context_forbidden">无法附带该会话的聊天记录。</string>
+    <string name="v4_019p_report_screenshots_optional">附带聊天记录时截图可选</string>
+</resources>

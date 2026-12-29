@@ -1,0 +1,87 @@
+/* Localizable - es。来源：Android values-es 同名词条，缺失项为人工翻译。 */
+"app_name" = "Chatly";
+"nav_chats" = "Chats";
+"nav_contacts" = "Contactos";
+"nav_discover" = "Descubrir";
+"nav_me" = "Yo";
+"discover_placeholder_hint" = "Pronto habrá más funciones";
+"settings" = "Configuración";
+"language" = "Idioma";
+"language_description" = "Elige el idioma de la aplicación";
+"language_follow_system" = "Seguir el sistema";
+"cancel" = "Cancelar";
+"confirm" = "Aceptar";
+"retry" = "Reintentar";
+"save" = "Guardar";
+"delete" = "Eliminar";
+"close" = "Cerrar";
+"loading" = "Cargando";
+"network_unstable" = "La conexión de red es inestable. Inténtalo de nuevo.";
+"network_request_timeout" = "La solicitud agotó el tiempo de espera. Inténtalo de nuevo.";
+"error_generic" = "Algo salió mal. Inténtalo de nuevo.";
+"error_unauthorized" = "Tu sesión ha caducado. Inicia sesión de nuevo.";
+"error_forbidden" = "No tienes permiso para realizar esta acción.";
+"error_rate_limited" = "Demasiadas solicitudes. Inténtalo de nuevo más tarde.";
+"error_not_found" = "El contenido solicitado ya no existe.";
+"error_server" = "El servicio no está disponible temporalmente. Inténtalo de nuevo más tarde.";
+"error_e2ee" = "El cifrado no está listo. Inténtalo de nuevo más tarde.";
+"auth_account_invalid" = "El formato de la cuenta no es válido";
+"settings_account_required" = "La cuenta no puede estar vacía";
+"settings_code_required" = "El código de verificación no puede estar vacío";
+"settings_nickname_updated" = "Apodo actualizado";
+"settings_password_reset_done" = "Contraseña restablecida. Inicia sesión con la nueva contraseña.";
+"settings_default_user_name" = "Usuario de Chatly";
+"chat_default_private" = "Chat privado";
+"chat_default_group" = "Chat grupal";
+"chat_encrypted_message" = "Mensaje cifrado";
+"chat_encrypted_attachment" = "Archivo adjunto cifrado";
+"chat_decrypt_failed" = "No se pudo descifrar el mensaje";
+"push_hidden_preview" = "Tienes un mensaje nuevo";
+"push_encrypted_placeholder" = "Has recibido un mensaje cifrado";
+"chat_upload_state_incomplete" = "El estado de la subida está incompleto. Vuelve a seleccionar los archivos.";
+"chat_thumbnail_invalid" = "La vista previa no es válida o es demasiado grande.";
+"chat_upload_room_ended" = "El chat de esta subida ya no está activo.";
+"chat_message_mode_changed" = "El modo de mensajes cambió. Vuelve a seleccionar los archivos adjuntos.";
+"chat_quote_unsupported_e2ee" = "Las respuestas citadas aún no se admiten en chats cifrados.";
+"common_back" = "Volver";
+"diag_report_title" = "Diagnóstico de red de Chatly (iOS)";
+"diag_report_time" = "Hora (UTC): %@";
+"diag_report_app_version" = "Versión de la app: %@";
+"diag_report_system" = "Sistema: %@ %@, modelo: %@";
+"diag_report_timezone" = "Zona horaria: %@";
+"diag_report_api" = "Dirección de la API: %@";
+"diag_report_ws_address" = "Dirección de la conexión en tiempo real: %@";
+"diag_report_ws_status" = "Estado de la conexión en tiempo real: %@";
+"diag_report_disconnected" = "No conectado";
+"diag_report_probe_ok" = "Accesible (HTTP %d, %dms)";
+"diag_report_probe_fail" = "Inaccesible (%@, %dms)";
+"diag_report_probe_line" = "Prueba de conectividad (GET %@): %@";
+"diag_report_recent" = "Solicitudes recientes (de más nueva a más antigua, %d en total):";
+"diag_report_no_records" = "(sin registros)";
+"diag_report_failed" = "falló";
+
+/* 018 T091：会话被动结束与封禁登录提示 */
+"auth_session_expired_title" = "La sesión ha caducado";
+"auth_session_expired_body" = "Inicia sesión de nuevo.";
+"auth_session_revoked_title" = "La sesión ya no es válida";
+"auth_session_revoked_body" = "Es posible que tu cuenta haya iniciado sesión en otro dispositivo o que este dispositivo se haya eliminado. Inicia sesión de nuevo.";
+"auth_account_banned_title" = "Cuenta bloqueada";
+"auth_account_banned_session_body" = "Se ha cerrado la sesión. Si tienes dudas, contacta con el administrador.";
+"auth_account_banned_login_body" = "No puedes iniciar sesión. Si tienes dudas, contacta con el administrador.";
+"auth_account_deleted_title" = "Cuenta eliminada";
+"auth_account_deleted_session_body" = "Esta cuenta no existe o ha sido eliminada. Se ha cerrado la sesión.";
+"auth_notice_format" = "%1$@. %2$@";
+
+/* 011 T043 启动错误页 */
+"startup_config_title" = "Configuración no válida";
+"startup_config_body" = "La configuración del entorno de la app no es válida. Instala la versión más reciente y vuelve a intentarlo.";
+"startup_database_title" = "No se pudieron abrir los datos locales";
+"startup_database_body" = "Chatly no pudo abrir la base de datos local. Comprueba el espacio de almacenamiento libre y vuelve a intentarlo.";
+"startup_retry" = "Reintentar";
+
+/* T051 服务端错误按业务码 / 分类本地化 */
+"error_conflict" = "Hay un conflicto con el estado actual. Actualiza e inténtalo de nuevo.";
+"error_invalid_request" = "Algunos datos no son válidos. Revísalos e inténtalo de nuevo.";
+"error_account_deleted" = "La cuenta no existe o ha sido eliminada.";
+"error_upgrade_required" = "Esta versión ya no es compatible. Actualiza la app para continuar.";
+"error_with_server_detail" = "%1$@ (%2$@)";

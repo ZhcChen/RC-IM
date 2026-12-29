@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 网络可用性监听（V4NetworkAvailability / RealtimeNetworkMonitor）；显式声明，不依赖 Firebase 依赖合并进来。 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 附件上传保活：切后台/锁屏时上传不被系统优先回收（dataSync 前台服务）。 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- 我的二维码“保存图片”：Android 9 及以下写公共相册需要存储权限；10+ 走 MediaStore 免权限。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <!-- 应用内更新：把已校验的 APK 交给系统安装器（API 26+ 需用户在“安装未知应用”里授权）。
+         Google Play 渠道包（redcode.distribution=play）由 src/play/AndroidManifest.xml 移除此权限。 -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:name=".RedCodeApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RedCodeAndroidApp">
+        <!-- 011 T050：singleTask——从其它应用“分享到 Chatly”或点链接时回到已有实例（onNewIntent），
+             不在对方任务里再建一个 MainActivity（会多出一套 AppContainer 与实时连接）。 -->
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density|layoutDirection"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.RedCodeAndroidApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!--
+              群邀请链接（011 FR-027）：https://www.imchatly.com/g/<code> 与 a.imchatly.com。
+              不加 autoVerify、站点不放 assetlinks：Android 12+ 默认仍由浏览器打开，用户在“默认打开方式 → 添加链接”
+              勾选后才直接进应用；分享面板 / 选择器与应用内链接不受影响。
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="www.imchatly.com" />
+                <data android:host="a.imchatly.com" />
+                <data android:pathPrefix="/g/" />
+            </intent-filter>
+            <!-- 011 T050：接收系统“分享到 Chatly”（文字、图片、文件；单个与多个）。 -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+        <!-- FCM：后台时系统直接显示 notification 负载，使用与应用内一致的渠道与小图标。 -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="redcode_messages" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_stat_brand" />
+        <service
+            android:name=".data.upload.UploadForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+        <service
+            android:name=".feature.notifications.RedCodeFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <!-- 011 T050：通知快捷回复（RemoteInput），只接收本应用通知的显式 PendingIntent。 -->
+        <receiver
+            android:name=".feature.notifications.NotificationReplyReceiver"
+            android:exported="false" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

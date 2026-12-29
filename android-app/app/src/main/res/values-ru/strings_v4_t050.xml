@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">Новые сообщения (только звук)</string>
+  <string name="v4_t050_channel_vibrate_only">Новые сообщения (только вибрация)</string>
+  <string name="v4_t050_channel_silent">Новые сообщения (без звука)</string>
+  <string name="v4_t050_notification_reply">Ответить</string>
+  <string name="v4_t050_notification_reply_hint">Сообщение</string>
+  <string name="v4_t050_notification_reply_failed">Не удалось отправить ответ. Откройте приложение и повторите попытку.</string>
+  <string name="v4_t050_notification_me">Вы</string>
+  <string name="v4_t050_notification_summary">Чаты: %1$d</string>
+  <string name="v4_t050_chat_settings">Настройки чатов</string>
+  <string name="v4_t050_chat_section_messages">Сообщения</string>
+  <string name="v4_t050_chat_enter_to_send">Отправка клавишей Enter</string>
+  <string name="v4_t050_chat_enter_to_send_hint">Если выключено, Enter переносит строку, а отправка — кнопкой. Чаты с отдельной настройкой сохраняют её.</string>
+  <string name="v4_t050_chat_section_media">Эмодзи и медиа</string>
+  <string name="v4_t050_chat_compress">Сжимать фото при отправке</string>
+  <string name="v4_t050_chat_compress_hint">Если выключено, фото по умолчанию отправляются в исходном качестве и расходуют больше трафика.</string>
+  <string name="v4_t050_chat_section_links">Ссылки</string>
+  <string name="v4_t050_chat_links_footer">Показывает заголовок и миниатюру страницы под отправленными и полученными ссылками.</string>
+  <string name="v4_t050_notif_sound_section">Звук и вибрация</string>
+  <string name="v4_t050_notif_sound">Звук</string>
+  <string name="v4_t050_notif_tone">Звук уведомления</string>
+  <string name="v4_t050_notif_tone_system">Настройки системы</string>
+  <string name="v4_t050_notif_vibrate">Вибрация</string>
+  <string name="v4_t050_notif_in_app_section">Уведомления в приложении</string>
+  <string name="v4_t050_notif_in_app_banner">Баннеры в приложении</string>
+  <string name="v4_t050_notif_in_app_sound">Звуки в приложении</string>
+  <string name="v4_t050_notif_in_app_footer">Пока вы пользуетесь Chatly, новые сообщения из других чатов показываются баннером вверху и не мешают работе.</string>
+  <string name="v4_t050_notif_badge_section">Значок непрочитанных</string>
+  <string name="v4_t050_notif_badge_muted">Учитывать чаты без звука</string>
+  <string name="v4_t050_share_title">Отправить…</string>
+  <string name="v4_t050_share_search">Поиск чатов</string>
+  <string name="v4_t050_share_empty">Чаты не найдены</string>
+  <string name="v4_t050_share_confirm_title">Отправить в «%1$s»?</string>
+  <string name="v4_t050_share_attachments">Вложения: %1$d</string>
+  <string name="v4_t050_share_send">Отправить</string>
+  <string name="v4_t050_share_send_failed">Не удалось отправить текст</string>
+</resources>

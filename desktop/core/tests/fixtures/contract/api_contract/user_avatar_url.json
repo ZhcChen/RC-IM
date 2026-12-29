@@ -1,0 +1,5 @@
+{
+  "download_url": "http://external-mock:19080/mock-bucket/avatars/00000000-0000-4000-8000-000000000006/20261105000000_bobavatar.png?x-id=GetObject&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=REDACTED&X-Amz-Date=REDACTED&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=REDACTED",
+  "message": "生成下载链接成功",
+  "success": true
+}

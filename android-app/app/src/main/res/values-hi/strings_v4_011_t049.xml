@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">इस संपर्क ने आपको हटा दिया</string>
+    <string name="v4_011m_peer_removed_text">इतिहास बना रहेगा, पर आप संदेश नहीं भेज सकते।</string>
+    <string name="v4_011m_peer_removed_delete_chat">चैट हटाएँ</string>
+    <string name="v4_011m_view_pinned">पिन किए गए संदेश देखें</string>
+    <string name="v4_011m_no_pinned_messages">कोई पिन किया गया संदेश नहीं</string>
+    <string name="v4_011m_qr_save">छवि सहेजें</string>
+    <string name="v4_011m_qr_share">साझा करें</string>
+    <string name="v4_011m_qr_reset_short">रीसेट</string>
+    <string name="v4_011m_qr_saved">गैलरी में सहेजा गया</string>
+    <string name="v4_011m_qr_save_failed">छवि सहेजी नहीं जा सकी। फिर से कोशिश करें।</string>
+    <string name="v4_011m_qr_storage_denied">छवि सहेजने के लिए स्टोरेज अनुमति चाहिए</string>
+    <string name="v4_011m_qr_share_title">मेरा QR कोड साझा करें</string>
+    <string name="v4_011m_qr_share_failed">छवि साझा नहीं की जा सकी</string>
+    <string name="v4_011m_qr_reset_foot">रीसेट के बाद पुराना QR कोड तुरंत काम करना बंद कर देगा और उससे आपको जोड़ा नहीं जा सकेगा।</string>
+    <string name="v4_translate_unavailable_retry">अनुवाद अभी उपलब्ध नहीं है। कृपया बाद में पुनः प्रयास करें।</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">Open with another app</string>
+  <string name="video_pause">Pause video</string>
+  <string name="video_mute">Mute video</string>
+  <string name="video_unmute">Unmute video</string>
+  <string name="video_seek">Playback progress</string>
+  <string name="poll_kind_single">Group poll · Single choice</string>
+  <string name="poll_kind_multiple">Group poll · Multiple choice</string>
+  <string name="poll_kind_closed">Group poll · Ended</string>
+  <string name="poll_hint_single">Choose one option</string>
+  <string name="poll_hint_multiple">Choose one or more options</string>
+  <string name="poll_total_votes">%1$d votes</string>
+  <string name="poll_my_choice">Your choice: %1$s</string>
+  <string name="poll_closed_note">This poll has ended. Votes can no longer be changed.</string>
+  <string name="poll_close_confirm_title">End this poll?</string>
+  <string name="poll_close_confirm_body">Group members will no longer be able to submit or change votes.</string>
+  <string name="poll_error_title">Unable to load poll</string>
+  <string name="poll_error_body">Network connection failed. Please try again later.</string>
+  <string name="poll_create_note">2–12 options; question up to 500 characters. Available only in standard groups that save messages.</string>
+  <string name="poll_uncertain_title">Poll creation unconfirmed</string>
+  <string name="poll_uncertain_note">No retry button is offered here, to avoid creating duplicates.</string>
+  <string name="poll_back_to_chat">Back to chat to check</string>
+  <string name="poll_unavailable_short">Polls are unavailable in this chat</string>
+  <string name="sticker_count">%1$d stickers</string>
+  <string name="sticker_added_count">Added · %1$d stickers</string>
+  <string name="voice_transcript_note">Transcription is for reference only. Check the original voice message.</string>
+</resources>

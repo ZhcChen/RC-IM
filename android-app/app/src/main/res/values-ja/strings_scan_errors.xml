@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_error_invalid_qr">Chatly のQRコードではありません。ユーザーまたはログイン用のQRコードをスキャンしてください。</string>
+  <string name="scan_error_no_permission">このユーザーを表示する権限がありません。</string>
+  <string name="scan_error_user_not_found">このユーザーは存在しないか、利用できません。</string>
+  <string name="scan_error_network">ネットワークエラーです。接続を確認してもう一度お試しください。</string>
+  <string name="scan_error_load_failed">ユーザー情報を読み込めませんでした。しばらくしてからお試しください。</string>
+  <string name="scan_user_failed_title">このユーザーを開けませんでした</string>
+</resources>

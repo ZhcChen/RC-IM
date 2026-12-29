@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">Este contacto te eliminó</string>
+    <string name="v4_011m_peer_removed_text">El historial se conserva, pero no puedes enviar mensajes.</string>
+    <string name="v4_011m_peer_removed_delete_chat">Eliminar chat</string>
+    <string name="v4_011m_view_pinned">Ver mensajes fijados</string>
+    <string name="v4_011m_no_pinned_messages">No hay mensajes fijados</string>
+    <string name="v4_011m_qr_save">Guardar imagen</string>
+    <string name="v4_011m_qr_share">Compartir</string>
+    <string name="v4_011m_qr_reset_short">Restablecer</string>
+    <string name="v4_011m_qr_saved">Guardada en la galería</string>
+    <string name="v4_011m_qr_save_failed">No se pudo guardar la imagen. Inténtalo de nuevo.</string>
+    <string name="v4_011m_qr_storage_denied">Se necesita permiso de almacenamiento para guardar la imagen</string>
+    <string name="v4_011m_qr_share_title">Compartir mi código QR</string>
+    <string name="v4_011m_qr_share_failed">No se pudo compartir la imagen</string>
+    <string name="v4_011m_qr_reset_foot">Al restablecerlo, el código QR anterior deja de funcionar al instante y ya no servirá para agregarte.</string>
+    <string name="v4_translate_unavailable_retry">La traducción no está disponible por ahora. Inténtalo de nuevo más tarde.</string>
+</resources>

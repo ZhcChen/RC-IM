@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">Mute notifications</string>
+    <string name="v4_019p_mute_1h">Mute for 1 hour</string>
+    <string name="v4_019p_mute_8h">Mute for 8 hours</string>
+    <string name="v4_019p_mute_1d">Mute for 1 day</string>
+    <string name="v4_019p_mute_7d">Mute for 7 days</string>
+    <string name="v4_019p_mute_forever">Mute forever</string>
+    <string name="v4_019p_muted_until">Muted until %1$s</string>
+    <string name="v4_019p_toast_muted">Notifications muted</string>
+    <string name="v4_019p_toast_unmuted">Notifications unmuted</string>
+    <string name="v4_019p_mute_failed">Couldn\'t update notifications</string>
+    <string name="v4_019p_translate_title">Auto-translate</string>
+    <string name="v4_019p_translate_follow">Account default</string>
+    <string name="v4_019p_translate_on">On</string>
+    <string name="v4_019p_translate_off">Off</string>
+    <string name="v4_019p_translate_peer_lang">Their language</string>
+    <string name="v4_019p_lang_auto">Detect automatically</string>
+    <string name="v4_019p_lang_zh">Chinese</string>
+    <string name="v4_019p_lang_en">English</string>
+    <string name="v4_019p_lang_es">Spanish</string>
+    <string name="v4_019p_translate_saved">Translation setting saved</string>
+    <string name="v4_019p_translate_failed">Couldn\'t save the translation setting</string>
+    <string name="v4_019p_tab_media">Media</string>
+    <string name="v4_019p_tab_files">Files</string>
+    <string name="v4_019p_tab_links">Links</string>
+    <string name="v4_019p_tab_voice">Voice</string>
+    <string name="v4_019p_empty_media">No media yet</string>
+    <string name="v4_019p_empty_files">No files yet</string>
+    <string name="v4_019p_empty_links">No links yet</string>
+    <string name="v4_019p_empty_voice">No voice messages yet</string>
+    <string name="v4_019p_local_only_note">Only content downloaded on this device is shown</string>
+    <string name="v4_019p_load_more">Load more</string>
+    <string name="v4_019p_voice_message">Voice message</string>
+    <string name="v4_019p_open_failed">Couldn\'t open this item</string>
+    <string name="v4_019p_downloading">Downloading…</string>
+    <string name="v4_019p_bio_label">Bio</string>
+    <string name="v4_019p_bio_placeholder">Tell people a little about yourself</string>
+    <string name="v4_019p_bio_remaining">%1$d characters left</string>
+    <string name="v4_019p_bio_too_long">Your bio can be up to %1$d characters</string>
+    <string name="v4_019p_qr_reset">Reset QR code</string>
+    <string name="v4_019p_qr_reset_title">Reset your QR code?</string>
+    <string name="v4_019p_qr_reset_text">Your current QR code and link will stop working right away. People will need the new code to add you.</string>
+    <string name="v4_019p_qr_reset_confirm">Reset</string>
+    <string name="v4_019p_qr_reset_done">QR code reset</string>
+    <string name="v4_019p_qr_reset_failed">Couldn\'t reset the QR code</string>
+    <string name="v4_019p_qr_expired">This QR code is no longer valid</string>
+    <string name="v4_019p_qr_loading">Loading QR code…</string>
+    <string name="v4_019p_report_include_recent">Attach the last 20 messages</string>
+    <string name="v4_019p_report_include_recent_note">Helps the review team understand the context. Screenshots become optional.</string>
+    <string name="v4_019p_report_no_common_chat">You don\'t have a chat with this person, so messages can\'t be attached. Please add at least one screenshot.</string>
+    <string name="v4_019p_report_context_forbidden">Messages from this chat can\'t be attached to the report.</string>
+    <string name="v4_019p_report_screenshots_optional">Optional when the last 20 messages are attached</string>
+</resources>

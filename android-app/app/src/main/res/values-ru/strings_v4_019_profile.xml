@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 019: profile pages, QR token, report context (Android T021 / T030 room-level / T033) -->
+<resources>
+    <string name="v4_019p_mute_title">Отключить уведомления</string>
+    <string name="v4_019p_mute_1h">Без звука на 1 час</string>
+    <string name="v4_019p_mute_8h">Без звука на 8 часов</string>
+    <string name="v4_019p_mute_1d">Без звука на 1 день</string>
+    <string name="v4_019p_mute_7d">Без звука на 7 дней</string>
+    <string name="v4_019p_mute_forever">Без звука навсегда</string>
+    <string name="v4_019p_muted_until">Без звука до %1$s</string>
+    <string name="v4_019p_toast_muted">Уведомления отключены</string>
+    <string name="v4_019p_toast_unmuted">Уведомления включены</string>
+    <string name="v4_019p_mute_failed">Не удалось обновить уведомления</string>
+    <string name="v4_019p_translate_title">Автоперевод</string>
+    <string name="v4_019p_translate_follow">Как в аккаунте</string>
+    <string name="v4_019p_translate_on">Вкл.</string>
+    <string name="v4_019p_translate_off">Выкл.</string>
+    <string name="v4_019p_translate_peer_lang">Язык собеседника</string>
+    <string name="v4_019p_lang_auto">Определять автоматически</string>
+    <string name="v4_019p_lang_zh">Китайский</string>
+    <string name="v4_019p_lang_en">Английский</string>
+    <string name="v4_019p_lang_es">Испанский</string>
+    <string name="v4_019p_translate_saved">Настройка перевода сохранена</string>
+    <string name="v4_019p_translate_failed">Не удалось сохранить настройку перевода</string>
+    <string name="v4_019p_tab_media">Медиа</string>
+    <string name="v4_019p_tab_files">Файлы</string>
+    <string name="v4_019p_tab_links">Ссылки</string>
+    <string name="v4_019p_tab_voice">Голосовые</string>
+    <string name="v4_019p_empty_media">Медиа пока нет</string>
+    <string name="v4_019p_empty_files">Файлов пока нет</string>
+    <string name="v4_019p_empty_links">Ссылок пока нет</string>
+    <string name="v4_019p_empty_voice">Голосовых сообщений пока нет</string>
+    <string name="v4_019p_local_only_note">Показано только содержимое, загруженное на это устройство</string>
+    <string name="v4_019p_load_more">Загрузить ещё</string>
+    <string name="v4_019p_voice_message">Голосовое сообщение</string>
+    <string name="v4_019p_open_failed">Не удалось открыть</string>
+    <string name="v4_019p_downloading">Загрузка…</string>
+    <string name="v4_019p_bio_label">О себе</string>
+    <string name="v4_019p_bio_placeholder">Расскажите немного о себе</string>
+    <string name="v4_019p_bio_remaining">Осталось символов: %1$d</string>
+    <string name="v4_019p_bio_too_long">Не более %1$d символов</string>
+    <string name="v4_019p_qr_reset">Сбросить QR-код</string>
+    <string name="v4_019p_qr_reset_title">Сбросить QR-код?</string>
+    <string name="v4_019p_qr_reset_text">Текущий QR-код и ссылка сразу перестанут работать. Чтобы добавить вас, понадобится новый код.</string>
+    <string name="v4_019p_qr_reset_confirm">Сбросить</string>
+    <string name="v4_019p_qr_reset_done">QR-код сброшен</string>
+    <string name="v4_019p_qr_reset_failed">Не удалось сбросить QR-код</string>
+    <string name="v4_019p_qr_expired">Этот QR-код больше не действителен</string>
+    <string name="v4_019p_qr_loading">Загрузка QR-кода…</string>
+    <string name="v4_019p_report_include_recent">Приложить последние 20 сообщений</string>
+    <string name="v4_019p_report_include_recent_note">Помогает модераторам понять контекст. Скриншоты становятся необязательными.</string>
+    <string name="v4_019p_report_no_common_chat">У вас нет чата с этим человеком, поэтому сообщения приложить нельзя. Добавьте хотя бы один скриншот.</string>
+    <string name="v4_019p_report_context_forbidden">Сообщения из этого чата нельзя приложить к жалобе.</string>
+    <string name="v4_019p_report_screenshots_optional">Необязательно, если приложены последние 20 сообщений</string>
+</resources>

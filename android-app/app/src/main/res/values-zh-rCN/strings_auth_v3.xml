@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">忘记密码</string>
+  <string name="auth_forgot_password_description">重新找回账号</string>
+  <string name="auth_reset_notice_title">请联系管理员协助找回</string>
+  <string name="auth_reset_notice_body">由所在组织的管理员核验身份后处理账号恢复。</string>
+  <string name="auth_reset_notice_warning">请勿向他人提供密码或登录验证码。此处不提供自助短信重置。</string>
+  <string name="auth_view_reset_help">查看协助说明</string>
+  <string name="auth_terms_prompt_title">请先阅读并同意</string>
+  <string name="auth_terms_prompt_body">请先阅读《用户协议》和《隐私政策》，并勾选同意后再继续。</string>
+  <string name="auth_terms_prompt_confirm">返回勾选</string>
+  <string name="auth_password_hint">密码长度至少 6 个字符。</string>
+  <string name="auth_password_login">密码登录</string>
+  <string name="qr_confirm_reject_caption">拒绝只停止这部手机上的确认；桌面请求仍会等待确认，直至过期。</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">Собеседник удалил вас</string>
+    <string name="v4_011m_peer_removed_text">История сохранена, но отправлять сообщения нельзя.</string>
+    <string name="v4_011m_peer_removed_delete_chat">Удалить чат</string>
+    <string name="v4_011m_view_pinned">Закреплённые сообщения</string>
+    <string name="v4_011m_no_pinned_messages">Нет закреплённых сообщений</string>
+    <string name="v4_011m_qr_save">Сохранить</string>
+    <string name="v4_011m_qr_share">Поделиться</string>
+    <string name="v4_011m_qr_reset_short">Сбросить</string>
+    <string name="v4_011m_qr_saved">Сохранено в галерею</string>
+    <string name="v4_011m_qr_save_failed">Не удалось сохранить изображение. Повторите попытку.</string>
+    <string name="v4_011m_qr_storage_denied">Чтобы сохранить изображение, нужен доступ к хранилищу</string>
+    <string name="v4_011m_qr_share_title">Поделиться моим QR-кодом</string>
+    <string name="v4_011m_qr_share_failed">Не удалось поделиться изображением</string>
+    <string name="v4_011m_qr_reset_foot">После сброса старый QR-код сразу перестаёт работать, и по нему вас больше нельзя добавить.</string>
+    <string name="v4_translate_unavailable_retry">Перевод временно недоступен. Повторите попытку позже.</string>
+</resources>

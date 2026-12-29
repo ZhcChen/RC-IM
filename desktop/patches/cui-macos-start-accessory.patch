@@ -1,0 +1,19 @@
+--- a/src/platform/cui_app_cocoa.m
++++ b/src/platform/cui_app_cocoa.m
+@@ -336,11 +336,15 @@
+ 
+ /* Placements count y down from the top of the main screen, AppKit up from its bottom. */
+ static CGFloat cui__mac_main_top(void) { return NSScreen.screens.count ? NSScreen.screens[0].frame.size.height : 0; }
++
++/* chatly: set before cui_app_create to start as an accessory app (no Dock icon, no Cmd-Tab, no activation) */
++bool cui_mac_start_accessory = false;
+ 
+ bool cui__plat_init(cui_app *app) {
+     @autoreleasepool {
+         [NSApplication sharedApplication];
+-        [NSApp setActivationPolicy:NSApplicationActivationPolicyRegular];
++        [NSApp setActivationPolicy:cui_mac_start_accessory ? NSApplicationActivationPolicyAccessory
++                                                           : NSApplicationActivationPolicyRegular];
+         if (![NSApp mainMenu]) cui__mac_menu();
+         [NSApp finishLaunching];
+         CUIPlat *p = [[CUIPlat alloc] init];

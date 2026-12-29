@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">对方已删除你</string>
+    <string name="v4_011m_peer_removed_text">历史消息仍保留，无法继续发送</string>
+    <string name="v4_011m_peer_removed_delete_chat">删除聊天</string>
+    <string name="v4_011m_view_pinned">查看置顶消息</string>
+    <string name="v4_011m_no_pinned_messages">暂无置顶消息</string>
+    <string name="v4_011m_qr_save">保存图片</string>
+    <string name="v4_011m_qr_share">分享</string>
+    <string name="v4_011m_qr_reset_short">重置</string>
+    <string name="v4_011m_qr_saved">已保存到相册</string>
+    <string name="v4_011m_qr_save_failed">保存失败，请重试</string>
+    <string name="v4_011m_qr_storage_denied">需要存储权限才能保存图片</string>
+    <string name="v4_011m_qr_share_title">分享我的二维码</string>
+    <string name="v4_011m_qr_share_failed">无法分享图片</string>
+    <string name="v4_011m_qr_reset_foot">重置后旧二维码立即失效，已分享出去的二维码将无法再添加你为好友。</string>
+    <string name="v4_translate_unavailable_retry">翻译服务暂时不可用，请稍后重试</string>
+</resources>

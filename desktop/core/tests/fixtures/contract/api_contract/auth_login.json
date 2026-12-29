@@ -1,0 +1,15 @@
+{
+  "device_id": "00000000-0000-4000-8000-000000000001",
+  "refresh_token": "<redacted-token>",
+  "token": "<redacted-token>",
+  "user": {
+    "avatar_object_key": null,
+    "avatar_url": null,
+    "email": "<redacted-email>",
+    "id": "00000000-0000-4000-8000-000000000002",
+    "nickname": "Alice",
+    "signature": null,
+    "status": "active",
+    "username": "alice_user"
+  }
+}

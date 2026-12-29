@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="scan_error_invalid_qr">यह Chatly का QR कोड नहीं है। उपयोगकर्ता या लॉगिन QR कोड स्कैन करें।</string>
+  <string name="scan_error_no_permission">आपको इस उपयोगकर्ता को देखने की अनुमति नहीं है।</string>
+  <string name="scan_error_user_not_found">यह उपयोगकर्ता मौजूद नहीं है या उपलब्ध नहीं है।</string>
+  <string name="scan_error_network">नेटवर्क त्रुटि। कनेक्शन जांचें और फिर कोशिश करें।</string>
+  <string name="scan_error_load_failed">उपयोगकर्ता की जानकारी लोड नहीं हो सकी। बाद में पुनः प्रयास करें।</string>
+  <string name="scan_user_failed_title">यह उपयोगकर्ता नहीं खुल सका</string>
+</resources>

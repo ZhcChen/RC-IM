@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">忘記密碼</string>
+  <string name="auth_forgot_password_description">重新找回帳號</string>
+  <string name="auth_reset_notice_title">請聯絡管理員協助找回</string>
+  <string name="auth_reset_notice_body">由所在組織的管理員核驗身份後處理帳號恢復。</string>
+  <string name="auth_reset_notice_warning">請勿向他人提供密碼或登入驗證碼。此處不提供自助簡訊重置。</string>
+  <string name="auth_view_reset_help">檢視協助說明</string>
+  <string name="auth_terms_prompt_title">請先閱讀並同意</string>
+  <string name="auth_terms_prompt_body">請先閱讀《使用者協議》和《隱私政策》，並勾選同意後再繼續。</string>
+  <string name="auth_terms_prompt_confirm">返回勾選</string>
+  <string name="auth_password_hint">密碼長度至少 6 個字元。</string>
+  <string name="auth_password_login">密碼登入</string>
+  <string name="qr_confirm_reject_caption">拒絕只停止這部手機上的確認；桌面請求仍會等待確認，直至過期。</string>
+</resources>

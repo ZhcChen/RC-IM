@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">連線檢測</string>
+    <string name="v4_t052_netdiag_probe_hint">向伺服器傳送一次健康檢查，判斷目前網路能否連到伺服器。</string>
+    <string name="v4_t052_netdiag_probe_action">檢測伺服器連線</string>
+    <string name="v4_t052_netdiag_probe_running">正在檢測…</string>
+    <string name="v4_t052_netdiag_probe_ok">伺服器可連線 · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">伺服器回應 HTTP %1$d · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">無法連線伺服器：%1$s</string>
+    <string name="v4_t052_attach_image_as_file">以檔案形式傳送圖片</string>
+    <string name="v4_t052_media_copy_image">複製圖片</string>
+    <string name="v4_t052_media_image_copied">已複製圖片</string>
+    <string name="v4_t052_media_delete_title">刪除這則訊息？</string>
+    <string name="v4_t052_media_delete_text">將從你的所有裝置刪除，聊天中的其他人不受影響。</string>
+    <string name="v4_t052_chat_empty_greet_text">傳送一則訊息，或點按上方的問候表情開始聊天。</string>
+    <string name="v4_t052_banner_notify_title">通知已關閉</string>
+    <string name="v4_t052_banner_notify_text">開啟通知，及時收到新訊息。</string>
+    <string name="v4_t052_banner_close">關閉</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="other">%1$d 位成員</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="other">檢視全部 %1$d 位成員</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="other">已刪除 %1$d 條訊息</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="other">已收回 %1$d 則訊息</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="other">刪除 %1$d 則訊息？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="other">收回 %1$d 則訊息？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="other">刪除 %1$d 個聊天？</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="other">已轉寄給 %1$d 個聊天</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="other">%1$d 位聯絡人</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="other">%1$d 條置頂訊息</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="other">%1$d 個會話</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="other">有 %1$d 條訊息刪除失敗</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="other">有 %1$d 則訊息無法收回</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="other">已收藏 %1$d 則訊息</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="other">有 %1$d 則訊息收藏失敗</item>
+    </plurals>
+</resources>

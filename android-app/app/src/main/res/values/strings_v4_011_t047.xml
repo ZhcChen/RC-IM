@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T047（Android）：全局搜索分段（聊天 / 联系人与群成员 / @用户名 / 消息）。键名前缀 v4_011m_search_。 -->
+<resources>
+    <string name="v4_011m_search_placeholder">Search chats, contacts and messages</string>
+    <string name="v4_011m_search_seg_chats">Chats</string>
+    <string name="v4_011m_search_seg_contacts">Contacts</string>
+    <string name="v4_011m_search_seg_messages">Messages</string>
+    <string name="v4_011m_search_section_people">Contacts and group members</string>
+    <string name="v4_011m_search_section_usernames">\@Username</string>
+    <string name="v4_011m_search_idle_title">Search chats, contacts and messages</string>
+    <string name="v4_011m_search_idle_text">Search by nickname, remark, @username or message text.</string>
+    <string name="v4_011m_search_none_title">No results</string>
+    <string name="v4_011m_search_none_text">Nothing matches “%1$s”. Try another keyword.</string>
+    <string name="v4_011m_search_empty_chats">No matching chats</string>
+    <string name="v4_011m_search_empty_contacts">No matching contacts</string>
+    <string name="v4_011m_search_empty_messages">No matching messages</string>
+    <string name="v4_011m_search_empty_text">Try another category or a different keyword.</string>
+    <string name="v4_011m_search_member_of">Group member · %1$s</string>
+</resources>

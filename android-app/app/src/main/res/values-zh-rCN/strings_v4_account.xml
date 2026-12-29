@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v4 账号与安全等设置子页（011 T030）新增文案，键名前缀 v4_acct_；译文沿用 iOS L10nV4.strings 同义键。 -->
+<resources>
+    <string name="v4_acct_devices_hero">你的账号已在以下设备登录。发现陌生设备请立即下线并修改密码。</string>
+    <string name="v4_acct_devices_current_section">当前设备</string>
+    <string name="v4_acct_devices_others_title">其他设备</string>
+    <string name="v4_acct_devices_others_section">其他设备 · %1$d</string>
+    <string name="v4_acct_devices_no_others">没有其他设备登录你的账号</string>
+    <string name="v4_acct_devices_others_footer">下线后该设备的登录会话立即失效。</string>
+    <string name="v4_acct_history_failed_note">最近有 %1$d 次失败的登录尝试。如果不是你本人操作，建议立即修改密码。</string>
+    <string name="v4_acct_e2ee_pending_section">待批准 · %1$d</string>
+    <string name="v4_acct_e2ee_approved_section">已批准设备</string>
+    <string name="v4_acct_e2ee_load_failed">加载加密设备失败</string>
+    <string name="v4_acct_about_title">关于 %1$s</string>
+    <string name="v4_acct_password_show">显示密码</string>
+    <string name="v4_acct_password_hide">隐藏密码</string>
+</resources>

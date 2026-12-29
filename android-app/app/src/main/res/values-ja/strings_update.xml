@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="update_banner_downloading">アップデートをダウンロード中 %1$d%%</string>
+  <string name="update_banner_ready">バージョン %1$s をインストールできます</string>
+  <string name="update_banner_failed">アップデートに失敗しました</string>
+  <string name="update_action_install">今すぐインストール</string>
+  <string name="update_action_update">アップデート</string>
+  <string name="update_action_later">あとで</string>
+  <string name="update_action_retry">再試行</string>
+  <string name="update_installing">インストール中…</string>
+  <string name="update_awaiting_permission">システム設定でこのアプリにアプリのインストールを許可してから、ここに戻って続行してください。</string>
+  <string name="update_forced_title">アップデートが必要です</string>
+  <string name="update_forced_body">このバージョンはサポートされていません。引き続き使うにはアップデートしてください。</string>
+  <string name="update_auto_download">アップデートを自動でダウンロード</string>
+  <string name="update_auto_download_desc">新しいバージョンが見つかり次第ダウンロードします</string>
+  <string name="update_release_notes">新機能</string>
+  <string name="update_downloaded_verified">ダウンロード済み・検証済み</string>
+  <string name="update_failure_network">ネットワークエラーです。接続を確認して再試行してください。</string>
+  <string name="update_failure_no_package">アップデートパッケージが見つかりません。再試行してください。</string>
+  <string name="update_failure_missing_checksum">このバージョンには整合性チェックサムがありません。管理者に連絡してください。</string>
+  <string name="update_failure_size_mismatch">ダウンロードしたファイルのサイズが一致しません。再試行してください。</string>
+  <string name="update_failure_checksum_mismatch">ダウンロードしたファイルが整合性チェックに失敗したため削除しました。再試行してください。</string>
+  <string name="update_failure_storage">アップデートを保存できません。空き容量を確認してください。</string>
+  <string name="update_failure_install_permission">Chatly からのアプリのインストールは許可されていません。システム設定で有効にして再試行してください。</string>
+  <string name="update_failure_install_failed">システムのインストーラーを開けませんでした。再試行してください。</string>
+  <string name="update_action_open_store">Google Play でアップデート</string>
+  <string name="update_failure_store_unavailable">この端末では Google Play を開けません。Google Play を開いて Chatly を手動でアップデートしてください。</string>
+  <string name="update_distribution_google_play">Google Play 版</string>
+</resources>

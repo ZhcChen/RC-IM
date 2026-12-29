@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T052：Android 低优先级缺漏（网络诊断探测、附件、媒体查看器、列表横幅、复数）。 -->
+<resources>
+    <string name="v4_t052_netdiag_probe_section">कनेक्शन जाँच</string>
+    <string name="v4_t052_netdiag_probe_hint">सर्वर को एक जाँच अनुरोध भेजता है ताकि पता चले कि इस नेटवर्क से सर्वर तक पहुँचा जा सकता है या नहीं।</string>
+    <string name="v4_t052_netdiag_probe_action">सर्वर कनेक्शन जाँचें</string>
+    <string name="v4_t052_netdiag_probe_running">जाँच हो रही है…</string>
+    <string name="v4_t052_netdiag_probe_ok">सर्वर उपलब्ध है · %1$d ms</string>
+    <string name="v4_t052_netdiag_probe_http">सर्वर ने HTTP %1$d लौटाया · %2$d ms</string>
+    <string name="v4_t052_netdiag_probe_failed">सर्वर से कनेक्ट नहीं हो सका: %1$s</string>
+    <string name="v4_t052_attach_image_as_file">छवि को फ़ाइल के रूप में भेजें</string>
+    <string name="v4_t052_media_copy_image">छवि कॉपी करें</string>
+    <string name="v4_t052_media_image_copied">छवि कॉपी हो गई</string>
+    <string name="v4_t052_media_delete_title">यह संदेश हटाएँ?</string>
+    <string name="v4_t052_media_delete_text">यह आपके सभी डिवाइस से हट जाएगा। चैट के अन्य लोगों पर इसका असर नहीं होगा।</string>
+    <string name="v4_t052_chat_empty_greet_text">संदेश भेजें, या बातचीत शुरू करने के लिए ऊपर दिए अभिवादन पर टैप करें।</string>
+    <string name="v4_t052_banner_notify_title">सूचनाएँ बंद हैं</string>
+    <string name="v4_t052_banner_notify_text">नए संदेश समय पर पाने के लिए इन्हें चालू करें।</string>
+    <string name="v4_t052_banner_close">बंद करें</string>
+    <plurals name="v4_t052_pl_members">
+        <item quantity="one">%1$d सदस्य</item>
+        <item quantity="other">%1$d सदस्य</item>
+    </plurals>
+    <plurals name="v4_t052_pl_view_all_members">
+        <item quantity="one">%1$d सदस्य देखें</item>
+        <item quantity="other">सभी %1$d सदस्य देखें</item>
+    </plurals>
+    <plurals name="v4_t052_pl_deleted_count">
+        <item quantity="one">%1$d संदेश हटाया गया</item>
+        <item quantity="other">%1$d संदेश हटाए गए</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recalled_count">
+        <item quantity="one">%1$d संदेश वापस लिया गया</item>
+        <item quantity="other">%1$d संदेश वापस लिए गए</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_messages_title">
+        <item quantity="one">%1$d संदेश हटाएँ?</item>
+        <item quantity="other">%1$d संदेश हटाएँ?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_messages_title">
+        <item quantity="one">%1$d संदेश वापस लें?</item>
+        <item quantity="other">%1$d संदेश वापस लें?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_chats_title">
+        <item quantity="one">%1$d चैट हटाएँ?</item>
+        <item quantity="other">%1$d चैट हटाएँ?</item>
+    </plurals>
+    <plurals name="v4_t052_pl_forward_done">
+        <item quantity="one">%1$d चैट को भेजा गया</item>
+        <item quantity="other">%1$d चैट को भेजा गया</item>
+    </plurals>
+    <plurals name="v4_t052_pl_contacts">
+        <item quantity="one">%1$d संपर्क</item>
+        <item quantity="other">%1$d संपर्क</item>
+    </plurals>
+    <plurals name="v4_t052_pl_pinned_messages">
+        <item quantity="one">%1$d पिन किया संदेश</item>
+        <item quantity="other">%1$d पिन किए संदेश</item>
+    </plurals>
+    <plurals name="v4_t052_pl_chats">
+        <item quantity="one">%1$d चैट</item>
+        <item quantity="other">%1$d चैट</item>
+    </plurals>
+    <plurals name="v4_t052_pl_delete_partial">
+        <item quantity="one">%1$d संदेश हटाया नहीं जा सका</item>
+        <item quantity="other">%1$d संदेश हटाए नहीं जा सके</item>
+    </plurals>
+    <plurals name="v4_t052_pl_recall_partial">
+        <item quantity="one">%1$d संदेश वापस नहीं लिया जा सका</item>
+        <item quantity="other">%1$d संदेश वापस नहीं लिए जा सके</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorited_count">
+        <item quantity="one">%1$d संदेश पसंदीदा में जोड़ा गया</item>
+        <item quantity="other">%1$d संदेश पसंदीदा में जोड़े गए</item>
+    </plurals>
+    <plurals name="v4_t052_pl_favorite_partial">
+        <item quantity="one">%1$d संदेश पसंदीदा में नहीं जोड़ा जा सका</item>
+        <item quantity="other">%1$d संदेश पसंदीदा में नहीं जोड़े जा सके</item>
+    </plurals>
+</resources>

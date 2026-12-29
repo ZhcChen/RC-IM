@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">ログインの有効期限切れ</string>
+    <string name="auth_session_expired_body">もう一度ログインしてください。</string>
+    <string name="auth_session_revoked_title">ログインが無効になりました</string>
+    <string name="auth_session_revoked_body">アカウントが別の端末でログインしたか、この端末が削除された可能性があります。もう一度ログインしてください。</string>
+    <string name="auth_account_banned_title">アカウントは停止されています</string>
+    <string name="auth_account_banned_session_body">ログアウトしました。ご不明な点は管理者にお問い合わせください。</string>
+    <string name="auth_account_banned_login_body">ログインできません。ご不明な点は管理者にお問い合わせください。</string>
+    <string name="auth_account_deleted_title">アカウントは削除されました</string>
+    <string name="auth_account_deleted_session_body">このアカウントは存在しないか、削除されています。ログアウトしました。</string>
+    <string name="auth_notice_format">%1$s：%2$s</string>
+    <string name="auth_account_deleted_login_title">このアカウントは存在しないか、削除されています</string>
+    <string name="auth_account_deleted_login_body">アカウントが正しいか確認するか、別のアカウントでログインしてください。</string>
+    <string name="v4_chat_group_removed_composer">このグループのメンバーではなくなったため、メッセージを送信できません</string>
+    <string name="v4_chat_group_global_mute_composer">全員発言停止中です。グループオーナーと管理者のみ発言できます</string>
+</resources>

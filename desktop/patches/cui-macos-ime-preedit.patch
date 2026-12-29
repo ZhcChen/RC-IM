@@ -1,0 +1,27 @@
+--- a/src/platform/cui_app_cocoa.m
++++ b/src/platform/cui_app_cocoa.m
+@@ -197,15 +197,22 @@
+     NSString *s = [string isKindOfClass:[NSAttributedString class]] ? [(NSAttributedString *)string string] : (NSString *)string;
+     const char *utf8 = s.UTF8String;
+     self.markedLength = 0;
++    cui_input_preedit(self.app->ui, "", 0);   /* chatly: the composition ends with the commit */
+     if (utf8) cui_input_text(self.app->ui, utf8);
+ }
+ - (void)doCommandBySelector:(SEL)sel { (void)sel; }
+ - (void)setMarkedText:(id)s selectedRange:(NSRange)a replacementRange:(NSRange)b {
+-    (void)a; (void)b;
++    (void)b;
+     NSString *str = [s isKindOfClass:[NSAttributedString class]] ? [(NSAttributedString *)s string] : (NSString *)s;
+     self.markedLength = str.length;
++    /* chatly: hand the composing text to the UI so an app-drawn editor can show it inline;
++     * the caret is the selected range's location, converted from UTF-16 units to UTF-8 bytes */
++    NSUInteger at = a.location == NSNotFound ? str.length : MIN(a.location, str.length);
++    const char *pre = str.UTF8String;
++    const char *head = [str substringToIndex:at].UTF8String;
++    cui_input_preedit(self.app->ui, pre ? pre : "", head ? (int)strlen(head) : 0);
+ }
+-- (void)unmarkText { self.markedLength = 0; }
++- (void)unmarkText { self.markedLength = 0; cui_input_preedit(self.app->ui, "", 0); }
+ - (NSRange)selectedRange { return NSMakeRange(NSNotFound, 0); }
+ - (NSRange)markedRange { return self.markedLength ? NSMakeRange(0, self.markedLength) : NSMakeRange(NSNotFound, 0); }
+ - (BOOL)hasMarkedText { return self.markedLength > 0; }

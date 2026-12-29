@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T049（Android）：对方删除你提示与删除聊天、群资料查看置顶 / 清空、我的二维码保存与分享。键名前缀 v4_011m_。 -->
+<resources>
+    <string name="v4_011m_peer_removed_title">Ce contact vous a retiré</string>
+    <string name="v4_011m_peer_removed_text">L’historique est conservé, mais vous ne pouvez plus envoyer de messages.</string>
+    <string name="v4_011m_peer_removed_delete_chat">Supprimer la discussion</string>
+    <string name="v4_011m_view_pinned">Voir les messages épinglés</string>
+    <string name="v4_011m_no_pinned_messages">Aucun message épinglé</string>
+    <string name="v4_011m_qr_save">Enregistrer</string>
+    <string name="v4_011m_qr_share">Partager</string>
+    <string name="v4_011m_qr_reset_short">Réinitialiser</string>
+    <string name="v4_011m_qr_saved">Enregistrée dans la galerie</string>
+    <string name="v4_011m_qr_save_failed">Impossible d’enregistrer l’image. Réessayez.</string>
+    <string name="v4_011m_qr_storage_denied">L’autorisation de stockage est nécessaire pour enregistrer l’image</string>
+    <string name="v4_011m_qr_share_title">Partager mon code QR</string>
+    <string name="v4_011m_qr_share_failed">Impossible de partager l’image</string>
+    <string name="v4_011m_qr_reset_foot">Après réinitialisation, l’ancien code QR cesse immédiatement de fonctionner et ne permet plus de vous ajouter.</string>
+    <string name="v4_translate_unavailable_retry">La traduction est temporairement indisponible. Réessayez plus tard.</string>
+</resources>

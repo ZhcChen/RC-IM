@@ -1,0 +1,18 @@
+--- a/src/cui_text.c	2026-12-10 21:13:08
++++ b/src/cui_text.c	2026-12-10 21:13:08
+@@ -156,6 +156,15 @@
+     int gH = stbtt_FindGlyphIndex(&fd->info, 'H');
+     if (gH && stbtt_GetGlyphBox(&fd->info, gH, &x0, &y0, &x1, &y1)) fd->cap_height = y1 / em;
+     else fd->cap_height = fd->ascent * 0.72f;
++#ifdef _WIN32
++    /* chatly: Windows 系统字体（Segoe UI、微软雅黑）的 OS/2 typo 上沿偏小（Segoe 0.728 / -0.210），
++     * 行盒按 (上沿 + 下沿) / 2 居中后，拉丁大写字母的中线落在行盒中线以上约 0.09em，文字比同行图标偏高。
++     * 把整段度量带下移到“大写字母中线 = 行盒中线”（cap/2 = (asc + desc)/2），行高 asc - desc 不变。 */
++    {
++        float shift = (fd->cap_height - fd->ascent - fd->descent) * 0.5f;
++        if (shift > 0.0f && shift < 0.2f) { fd->ascent += shift; fd->descent += shift; }
++    }
++#endif
+     fd->tab_adv = 0;
+     for (int c = 0; c < 128; c++) {
+         int gi = stbtt_FindGlyphIndex(&fd->info, c);

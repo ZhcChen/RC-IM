@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="media_open_external">用其他應用開啟</string>
+  <string name="video_pause">暫停影片</string>
+  <string name="video_mute">靜音</string>
+  <string name="video_unmute">取消靜音</string>
+  <string name="video_seek">播放進度</string>
+  <string name="poll_kind_single">群投票 · 單選</string>
+  <string name="poll_kind_multiple">群投票 · 多選</string>
+  <string name="poll_kind_closed">群投票 · 已結束</string>
+  <string name="poll_hint_single">請選擇一項</string>
+  <string name="poll_hint_multiple">可選擇多項</string>
+  <string name="poll_total_votes">共 %1$d 票</string>
+  <string name="poll_my_choice">你的選擇：%1$s</string>
+  <string name="poll_closed_note">本次投票已結束，無法更改選擇。</string>
+  <string name="poll_close_confirm_title">結束這項投票？</string>
+  <string name="poll_close_confirm_body">結束後群成員不能再提交或更改選擇。</string>
+  <string name="poll_error_title">暫時無法讀取投票</string>
+  <string name="poll_error_body">網路連線失敗，請稍後重試。</string>
+  <string name="poll_create_note">選項 2–12 個，問題最多 500 字。僅在支援儲存訊息的普通群組中可用。</string>
+  <string name="poll_uncertain_title">投票建立結果待確認</string>
+  <string name="poll_uncertain_note">此狀態不提供重複建立按鈕。</string>
+  <string name="poll_back_to_chat">返回群組核對</string>
+  <string name="poll_unavailable_short">目前會話暫不支援投票</string>
+  <string name="sticker_count">%1$d 個表情</string>
+  <string name="sticker_added_count">已新增 · %1$d 個表情</string>
+  <string name="voice_transcript_note">識別結果僅供參考，請以原始語音為準。</string>
+</resources>

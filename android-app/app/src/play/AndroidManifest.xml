@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Google Play 渠道包（-Predcode.distribution=play）专用的 manifest 叠加层，仅由 build.gradle.kts 的
+  androidComponents.onVariants 在 play 渠道时加入合并。Play 安装的应用不得自行下载安装 APK，
+  因此移除 main 清单里的 REQUEST_INSTALL_PACKAGES；其它权限保持不变。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission
+        android:name="android.permission.REQUEST_INSTALL_PACKAGES"
+        tools:node="remove" />
+</manifest>

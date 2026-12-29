@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "Wird verwendet, um Sprachnachrichten in Text umzuwandeln. Die Erkennung erfolgt offline nur auf diesem Gerät, es wird nichts hochgeladen.";
+"NSMicrophoneUsageDescription" = "Wird verwendet, um Sprachnachrichten aufzunehmen und zu senden.";
+"NSCameraUsageDescription" = "Wird verwendet, um QR-Codes zu scannen (Freunde hinzufügen, Gruppen beitreten und die Anmeldung bestätigen) und um in Chats Fotos oder Videos aufzunehmen.";
+"NSPhotoLibraryAddUsageDescription" = "Wird verwendet, um Bilder und Videos aus Chats in Ihrer Fotomediathek zu speichern.";
+"NSPhotoLibraryUsageDescription" = "Wird verwendet, um Bilder und Videos aus Ihrer Fotomediathek auszuwählen und an Kontakte zu senden.";

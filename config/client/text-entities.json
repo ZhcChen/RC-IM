@@ -1,0 +1,38 @@
+{
+  "description": "三端（Android、iOS、桌面）消息正文“可点击片段”识别的统一规则与测试样例。三端各自实现识别器（纯函数），并用本文件的 cases 写单测逐条比对；修改规则时三端一起改。识别只在本地进行，不把消息内容发给任何服务端。参考实现：text-entities.reference.py（运行它可校验 cases 自洽）。",
+  "version": 1,
+  "types": {
+    "url": "http/https 链接或 www. 开头的网址（www. 补 https://）。只放行 http/https。点击：应用内打开（Android Custom Tabs、iOS SFSafariViewController、桌面系统浏览器）；长按/右键菜单可复制链接。",
+    "email": "邮箱地址。点击弹出：复制、发送邮件（mailto:）。",
+    "phone": "手机号：以 + 开头的国际号码（去分隔后 8–15 位数字），或墨西哥本地号码（去分隔后 10 位，可带 52 / +52 前缀）。点击弹出：复制、拨打（tel:，不申请电话权限）。",
+    "card": "银行卡号：16–19 位数字，可用空格或短横线每 4 位分隔，且必须通过 Luhn 校验。点击弹出：复制。"
+  },
+  "rules": [
+    "匹配优先级：url > email > card > phone；区间不重叠，先命中的优先，URL 内部的数字不再参与其他匹配。",
+    "URL 结尾的 . , ; : ! ? 以及不成对的 ) ] 】 ） 不算在链接内；中文标点（，。！？、）处截断。",
+    "数字类（card、phone）前后不能紧挨 ASCII 字母、ASCII 数字、/ 或 @；紧挨中文等非 ASCII 字符可以（如“电话13800138000”）。",
+    "不带 + 的纯数字少于 10 位不识别为手机号；时间（12:30）、日期（2026-11-19）、金额（$1,000、2,290.00 MXN）不识别。",
+    "银行卡不过 Luhn 不识别；同时满足手机号格式的 16 位以上数字按银行卡处理。"
+  ],
+  "cases": [
+    { "text": "https://www.67mall.com/pages/activity/redEnvelope/index?code=FJy0Em", "expect": [["url", "https://www.67mall.com/pages/activity/redEnvelope/index?code=FJy0Em"]] },
+    { "text": "Entra a www.67mall.com.", "expect": [["url", "www.67mall.com"]] },
+    { "text": "Mira (https://example.com/a_(b)) y listo", "expect": [["url", "https://example.com/a_(b)"]] },
+    { "text": "链接：https://example.com/x，请查看。", "expect": [["url", "https://example.com/x"]] },
+    { "text": "ftp://example.com/file", "expect": [] },
+    { "text": "Escríbeme a soporte@67mall.com por favor", "expect": [["email", "soporte@67mall.com"]] },
+    { "text": "Mi número es 55 1234 5678", "expect": [["phone", "55 1234 5678"]] },
+    { "text": "Llama al +52 55 1234 5678", "expect": [["phone", "+52 55 1234 5678"]] },
+    { "text": "WhatsApp: 5512345678", "expect": [["phone", "5512345678"]] },
+    { "text": "注册4499431545", "expect": [["phone", "4499431545"]] },
+    { "text": "国际号码 +86 138 0013 8000", "expect": [["phone", "+86 138 0013 8000"]] },
+    { "text": "Tarjeta 4111 1111 1111 1111", "expect": [["card", "4111 1111 1111 1111"]] },
+    { "text": "CLABE no: 4111-1111-1111-1112", "expect": [] },
+    { "text": "Pedido #MX-20931 a las 12:30 del 2026-11-19 por $1,000", "expect": [] },
+    { "text": "2,290.00 MXN", "expect": [] },
+    { "text": "código 123456", "expect": [] },
+    { "text": "abc5512345678", "expect": [] },
+    { "text": "https://example.com/pago?ref=4111111111111111", "expect": [["url", "https://example.com/pago?ref=4111111111111111"]] },
+    { "text": "Web: https://a.com y correo b@c.mx, tel +52 1 55 1234 5678", "expect": [["url", "https://a.com"], ["email", "b@c.mx"], ["phone", "+52 1 55 1234 5678"]] }
+  ]
+}

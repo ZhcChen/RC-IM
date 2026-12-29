@@ -1,0 +1,87 @@
+/* Localizable - ru。来源：Android values-ru 同名词条，缺失项为人工翻译。 */
+"app_name" = "Chatly";
+"nav_chats" = "Чаты";
+"nav_contacts" = "Контакты";
+"nav_discover" = "Обзор";
+"nav_me" = "Я";
+"discover_placeholder_hint" = "Скоро появятся новые функции";
+"settings" = "Настройки";
+"language" = "Язык";
+"language_description" = "Выберите язык приложения";
+"language_follow_system" = "Как в системе";
+"cancel" = "Отмена";
+"confirm" = "OK";
+"retry" = "Повторить";
+"save" = "Сохранить";
+"delete" = "Удалить";
+"close" = "Закрыть";
+"loading" = "Загрузка";
+"network_unstable" = "Нестабильное сетевое подключение. Повторите попытку.";
+"network_request_timeout" = "Время ожидания истекло. Повторите попытку.";
+"error_generic" = "Что-то пошло не так. Повторите попытку.";
+"error_unauthorized" = "Сессия истекла. Войдите снова.";
+"error_forbidden" = "У вас нет прав для этого действия.";
+"error_rate_limited" = "Слишком много запросов. Повторите попытку позже.";
+"error_not_found" = "Запрошенный контент больше не существует.";
+"error_server" = "Сервис временно недоступен. Повторите попытку позже.";
+"error_e2ee" = "Шифрование пока недоступно. Повторите попытку позже.";
+"auth_account_invalid" = "Неверный формат аккаунта";
+"settings_account_required" = "Укажите аккаунт";
+"settings_code_required" = "Введите код подтверждения";
+"settings_nickname_updated" = "Псевдоним обновлён";
+"settings_password_reset_done" = "Пароль сброшен. Войдите с новым паролем.";
+"settings_default_user_name" = "Пользователь Chatly";
+"chat_default_private" = "Личный чат";
+"chat_default_group" = "Групповой чат";
+"chat_encrypted_message" = "Зашифрованное сообщение";
+"chat_encrypted_attachment" = "Зашифрованное вложение";
+"chat_decrypt_failed" = "Не удалось расшифровать сообщение";
+"push_hidden_preview" = "У вас новое сообщение";
+"push_encrypted_placeholder" = "Вы получили зашифрованное сообщение";
+"chat_upload_state_incomplete" = "Состояние загрузки вложений неполное. Выберите файлы заново.";
+"chat_thumbnail_invalid" = "Превью недействительно или слишком большое.";
+"chat_upload_room_ended" = "Чат, к которому относится загрузка, уже закрыт.";
+"chat_message_mode_changed" = "Режим сообщений изменился. Выберите вложения заново.";
+"chat_quote_unsupported_e2ee" = "Ответ с цитатой пока не поддерживается в зашифрованных чатах.";
+"common_back" = "Назад";
+"diag_report_title" = "Сетевая диагностика Chatly (iOS)";
+"diag_report_time" = "Время (UTC): %@";
+"diag_report_app_version" = "Версия приложения: %@";
+"diag_report_system" = "Система: %@ %@, модель: %@";
+"diag_report_timezone" = "Часовой пояс: %@";
+"diag_report_api" = "Адрес API: %@";
+"diag_report_ws_address" = "Адрес соединения реального времени: %@";
+"diag_report_ws_status" = "Состояние соединения реального времени: %@";
+"diag_report_disconnected" = "Не подключено";
+"diag_report_probe_ok" = "Доступен (HTTP %d, %dms)";
+"diag_report_probe_fail" = "Недоступен (%@, %dms)";
+"diag_report_probe_line" = "Проверка связи (GET %@): %@";
+"diag_report_recent" = "Последние запросы (от новых к старым, всего %d):";
+"diag_report_no_records" = "(записей нет)";
+"diag_report_failed" = "сбой";
+
+/* 018 T091：会话被动结束与封禁登录提示 */
+"auth_session_expired_title" = "Сессия истекла";
+"auth_session_expired_body" = "Войдите снова.";
+"auth_session_revoked_title" = "Сессия недействительна";
+"auth_session_revoked_body" = "Возможно, в ваш аккаунт вошли на другом устройстве или это устройство было удалено. Войдите снова.";
+"auth_account_banned_title" = "Аккаунт заблокирован";
+"auth_account_banned_session_body" = "Вы вышли из аккаунта. По вопросам обращайтесь к администратору.";
+"auth_account_banned_login_body" = "Войти невозможно. По вопросам обращайтесь к администратору.";
+"auth_account_deleted_title" = "Аккаунт удалён";
+"auth_account_deleted_session_body" = "Этот аккаунт не существует или был удалён. Вы вышли из аккаунта.";
+"auth_notice_format" = "%1$@. %2$@";
+
+/* 011 T043 启动错误页 */
+"startup_config_title" = "Недопустимая конфигурация";
+"startup_config_body" = "Конфигурация среды приложения недопустима. Установите последнюю версию и повторите попытку.";
+"startup_database_title" = "Не удалось открыть локальные данные";
+"startup_database_body" = "Chatly не удалось открыть локальную базу данных. Проверьте свободное место в хранилище и повторите попытку.";
+"startup_retry" = "Повторить";
+
+/* T051 服务端错误按业务码 / 分类本地化 */
+"error_conflict" = "Конфликт с текущим состоянием. Обновите и повторите попытку.";
+"error_invalid_request" = "Некоторые данные указаны неверно. Проверьте их и повторите попытку.";
+"error_account_deleted" = "Этот аккаунт не существует или был удалён.";
+"error_upgrade_required" = "Эта версия больше не поддерживается. Обновите приложение, чтобы продолжить.";
+"error_with_server_detail" = "%1$@ (%2$@)";

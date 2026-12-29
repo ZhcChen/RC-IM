@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RedCodeAndroidApp" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- API 24-25 不支持浅色导航栏图标，白底会导致图标不可见；浅色白底移至 values-v27/styles.xml。 -->
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+    </style>
+</resources>

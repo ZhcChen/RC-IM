@@ -1,0 +1,5 @@
+"NSSpeechRecognitionUsageDescription" = "ボイスメッセージを文字に変換するために使用します。音声認識はこのデバイス上でオフラインで行われ、アップロードされることはありません。";
+"NSMicrophoneUsageDescription" = "ボイスメッセージを録音して送信するために使用します。";
+"NSCameraUsageDescription" = "QR コードの読み取り（友だち追加、グループ参加、ログインの確認）と、チャットでの写真・動画の撮影に使用します。";
+"NSPhotoLibraryAddUsageDescription" = "チャット内の画像や動画を写真ライブラリに保存するために使用します。";
+"NSPhotoLibraryUsageDescription" = "写真ライブラリから画像や動画を選んで連絡先に送信するために使用します。";

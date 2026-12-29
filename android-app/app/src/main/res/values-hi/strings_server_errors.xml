@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T051：服务端错误按业务码 / 分类本地化（与 iOS 共享包 Localizable.strings 同文）。 -->
+<resources>
+    <string name="server_error_forbidden">आपके पास यह कार्रवाई करने की अनुमति नहीं है।</string>
+    <string name="server_error_not_found">अनुरोधित सामग्री अब मौजूद नहीं है।</string>
+    <string name="server_error_conflict">यह मौजूदा स्थिति से मेल नहीं खाता। रीफ़्रेश करके फिर कोशिश करें।</string>
+    <string name="server_error_invalid_request">कुछ जानकारी अमान्य है। जाँचकर फिर कोशिश करें।</string>
+    <string name="server_error_account_deleted">यह खाता मौजूद नहीं है या हटा दिया गया है।</string>
+    <string name="server_error_upgrade_required">यह संस्करण अब समर्थित नहीं है। जारी रखने के लिए ऐप अपडेट करें।</string>
+    <string name="server_error_with_detail">%1$s (%2$s)</string>
+</resources>

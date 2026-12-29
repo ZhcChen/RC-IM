@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">新消息（仅声音）</string>
+  <string name="v4_t050_channel_vibrate_only">新消息（仅振动）</string>
+  <string name="v4_t050_channel_silent">新消息（静音）</string>
+  <string name="v4_t050_notification_reply">回复</string>
+  <string name="v4_t050_notification_reply_hint">回复消息</string>
+  <string name="v4_t050_notification_reply_failed">回复未发出，请打开应用后重试。</string>
+  <string name="v4_t050_notification_me">我</string>
+  <string name="v4_t050_notification_summary">会话：%1$d</string>
+  <string name="v4_t050_chat_settings">聊天设置</string>
+  <string name="v4_t050_chat_section_messages">消息</string>
+  <string name="v4_t050_chat_enter_to_send">回车键发送消息</string>
+  <string name="v4_t050_chat_enter_to_send_hint">关闭时回车换行，点发送按钮发送；在聊天内单独改过的会话以会话设置为准。</string>
+  <string name="v4_t050_chat_section_media">表情与媒体</string>
+  <string name="v4_t050_chat_compress">发送图片时压缩</string>
+  <string name="v4_t050_chat_compress_hint">关闭后默认发送原图，耗费更多流量。</string>
+  <string name="v4_t050_chat_section_links">链接</string>
+  <string name="v4_t050_chat_links_footer">发送和接收的链接下方显示网页标题与缩略图。</string>
+  <string name="v4_t050_notif_sound_section">声音与振动</string>
+  <string name="v4_t050_notif_sound">声音</string>
+  <string name="v4_t050_notif_tone">提示音</string>
+  <string name="v4_t050_notif_tone_system">系统设置</string>
+  <string name="v4_t050_notif_vibrate">振动</string>
+  <string name="v4_t050_notif_in_app_section">应用内提醒</string>
+  <string name="v4_t050_notif_in_app_banner">应用内横幅提醒</string>
+  <string name="v4_t050_notif_in_app_sound">应用内提示音</string>
+  <string name="v4_t050_notif_in_app_footer">正在使用 Chatly 时，其他会话的新消息以顶部横幅提示，不会打断当前操作。</string>
+  <string name="v4_t050_notif_badge_section">未读角标</string>
+  <string name="v4_t050_notif_badge_muted">未读数包含已静音会话</string>
+  <string name="v4_t050_share_title">发送给…</string>
+  <string name="v4_t050_share_search">搜索会话</string>
+  <string name="v4_t050_share_empty">没有找到会话</string>
+  <string name="v4_t050_share_confirm_title">发送给“%1$s”？</string>
+  <string name="v4_t050_share_attachments">附件：%1$d 个</string>
+  <string name="v4_t050_share_send">发送</string>
+  <string name="v4_t050_share_send_failed">分享的文字未发出</string>
+</resources>

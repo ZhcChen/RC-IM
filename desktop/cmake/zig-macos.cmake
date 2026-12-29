@@ -1,0 +1,20 @@
+# 在 macOS 本机用 zig 编译 macOS（C 与 Objective-C）。架构由 CHATLY_ZIG_ARCH 指定：aarch64（默认）或 x86_64。
+# 用法：cmake -S desktop -B desktop/build -DCMAKE_TOOLCHAIN_FILE=desktop/cmake/zig-macos.cmake [-DCHATLY_ZIG_ARCH=x86_64]
+set(CMAKE_SYSTEM_NAME Darwin)
+if(NOT CHATLY_ZIG_ARCH)
+    set(CHATLY_ZIG_ARCH aarch64)
+endif()
+set(CHATLY_ZIG_ARCH "${CHATLY_ZIG_ARCH}" CACHE STRING "zig 目标架构：aarch64 | x86_64")
+if(CHATLY_ZIG_ARCH STREQUAL "x86_64")
+    set(CMAKE_SYSTEM_PROCESSOR x86_64)
+else()
+    set(CMAKE_SYSTEM_PROCESSOR arm64)
+endif()
+set(CMAKE_OSX_DEPLOYMENT_TARGET 13.0 CACHE STRING "")
+set(_zig "${CMAKE_CURRENT_LIST_DIR}/../tools/zig")
+set(CMAKE_C_COMPILER "${_zig}/${CHATLY_ZIG_ARCH}-macos-cc")
+set(CMAKE_OBJC_COMPILER "${_zig}/${CHATLY_ZIG_ARCH}-macos-cc")
+set(CMAKE_AR "${_zig}/zig-ar" CACHE FILEPATH "")
+set(CMAKE_RANLIB "${_zig}/zig-ranlib" CACHE FILEPATH "")
+# zig 自己定位 SDK；不要让 CMake 再加 -isysroot / -arch 之外的 Apple 专有参数
+set(CMAKE_OSX_ARCHITECTURES "" CACHE STRING "")

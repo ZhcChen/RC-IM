@@ -1,0 +1,170 @@
+{
+  "format": 1,
+  "about": "022 T031 成员可置顶场景夹具：两个本人是普通成员的群，g-abierto 群设置允许成员置顶，g-socios 不允许（cc_message_pin_allowed，同 iOS GroupPolicy）。",
+  "self": {
+    "id": "me",
+    "name": "Chen"
+  },
+  "open": "g-socios",
+  "clock": "15:00",
+  "auto_dates": true,
+  "today": "2026-11-20T15:00:00Z",
+  "op_delay": 0.2,
+  "fav_page": 2,
+  "send": {
+    "sent_after": 0.6,
+    "read_after": 1.2
+  },
+  "auto_reply": {
+    "delay": 999,
+    "replies": []
+  },
+  "chats": [
+    {
+      "chat": {
+        "room_id": "g-socios",
+        "room_type": "group",
+        "name": "Socios 2026",
+        "last_message": {
+          "id": "s2",
+          "content": "Nos vemos el lunes",
+          "message_type": "text",
+          "created_at": "2026-11-20T10:00:00Z",
+          "sender_id": "p-mario",
+          "sender_nickname": "Mario"
+        }
+      },
+      "ui": {
+        "av": 6,
+        "members": 3,
+        "role": "member",
+        "owner_id": "p-mario"
+      },
+      "members": [
+        {
+          "user_id": "p-mario",
+          "username": "mario",
+          "nickname": "Mario",
+          "role": "owner"
+        },
+        {
+          "user_id": "me",
+          "username": "chen",
+          "nickname": "Chen",
+          "role": "member"
+        },
+        {
+          "user_id": "p-rosa",
+          "username": "rosa",
+          "nickname": "Rosa",
+          "role": "member"
+        }
+      ],
+      "messages": [
+        {
+          "message": {
+            "id": "s1",
+            "room_id": "g-socios",
+            "sender_id": "me",
+            "content": "¿Confirmamos la reunión?",
+            "message_type": "text",
+            "status": "read",
+            "created_at": "2026-11-20T09:50:00Z"
+          }
+        },
+        {
+          "message": {
+            "id": "s2",
+            "room_id": "g-socios",
+            "sender_id": "p-mario",
+            "sender_nickname": "Mario",
+            "content": "Nos vemos el lunes",
+            "message_type": "text",
+            "created_at": "2026-11-20T10:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "chat": {
+        "room_id": "g-abierto",
+        "room_type": "group",
+        "name": "Vecinos 2026",
+        "last_message": {
+          "id": "v2",
+          "content": "Nos vemos el lunes",
+          "message_type": "text",
+          "created_at": "2026-11-20T10:00:00Z",
+          "sender_id": "p-mario",
+          "sender_nickname": "Mario"
+        }
+      },
+      "ui": {
+        "av": 6,
+        "members": 3,
+        "role": "member",
+        "owner_id": "p-mario"
+      },
+      "members": [
+        {
+          "user_id": "p-mario",
+          "username": "mario",
+          "nickname": "Mario",
+          "role": "owner"
+        },
+        {
+          "user_id": "me",
+          "username": "chen",
+          "nickname": "Chen",
+          "role": "member"
+        },
+        {
+          "user_id": "p-rosa",
+          "username": "rosa",
+          "nickname": "Rosa",
+          "role": "member"
+        }
+      ],
+      "messages": [
+        {
+          "message": {
+            "id": "v1",
+            "room_id": "g-abierto",
+            "sender_id": "me",
+            "content": "¿Confirmamos la reunión?",
+            "message_type": "text",
+            "status": "read",
+            "created_at": "2026-11-20T09:50:00Z"
+          }
+        },
+        {
+          "message": {
+            "id": "v2",
+            "room_id": "g-abierto",
+            "sender_id": "p-mario",
+            "sender_nickname": "Mario",
+            "content": "Nos vemos el lunes",
+            "message_type": "text",
+            "created_at": "2026-11-20T10:00:00Z"
+          }
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "rooms": [
+      {
+        "room_id": "g-socios",
+        "settings": {
+          "member_can_pin_messages": false
+        }
+      },
+      {
+        "room_id": "g-abierto",
+        "settings": {
+          "member_can_pin_messages": true
+        }
+      }
+    ]
+  }
+}

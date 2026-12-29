@@ -1,0 +1,721 @@
+{
+  "description": "同一 ServerPush 的 JSON 与 Protobuf 编码；客户端把 protobuf 还原的 JSON 应与 json 一致（null 与缺失视为相同）。protobuf2_base64 是 format=proto2 连接收到的编码（只有消息推送与 protobuf_base64 不同），还原结果同样应与 json 一致。由 api/src/websocket/protocol_fixtures.rs 生成。",
+  "events": [
+    {
+      "json": {
+        "content": "hola 你好",
+        "encrypted_content": null,
+        "encryption_metadata": null,
+        "forward_message": null,
+        "id": "01920000-0000-7000-8000-000000000001",
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "message_type": "text",
+        "parts": [
+          {
+            "attachment": null,
+            "extra": null,
+            "part_type": "text",
+            "position": 0,
+            "text": "hola 你好"
+          }
+        ],
+        "quoted_message": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "sender_avatar_url": "https://cdn.example/a.png",
+        "sender_id": "01920000-0000-7000-8000-000000000003",
+        "sender_nickname": "Alice",
+        "sender_username": "alice",
+        "timestamp": "2026-11-15T08:30:01.123456+00:00",
+        "type": "message"
+      },
+      "name": "message",
+      "protobuf2_base64": "2gF9ChABkgAAAABwAIAAAAAAAAABEhABkgAAAABwAIAAAAAAAAACGhABkgAAAABwAIAAAAAAAAADIgVhbGljZSoFQWxpY2UyGWh0dHBzOi8vY2RuLmV4YW1wbGUvYS5wbmc6C2hvbGEg5L2g5aW9QgR0ZXh0SICthr3HiZgDeAE=",
+      "protobuf_base64": "IosCCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDESJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyIiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDMqBWFsaWNlMgVBbGljZToZaHR0cHM6Ly9jZG4uZXhhbXBsZS9hLnBuZ0ILaG9sYSDkvaDlpb1KBHRleHRSIDIwMjYtMTEtMTVUMDg6MzA6MDEuMTIzNDU2KzAwOjAwahMSBHRleHQaC2hvbGEg5L2g5aW9",
+      "variant": "text"
+    },
+    {
+      "json": {
+        "content": "hola 你好 👋 \"q\"",
+        "encrypted_content": "AAEC+v8=",
+        "encryption_metadata": {
+          "alg": "x",
+          "v": 2
+        },
+        "forward_message": {
+          "message_id": "01920000-0000-7000-8000-000000000006",
+          "room_id": "01920000-0000-7000-8000-000000000007",
+          "sender_id": "01920000-0000-7000-8000-000000000008",
+          "sender_nickname": "Carol",
+          "sender_username": "carol"
+        },
+        "id": "01920000-0000-7000-8000-000000000001",
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "message_type": "mixed",
+        "parts": [
+          {
+            "attachment": null,
+            "extra": null,
+            "part_type": "text",
+            "position": 0,
+            "text": "hola 你好 👋 \"q\""
+          },
+          {
+            "attachment": {
+              "duration_ms": 1500,
+              "height": 1920,
+              "key": "rooms/a/b.jpg",
+              "mime": "image/jpeg",
+              "name": "b.jpg",
+              "size": 123456789012,
+              "thumbnail_key": "rooms/a/b_thumb.jpg",
+              "width": 1080
+            },
+            "extra": {
+              "n": 1,
+              "poll_id": "01920000-0000-7000-8000-00000000005a"
+            },
+            "part_type": "image",
+            "position": 1,
+            "text": null
+          }
+        ],
+        "quoted_message": {
+          "content": "quoted",
+          "created_at": "2026-11-15T08:30:00+00:00",
+          "id": "01920000-0000-7000-8000-000000000004",
+          "is_deleted": true,
+          "message_type": "text",
+          "parts": [
+            {
+              "attachment": null,
+              "extra": null,
+              "part_type": "text",
+              "position": 0,
+              "text": "quoted"
+            }
+          ],
+          "room_id": "01920000-0000-7000-8000-000000000002",
+          "sender_avatar_url": "https://cdn.example/b.png",
+          "sender_id": "01920000-0000-7000-8000-000000000005",
+          "sender_nickname": "Bob",
+          "sender_username": "bob"
+        },
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "sender_avatar_url": "https://cdn.example/a.png",
+        "sender_id": "01920000-0000-7000-8000-000000000003",
+        "sender_nickname": "Alice",
+        "sender_username": "alice",
+        "timestamp": "2026-11-15T08:30:01+00:00",
+        "type": "message"
+      },
+      "name": "message",
+      "protobuf2_base64": "2gGkBQoQAZIAAAAAcACAAAAAAAAAARIQAZIAAAAAcACAAAAAAAAAAhoQAZIAAAAAcACAAAAAAAAAAyIFYWxpY2UqBUFsaWNlMhlodHRwczovL2Nkbi5leGFtcGxlL2EucG5nOhRob2xhIOS9oOWlvSDwn5GLICJxIkIFbWl4ZWRIwOj+vMeJmANS0gEKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNBIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyGiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDUiA2JvYioDQm9iMhlodHRwczovL2Nkbi5leGFtcGxlL2IucG5nOgZxdW90ZWRCBHRleHRKGTIwMjYtMTEtMTVUMDg6MzA6MDArMDA6MDBQAVoOEgR0ZXh0GgZxdW90ZWRagAEKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNhIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA3GiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDgiBWNhcm9sKgVDYXJvbGIcEgR0ZXh0GhRob2xhIOS9oOWlvSDwn5GLICJxImKMAQgBEgVpbWFnZSJHCg1yb29tcy9hL2IuanBnEgViLmpwZxoKaW1hZ2UvanBlZyCUtOT0ywMouAgwgA843AtCE3Jvb21zL2EvYl90aHVtYi5qcGcqOHsibiI6MSwicG9sbF9pZCI6IjAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDA1YSJ9agUAAQL6/3IReyJhbGciOiJ4IiwidiI6Mn0=",
+      "protobuf_base64": "IpgGCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDESJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyIiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDMqBWFsaWNlMgVBbGljZToZaHR0cHM6Ly9jZG4uZXhhbXBsZS9hLnBuZ0IUaG9sYSDkvaDlpb0g8J+RiyAicSJKBW1peGVkUhkyMDI2LTExLTE1VDA4OjMwOjAxKzAwOjAwWtIBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDQSJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA1IgNib2IqA0JvYjIZaHR0cHM6Ly9jZG4uZXhhbXBsZS9iLnBuZzoGcXVvdGVkQgR0ZXh0ShkyMDI2LTExLTE1VDA4OjMwOjAwKzAwOjAwUAFaDhIEdGV4dBoGcXVvdGVkYoABCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDYSJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNxokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA4IgVjYXJvbCoFQ2Fyb2xqHBIEdGV4dBoUaG9sYSDkvaDlpb0g8J+RiyAicSJqjAEIARIFaW1hZ2UiRwoNcm9vbXMvYS9iLmpwZxIFYi5qcGcaCmltYWdlL2pwZWcglLTk9MsDKLgIMIAPONwLQhNyb29tcy9hL2JfdGh1bWIuanBnKjh7Im4iOjEsInBvbGxfaWQiOiIwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwNWEifXIFAAEC+v96EXsiYWxnIjoieCIsInYiOjJ9",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "content": "edited",
+        "deleted_at": "2026-11-15T08:30:02+00:00",
+        "edited_at": "2026-11-15T08:30:03+00:00",
+        "is_deleted": false,
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "recalled_by": "01920000-0000-7000-8000-000000000009",
+        "recalled_by_admin": true,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "message_update",
+        "update_type": "edited"
+      },
+      "name": "message_update",
+      "protobuf_base64": "MroBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMSIZMjAyNi0xMS0xNVQwODozMDowMiswMDowMCoGZWRpdGVkMhkyMDI2LTExLTE1VDA4OjMwOjAzKzAwOjAwOgZlZGl0ZWRAAUokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA5",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "is_pinned": true,
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "pinned_at": "2026-11-15T08:30:04+00:00",
+        "pinned_by": "01920000-0000-7000-8000-000000000003",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "pin_update"
+      },
+      "name": "pin_update",
+      "protobuf_base64": "Oo8BCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRgBIhkyMDI2LTExLTE1VDA4OjMwOjA0KzAwOjAwKiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDM=",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "avatar_url": "https://cdn.example/r.png",
+        "created_at": "2026-11-15T08:30:05+00:00",
+        "description": "desc",
+        "initiator_id": "01920000-0000-7000-8000-000000000003",
+        "owner_id": "01920000-0000-7000-8000-000000000003",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "room_name": "Room",
+        "room_type": "group",
+        "type": "room_created"
+      },
+      "name": "room_created",
+      "protobuf_base64": "WrsBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISBFJvb20aBWdyb3VwIiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDMqJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMzIEZGVzYzoZaHR0cHM6Ly9jZG4uZXhhbXBsZS9yLnBuZ0IZMjAyNi0xMS0xNVQwODozMDowNSswMDowMA==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "avatar_object_key": "avatars/r2.png",
+        "avatar_url": "https://cdn.example/r2.png",
+        "description": "desc2",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "room_name": "Room 2",
+        "room_type": "group",
+        "type": "room_updated"
+      },
+      "name": "room_updated",
+      "protobuf_base64": "emgKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhIGUm9vbSAyGgVncm91cCIaaHR0cHM6Ly9jZG4uZXhhbXBsZS9yMi5wbmcqDmF2YXRhcnMvcjIucG5nMgVkZXNjMg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "global_mute_enabled": true,
+        "global_mute_reason": "quiet",
+        "global_mute_set_by": "01920000-0000-7000-8000-000000000003",
+        "global_mute_until": "2026-11-16T00:00:00+00:00",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_settings_updated"
+      },
+      "name": "group_settings_updated",
+      "protobuf_base64": "ggFwCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDIQARoFcXVpZXQiGTIwMjYtMTEtMTZUMDA6MDA6MDArMDA6MDAqJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMw==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "change_type": "role_changed",
+        "member_id": "01920000-0000-7000-8000-000000000005",
+        "new_role": "admin",
+        "operator_id": "01920000-0000-7000-8000-000000000003",
+        "reason": "why",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_member_changed",
+        "until": "2026-11-16T00:00:00+00:00"
+      },
+      "name": "group_member_changed",
+      "protobuf_base64": "igGnAQokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyEiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDUaDHJvbGVfY2hhbmdlZCIFYWRtaW4qJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMzIDd2h5OhkyMDI2LTExLTE2VDAwOjAwOjAwKzAwOjAw",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "cleared_at": "2026-11-15T08:30:06+00:00",
+        "cleared_by": "01920000-0000-7000-8000-000000000003",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "room_history_cleared"
+      },
+      "name": "room_history_cleared",
+      "protobuf_base64": "mgFnCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMxoZMjAyNi0xMS0xNVQwODozMDowNiswMDowMA==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "avatar_object_key": "avatars/b.png",
+        "avatar_url": "https://cdn.example/b.png",
+        "nickname": "Bob",
+        "type": "friend_profile_updated",
+        "user_id": "01920000-0000-7000-8000-000000000005",
+        "username": "bob"
+      },
+      "name": "friend_profile_updated",
+      "protobuf_base64": "kgFaCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDUSA2JvYhoDQm9iIhlodHRwczovL2Nkbi5leGFtcGxlL2IucG5nKg1hdmF0YXJzL2IucG5n",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "login_code": "code-1",
+        "qr_id": "01920000-0000-7000-8000-00000000000a",
+        "status": "confirmed",
+        "type": "qr_status_changed"
+      },
+      "name": "qr_status_changed",
+      "protobuf_base64": "wgE5CiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMGESCWNvbmZpcm1lZBoGY29kZS0x",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "content": "announcement",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_announcement_updated",
+        "updated_at": "2026-11-15T08:30:07+00:00",
+        "updated_by": "01920000-0000-7000-8000-000000000003"
+      },
+      "name": "group_announcement_updated",
+      "protobuf_base64": "ugF1CiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISDGFubm91bmNlbWVudBokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAzIhkyMDI2LTExLTE1VDA4OjMwOjA3KzAwOjAw",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "content": "",
+        "encrypted_content": null,
+        "encryption_metadata": null,
+        "forward_message": null,
+        "id": "01920000-0000-7000-8000-000000000001",
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "message_type": "image",
+        "parts": [
+          {
+            "attachment": {
+              "duration_ms": null,
+              "height": null,
+              "key": null,
+              "mime": null,
+              "name": null,
+              "size": null,
+              "thumbnail_key": null,
+              "width": null
+            },
+            "extra": null,
+            "part_type": "image",
+            "position": 0,
+            "text": null
+          }
+        ],
+        "quoted_message": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "sender_avatar_url": null,
+        "sender_id": "01920000-0000-7000-8000-000000000003",
+        "sender_nickname": null,
+        "sender_username": null,
+        "timestamp": "2026-11-15T08:30:01+00:00",
+        "type": "message"
+      },
+      "name": "message",
+      "protobuf2_base64": "2gFRChABkgAAAABwAIAAAAAAAAABEhABkgAAAABwAIAAAAAAAAACGhABkgAAAABwAIAAAAAAAAADQgVpbWFnZUjA6P68x4mYA2IJEgVpbWFnZSIA",
+      "protobuf_base64": "IsUBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDESJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyIiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDNKBWltYWdlUhkyMDI2LTExLTE1VDA4OjMwOjAxKzAwOjAwagkSBWltYWdlIgA=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "content": null,
+        "deleted_at": null,
+        "edited_at": null,
+        "is_deleted": true,
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "recalled_by": null,
+        "recalled_by_admin": false,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "message_update",
+        "update_type": "deleted"
+      },
+      "name": "message_update",
+      "protobuf_base64": "MlcKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAxGAEqB2RlbGV0ZWQ=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "is_pinned": false,
+        "message_id": null,
+        "pinned_at": null,
+        "pinned_by": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "pin_update"
+      },
+      "name": "pin_update",
+      "protobuf_base64": "OiYKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMg==",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "avatar_url": null,
+        "created_at": null,
+        "description": null,
+        "initiator_id": "01920000-0000-7000-8000-000000000003",
+        "owner_id": "01920000-0000-7000-8000-000000000003",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "room_name": "Room",
+        "room_type": "group",
+        "type": "room_created"
+      },
+      "name": "room_created",
+      "protobuf_base64": "Wn8KJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhIEUm9vbRoFZ3JvdXAiJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMyokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAz",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "avatar_object_key": null,
+        "avatar_url": null,
+        "description": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "room_name": "Room 2",
+        "room_type": "group",
+        "type": "room_updated"
+      },
+      "name": "room_updated",
+      "protobuf_base64": "ejUKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhIGUm9vbSAyGgVncm91cA==",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "global_mute_enabled": false,
+        "global_mute_reason": null,
+        "global_mute_set_by": null,
+        "global_mute_until": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_settings_updated"
+      },
+      "name": "group_settings_updated",
+      "protobuf_base64": "ggEmCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDI=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "change_type": "left",
+        "member_id": "01920000-0000-7000-8000-000000000005",
+        "new_role": null,
+        "operator_id": null,
+        "reason": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_member_changed",
+        "until": null
+      },
+      "name": "group_member_changed",
+      "protobuf_base64": "igFSCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNRoEbGVmdA==",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "cleared_at": "2026-11-15T08:30:06+00:00",
+        "cleared_by": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "room_history_cleared"
+      },
+      "name": "room_history_cleared",
+      "protobuf_base64": "mgFBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDIaGTIwMjYtMTEtMTVUMDg6MzA6MDYrMDA6MDA=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "avatar_object_key": null,
+        "avatar_url": null,
+        "nickname": null,
+        "type": "friend_profile_updated",
+        "user_id": "01920000-0000-7000-8000-000000000005",
+        "username": null
+      },
+      "name": "friend_profile_updated",
+      "protobuf_base64": "kgEmCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDU=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "login_code": null,
+        "qr_id": "01920000-0000-7000-8000-00000000000a",
+        "status": "scanned",
+        "type": "qr_status_changed"
+      },
+      "name": "qr_status_changed",
+      "protobuf_base64": "wgEvCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMGESB3NjYW5uZWQ=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "content": null,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_announcement_updated",
+        "updated_at": "2026-11-15T08:30:07+00:00",
+        "updated_by": "01920000-0000-7000-8000-000000000003"
+      },
+      "name": "group_announcement_updated",
+      "protobuf_base64": "ugFnCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDIaJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMyIZMjAyNi0xMS0xNVQwODozMDowNyswMDowMA==",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "conn_id": "conn_x",
+        "type": "authed",
+        "user_id": "01920000-0000-7000-8000-000000000003"
+      },
+      "name": "authed",
+      "protobuf_base64": "Ci4KJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMxIGY29ubl94",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "joined"
+      },
+      "name": "joined",
+      "protobuf_base64": "EiYKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "left"
+      },
+      "name": "left",
+      "protobuf_base64": "GiYKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "read_at": "2026-11-15T08:30:08+00:00",
+        "reader_id": "01920000-0000-7000-8000-000000000005",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "message_read"
+      },
+      "name": "message_read",
+      "protobuf_base64": "Ko0BCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA1IhkyMDI2LTExLTE1VDA4OjMwOjA4KzAwOjAw",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "message": "错误 error",
+        "type": "error"
+      },
+      "name": "error",
+      "protobuf_base64": "Qg4KDOmUmeivryBlcnJvcg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "type": "pong"
+      },
+      "name": "pong",
+      "protobuf_base64": "SgA=",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "pending_count": 3,
+        "type": "friend_request_update"
+      },
+      "name": "friend_request_update",
+      "protobuf_base64": "UgIIAw==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "pending_count": 0,
+        "type": "friend_request_update"
+      },
+      "name": "friend_request_update",
+      "protobuf_base64": "UgA=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "reason": "spam",
+        "type": "user_banned",
+        "user_id": "01920000-0000-7000-8000-000000000003"
+      },
+      "name": "user_banned",
+      "protobuf_base64": "YiwKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMxIEc3BhbQ==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_dissolved"
+      },
+      "name": "group_dissolved",
+      "protobuf_base64": "aiYKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "new_owner_id": "01920000-0000-7000-8000-000000000005",
+        "old_owner_id": "01920000-0000-7000-8000-000000000003",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "group_owner_transferred"
+      },
+      "name": "group_owner_transferred",
+      "protobuf_base64": "cnIKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAzGiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDU=",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "type": "friendship_deleted",
+        "user_id": "01920000-0000-7000-8000-000000000005"
+      },
+      "name": "friendship_deleted",
+      "protobuf_base64": "ogEmCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDU=",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "poll_id": "01920000-0000-7000-8000-00000000005a",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "poll_update"
+      },
+      "name": "poll_update",
+      "protobuf_base64": "ygFMCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDA1YQ==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "action": "remove",
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "reaction_key": "👍",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "reaction_update",
+        "user_id": "01920000-0000-7000-8000-000000000005"
+      },
+      "name": "reaction_update",
+      "protobuf_base64": "qgGAAQokMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAyEiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDEaBPCfkY0iJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNSoGcmVtb3Zl",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "expires_in_ms": 5000,
+        "is_typing": true,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "typing_update",
+        "user_id": "01920000-0000-7000-8000-000000000005"
+      },
+      "name": "typing_update",
+      "protobuf_base64": "sgFRCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNRgBIIgn",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "expires_in_ms": 0,
+        "is_typing": false,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "typing_update",
+        "user_id": "01920000-0000-7000-8000-000000000005"
+      },
+      "name": "typing_update",
+      "protobuf_base64": "sgFMCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwNQ==",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "invitation_id": "01920000-0000-7000-8000-00000000000b",
+        "inviter_id": "01920000-0000-7000-8000-000000000003",
+        "inviter_name": "Alice",
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "room_name": "Room",
+        "type": "group_invitation"
+      },
+      "name": "group_invitation",
+      "protobuf_base64": "0gF/CiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMGISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMhoEUm9vbSIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDAzKgVBbGljZQ==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "content": null,
+        "deleted_at": "2026-11-15T08:30:02+00:00",
+        "deleted_by": "01920000-0000-7000-8000-000000000009",
+        "deleted_reason": 2,
+        "edited_at": null,
+        "is_deleted": true,
+        "message_id": "01920000-0000-7000-8000-000000000001",
+        "recalled_by": "01920000-0000-7000-8000-000000000009",
+        "recalled_by_admin": true,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "message_update",
+        "update_type": "deleted"
+      },
+      "name": "message_update",
+      "protobuf_base64": "MsIBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRgBIhkyMDI2LTExLTE1VDA4OjMwOjAyKzAwOjAwKgdkZWxldGVkQAFKJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwOVACWiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDk=",
+      "variant": "recall"
+    },
+    {
+      "json": {
+        "cleared_at": "2026-11-15T08:30:06+00:00",
+        "cleared_by": "01920000-0000-7000-8000-000000000003",
+        "deleted_reason": 4,
+        "for_both": true,
+        "retained": true,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "room_history_cleared"
+      },
+      "name": "room_history_cleared",
+      "protobuf_base64": "mgFtCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMxoZMjAyNi0xMS0xNVQwODozMDowNiswMDowMCAEKAEwAQ==",
+      "variant": "for_both"
+    },
+    {
+      "json": {
+        "message_ids": [
+          "01920000-0000-7000-8000-000000000001",
+          "01920000-0000-7000-8000-000000000004"
+        ],
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "messages_hidden"
+      },
+      "name": "messages_hidden",
+      "protobuf_base64": "wgJyCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISJDAxOTIwMDAwLTAwMDAtNzAwMC04MDAwLTAwMDAwMDAwMDAwMRIkMDE5MjAwMDAtMDAwMC03MDAwLTgwMDAtMDAwMDAwMDAwMDA0",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "message_ids": [],
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "messages_hidden"
+      },
+      "name": "messages_hidden",
+      "protobuf_base64": "wgImCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDI=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "deleted_at": "2026-11-15T08:30:06+00:00",
+        "for_both": true,
+        "left_group": false,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "chat_deleted"
+      },
+      "name": "chat_deleted",
+      "protobuf_base64": "ygJDCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISGTIwMjYtMTEtMTVUMDg6MzA6MDYrMDA6MDAYAQ==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "deleted_at": "2026-11-15T08:30:06+00:00",
+        "for_both": false,
+        "left_group": false,
+        "room_id": "01920000-0000-7000-8000-000000000002",
+        "type": "chat_deleted"
+      },
+      "name": "chat_deleted",
+      "protobuf_base64": "ygJBCiQwMTkyMDAwMC0wMDAwLTcwMDAtODAwMC0wMDAwMDAwMDAwMDISGTIwMjYtMTEtMTVUMDg6MzA6MDYrMDA6MDA=",
+      "variant": "minimal"
+    },
+    {
+      "json": {
+        "created_at": "2026-11-15T08:30:09+00:00",
+        "qr_content": "redcode-im://u/AbCdEfGhIjKlMnOpQrStUv",
+        "token": "AbCdEfGhIjKlMnOpQrStUv",
+        "type": "user_qr_token_update",
+        "url": "https://www.imchatly.com/u/AbCdEfGhIjKlMnOpQrStUv"
+      },
+      "name": "user_qr_token_update",
+      "protobuf_base64": "0gKNAQoWQWJDZEVmR2hJaktsTW5PcFFyU3RVdhIZMjAyNi0xMS0xNVQwODozMDowOSswMDowMBoxaHR0cHM6Ly93d3cuaW1jaGF0bHkuY29tL3UvQWJDZEVmR2hJaktsTW5PcFFyU3RVdiIlcmVkY29kZS1pbTovL3UvQWJDZEVmR2hJaktsTW5PcFFyU3RVdg==",
+      "variant": "full"
+    },
+    {
+      "json": {
+        "data": {
+          "entitlements": {
+            "chat.peer_history_view": true,
+            "msg.send_translation": "forced",
+            "msg.view_recalled": true
+          },
+          "next_change_at": null,
+          "plans": [
+            {
+              "code": "zh_customer",
+              "expires_at": null,
+              "name": "中文客户套餐",
+              "starts_at": "2026-11-15T08:30:00+00:00"
+            }
+          ],
+          "version": "0123456789abcdef"
+        },
+        "plan_code": "zh_customer",
+        "reason": "granted",
+        "type": "entitlements_update"
+      },
+      "name": "entitlements_update",
+      "protobuf_base64": "+gGsAgoHZ3JhbnRlZBILemhfY3VzdG9tZXIakwJ7ImVudGl0bGVtZW50cyI6eyJjaGF0LnBlZXJfaGlzdG9yeV92aWV3Ijp0cnVlLCJtc2cuc2VuZF90cmFuc2xhdGlvbiI6ImZvcmNlZCIsIm1zZy52aWV3X3JlY2FsbGVkIjp0cnVlfSwibmV4dF9jaGFuZ2VfYXQiOm51bGwsInBsYW5zIjpbeyJjb2RlIjoiemhfY3VzdG9tZXIiLCJleHBpcmVzX2F0IjpudWxsLCJuYW1lIjoi5Lit5paH5a6i5oi35aWX6aSQIiwic3RhcnRzX2F0IjoiMjAyNi0xMS0xNVQwODozMDowMCswMDowMCJ9XSwidmVyc2lvbiI6IjAxMjM0NTY3ODlhYmNkZWYifQ==",
+      "variant": "full"
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+ "format": 1,
+ "about": "024 @ 提及无头场景夹具：g-ventas（未读 6、@ 3、落点 m3；气泡 @名字：@luis 用户名、@Ana 昵称、受限成员 @Marta 只按昵称；@all）、g-soporte（静音、未读 4、@ 1，@ 标记保持强调色）、g-perdido（落点消息不存在：回落到第一条未读）。字段说明见 desktop/src/fake/fake_core.h。",
+ "self": {
+  "id": "me",
+  "name": "Chen",
+  "username": "chen"
+ },
+ "open": "u-eva",
+ "clock": "15:00",
+ "auto_dates": true,
+ "today": "2026-11-20T15:00:00Z",
+ "op_delay": 0.2,
+ "send": {
+  "sent_after": 0.6,
+  "read_after": 1.2
+ },
+ "auto_reply": {
+  "delay": 999,
+  "replies": []
+ },
+ "shared": {
+  "media_av": [
+   1,
+   2,
+   3
+  ],
+  "files": [],
+  "links": [],
+  "voices": []
+ },
+ "chats": [
+  {
+   "chat": {
+    "room_id": "g-ventas",
+    "room_type": "group",
+    "name": "Equipo Ventas",
+    "unread_count": 46,
+    "unread_mention_count": 3,
+    "last_message": {
+     "id": "m8",
+     "content": "@chen ¿listo para la entrega?",
+     "message_type": "text",
+     "created_at": "2026-11-20T14:22:00Z",
+     "sender_id": "p-luis",
+     "sender_nickname": "Luis"
+    },
+    "first_unread_mention_message_id": "m3",
+    "last_read_message_id": "m2",
+    "last_read_at": "2026-11-20T14:05:00Z"
+   },
+   "ui": {
+    "av": 5,
+    "members": 4,
+    "role": "admin",
+    "owner_id": "p-marta"
+   },
+   "members": [
+    {
+     "user_id": "me",
+     "username": "chen",
+     "nickname": "Chen",
+     "role": "member"
+    },
+    {
+     "user_id": "p-marta",
+     "nickname": "Marta",
+     "role": "owner"
+    },
+    {
+     "user_id": "p-luis",
+     "username": "luis",
+     "nickname": "Luis",
+     "role": "member"
+    },
+    {
+     "user_id": "p-ana",
+     "username": "ana",
+     "nickname": "Ana",
+     "role": "member"
+    }
+   ],
+   "messages": [
+    {
+     "message": {
+      "id": "m1",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Buenos días equipo",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:00:00Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "m2",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Buenas, ya llegué",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:02:00Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "m3",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "@chen revisa el pedido 4821 por favor",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:00Z",
+      "sender_nickname": "Luis",
+      "mentioned_user_ids": [
+       "me"
+      ]
+     }
+    },
+    {
+     "message": {
+      "id": "f0",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 0 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:10Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f1",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 1 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:11Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f2",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 2 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:12Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f3",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 3 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:13Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f4",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 4 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:14Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f5",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 5 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:15Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f6",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 6 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:16Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f7",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 7 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:17Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f8",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 8 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:18Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f9",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 9 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:19Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f10",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 10 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:20Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "f11",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Mensaje de relleno número 11 para ocupar espacio en la conversación",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:10:21Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "m4",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Yo me encargo de la factura",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:11:00Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "m5",
+      "room_id": "g-ventas",
+      "sender_id": "p-marta",
+      "content": "@luis y @Ana mañana 9:00 reunión de ventas",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:00Z",
+      "sender_nickname": "Marta",
+      "mentioned_user_ids": [
+       "p-luis",
+       "p-ana"
+      ]
+     }
+    },
+    {
+     "message": {
+      "id": "g0",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 0 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:10Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g1",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 1 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:11Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g2",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 2 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:12Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g3",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 3 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:13Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g4",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 4 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:14Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g5",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 5 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:15Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g6",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 6 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:16Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g7",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 7 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:17Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g8",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 8 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:18Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g9",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 9 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:19Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g10",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 10 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:20Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g11",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 11 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:21Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g12",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 12 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:22Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "g13",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "Otro mensaje de relleno 13 sin menciones",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:12:23Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "m6",
+      "room_id": "g-ventas",
+      "sender_id": "p-marta",
+      "content": "@all aviso: cierre de caja a las 18:00",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:00Z",
+      "sender_nickname": "Marta",
+      "mention_all": true
+     }
+    },
+    {
+     "message": {
+      "id": "h0",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 0 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:10Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h1",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 1 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:11Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h2",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 2 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:12Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h3",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 3 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:13Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h4",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 4 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:14Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h5",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 5 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:15Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h6",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 6 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:16Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h7",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 7 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:17Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h8",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 8 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:18Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h9",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 9 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:19Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h10",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 10 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:20Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h11",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 11 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:21Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h12",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 12 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:22Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "h13",
+      "room_id": "g-ventas",
+      "sender_id": "p-ana",
+      "content": "Último relleno 13 antes de la entrega",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:20:23Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "m7",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "@Marta ¿ya tienes el reporte?",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:21:00Z",
+      "sender_nickname": "Luis",
+      "mentioned_user_ids": [
+       "p-marta"
+      ]
+     }
+    },
+    {
+     "message": {
+      "id": "m8",
+      "room_id": "g-ventas",
+      "sender_id": "p-luis",
+      "content": "@chen ¿listo para la entrega?",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:22:00Z",
+      "sender_nickname": "Luis",
+      "mentioned_user_ids": [
+       "me"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "g-soporte",
+    "room_type": "group",
+    "name": "Soporte",
+    "unread_count": 4,
+    "unread_mention_count": 1,
+    "last_message": {
+     "id": "s4",
+     "content": "Ok",
+     "message_type": "text",
+     "created_at": "2026-11-20T13:12:00Z",
+     "sender_id": "p-luis",
+     "sender_nickname": "Luis"
+    },
+    "first_unread_mention_message_id": "s3",
+    "is_muted": true,
+    "last_read_message_id": "s0",
+    "last_read_at": "2026-11-20T12:00:00Z"
+   },
+   "ui": {
+    "av": 3,
+    "members": 4,
+    "role": "member",
+    "owner_id": "p-marta"
+   },
+   "members": [
+    {
+     "user_id": "me",
+     "username": "chen",
+     "nickname": "Chen",
+     "role": "member"
+    },
+    {
+     "user_id": "p-marta",
+     "nickname": "Marta",
+     "role": "owner"
+    },
+    {
+     "user_id": "p-luis",
+     "username": "luis",
+     "nickname": "Luis",
+     "role": "member"
+    },
+    {
+     "user_id": "p-ana",
+     "username": "ana",
+     "nickname": "Ana",
+     "role": "member"
+    }
+   ],
+   "messages": [
+    {
+     "message": {
+      "id": "s1",
+      "room_id": "g-soporte",
+      "sender_id": "p-ana",
+      "content": "Ticket 1203 resuelto",
+      "message_type": "text",
+      "created_at": "2026-11-20T13:00:00Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "s2",
+      "room_id": "g-soporte",
+      "sender_id": "p-luis",
+      "content": "Gracias",
+      "message_type": "text",
+      "created_at": "2026-11-20T13:05:00Z",
+      "sender_nickname": "Luis"
+     }
+    },
+    {
+     "message": {
+      "id": "s3",
+      "room_id": "g-soporte",
+      "sender_id": "p-ana",
+      "content": "@chen necesito tu aprobación",
+      "message_type": "text",
+      "created_at": "2026-11-20T13:10:00Z",
+      "sender_nickname": "Ana",
+      "mentioned_user_ids": [
+       "me"
+      ]
+     }
+    },
+    {
+     "message": {
+      "id": "s4",
+      "room_id": "g-soporte",
+      "sender_id": "p-luis",
+      "content": "@Ana ¿lo revisas?",
+      "message_type": "text",
+      "created_at": "2026-11-20T13:12:00Z",
+      "sender_nickname": "Luis",
+      "mentioned_user_ids": [
+       "p-ana"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "g-perdido",
+    "room_type": "group",
+    "name": "Archivo",
+    "unread_count": 2,
+    "unread_mention_count": 1,
+    "last_message": {
+     "id": "p2",
+     "content": "@chen lo tienes tú",
+     "message_type": "text",
+     "created_at": "2026-11-20T12:05:00Z",
+     "sender_id": "p-luis",
+     "sender_nickname": "Luis"
+    },
+    "first_unread_mention_message_id": "zz-missing",
+    "last_read_at": "2026-11-20T11:00:00Z"
+   },
+   "ui": {
+    "av": 6,
+    "members": 4,
+    "role": "member",
+    "owner_id": "p-marta"
+   },
+   "members": [
+    {
+     "user_id": "me",
+     "username": "chen",
+     "nickname": "Chen",
+     "role": "member"
+    },
+    {
+     "user_id": "p-marta",
+     "nickname": "Marta",
+     "role": "owner"
+    },
+    {
+     "user_id": "p-luis",
+     "username": "luis",
+     "nickname": "Luis",
+     "role": "member"
+    },
+    {
+     "user_id": "p-ana",
+     "username": "ana",
+     "nickname": "Ana",
+     "role": "member"
+    }
+   ],
+   "messages": [
+    {
+     "message": {
+      "id": "p1",
+      "room_id": "g-perdido",
+      "sender_id": "p-ana",
+      "content": "¿Alguien vio el contrato?",
+      "message_type": "text",
+      "created_at": "2026-11-20T12:00:00Z",
+      "sender_nickname": "Ana"
+     }
+    },
+    {
+     "message": {
+      "id": "p2",
+      "room_id": "g-perdido",
+      "sender_id": "p-luis",
+      "content": "@chen lo tienes tú",
+      "message_type": "text",
+      "created_at": "2026-11-20T12:05:00Z",
+      "sender_nickname": "Luis",
+      "mentioned_user_ids": [
+       "me"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "chat": {
+    "room_id": "u-eva",
+    "room_type": "private",
+    "friend_user_id": "u-eva-id",
+    "friend_nickname": "Eva Ruiz",
+    "friend_username": "eva.ruiz",
+    "last_message": {
+     "id": "e3",
+     "content": "Te paso el catálogo",
+     "message_type": "text",
+     "created_at": "2026-11-20T14:40:00Z",
+     "sender_id": "me"
+    }
+   },
+   "ui": {
+    "av": 3,
+    "presence_lazy": true,
+    "last_seen_min": 5,
+    "phone": "+34 600 111 222",
+    "bio": "Compras al por mayor",
+    "last_status": "sent"
+   },
+   "messages": [
+    {
+     "message": {
+      "id": "e1",
+      "room_id": "u-eva",
+      "sender_id": "u-eva-id",
+      "content": "Hola, ¿tienes catálogo nuevo?",
+      "message_type": "text",
+      "created_at": "2026-11-20T14:30:00Z"
+     }
+    },
+    {
+     "message": {
+      "id": "e2",
+      "room_id": "u-eva",
+      "sender_id": "me",
+      "content": "Sí, esta semana",
+      "message_type": "text",
+      "status": "read",
+      "created_at": "2026-11-20T14:35:00Z",
+      "favorited": true
+     }
+    },
+    {
+     "message": {
+      "id": "e3",
+      "room_id": "u-eva",
+      "sender_id": "me",
+      "content": "Te paso el catálogo",
+      "message_type": "text",
+      "status": "sent",
+      "created_at": "2026-11-20T14:40:00Z",
+      "favorited": true,
+      "reads": {
+       "readers": []
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "rooms": [
+   {
+    "room_id": "g-ventas",
+    "settings": {}
+   },
+   {
+    "room_id": "g-soporte",
+    "settings": {}
+   },
+   {
+    "room_id": "g-perdido",
+    "settings": {}
+   }
+  ]
+ },
+ "friends": {
+  "users": []
+ }
+}

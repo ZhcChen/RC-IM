@@ -1,0 +1,44 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Secrets & Signing (NEVER commit)
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+android-app/signing/*-signing.json
+android-app/app/google-services.json
+ios-app/App/GoogleService-Info.plist
+local.properties
+
+# Android / Gradle
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/captures/
+
+# iOS / Swift / Xcode
+ios-app/.build/
+ios-app/.swiftpm/
+ios-app/DerivedData/
+ios-app/build/
+*.xcuserdata/
+xcuserdata/
+
+# Desktop (C / CMake)
+desktop/build/
+desktop/build-*/
+
+# Rust (e2ee-core)
+e2ee-core/target/

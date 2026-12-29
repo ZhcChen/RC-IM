@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 ui-v4/scripts/gen-icons.mjs 生成，勿手改。来源：ui-v4/shared/icons.js（userPlus）。白色描边/填充供 tint 着色。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M6 8 A4 4 0 1 0 14 8 A4 4 0 1 0 6 8 Z"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M3 20 c1 -3.6 3.8 -5.6 7 -5.6 c1.4 0 2.7 0.4 3.8 1 M18 14 v6 M15 17 h6"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,210 @@
+--- a/include/cui/cui_app.h
++++ b/include/cui/cui_app.h
+@@ -146,6 +146,29 @@
+ /* Name of the active backend: "win32", "cocoa", "x11", "sdl2", "glfw". */
+ CUI_API const char *cui_app_backend(cui_app *app);
+ 
++/* chatly patch (desktop/patches/cui-perf-telemetry.patch): frame telemetry for performance
++ * measurements. Off until cui_app_perf_enable(app, true); then every rendered frame records where
++ * its time went. cui_app_perf_get returns the last rendered frame; "frames" counts rendered
++ * frames, so a caller that polls once per loop turn sees each new frame once. Times are in
++ * milliseconds. For the OpenGL renderer raster_ms is the CPU time to submit the commands and
++ * present_ms contains the swap, which may wait for the display (vsync). */
++typedef struct cui_app_perf {
++    unsigned long long frames;        /* frames rendered since perf was enabled */
++    double end_frame_ms;              /* cui_end_frame: layout and draw data of the frame */
++    double raster_ms;                 /* cui_sw_render (software) or cui_gl_render (OpenGL) */
++    double present_ms;                /* software: copy to the window; OpenGL: swap buffers */
++    double wait_ms;                   /* idle or pacing sleep that preceded this frame's begin */
++    int reason;                       /* why the frame began: 0 forced (first or continuous), 1 animation or redraw request, 2 timed wake, 3 event */
++    int damage_w, damage_h;           /* software: area the renderer repainted (0 = nothing) */
++    int partial_present;              /* software: only the damaged part was copied to the window */
++    int width_px, height_px;
++    int software;                     /* 1 = CUI's own software renderer draws */
++    int gl_fell_back;                 /* OpenGL was wanted but unusable (or CPU-drawn): software was chosen */
++    char gl_renderer[128];            /* GL_RENDERER | GL_VERSION of the context created at start, "" when none */
++} cui_app_perf;
++CUI_API void cui_app_perf_enable(cui_app *app, bool on);
++CUI_API bool cui_app_perf_get(cui_app *app, cui_app_perf *out);
++
+ /* Native file dialogs. Blocking; returns true and writes the chosen path
+  * (UTF-8) to out when the user confirms. On Linux this uses zenity or
+  * kdialog when installed. Pass NULL as app to use the current app (handy in
+--- a/include/cui/cui_render.h
++++ b/include/cui/cui_render.h
+@@ -72,6 +72,8 @@
+  * like, as in virtual machines and remote sessions). CUI's own software renderer,
+  * which redraws only what changed, is then much cheaper. */
+ CUI_API bool cui_gl_is_software(const cui_gl_renderer *r);
++/* chatly patch (cui-perf-telemetry.patch): "GL_RENDERER | GL_VERSION" of the driver, "" when unknown. */
++CUI_API const char *cui_gl_renderer_name(const cui_gl_renderer *r);
+ 
+ /* ---- Direct3D 12, Vulkan and Metal (built with CUI_D3D12, CUI_VULKAN, CUI_METAL) ---- */
+ 
+--- a/src/platform/cui_app.c
++++ b/src/platform/cui_app.c
+@@ -34,6 +34,10 @@
+ static void cui__app_make_software(cui_app *app) {
+     if (!app->sw) app->sw = cui_sw_create();
+     cui_sw_set_incremental(app->sw, true);   /* only what changed is drawn again */
++    {   /* chatly patch: CUI_SW_THREADS=n forces the software renderer's thread count (tests on few cores) */
++        const char *t = getenv("CUI_SW_THREADS");
++        if (t && atoi(t) > 0) cui_sw_set_threads(app->sw, atoi(t));
++    }
+     app->software = true;
+     cui_renderer_iface iface = cui_sw_iface(app->sw);
+     cui_set_renderer(app->ui, &iface);
+@@ -108,6 +112,8 @@
+     bool want_gl = !app->gpu && d->renderer != CUI_RENDERER_SOFTWARE && !cui__env_is("CUI_RENDERER", "software");
+     if (want_gl && cui__plat_gl_create(app, !d->no_vsync)) {
+         app->gl = cui_gl_create(cui__plat_gl_proc);
++        if (app->gl) snprintf(app->perf.gl_renderer, sizeof app->perf.gl_renderer, "%s", cui_gl_renderer_name(app->gl));
++        app->perf.gl_fell_back = app->gl ? 0 : 1;
+         /* OpenGL drawn on the CPU (a virtual machine, a remote session) costs several times
+          * what the software renderer does, as that one redraws only what changed. Where the
+          * window can take a software picture as well, Auto goes software. */
+@@ -115,6 +121,7 @@
+         if (app->gl && cui_gl_is_software(app->gl) && d->renderer == CUI_RENDERER_AUTO && can_switch && !cui__env_is("CUI_RENDERER", "opengl")) {
+             cui_gl_destroy(app->gl);
+             app->gl = NULL;
++            app->perf.gl_fell_back = 1;
+             cui__plat_gl_release(app);
+         }
+     }
+@@ -183,6 +190,14 @@
+ 
+ cui_ctx *cui_app_ui(cui_app *app) { app = cui__app_or_current(app); return app ? app->ui : NULL; }
+ void cui_app_quit(cui_app *app) { app = cui__app_or_current(app); if (app) app->running = false; }
++void cui_app_perf_enable(cui_app *app, bool on) { app = cui__app_or_current(app); if (app) app->perf_on = on; }
++bool cui_app_perf_get(cui_app *app, cui_app_perf *out) {
++    app = cui__app_or_current(app);
++    if (!app || !out) return false;
++    *out = app->perf;
++    out->software = app->software ? 1 : 0;
++    return true;
++}
+ bool cui_app_is_software(cui_app *app) { app = cui__app_or_current(app); return app && app->software; }
+ void *cui_app_native_window(cui_app *app) { app = cui__app_or_current(app); return app ? cui__plat_native(app) : NULL; }
+ const char *cui_app_backend(cui_app *app) { (void)app; return cui__plat_name(); }
+@@ -228,10 +243,13 @@
+ }
+ 
+ void cui__app_render(cui_app *app) {
++    double t0 = app->perf_on ? cui__plat_now() : 0, t1 = t0, t2 = t0, t3 = t0;
++    int dmg_w = 0, dmg_h = 0, partial = 0;
+     if (app->in_frame) {
+         cui_end_frame(app->ui);
+         app->in_frame = false;
+     }
++    if (app->perf_on) t1 = cui__plat_now();
+     const cui_draw_data *dd = cui_get_draw_data(app->ui);
+     int w = dd->width_px, h = dd->height_px;
+     if (w <= 0 || h <= 0) return;
+@@ -245,6 +263,7 @@
+ #endif
+     if (app->gl) {
+         cui_gl_render(app->gl, dd, true);
++        if (app->perf_on) t2 = cui__plat_now();
+         cui__plat_gl_swap(app);
+     } else {
+         if (w != app->sw_w || h != app->sw_h) {
+@@ -254,14 +273,31 @@
+         }
+         if (!app->sw_pixels) return;
+         cui_sw_render(app->sw, dd, app->sw_pixels, w, h, w * 4, CUI_SW_BGRA);
++        if (app->perf_on) t2 = cui__plat_now();
+         int dx, dy, dw, dh;
+         bool changed = cui_sw_last_damage(app->sw, &dx, &dy, &dw, &dh);
+-        if (app->force_present || !app->presented_once || (changed && !cui__plat_present_part(app, app->sw_pixels, w, h, w * 4, dx, dy, dw, dh)))
++        if (changed) { dmg_w = dw; dmg_h = dh; }
++        bool part_ok = false;
++        if (!(app->force_present || !app->presented_once) && changed) part_ok = cui__plat_present_part(app, app->sw_pixels, w, h, w * 4, dx, dy, dw, dh);
++        if (app->force_present || !app->presented_once || (changed && !part_ok))
+             cui__plat_present(app, app->sw_pixels, w, h, w * 4);
++        else if (part_ok) partial = 1;
+         app->force_present = false;
+     }
+     app->presented_once = true;
+     app->last_present = cui__plat_now();
++    if (app->perf_on) {
++        t3 = app->last_present;
++        cui_app_perf *pf = &app->perf;
++        pf->frames++;
++        pf->end_frame_ms = (t1 - t0) * 1000.0;
++        pf->raster_ms = (t2 - t1) * 1000.0;
++        pf->present_ms = (t3 - t2) * 1000.0;
++        pf->wait_ms = app->perf_wait_ms;
++        pf->reason = app->perf_next_reason;
++        pf->damage_w = dmg_w; pf->damage_h = dmg_h; pf->partial_present = partial;
++        pf->width_px = w; pf->height_px = h;
++    }
+ }
+ 
+ static void cui__app_begin(cui_app *app) {
+@@ -295,7 +331,10 @@
+     if (!app->running) return false;
+     cui_ctx *ui = app->ui;
+     double timeout;
++    double perf_t0 = app->perf_on ? cui__plat_now() : 0;
++    int perf_reason = 0;
+     if (app->desc.continuous || cui_needs_redraw(ui) || !app->presented_once) {
++        perf_reason = (app->desc.continuous || !app->presented_once) ? 0 : 1;
+         /* Animation frames come at the display's rate. With vsync the swap waits for it; the
+          * software renderer, and drivers that ignore the swap interval (software GL, settings
+          * that force vsync off), are paced by the clock instead of drawing frames nobody sees. */
+@@ -329,9 +368,16 @@
+         app->pace_fast = 0;
+         float wake = cui_next_wakeup(ui);
+         timeout = wake >= 0 ? wake : -1;
++        perf_reason = 3;
+     }
+     cui__plat_wait(app, timeout);
+     if (!app->running) return false;
++    if (app->perf_on) {
++        double waited = cui__plat_now() - perf_t0;
++        app->perf_wait_ms = waited * 1000.0;
++        if (perf_reason == 3 && timeout >= 0 && waited >= timeout * 0.9) perf_reason = 2;
++        app->perf_next_reason = perf_reason;
++    }
+     cui__app_begin(app);
+     return true;
+ }
+--- a/src/platform/cui_platform.h
++++ b/src/platform/cui_platform.h
+@@ -36,6 +36,10 @@
+     int screenshot_frames;
+     int frames;
+     cui_window_placement placement;   /* the copy desc.placement points to, when one was given */
++    bool perf_on;                     /* chatly patch: frame telemetry (cui_app_perf_enable) */
++    cui_app_perf perf;
++    int perf_next_reason;
++    double perf_wait_ms;
+ };
+ 
+ /* Implemented by each backend. */
+--- a/src/render/cui_render_gl.c
++++ b/src/render/cui_render_gl.c
+@@ -112,6 +112,7 @@
+     GLint_ u_viewport, u_tex;
+     bool es;
+     bool software;   /* the driver draws on the CPU (llvmpipe, SwiftShader, ...) */
++    char name[128];  /* chatly patch: GL_RENDERER string, for telemetry */
+     struct { GLuint_ id; cui_texture_format fmt; int w, h; } *tex;
+     int tex_count, tex_cap;
+ };
+@@ -240,6 +241,7 @@
+     const char *ver = (const char *)r->gl.GetString(GL_VERSION_);
+     const char *rend = (const char *)r->gl.GetString(0x1F01 /* GL_RENDERER */);
+     if (rend) {
++        snprintf(r->name, sizeof r->name, "%s | %s", rend, ver ? ver : "?");
+         static const char *const soft[] = { "llvmpipe", "softpipe", "swrast", "SwiftShader", "Software Rasterizer", "GDI Generic", "Apple Software Renderer", "Microsoft Basic Render" };
+         for (size_t i = 0; i < sizeof soft / sizeof *soft; i++) if (strstr(rend, soft[i])) r->software = true;
+     }
+@@ -360,6 +362,7 @@
+ }
+ 
+ bool cui_gl_is_software(const cui_gl_renderer *r) { return r && r->software; }
++const char *cui_gl_renderer_name(const cui_gl_renderer *r) { return r ? r->name : ""; }
+ 
+ cui_renderer_iface cui_gl_iface(cui_gl_renderer *r) {
+     cui_renderer_iface i;

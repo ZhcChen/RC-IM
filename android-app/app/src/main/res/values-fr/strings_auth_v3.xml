@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">Mot de passe oublié</string>
+  <string name="auth_forgot_password_description">Récupérez votre compte</string>
+  <string name="auth_reset_notice_title">Contactez votre administrateur</string>
+  <string name="auth_reset_notice_body">L\'administrateur de votre organisation vérifiera votre identité et rétablira l\'accès à votre compte.</string>
+  <string name="auth_reset_notice_warning">Ne communiquez jamais votre mot de passe ni vos codes de connexion. La réinitialisation par SMS n\'est pas disponible ici.</string>
+  <string name="auth_view_reset_help">Voir l\'aide à la récupération</string>
+  <string name="auth_terms_prompt_title">Veuillez d\'abord lire et accepter</string>
+  <string name="auth_terms_prompt_body">Lisez les Conditions d\'utilisation et la Politique de confidentialité, puis cochez la case pour continuer.</string>
+  <string name="auth_terms_prompt_confirm">Retour à la case</string>
+  <string name="auth_password_hint">Le mot de passe doit contenir au moins 6 caractères.</string>
+  <string name="auth_password_login">Connexion par mot de passe</string>
+  <string name="qr_confirm_reject_caption">Refuser n\'arrête que la confirmation sur ce téléphone ; la demande du bureau reste en attente jusqu\'à son expiration.</string>
+</resources>

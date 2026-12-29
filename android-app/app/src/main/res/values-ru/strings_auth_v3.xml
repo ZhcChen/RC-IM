@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="auth_forgot_password">Забыли пароль</string>
+  <string name="auth_forgot_password_description">Восстановление аккаунта</string>
+  <string name="auth_reset_notice_title">Обратитесь к администратору</string>
+  <string name="auth_reset_notice_body">Администратор вашей организации проверит личность и восстановит доступ к аккаунту.</string>
+  <string name="auth_reset_notice_warning">Никому не сообщайте пароль и коды входа. Самостоятельный сброс по SMS здесь недоступен.</string>
+  <string name="auth_view_reset_help">Как восстановить доступ</string>
+  <string name="auth_terms_prompt_title">Сначала прочитайте и согласитесь</string>
+  <string name="auth_terms_prompt_body">Прочитайте Пользовательское соглашение и Политику конфиденциальности и поставьте галочку, чтобы продолжить.</string>
+  <string name="auth_terms_prompt_confirm">Вернуться к галочке</string>
+  <string name="auth_password_hint">Пароль должен содержать не менее 6 символов.</string>
+  <string name="auth_password_login">Вход по паролю</string>
+  <string name="qr_confirm_reject_caption">Отклонение лишь прекращает подтверждение на этом телефоне; запрос на компьютере ожидает до истечения срока.</string>
+</resources>

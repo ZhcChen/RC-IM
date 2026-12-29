@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T050 Android 设置与平台（聊天设置、通知设置、系统通知、分享接收）。 -->
+<resources>
+  <string name="v4_t050_channel_sound_only">新訊息（僅聲音）</string>
+  <string name="v4_t050_channel_vibrate_only">新訊息（僅震動）</string>
+  <string name="v4_t050_channel_silent">新訊息（靜音）</string>
+  <string name="v4_t050_notification_reply">回覆</string>
+  <string name="v4_t050_notification_reply_hint">回覆訊息</string>
+  <string name="v4_t050_notification_reply_failed">回覆未送出，請開啟應用程式後重試。</string>
+  <string name="v4_t050_notification_me">我</string>
+  <string name="v4_t050_notification_summary">對話：%1$d</string>
+  <string name="v4_t050_chat_settings">聊天設定</string>
+  <string name="v4_t050_chat_section_messages">訊息</string>
+  <string name="v4_t050_chat_enter_to_send">按 Enter 鍵傳送訊息</string>
+  <string name="v4_t050_chat_enter_to_send_hint">關閉時 Enter 鍵換行，點傳送按鈕傳送；在聊天內單獨改過的對話以對話設定為準。</string>
+  <string name="v4_t050_chat_section_media">表情與媒體</string>
+  <string name="v4_t050_chat_compress">傳送圖片時壓縮</string>
+  <string name="v4_t050_chat_compress_hint">關閉後預設傳送原圖，耗費更多流量。</string>
+  <string name="v4_t050_chat_section_links">連結</string>
+  <string name="v4_t050_chat_links_footer">傳送和接收的連結下方顯示網頁標題與縮圖。</string>
+  <string name="v4_t050_notif_sound_section">聲音與震動</string>
+  <string name="v4_t050_notif_sound">聲音</string>
+  <string name="v4_t050_notif_tone">提示音</string>
+  <string name="v4_t050_notif_tone_system">系統設定</string>
+  <string name="v4_t050_notif_vibrate">震動</string>
+  <string name="v4_t050_notif_in_app_section">應用程式內提醒</string>
+  <string name="v4_t050_notif_in_app_banner">應用程式內橫幅提醒</string>
+  <string name="v4_t050_notif_in_app_sound">應用程式內提示音</string>
+  <string name="v4_t050_notif_in_app_footer">正在使用 Chatly 時，其他對話的新訊息以頂部橫幅提示，不會打斷目前操作。</string>
+  <string name="v4_t050_notif_badge_section">未讀標記</string>
+  <string name="v4_t050_notif_badge_muted">未讀數包含已靜音對話</string>
+  <string name="v4_t050_share_title">傳送給…</string>
+  <string name="v4_t050_share_search">搜尋對話</string>
+  <string name="v4_t050_share_empty">找不到對話</string>
+  <string name="v4_t050_share_confirm_title">傳送給「%1$s」？</string>
+  <string name="v4_t050_share_attachments">附件：%1$d 個</string>
+  <string name="v4_t050_share_send">傳送</string>
+  <string name="v4_t050_share_send_failed">分享的文字未送出</string>
+</resources>

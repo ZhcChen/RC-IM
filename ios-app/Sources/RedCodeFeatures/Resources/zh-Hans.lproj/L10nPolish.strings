@@ -1,0 +1,15 @@
+/* 011 T052 iOS 低优先级缺漏补齐。由 ios-app/scripts/l10n/generate_polish_strings.py 生成，请改脚本后重新生成。 */
+
+"v4_chat_draft_prefix" = "[草稿]";
+"v4_chat_empty_greet" = "发送问候";
+"v4_chat_empty_greet_hint" = "发送一条消息，或点按上方的问候表情开始聊天。";
+"v4_chat_empty_saved_hint" = "把消息转发到这里，或直接发送备忘内容。";
+"v4_delete_album_note" = "这是一组 %d 张图片或视频，将删除整组。";
+"v4_logging_out" = "正在退出…";
+"v4_media_copy_failed" = "无法复制这张图片";
+"v4_media_copy_image" = "复制图片";
+"v4_media_image_copied" = "已复制图片";
+"v4_recall_reedit" = "重新编辑";
+"v4_recalled_by_name" = "%@撤回了一条消息";
+"v4_recalled_by_someone" = "对方撤回了一条消息";
+"v4_recalled_by_you" = "你撤回了一条消息";

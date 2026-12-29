@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 011 T044 / T045：被动退出原因（对齐 018 T091 文案）、封禁 / 删号登录、群会话不可发送态。 -->
+<resources>
+    <string name="auth_session_expired_title">Session expired</string>
+    <string name="auth_session_expired_body">Please sign in again.</string>
+    <string name="auth_session_revoked_title">Session no longer valid</string>
+    <string name="auth_session_revoked_body">Your account may have signed in on another device, or this device was removed. Please sign in again.</string>
+    <string name="auth_account_banned_title">Account banned</string>
+    <string name="auth_account_banned_session_body">You have been signed out. Contact the administrator if you have questions.</string>
+    <string name="auth_account_banned_login_body">You can\'t sign in. Contact the administrator if you have questions.</string>
+    <string name="auth_account_deleted_title">Account deleted</string>
+    <string name="auth_account_deleted_session_body">This account doesn\'t exist or has been deleted. You have been signed out.</string>
+    <string name="auth_notice_format">%1$s. %2$s</string>
+    <string name="auth_account_deleted_login_title">This account doesn\'t exist or has been deleted</string>
+    <string name="auth_account_deleted_login_body">Check the account name or sign in with another account.</string>
+    <string name="v4_chat_group_removed_composer">You\'re no longer a member of this group and can\'t send messages.</string>
+    <string name="v4_chat_group_global_mute_composer">All members are muted. Only the owner and admins can send messages.</string>
+</resources>
